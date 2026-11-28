@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FS1ZSaVRTNk5tamNlWnl5M2w2QzhwMEVFMWxCZVZQQ3NHS0ZHWk1fNWVFTjd0ZEpLRXZmUkQ5eGgyNUJfZVpMVE5pdVU3Snd6aUllSnl3?oc=5": "2026-11-14T20:01:51.941407+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwem4yZ1lQdi1mU0lVOFJnU1pEczBZNEdtclh6Z2hKVGhwZHdaNzdJMllpem5GUVRoSDFaUThaeGN0QUFNby1JcXVIdVFvcU5HNEhIcVN5dms?oc=5": "2026-11-15T09:01:48.258374+09:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tcWROVExhWFVQeHB0amZPTTEzcEdYS1ZsVzZtdVc5QlZEdmp6SGJmd2lDWlB4N2NmV3dlTC1pcnRrWkctdXgtNmJSOUkzZFlTVFY0?oc=5": "2026-11-15T09:01:48.258374+09:00",
     "https://news.tf.co.kr/read/national/2388868.htm": "2026-11-15T10:01:53.879261+09:00",
@@ -933,10 +932,11 @@
     "https://www.chosun.com/economy/money/2026/11/28/37V5JR24OBDUDHH5L3N6FBUEEI/": "2026-11-28T19:08:09.547752+09:00",
     "https://www.g-enews.com/view.php?ud=202611281755102774740eacf404_1": "2026-11-28T19:08:09.547752+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092364": "2026-11-28T20:09:23.919570+09:00",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTNWa201U1QzVDNVRDBZb3lUclVsSnZVUzB1a1ZoZ2FRWmttOUlyMlVsYjV3bUtzNVYxQ3cxQ21HR0VLbmVBOVlPaGw5RFlhNkRjaWJmOEplenFRRVF5Z3pEZWVvMzdFWlB6TWsxTzMydTZsV1FBOTYtSXkxSXE0NFhsUEx6enpkekJUaUd3?oc=5": "2026-11-28T20:09:23.919570+09:00"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTNWa201U1QzVDNVRDBZb3lUclVsSnZVUzB1a1ZoZ2FRWmttOUlyMlVsYjV3bUtzNVYxQ3cxQ21HR0VLbmVBOVlPaGw5RFlhNkRjaWJmOEplenFRRVF5Z3pEZWVvMzdFWlB6TWsxTzMydTZsV1FBOTYtSXkxSXE0NFhsUEx6enpkekJUaUd3?oc=5": "2026-11-28T20:09:23.919570+09:00",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGVuTHJfSkh3eC1naGtHWUZVdHEwai1wNGg3T3FqcTEzN0JuT3FfeDlncHY3bVV5bmlMVVFWNTNMYmFmcVJ2dUpGMHgzYXdPRzlRcGtxdmdRV3JoTlJPY2Zxc1kyQzlQZkgyTkwtS01id19sS19jVmtTbktwRlF5X0lyOWl6VGktRDc0VWZySTQ?oc=5": "2026-11-28T21:09:50.329944+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5": "2026-11-28T21:09:50.329944+09:00"
   },
   "titles": {
-    "d99ef91d456f101939c631c14e5c9b653ec76cd86449808f0f9a18ae60f45348": "2026-11-14T20:01:51.941407+09:00",
     "e200f4eeb1121f981486ba71e3b7b43f760212914d4eea1f15b82cb5e89f7364": "2026-11-15T09:01:48.258374+09:00",
     "c4fe0ff9c88bc8a3097be896e7f5e00cac9cb561cf715a2b8520178e0b449213": "2026-11-15T09:01:48.258374+09:00",
     "d7aa800e4fde58ff76b922ee69ee4085634750a5e5f49d406ecc47e1ff0ab5ad": "2026-11-15T10:01:53.879261+09:00",
@@ -1869,7 +1869,9 @@
     "613550e4c735ddd019bd4571d9d826fc361564496f85a3d054313d7bab6c95cd": "2026-11-28T19:08:09.547752+09:00",
     "dbcbf3db1174c9a1419996f650c45bc9ee78063fc5e330ab42cfb51c5e63687b": "2026-11-28T19:08:09.547752+09:00",
     "a939cdc1243e80f01ff927c9efbaff7347e1c0d0e469049be0f341c9b1797f57": "2026-11-28T20:09:23.919570+09:00",
-    "1c86cf08e59c8e5521b5193e2359ff55a820addb1aea94318105537825dbe08b": "2026-11-28T20:09:23.919570+09:00"
+    "1c86cf08e59c8e5521b5193e2359ff55a820addb1aea94318105537825dbe08b": "2026-11-28T20:09:23.919570+09:00",
+    "4f20424f96ca730adf9c36c1287be836ca875218f356d75fd15ef4e5257cb1ae": "2026-11-28T21:09:50.329944+09:00",
+    "7e1842533617b4bfe6347d78557ce269d69aae0236edae7238357cf22b207d9e": "2026-11-28T21:09:50.329944+09:00"
   },
   "pending": {},
   "ai": {
@@ -1879,101 +1881,10 @@
     "2026-11-25": 12,
     "2026-11-26": 7,
     "2026-11-27": 8,
-    "2026-11-28": 2
+    "2026-11-28": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.ksmnews.co.kr/news/view.php?idx=631200": {
-      "title": "대구동구문화재단·삼보모터스(주), 지역 문화예술 가치 확산 맞손",
-      "summary": "업무협약( MOU )을 체결했다고 밝혔다. 이번 협약에 따라 양 기관은 △문화예술 분야 교류 협력 △교류 사업... 특히 이 대표는 주한 스웨덴 대사관으로부터 임명받은 ‘대구· 경북 스웨덴 명예영사’로서 민간 외교관 역할도...",
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=631200",
-      "date": "Thu, 26 Nov 2026 20:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 삼보모터스",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://biz.heraldcorp.com/article/10950984?ref=naver": {
-      "title": "노동자 74명 임금 11억 떼먹고 납품대금은 개인 빚 갚는 데…제조업체 ...",
-      "summary": "고용노동부 대구 서부지청은 26일 근로기준법 및 근로자퇴직급여 보장법 위반 혐의로 대구 달성군 소재 자동차 부품 제조업체 대표 A씨를 구속 했다고 밝혔다. A씨는 자동차 부품 제조업체를 운영하면서 노동자 74명의...",
-      "url": "https://biz.heraldcorp.com/article/10950984?ref=naver",
-      "date": "Thu, 26 Nov 2026 20:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/economy/employment-labor/6367720": {
-      "title": "납품대금 4억 빼돌려 잠적…직원 74명 임금·퇴직금 11억 체불 대표 구속",
-      "summary": "고용노동부 대구 서부지청은 직원 74명의 임금과 퇴직급여 등 11억 4000만 원을 체불한 자동차 부품 제조업체 대표 A 씨를 근로기준법과 근로자퇴직급여 보장법 위반 혐의로 26일 구속 했다고 밝혔다. 대구 달성군에서...",
-      "url": "https://www.news1.kr/economy/employment-labor/6367720",
-      "date": "Thu, 26 Nov 2026 20:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsis.com/view/NISX20261126_0003885324": {
-      "title": "노동자 74명 임금 11억 체불…자동차 부품 제조업체 대표 구속",
-      "summary": "고용노동부 대구 서부지청은 26일 근로기준법 및 근로자퇴직급여 보장법 위반 혐의로 대구 달성군 소재 자동차 부품 제조업체 대표 A씨를 구속 했다고 밝혔다. A씨는 노동자 74명의 임금과 연차미사용수당 3억5000만원...",
-      "url": "https://www.newsis.com/view/NISX20261126_0003885324",
-      "date": "Thu, 26 Nov 2026 20:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.goodmorningcc.com/news/articleView.html?idxno=456590": {
-      "title": "우송정보대, 민·관·학 협력으로 대동 하늘공원 벽화 재단장",
-      "summary": "우송정보대학는 만화웹툰과와 지역연계지원센터가 한화솔루션중앙연구소, 대동 종합사회복지관과 함께 지난 16일부터 24일까지 대전 동구 대동 하늘공원 일대에서 벽화 재단장 자원봉사활동을 펼쳤다고 26일 밝혔다. 이번...",
-      "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=456590",
-      "date": "Thu, 26 Nov 2026 20:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.ksmnews.co.kr/news/view.php?idx=631320": {
-      "title": "대구, 초기 창업 기업 투자 연결 강화…47개사 수요 확인",
-      "summary": "[경상 매일신문 =서상진기자] 대구시가 지역 기업 의 투자 수요를 발굴하고 투자사와 연결하는 지원에 나선다.시는 지난달 조사에서 47개사의 투자 희망 수요를 확인했으며, 27일 대구창조경제혁신센터에서 초기 기업 ...",
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=631320",
-      "date": "Thu, 26 Nov 2026 20:34:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.vegannews.co.kr/news/article.html?no=411731": {
-      "title": "엘앤에프 , 사모 전환사채 200억원 발행 결정",
-      "summary": "엘앤에프 (066970)가 26일 제11회와 제12회 사모 전환사채 발행을 결정했다. 발행 규모는 각각 160억원과 40억원으로 총 200억원이며, 두 건 모두 운영자금 조달 목적이다. 두 사채의 인수 대상자는...",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=411731",
-      "date": "Thu, 26 Nov 2026 20:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
     "http://www.joseilbo.com/news/news_read.php?uid=580561&class=7&grp=": {
       "title": "재경위, 30일 안덕수 청문보고서 채택 여부 결정 [ 국세청 장 인사 청문회...",
       "summary": "안덕수 국세청 장 후보자에 대한 인사 청문경과보고서 채택 여부가 오는 30일 결정될 전망이다. 국회 재정경제기획위원회(재경위)는 26일 안 후보자에 대한 인사 청문회를 진행한 결과, 여야 간사의 협의로 이같이 잠정...",
@@ -3890,6 +3801,58 @@
       "summary": "POSCO Concludes Wage Talks After First Strike, 2.6% Raise 조선일보",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTNWa201U1QzVDNVRDBZb3lUclVsSnZVUzB1a1ZoZ2FRWmttOUlyMlVsYjV3bUtzNVYxQ3cxQ21HR0VLbmVBOVlPaGw5RFlhNkRjaWJmOEplenFRRVF5Z3pEZWVvMzdFWlB6TWsxTzMydTZsV1FBOTYtSXkxSXE0NFhsUEx6enpkekJUaUd3?oc=5",
       "date": "Sat, 28 Nov 2026 10:30:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
+    },
+    "https://www.viva100.com/article/20261128500211": {
+      "title": "‘격려금 620만원에 +α’⋯ 58년 만에 파업했던 포스코 , 결국 도장 찍었...",
+      "summary": "치달았던 포스코 노사 갈등이 5개월여 만에 마침표를 찍었다. 1차 잠정합의안 부결 이후 사측이 내놓은 추가 보상과 복지 카드가 조합원 표심을 돌려세웠다는 평가다. 포스코 노조는 28일 2차 잠정합의안 조합원...",
+      "url": "https://www.viva100.com/article/20261128500211",
+      "date": "Sat, 28 Nov 2026 20:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.fnnews.com/news/202611282044100922": {
+      "title": "'창사 첫 파업' 포스코 , 5개월 만에 임금교섭 타결",
+      "summary": "포스코 노사가 창사 이래 첫 파업과 1차 잠정합의안 부결을 거쳐 5개월여 만에 올해 임금교섭을... 28일 철강업계에 따르면 포스코 대표 교섭노조인 한국노총 금속노련 포스코 노동조합이 이날 2026년 임금교섭 2차...",
+      "url": "https://www.fnnews.com/news/202611282044100922",
+      "date": "Sat, 28 Nov 2026 20:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5": {
+      "title": "‘First Strike Since Its Founding’: POSCO Reaches Wage Deal After Five Months - 파이낸셜뉴스",
+      "summary": "‘First Strike Since Its Founding’: POSCO Reaches Wage Deal After Five Months 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5",
+      "date": "Sat, 28 Nov 2026 11:47:28 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGVuTHJfSkh3eC1naGtHWUZVdHEwai1wNGg3T3FqcTEzN0JuT3FfeDlncHY3bVV5bmlMVVFWNTNMYmFmcVJ2dUpGMHgzYXdPRzlRcGtxdmdRV3JoTlJPY2Zxc1kyQzlQZkgyTkwtS01id19sS19jVmtTbktwRlF5X0lyOWl6VGktRDc0VWZySTQ?oc=5": {
+      "title": "POSCO Takes Stakes in Three Krakatau Contractors - Wisevoter",
+      "summary": "POSCO Takes Stakes in Three Krakatau Contractors Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGVuTHJfSkh3eC1naGtHWUZVdHEwai1wNGg3T3FqcTEzN0JuT3FfeDlncHY3bVV5bmlMVVFWNTNMYmFmcVJ2dUpGMHgzYXdPRzlRcGtxdmdRV3JoTlJPY2Zxc1kyQzlQZkgyTkwtS01id19sS19jVmtTbktwRlF5X0lyOWl6VGktRDc0VWZySTQ?oc=5",
+      "date": "Sat, 28 Nov 2026 11:50:51 GMT",
       "channels": [
         "global"
       ],
@@ -8582,6 +8545,16 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTNWa201U1QzVDNVRDBZb3lUclVsSnZVUzB1a1ZoZ2FRWmttOUlyMlVsYjV3bUtzNVYxQ3cxQ21HR0VLbmVBOVlPaGw5RFlhNkRjaWJmOEplenFRRVF5Z3pEZWVvMzdFWlB6TWsxTzMydTZsV1FBOTYtSXkxSXE0NFhsUEx6enpkekJUaUd3?oc=5",
       "title": "POSCO Concludes Wage Talks After First Strike, 2.6% Raise - 조선일보",
       "date": "Sat, 28 Nov 2026 10:30:00 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGVuTHJfSkh3eC1naGtHWUZVdHEwai1wNGg3T3FqcTEzN0JuT3FfeDlncHY3bVV5bmlMVVFWNTNMYmFmcVJ2dUpGMHgzYXdPRzlRcGtxdmdRV3JoTlJPY2Zxc1kyQzlQZkgyTkwtS01id19sS19jVmtTbktwRlF5X0lyOWl6VGktRDc0VWZySTQ?oc=5",
+      "title": "POSCO Takes Stakes in Three Krakatau Contractors - Wisevoter",
+      "date": "Sat, 28 Nov 2026 11:50:51 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5",
+      "title": "‘First Strike Since Its Founding’: POSCO Reaches Wage Deal After Five Months - 파이낸셜뉴스",
+      "date": "Sat, 28 Nov 2026 11:47:28 GMT"
     }
   ],
   "brief_articles": [
@@ -8623,7 +8596,7 @@
     "2026-11-25": 8,
     "2026-11-26": 5,
     "2026-11-27": 8,
-    "2026-11-28": 2
+    "2026-11-28": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
