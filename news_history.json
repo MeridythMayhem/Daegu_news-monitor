@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42SUMzeVM4a1dPbUtGRHBhRXN0VTlpUkVqb0l2cHJIQThNclo2bTlDUFhySFlwLTAtTTdhMDM0WEgtZHE5S1kxLTFoWVZZS3l4b0d2RGpR?oc=5": "2026-11-15T17:01:53.307022+09:00",
-    "https://www.joongang.co.kr/article/25478761": "2026-11-15T17:01:53.307022+09:00",
-    "https://www.seoul.co.kr/news/society/2026/11/15/20261115500083?wlog_tag3=naver": "2026-11-15T17:01:53.307022+09:00",
-    "https://www.g-enews.com/view.php?ud=202611151006514496112616b072_1": "2026-11-15T17:01:53.307022+09:00",
-    "https://www.mk.co.kr/article/12209235": "2026-11-15T17:01:53.307022+09:00",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261115010005656": "2026-11-15T18:01:57.200096+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHV1UwTTF5MHZVbHZEdEJ2TUh1VnRxa0Jzc21JZW92ZjFENk5EX0pmWTNRb1hUTHZmUEF6eHV0TWVoS01FejhidXBGclZIYU9XMGlzYm1jV0I2UVRhd0tRblBfbDVPN2hKS2VzSml3?oc=5": "2026-11-15T18:01:57.200096+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13RV9STWxQRTIybFdWaFoyeVdfNzBUR0liLWhjcDcyalpQNW5SYWxhYk5UN1lpMzladEQwVGoxc004WEZRRkhWeC1rVGl0OS1LSmowTEdPcng?oc=5": "2026-11-15T18:01:57.200096+09:00",
@@ -935,14 +930,14 @@
     "https://www.kgnews.co.kr/news/article.html?no=921548": "2026-11-29T16:09:00.635775+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089084": "2026-11-29T16:09:00.635775+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509322": "2026-11-29T17:08:58.748367+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566717": "2026-11-29T17:08:58.748367+09:00"
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=566717": "2026-11-29T17:08:58.748367+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092456": "2026-11-29T18:09:40.774217+09:00",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749545": "2026-11-29T18:09:40.774217+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261129029523348": "2026-11-29T18:09:40.774217+09:00",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749543": "2026-11-29T18:09:40.774217+09:00",
+    "https://www.newspim.com/news/view/20261129000130": "2026-11-29T18:09:40.774217+09:00"
   },
   "titles": {
-    "ba89027b8407152ef81782bbba1175d45e09c23c1fbc996c625812a9eb13d368": "2026-11-15T17:01:53.307022+09:00",
-    "80d1bb0f719361bd352f00626b5d132b6411ef8ef3cc86b6b782e3a851f7d30d": "2026-11-15T17:01:53.307022+09:00",
-    "1498da4018424098359c814cf42743e8f95d381aff20718088a711331aaa0621": "2026-11-15T17:01:53.307022+09:00",
-    "7d989a8cc8e9a2268e3122ae36936a57ade68199ecea284491fa878e8ec55faf": "2026-11-15T17:01:53.307022+09:00",
-    "27ba227742411781d97bb5d807c87c866fe938aef7a8cd9df1edbd8a4ea10863": "2026-11-15T17:01:53.307022+09:00",
     "e78d9490718e84a7c527ba9baa34ff8f6def0cd3686e4a0ed63714576798646f": "2026-11-15T18:01:57.200096+09:00",
     "d166c429c2e77b22adec549eb80a4a4ec957d47dd65522040290a3e13c93e62b": "2026-11-15T18:01:57.200096+09:00",
     "8655ba3dd5bc886d0c1b980f2d5273632fe0986b081fcb73d5703d08ad87e7db": "2026-11-15T18:01:57.200096+09:00",
@@ -1873,7 +1868,12 @@
     "7a635169a3a270115b31242d7a8561cc828fd9bf5d6192626ca34649e1646073": "2026-11-29T16:09:00.635775+09:00",
     "0c53fbf1886ce9b08c8af2b1eee399050b44ac1bf8ee13ca6748cec990d8774e": "2026-11-29T16:09:00.635775+09:00",
     "986989e6e9a7817030a9fe96d9951c2e9d928d27552fa2aba10106fd2004e6a0": "2026-11-29T17:08:58.748367+09:00",
-    "f77f4688d594e413f17deee5a895bb9f063def0a1f884d0750b9b8aa4531c906": "2026-11-29T17:08:58.748367+09:00"
+    "f77f4688d594e413f17deee5a895bb9f063def0a1f884d0750b9b8aa4531c906": "2026-11-29T17:08:58.748367+09:00",
+    "dda4f96224ab3a72f20de50cde8bf836b2247f3fc8228e9de8ce3895fbd35696": "2026-11-29T18:09:40.774217+09:00",
+    "4256cde9f79b13b9c334ab99d55c9456ded88b37e043375bece519902b98e8c6": "2026-11-29T18:09:40.774217+09:00",
+    "0901e2a005cf5615184aa3e1cfced8f23fe7471d64d0e5478adfbc17a1d1cf34": "2026-11-29T18:09:40.774217+09:00",
+    "1f5b788b1b384de6f1348f2b0113e50a700d4376b71c0a5a60814f9f30edc6ab": "2026-11-29T18:09:40.774217+09:00",
+    "9556665114c472eb0810b64a8ec59584d479fa91273922e03f7034d2eba59af5": "2026-11-29T18:09:40.774217+09:00"
   },
   "pending": {},
   "ai": {
@@ -1884,88 +1884,10 @@
     "2026-11-26": 7,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 4
+    "2026-11-29": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.datanet.co.kr/news/articleView.html?idxno=300655": {
-      "title": "노조미네트웍스· 포스코 DX, 인텔리전트 팩토리 보안 강화 '협력'",
-      "summary": "는 포스코 DX(대표이사 심민석)와 OT·IoT 보안 분야 기술 및 비즈니스 협력을 위한 업무협약(MOU)을 체결했다고 27일 밝혔다. 양사는 이번 MOU를 통해 보안을 내재화한 인텔리전트 팩토리 사업에 나선다. 구체적으로 포스코 DX...",
-      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300655",
-      "date": "Fri, 27 Nov 2026 17:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.dailysecu.com/news/articleView.html?idxno=209795": {
-      "title": "포스코 DX, 노조미네트웍스와 맞손...제조 현장 OT 보안 역량 키운다",
-      "summary": "포스코 DX(대표 심민석)가 노조미네트웍스(지사장 박지용)와 국내외 OT·IoT 보안 분야 기술 및 사업 협력을... 이번에는 국내 제조 기반 인공지능 전환(AX) 사업을 추진하는 포스코 DX와 손을 잡았다. 포스코 DX는 포스코 그룹의...",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209795",
-      "date": "Fri, 27 Nov 2026 17:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.thelec.kr/news/articleView.html?idxno=66027": {
-      "title": "노조미· 포스코 DX, OT 보안 동맹...지능형 공장 사업 강화",
-      "summary": "노조미네트웍스가 포스코 DX와 국내외 운영기술(OT)·사물인터넷(IoT) 부문에서의 기술 및 비즈니스 협력을 위한 업무협약(MOU)을 체결했다고 27일 밝혔다. 이번 협약에 따라 양사는 포스코 DX의 산업현장 제어 솔루션에...",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66027",
-      "date": "Fri, 27 Nov 2026 17:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088754": {
-      "title": "포스코 노조, 28일 2차 잠정합의안 찬반투표…임협 타결 분수령",
-      "summary": "5개월 넘게 이어진 포스코 노사의 임금협상이 타결의 분수령을 맞는다. 27일 철강업계에 따르면, 한국노총 금속노련 포스코 노동조합은 오는 28일 오전 6시부터 오후 5시까지 모바일 방식으로 올해 임금교섭 2차...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088754",
-      "date": "Fri, 27 Nov 2026 17:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.it-b.co.kr/news/articleView.html?idxno=90893": {
-      "title": "포스코 DX-노조미네트웍스, OT 보안 사업 협력…팩토리 사업 강화",
-      "summary": "포스코 DX와 노조미네트웍스가 국내외 운영기술∙사물인터넷(OT∙IoT) 보안분야 기술 및 비즈니스 협력에 나선다. 이번 포스코 DX가 노조미네트웍스와 기술·사업 협력을 추진하는 핵심 시너지는 포스코 DX의 산업현장 구축...",
-      "url": "https://www.it-b.co.kr/news/articleView.html?idxno=90893",
-      "date": "Fri, 27 Nov 2026 17:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.finomy.com/news/articleView.html?idxno=268157": {
-      "title": "한수원, 두코바니 원전 착공 일정 점검",
-      "summary": "현대경제신문 박희민 기자 | 한국수력원자력 이 체코 두코바니 신규 원전의 건설허가 신청과 착공 일정을 현지에서 점검했다. 한수원에 따르면 최일경 사업총괄부사장은 24~27일(현지시간) 체코를 방문해 정부와 발주사...",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=268157",
-      "date": "Fri, 27 Nov 2026 17:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.intn.co.kr/news/articleView.html?idxno=3000590": {
       "title": "[ 인사 ] 2026 하반기 부산지방 국세청 6급 이하 승진 (2026.11.30)",
       "summary": "□부산지방 국세청 ▲김민정(세무6) ▲김민진(세무6) ▲▲김선경(세무6) ▲김성기(세무6) ▲김판신(세무6) ▲김혜원(세무6) ▲문하윤(세무6) ▲박욱현(세무6) ▲박종군(세무6) ▲박진희(세무6) ▲어윤필(세무6)...",
@@ -2954,6 +2876,72 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261129029523348": {
+      "title": "포항 2차전지 리사이클링 ‘흔들’…기업들 생존 위기",
+      "summary": "회사는 원가 절감과 인력 효율화, 투자 자 유치 등 자구책을 추진했지만 결국 지난달 28일부터 휴업에 들어갔다. 직원 130여 명 가운데 대부분이 회사를 떠난 것으로 전해졌다. 경북 포항 소재 2차전지 재활용업체이자 GS건설...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261129029523348",
+      "date": "Sun, 29 Nov 2026 17:22:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092456": {
+      "title": "포스코 DX·노조미네트웍스, 산업설비 보안 기술 협력",
+      "summary": "포스코 DX(대표이사 심민석)가 산업계 운영 보안 위협에 효과적으로 대응하기 위해 글로벌 OT(Operational Technology·설비운영기술)/IoT(Internet of Things·사물인터넷)보안 솔루션 기업인 노조미네트웍스와 손잡았다. 포스코 DX...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092456",
+      "date": "Sun, 29 Nov 2026 17:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749545": {
+      "title": "포항시, \"포항과 포스코 , 위기 때마다 함께해와… 노사 화합으로 지역경...",
+      "summary": "포항시가 포스코 노사의 2026년도 임금협상 타결을 환영하며 지역 철강산업의 안정과 지역경제 회복에 대한 기대를 밝혔다. 포스코 가 포항 산업경제에서 차지하는 비중이 큰 만큼 이번 합의가 노사 갈등을 해소하고 지역...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749545",
+      "date": "Sun, 29 Nov 2026 17:35:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newspim.com/news/view/20261129000130": {
+      "title": "포스코 임금교섭 5개월 만에 타결…2차 잠정안 65% 찬성 '파업 리스크' ...",
+      "summary": "포스코 노사가 올해 임금교섭을 최종 타결했다. 창사 첫 부분파업과 1차 잠정합의안 부결 등 진통 끝에 교섭이 5개월여 만에 마무리됐다. 한국노총 금속노련 포스코 노동조합은 28일 2차 잠정합의안 찬반투표를 한...",
+      "url": "https://www.newspim.com/news/view/20261129000130",
+      "date": "Sun, 29 Nov 2026 17:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749543": {
+      "title": "포항 시, POEX 개관 앞두고 MICE 산업 육성 본격화… 지역경제 새 성장동...",
+      "summary": "박용선 포항 시장은 시민들과의 대담에서 POEX 건립 의 의미와 MICE 산업의 지역경제 파급효과, 일자리 창출 가능성 등을 설명했다. 특히, 첨단산업 경쟁력과 해양관광·문화 자원을 연계해 포항 을 글로벌 비즈니스...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749543",
+      "date": "Sun, 29 Nov 2026 17:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2969,26 +2957,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261115010005656",
-      "title": "'원팀 수출' 맞춰 전략 손보는 한수원…2040 경영계획 수립 착수",
-      "date": "Sun, 15 Nov 2026 17:24:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHV1UwTTF5MHZVbHZEdEJ2TUh1VnRxa0Jzc21JZW92ZjFENk5EX0pmWTNRb1hUTHZmUEF6eHV0TWVoS01FejhidXBGclZIYU9XMGlzYm1jV0I2UVRhd0tRblBfbDVPN2hKS2VzSml3?oc=5",
-      "title": "‘원팀 수출’ 맞춰 전략 손보는 한수원…2040 경영계획 수립 착수 - 아시아투데이",
-      "date": "Sun, 15 Nov 2026 08:23:08 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13RV9STWxQRTIybFdWaFoyeVdfNzBUR0liLWhjcDcyalpQNW5SYWxhYk5UN1lpMzladEQwVGoxc004WEZRRkhWeC1rVGl0OS1LSmowTEdPcng?oc=5",
-      "title": "울릉군, 청년 전·월세 부동산 중개수수료 ‘전액무료’ 업무협약(MOU)체결 - 신경북뉴스",
-      "date": "Sun, 15 Nov 2026 08:10:41 GMT"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=560799",
-      "title": "대구경북 통합신공항 조기 착공 해법 찾는다…국가 재정지원이 관건",
-      "date": "Sun, 15 Nov 2026 17:06:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzUzJVYm4yOHFFcWkyTzNESm1KcUxydk1IZzFzaDc3YS01OGkxcktNNnBsMlQ5Q3hpdzdYNUZSeUdwY3Q2QjJaWUNJc1RIYnA0dzJvS19rb3k4cU9jclRlQnhVMzRrUmd4NXFNODcwSk1Qdw?oc=5",
       "title": "울릉군, 청년 전·월세 부동산 중개수수료 전액 무료 협약 체결 - 웹이코노미",
@@ -7623,6 +7591,31 @@
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566717",
       "title": "대구 서부소방, 겨울철 대비 서 대구 산업단지 관계자 화재 예방 소방안전...",
       "date": "Sun, 29 Nov 2026 16:04:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092456",
+      "title": "포스코 DX·노조미네트웍스, 산업설비 보안 기술 협력",
+      "date": "Sun, 29 Nov 2026 17:40:00 +0900"
+    },
+    {
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749545",
+      "title": "포항시, \"포항과 포스코 , 위기 때마다 함께해와… 노사 화합으로 지역경...",
+      "date": "Sun, 29 Nov 2026 17:35:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261129029523348",
+      "title": "포항 2차전지 리사이클링 ‘흔들’…기업들 생존 위기",
+      "date": "Sun, 29 Nov 2026 17:22:00 +0900"
+    },
+    {
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749543",
+      "title": "포항 시, POEX 개관 앞두고 MICE 산업 육성 본격화… 지역경제 새 성장동...",
+      "date": "Sun, 29 Nov 2026 17:08:00 +0900"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261129000130",
+      "title": "포스코 임금교섭 5개월 만에 타결…2차 잠정안 65% 찬성 '파업 리스크' ...",
+      "date": "Sun, 29 Nov 2026 17:06:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7650,7 +7643,7 @@
     "2026-11-26": 5,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 4
+    "2026-11-29": 5
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
