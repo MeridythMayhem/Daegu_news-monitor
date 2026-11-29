@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.g-enews.com/view.php?ud=202611151533415537fbbec65dfb_1": "2026-11-15T16:01:58.537010+09:00",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2VrNlZpVHVqNEN5andxY2cwSXBsTG5jYm1UX08yczhqcGxaV0xuOHpOYl95QWd4MW1ZeEh6OEFvblhjbjBseERwamduRFJEZVc0R2JKVGNsM2ZMMlBiOWJIbGdZM18xcndPZ2d1NmhMVUpnZmctNXozeGd0TlA5UExHODRKU21K?oc=5": "2026-11-15T16:01:58.537010+09:00",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=903122": "2026-11-15T16:01:58.537010+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=729348": "2026-11-15T16:01:58.537010+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5083527": "2026-11-15T16:01:58.537010+09:00",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42SUMzeVM4a1dPbUtGRHBhRXN0VTlpUkVqb0l2cHJIQThNclo2bTlDUFhySFlwLTAtTTdhMDM0WEgtZHE5S1kxLTFoWVZZS3l4b0d2RGpR?oc=5": "2026-11-15T17:01:53.307022+09:00",
     "https://www.joongang.co.kr/article/25478761": "2026-11-15T17:01:53.307022+09:00",
     "https://www.seoul.co.kr/news/society/2026/11/15/20261115500083?wlog_tag3=naver": "2026-11-15T17:01:53.307022+09:00",
@@ -938,14 +933,11 @@
     "https://www.kbmaeil.com/article/20261129500378": "2026-11-29T16:09:00.635775+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=96843": "2026-11-29T16:09:00.635775+09:00",
     "https://www.kgnews.co.kr/news/article.html?no=921548": "2026-11-29T16:09:00.635775+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089084": "2026-11-29T16:09:00.635775+09:00"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089084": "2026-11-29T16:09:00.635775+09:00",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509322": "2026-11-29T17:08:58.748367+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=566717": "2026-11-29T17:08:58.748367+09:00"
   },
   "titles": {
-    "287ae75608db417742c1d64a8a6c7e14e95c14b26e08cbbcbf37f4c0c23e6fc5": "2026-11-15T16:01:58.537010+09:00",
-    "c57cce2b61c5a6b9735d99dcae1e8eb57713fd075120a04b920875620e5b81be": "2026-11-15T16:01:58.537010+09:00",
-    "e4e9d83065fcadf05c853f45efa65bd98b847228f94484cb53bd9e0c6335fc82": "2026-11-15T16:01:58.537010+09:00",
-    "ae87c790135b02d5397f8ff51e8f1ebab27e3e9d4a0c603d4a23e8dbd09992b6": "2026-11-15T16:01:58.537010+09:00",
-    "3d2d16f2bd8cf52a035ddb50a44522ce01af2147403aa0cbf807fe77cc71bc92": "2026-11-15T16:01:58.537010+09:00",
     "ba89027b8407152ef81782bbba1175d45e09c23c1fbc996c625812a9eb13d368": "2026-11-15T17:01:53.307022+09:00",
     "80d1bb0f719361bd352f00626b5d132b6411ef8ef3cc86b6b782e3a851f7d30d": "2026-11-15T17:01:53.307022+09:00",
     "1498da4018424098359c814cf42743e8f95d381aff20718088a711331aaa0621": "2026-11-15T17:01:53.307022+09:00",
@@ -1879,7 +1871,9 @@
     "6652e65c459d8c6a675c0978a6d455950d61651a69db19eb46c511041eae6190": "2026-11-29T16:09:00.635775+09:00",
     "570edb932ea2c8b662a3ddc0e02630fff36606495615a8620daf650c4e372d0d": "2026-11-29T16:09:00.635775+09:00",
     "7a635169a3a270115b31242d7a8561cc828fd9bf5d6192626ca34649e1646073": "2026-11-29T16:09:00.635775+09:00",
-    "0c53fbf1886ce9b08c8af2b1eee399050b44ac1bf8ee13ca6748cec990d8774e": "2026-11-29T16:09:00.635775+09:00"
+    "0c53fbf1886ce9b08c8af2b1eee399050b44ac1bf8ee13ca6748cec990d8774e": "2026-11-29T16:09:00.635775+09:00",
+    "986989e6e9a7817030a9fe96d9951c2e9d928d27552fa2aba10106fd2004e6a0": "2026-11-29T17:08:58.748367+09:00",
+    "f77f4688d594e413f17deee5a895bb9f063def0a1f884d0750b9b8aa4531c906": "2026-11-29T17:08:58.748367+09:00"
   },
   "pending": {},
   "ai": {
@@ -1894,162 +1888,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.smartbizn.com/news/articleView.html?idxno=160905": {
-      "title": "하나·기업·농협·iM 뱅크 , 지역재투자 '최우수'···내년부터 상대평가...",
-      "summary": "| 스마트비즈 = 전근홍 기자 | 하나은행과 기업은행, 농협은행, iM( 아이엠 ) 뱅크 가 올해 금융회사 지역재투자 평가에서 최우수 등급을 받았다. 지역별로 기업대출과 서민대출 공급을 적극적으로 늘린 점이 높은 점수를...",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=160905",
-      "date": "Fri, 27 Nov 2026 16:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.cnbnews.com/news/articleView.html?idxno=1025711": {
-      "title": "경북 TP, 美 핀리스 푸즈와 미래식품 협약···의성 거점 실증·수출 협...",
-      "summary": "업무협약( MOU )을 체결했다. 협약식은 지난 26일 오전 서울에서 열린 '2026 국제 푸드 서스테이나테크 심포지엄'에서 진행됐으며, 김은미 경북 TP 바이오산업육성실장과 핀리스 푸즈 브랜든 첸 CEO를 대신한 수권 서명자 구옥재...",
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1025711",
-      "date": "Fri, 27 Nov 2026 16:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.viva100.com/article/20261127500609": {
-      "title": "경북 테크노파크, 美 배양 수산물 선도기업과 MOU 체결",
-      "summary": "업무협약( MOU )을 체결했다. 이 협약식은 26일 서울에서 열린 ‘2026 국제 푸드 서스테이나테크 심포지엄’에서 진행됐으며, 김은미 경북 테크노파크 바이오산업육성실장과 핀리스 푸즈 브랜든 첸(Brandon Chen) CEO를 대신해...",
-      "url": "https://www.viva100.com/article/20261127500609",
-      "date": "Fri, 27 Nov 2026 16:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000584": {
-      "title": "[ 인사 ] 2026 하반기 대전지방 국세청 6급 이하 승진 (2026.11.30)",
-      "summary": "□대전지방 국세청 ▲강안나(세무6) ▲강훈(세무6) ▲김선기(세무6) ▲김태건(세무6) ▲박상욱(세무6)▲박세환(세무6) ▲신숙희(세무6) ▲윤상탁(세무6) ▲윤석창(세무6) ▲윤재두(세무6) ▲이선영(세무6) ▲이현상...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000584",
-      "date": "Fri, 27 Nov 2026 16:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000583": {
-      "title": "[ 인사 ] 2026 하반기 인천지방 국세청 6급 이하 승진 (2026.11.30)",
-      "summary": "□인천지방 국세청 ▲김지수(세무6) ▲정다은(세무6) ▲정현정(세무6) ▲권병묵(세무6) ▲박일호(세무6) ▲박정은(세무6) ▲이광환(세무6) ▲임은식(세무6) ▲전현정(세무6) ▲남현철(세무6) ▲조현국(세무6) ▲김향주...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000583",
-      "date": "Fri, 27 Nov 2026 16:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000582": {
-      "title": "[ 인사 ]2026년 하반기 중부지방 국세청 6급 이하 승진 (2026.11.30)",
-      "summary": "□중부지방 국세청 ▲권택경(세무6) ▲김광준(세무6) ▲김남영(세무6) ▲김보미(세무6) ▲김상옥(세무6) ▲김소정(세무6) ▲김영석(세무6) ▲김유정(세무6) ▲김종훈(세무6) ▲김현일(세무6) ▲문혜경(세무6) ▲민경석...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000582",
-      "date": "Fri, 27 Nov 2026 16:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newsmin.co.kr/news/139368/": {
-      "title": "대구 시 신청사 건립 재원 확보 난항···4천억 원대 공유재산 매각 지지...",
-      "summary": "대구 시 신청사 건립 은 2019년 12월 신청사 건립 추진공론화위원회를 통해 달서구 옛 두류정수장 부지가 건립 지로 확정되면서 본격화됐다. 그러나 민선 8기 홍준표 전 시장 취임 이후 재원 조달 방식을 둘러싼 논란으로...",
-      "url": "https://www.newsmin.co.kr/news/139368/",
-      "date": "Fri, 27 Nov 2026 16:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.safetimes.co.kr/news/articleView.html?idxno=247976": {
-      "title": "[인사종합·27일] 경찰청 ·현대해상·HDC",
-      "summary": "김종민 ▲ 대구 광역시 경찰청 장 박준성 ▲충청남도 경찰청 장 이서영 ◇ 치안감 승진 내정 ▲ 경찰청 치안정보국장 직무대리 강상길 ▲경상남도 경찰청 장 직무대리 함영욱 ■ DB증권 ◇ 상무 승진 ▲Equity솔루션본부장...",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=247976",
-      "date": "Fri, 27 Nov 2026 17:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.epnc.co.kr/news/articleView.html?idxno=410418": {
-      "title": "포스코 DX-노조미네트웍스, 제조 AX 보안 강화 협력",
-      "summary": "포스코 DX가 노조미네트웍스와 협업해 제조업 보안 사업 확대에 나선다. 산업현장 제어 기술과 OT·IoT 보안... 포스코 DX와 노조미네트웍스는 27일 국내외 OT·IoT 보안 분야 기술 및 사업 협력을 위한 업무협약(MOU)을...",
-      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410418",
-      "date": "Fri, 27 Nov 2026 16:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ngonews.kr/news/articleView.html?idxno=244413": {
-      "title": "현대제철 당진제철소, 외주 노동자 사망 한달 지났는데 왜 진상 규명도...",
-      "summary": "관련 혐의 로 입건했다. 같은 해 12월 12일에는 당진제철소에서 LDG 배관을 점검하던 현대제철 직원이 일산화탄소에 노출돼 숨졌다. 2025년 3월 14일에는 포항 1공장에서 20대 계약직 직원이 슬래그 포트에 추락해 사망했다....",
-      "url": "https://www.ngonews.kr/news/articleView.html?idxno=244413",
-      "date": "Fri, 27 Nov 2026 16:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092342": {
-      "title": "한국가스공사 , 중소기업 기술 국산화·수출 지원 성과…국무총리표창",
-      "summary": "한국가스공사 가 자체 산업시설과 해외 네트워크, 금융 지원체계를 활용해 중소기업이 성장 과정에서 맞닥뜨리는 장벽을 낮추고 있다. 이 같은 공로를 인정받아 한국가스공사 가 지난 26일 서울 코엑스 마곡에서 열린...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092342",
-      "date": "Fri, 27 Nov 2026 16:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/economy/trend/6368687": {
-      "title": "체코원전 시공 협상 결렬에도 \"2029년 11월 착공\"…한수원, 현지서 일정...",
-      "summary": "한국수력원자력 이 대우건설과의 시공 계약 협상 결렬에도 체코 두코바니 신규 원전을 예정대로 2029년 11월 착공한다는 방침이다. 한수원은 체코 정부·발주사와 내년 4월 건설 허가 신청 등 주요 일정을 점검했으며...",
-      "url": "https://www.news1.kr/economy/trend/6368687",
-      "date": "Fri, 27 Nov 2026 16:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.datanet.co.kr/news/articleView.html?idxno=300655": {
       "title": "노조미네트웍스· 포스코 DX, 인텔리전트 팩토리 보안 강화 '협력'",
       "summary": "는 포스코 DX(대표이사 심민석)와 OT·IoT 보안 분야 기술 및 비즈니스 협력을 위한 업무협약(MOU)을 체결했다고 27일 밝혔다. 양사는 이번 MOU를 통해 보안을 내재화한 인텔리전트 팩토리 사업에 나선다. 구체적으로 포스코 DX...",
@@ -3090,6 +2928,32 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=566717": {
+      "title": "대구 서부소방, 겨울철 대비 서 대구 산업단지 관계자 화재 예방 소방안전...",
+      "summary": "서부소방 제공 대구 서부소방서는 지난 19일 겨울철 산업단지 대형 화재 예방을 위해 서 대구 산업단지 입주업체 관계자를 대상으로 화재 예방 소방안전교육을 실시했다. 이번 교육은 공장 ·창고가 밀집한 산업단지의 화재 ...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566717",
+      "date": "Sun, 29 Nov 2026 16:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509322": {
+      "title": "AI 데이터센터 투자 확대에 이수페타시스 수주 급증…삼성전기·대덕전...",
+      "summary": "이수페타시스 가 원·달러 환율 하락에 따른 매출 부담에도 불구하고 고부가 다중적층 인쇄회로기판(MLB) 판매 확대와 판가 인상 효과에 힘입어 높은 수익성을 이어가고 있다. DS투자증권은 최근 보고서에서 인공지능(AI)...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509322",
+      "date": "Sun, 29 Nov 2026 16:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3105,31 +2969,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42SUMzeVM4a1dPbUtGRHBhRXN0VTlpUkVqb0l2cHJIQThNclo2bTlDUFhySFlwLTAtTTdhMDM0WEgtZHE5S1kxLTFoWVZZS3l4b0d2RGpR?oc=5",
-      "title": "BBQ ‘바르셀로나’ 초대권, 경찰·국세청 제공 논란…“수백억 배임·횡령 前 임원이 협박” - 중앙일보",
-      "date": "Sun, 15 Nov 2026 07:41:43 GMT"
-    },
-    {
-      "url": "https://www.joongang.co.kr/article/25478761",
-      "title": "BBQ ‘바르셀로나’ 초대권, 경찰· 국세청 제공 논란…“수백억 배임·횡...",
-      "date": "Sun, 15 Nov 2026 16:41:00 +0900"
-    },
-    {
-      "url": "https://www.seoul.co.kr/news/society/2026/11/15/20261115500083?wlog_tag3=naver",
-      "title": "‘ 중대재해 ·기획통’ 노선균 전 대구 지검 차장검사, 법무법인 선운 합...",
-      "date": "Sun, 15 Nov 2026 16:37:00 +0900"
-    },
-    {
-      "url": "https://www.g-enews.com/view.php?ud=202611151006514496112616b072_1",
-      "title": "하대룡 전 포스코 강판 사장 \"철강 위기, 버티기 아닌 체질 전환이 해법...",
-      "date": "Sun, 15 Nov 2026 17:00:00 +0900"
-    },
-    {
-      "url": "https://www.mk.co.kr/article/12209235",
-      "title": "포스코 이앤씨, 삼성SDI·천안일반산업단지 '직주근접'",
-      "date": "Sun, 15 Nov 2026 16:03:00 +0900"
-    },
     {
       "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261115010005656",
       "title": "'원팀 수출' 맞춰 전략 손보는 한수원…2040 경영계획 수립 착수",
@@ -7774,6 +7613,16 @@
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089084",
       "title": "포항시 흥해읍 곡강2리, 마을회관 준공…이주 단지 서 새 출발",
       "date": "Sun, 29 Nov 2026 15:12:00 +0900"
+    },
+    {
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509322",
+      "title": "AI 데이터센터 투자 확대에 이수페타시스 수주 급증…삼성전기·대덕전...",
+      "date": "Sun, 29 Nov 2026 16:38:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566717",
+      "title": "대구 서부소방, 겨울철 대비 서 대구 산업단지 관계자 화재 예방 소방안전...",
+      "date": "Sun, 29 Nov 2026 16:04:00 +0900"
     }
   ],
   "brief_articles": [
