@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzblFQNENPV1FaOEJuQVloOWxkTlNnVE1BRnVyS3laUE56b2tFSk5ST2swcmVJQV9HNnNRTktRMWZkdzBqQ1RNUzlGa0ZWZ19qNVpwM1ZLNzdyeFp2NnRJMFRB?oc=5": "2026-11-15T20:01:45.992816+09:00",
     "https://www.cstimes.com/news/articleView.html?idxno=727925": "2026-11-15T21:01:44.929001+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2018610": "2026-11-15T22:02:13.096493+09:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MMkRObUVya3pOS2tCajI3cGs2YlM3d3lfTkxOaUZaeEMxcFRBZ0FXQi0yRkxSUnVGQm8ycmdVZFBvWmRibFFKZm1JZDBvMHdHT1FWMUZoenZqNGVq?oc=5": "2026-11-16T09:01:57.808367+09:00",
@@ -933,10 +932,12 @@
     "https://www.newspim.com/news/view/20261129000130": "2026-11-29T18:09:40.774217+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3766633": "2026-11-29T19:07:34.882332+09:00",
     "https://www.kbmaeil.com/article/20261129500420": "2026-11-29T19:07:34.882332+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": "2026-11-29T20:09:15.933237+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": "2026-11-29T20:09:15.933237+09:00",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5": "2026-11-29T21:07:43.207529+09:00",
+    "https://www.newsis.com/view/NISX20261129_0003887828": "2026-11-29T21:07:43.207529+09:00",
+    "https://www.newspim.com/news/view/20261129000158": "2026-11-29T21:07:43.207529+09:00"
   },
   "titles": {
-    "2f1489b9652f14109ab01dbf5925f9b263d0153b8b3d0f77f98650581922f98b": "2026-11-15T20:01:45.992816+09:00",
     "2c572734ac757e214ba5e6081d74f6637fcff2adcec0af8289c3b3d96a7ca0ad": "2026-11-15T21:01:44.929001+09:00",
     "d22f19cf83415a85f9ad9861f7f8cf8dae2dc076b7df94a6ec03131436633dbe": "2026-11-15T22:02:13.096493+09:00",
     "7664de5e03a01a441c6c7280900d34047657a23d756d350a91ba1f0d7c08b595": "2026-11-16T09:01:57.808367+09:00",
@@ -1869,7 +1870,10 @@
     "9556665114c472eb0810b64a8ec59584d479fa91273922e03f7034d2eba59af5": "2026-11-29T18:09:40.774217+09:00",
     "d80864762118f6ac0ed594a1c85fa7d58f1c49381e9237c7df65379e990a20e3": "2026-11-29T19:07:34.882332+09:00",
     "a4ba0a05c0036af402b106bd9c5e903c20fc176f009418577832c7bdcce0c7f6": "2026-11-29T19:07:34.882332+09:00",
-    "477eb0ff7d3c774f288397ccb83f94f6317436c51cdc112a14f141eadacef21f": "2026-11-29T20:09:15.933237+09:00"
+    "477eb0ff7d3c774f288397ccb83f94f6317436c51cdc112a14f141eadacef21f": "2026-11-29T20:09:15.933237+09:00",
+    "2ae3a5835fc31be93197eb1098845b8928d06845752dfbb9a2d759c4f5164ad0": "2026-11-29T21:07:43.207529+09:00",
+    "863f0232ad8c60e0c6f97136185ac3b6e669b94e90c565bc2821b89382264477": "2026-11-29T21:07:43.207529+09:00",
+    "ebdd9874b10456549572e5ea2a02ec38baa7fd853dab09b5c26b373feafba4b9": "2026-11-29T21:07:43.207529+09:00"
   },
   "pending": {},
   "ai": {
@@ -1880,23 +1884,10 @@
     "2026-11-26": 7,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 5
+    "2026-11-29": 6
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261127500320": {
-      "title": "iM뱅크 지역재투자 3년 연속 ‘최우수’… 대구 은행 권 예대율 168.6%",
-      "summary": "대구 은행 권의 예대율은 168.6%로 비수도권 평균인 131.7%를 36.9%포인트 웃돌았다. 금융위원회는 27일 지역재투자 평가위원회를 열고 국내 은행 15곳과 상호저축은행 12곳의 지난해 실적을 바탕으로 ‘2026년도 금융회사...",
-      "url": "https://www.kbmaeil.com/article/20261127500320",
-      "date": "Fri, 27 Nov 2026 20:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크, 대구은행",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://sports.donga.com/region/article/all/20261128/135106666/1": {
       "title": "경북교육청, 구미 메이커교육관 이전 설계 점검…2029년 2월 준공 목표",
       "summary": "83㎡ 규모 학생 창작·탐구 활동에 맞춘 공간 배치와 이동 동선 등 논의 경북교육청이 구미 시... 경북교육청은 27일 금오공고 컨퍼런스실에서 ‘경상북도교육청 메이커교육관 이전 건립 중간설계협의회’를 열었다고...",
@@ -2912,6 +2903,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.newsis.com/view/NISX20261129_0003887828": {
+      "title": "경산 식품가공 공장 서 화재 …건물 1동 전소",
+      "summary": "29일 오후 5시32분께 경북 경산시 진량읍 북리 한 식품 가공 공장 에서 화재 가 났다. 소방당국은 인력과 장비를 투입해 오후 7시53분께 불길을 잡았다. 이 불로 일반철골구조 2층 공장 건물 1개 동이 전소됐다. 인명피해는...",
+      "url": "https://www.newsis.com/view/NISX20261129_0003887828",
+      "date": "Sun, 29 Nov 2026 20:23:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.newspim.com/news/view/20261129000158": {
+      "title": "경산 식품가공공장서 화재 진화 중....현재까지 인명피해 없어",
+      "summary": "29일 오후 5시32분쯤 경북 경산시 진량읍 북리의 한 식품 가공공장에서 화재 가 발생해 소방당국이 진화하고 있다.[사진= 경북 소방본부]2026.11.29 nulcheon@newspim.com '공장에 불이 났다'는 신고를 받은 경북 소방본부는...",
+      "url": "https://www.newspim.com/news/view/20261129000158",
+      "date": "Sun, 29 Nov 2026 20:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5": {
+      "title": "경산 식품공장 화재…2층 건물 전소 : 사회 - 재경일보",
+      "summary": "경산 식품공장 화재…2층 건물 전소 : 사회 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5",
+      "date": "Sun, 29 Nov 2026 11:53:40 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2927,11 +2957,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=727925",
-      "title": "2029년 11월 착공 목표…한수원, 두코바니 원전 프로젝트 이행 현황 점검",
-      "date": "Sun, 15 Nov 2026 20:26:00 +0900"
-    },
     {
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2018610",
       "title": "대구 서구, 산업단지 대기·폐수 배출사업장 불시 점검해 3곳 적발",
@@ -7591,6 +7616,21 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516",
       "title": "한수원, 체코 두코바니 원전 건설소 개소…2029년 착공 준비",
       "date": "Sun, 29 Nov 2026 19:22:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5",
+      "title": "경산 식품공장 화재…2층 건물 전소 : 사회 - 재경일보",
+      "date": "Sun, 29 Nov 2026 11:53:40 GMT"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261129_0003887828",
+      "title": "경산 식품가공 공장 서 화재 …건물 1동 전소",
+      "date": "Sun, 29 Nov 2026 20:23:00 +0900"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261129000158",
+      "title": "경산 식품가공공장서 화재 진화 중....현재까지 인명피해 없어",
+      "date": "Sun, 29 Nov 2026 20:06:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7618,7 +7658,7 @@
     "2026-11-26": 5,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 5
+    "2026-11-29": 6
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
