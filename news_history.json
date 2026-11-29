@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwem4yZ1lQdi1mU0lVOFJnU1pEczBZNEdtclh6Z2hKVGhwZHdaNzdJMllpem5GUVRoSDFaUThaeGN0QUFNby1JcXVIdVFvcU5HNEhIcVN5dms?oc=5": "2026-11-15T09:01:48.258374+09:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tcWROVExhWFVQeHB0amZPTTEzcEdYS1ZsVzZtdVc5QlZEdmp6SGJmd2lDWlB4N2NmV3dlTC1pcnRrWkctdXgtNmJSOUkzZFlTVFY0?oc=5": "2026-11-15T09:01:48.258374+09:00",
     "https://news.tf.co.kr/read/national/2388868.htm": "2026-11-15T10:01:53.879261+09:00",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=731400": "2026-11-15T10:01:53.879261+09:00",
     "http://www.metroseoul.co.kr/article/20261115500020": "2026-11-15T10:01:53.879261+09:00",
@@ -935,11 +933,10 @@
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxONTNWa201U1QzVDNVRDBZb3lUclVsSnZVUzB1a1ZoZ2FRWmttOUlyMlVsYjV3bUtzNVYxQ3cxQ21HR0VLbmVBOVlPaGw5RFlhNkRjaWJmOEplenFRRVF5Z3pEZWVvMzdFWlB6TWsxTzMydTZsV1FBOTYtSXkxSXE0NFhsUEx6enpkekJUaUd3?oc=5": "2026-11-28T20:09:23.919570+09:00",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGVuTHJfSkh3eC1naGtHWUZVdHEwai1wNGg3T3FqcTEzN0JuT3FfeDlncHY3bVV5bmlMVVFWNTNMYmFmcVJ2dUpGMHgzYXdPRzlRcGtxdmdRV3JoTlJPY2Zxc1kyQzlQZkgyTkwtS01id19sS19jVmtTbktwRlF5X0lyOWl6VGktRDc0VWZySTQ?oc=5": "2026-11-28T21:09:50.329944+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5": "2026-11-28T21:09:50.329944+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827": "2026-11-29T09:02:31.137523+09:00"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827": "2026-11-29T09:02:31.137523+09:00",
+    "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00"
   },
   "titles": {
-    "e200f4eeb1121f981486ba71e3b7b43f760212914d4eea1f15b82cb5e89f7364": "2026-11-15T09:01:48.258374+09:00",
-    "c4fe0ff9c88bc8a3097be896e7f5e00cac9cb561cf715a2b8520178e0b449213": "2026-11-15T09:01:48.258374+09:00",
     "d7aa800e4fde58ff76b922ee69ee4085634750a5e5f49d406ecc47e1ff0ab5ad": "2026-11-15T10:01:53.879261+09:00",
     "e4ae41771584d056cf33a122c36884e9f7727edb90856959a6d27ac12cf54ada": "2026-11-15T10:01:53.879261+09:00",
     "61c000562d9600b7cc0d7fa7b234afbdbaa66e50d6b4057ce507876ef52af590": "2026-11-15T10:01:53.879261+09:00",
@@ -1873,7 +1870,8 @@
     "1c86cf08e59c8e5521b5193e2359ff55a820addb1aea94318105537825dbe08b": "2026-11-28T20:09:23.919570+09:00",
     "4f20424f96ca730adf9c36c1287be836ca875218f356d75fd15ef4e5257cb1ae": "2026-11-28T21:09:50.329944+09:00",
     "7e1842533617b4bfe6347d78557ce269d69aae0236edae7238357cf22b207d9e": "2026-11-28T21:09:50.329944+09:00",
-    "243795b5f80b8f836560fd486a36c27c97337e36272d86e3b21eee8e8c3eb3f3": "2026-11-29T09:02:31.137523+09:00"
+    "243795b5f80b8f836560fd486a36c27c97337e36272d86e3b21eee8e8c3eb3f3": "2026-11-29T09:02:31.137523+09:00",
+    "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00"
   },
   "pending": {},
   "ai": {
@@ -1887,110 +1885,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611270750509390895": {
-      "title": "[ 경북 브리핑 모음(11월 27일)] 안동~영덕 국도 34호선 21.9㎞ 구간 준공...",
-      "summary": "인명대피와 화재 진압, 기관 간 협력체계를 점검하기 위해 마련됐다. 훈련에는 영주소방서와 영주시, 영주경찰서, 터널 운영사인 경북 북부건설사업소 관계자 등 23명이 참여했다. 헬기 1대와 소방 펌프차 2대, 산불진화차...",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611270750509390895",
-      "date": "Fri, 27 Nov 2026 09:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.widedaily.com/news/articleView.html?idxno=304935": {
-      "title": "건설기계 사망 사고 비중 18.6%→26.0% 급증…노동부, 전국 8개 권역 예방...",
-      "summary": "지난 8월 19일 경북 김천시의 한 종교시설 신축 현장에서는 계단을 따라 이동하던 굴착기에 작업자가 깔려 목숨을 잃었으며, 지난 9월 17일 충남의 도로 포장공사 현장에서도 후진하는 롤러에 노동자 가 치여 숨지는...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=304935",
-      "date": "Fri, 27 Nov 2026 09:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/economy/employment-labor/6367852": {
-      "title": "건설기계 사망 비중 다시 늘었다…노동부, 예방 세미나 마무리",
-      "summary": "노동부에 따르면 건설 설비·기계와 운반·인양 설비·기계에 의한 건설 노동자 사망 자 비중은 2023년 28.4... 8월 경북 김천에서는 계단을 내려오던 굴착기에 노동자 가 깔려 숨졌다. 세미나는 지방노동관서와...",
-      "url": "https://www.news1.kr/economy/employment-labor/6367852",
-      "date": "Fri, 27 Nov 2026 09:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://idsn.co.kr/news/view/1065572611919448": {
-      "title": "포항 자동차 필름 시공업체 화재 …건물·컨테이너 등 5천만원 피해",
-      "summary": "▲ 경북 포항시 남구 오천읍 자동차 필름·광택 시공업체에서 불이 났다.(사진= 경북 소방본부 제공) 27일 오전 3시 8분께 경북 포항시 남구 오천읍의 자동차 필름·광택 시공업체에서 화재 가 발생했다. 소방당국은 인력...",
-      "url": "https://idsn.co.kr/news/view/1065572611919448",
-      "date": "Fri, 27 Nov 2026 10:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.nocutnews.co.kr/news/6613454": {
-      "title": "포항 자동차 필름 시공업체 화재 …1명 화상·5천만원 피해",
-      "summary": "27일 오전 3시 8분쯤 경북 포항시 남구 오천읍에 있는 자동차 필름·광택 시공업체에서 불이 났다. 신고를 접수한 소방 당국은 진화 인력 35명과 장비 13대 등을 투입해 1시간 30분 만인 오전 4시 38분쯤 화재 를 모두...",
-      "url": "https://www.nocutnews.co.kr/news/6613454",
-      "date": "Fri, 27 Nov 2026 09:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574683748672": {
-      "title": "한수원, 체코 원전사업 속도…2027년 건설허가 신청·2029년 착공 추진",
-      "summary": "한국수력원자력 (한수원)이 체코 정부 및 발주사와 주요 사업 일정을 재확인하고 현지 기업과의 협력을 확대하는 등 두코바니 신규원전 사업 이행에 속도를 내고 있다. 한수원은 최일경 사업총괄부사장이 지난 24~27일...",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574683748672",
-      "date": "Fri, 27 Nov 2026 10:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5ZkVvOU11SnJiVmdjZXhPM244UEwzUlNzclpWREVkenFiQVVHV3Zpa3FNai1LNzdDM0s5dU02SWhLNDBfeFdDUWQyQVJUZ2hJdUNVa3AzeXhZX01QZ1piNmZSOERWQjQ4VF9IajFTTHpVV0tk?oc=5": {
-      "title": "[경북 브리핑 모음(11월 27일)] 안동~영덕 국도 34호선 21.9㎞ 구간 준공…이동시간 10분 단축 ... 등 - 대한경제",
-      "summary": "[경북 브리핑 모음(11월 27일)] 안동~영덕 국도 34호선 21.9㎞ 구간 준공…이동시간 10분 단축 ... 등 대한경제",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5ZkVvOU11SnJiVmdjZXhPM244UEwzUlNzclpWREVkenFiQVVHV3Zpa3FNai1LNzdDM0s5dU02SWhLNDBfeFdDUWQyQVJUZ2hJdUNVa3AzeXhZX01QZ1piNmZSOERWQjQ4VF9IajFTTHpVV0tk?oc=5",
-      "date": "Fri, 27 Nov 2026 00:20:49 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lT1FrQUlWcFB6UEcwRVc2RDdxTmtIbXVxaXE2bXZ5UlEySFlwU2JXcnJPNXJkMmhUTnE0WFByQ0FvWlZUYkE5VVlBY3ZVZU9XOExHQmNyc1BwQjM4?oc=5": {
-      "title": "국도 34호선 안동~영덕 21.9㎞ 준공…\"북부내륙·동해안 이동시간 10분 줄었다\" - 뉴스핌",
-      "summary": "국도 34호선 안동~영덕 21.9㎞ 준공…\"북부내륙·동해안 이동시간 10분 줄었다\" 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lT1FrQUlWcFB6UEcwRVc2RDdxTmtIbXVxaXE2bXZ5UlEySFlwU2JXcnJPNXJkMmhUTnE0WFByQ0FvWlZUYkE5VVlBY3ZVZU9XOExHQmNyc1BwQjM4?oc=5",
-      "date": "Fri, 27 Nov 2026 00:39:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.globalepic.co.kr/view.php?ud=2026112710014424679aeda69934_29": {
       "title": "경북 콘텐츠 기업, 해외 공략 속도...박람회 상담·수출 판로 확보 성과",
       "summary": "진흥원)은 ‘ 경북 콘텐츠코리아랩 홍보마케팅 지원사업’에 참여한 도내 콘텐츠 기업 5개사가 국내외 주요 박람회에서 비즈니스 상담 612건과 현장 매출 900만 원을 기록했으며, 해외 업무협약( MOU )과 위탁판매 계약 등...",
@@ -3577,6 +3471,19 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.mydaily.co.kr/page/view/2026112716072752073": {
+      "title": "작년엔 바꿨고, 올해는 성과 물었다…재계 2027 인사 트렌드는 ‘검증’",
+      "summary": "지난해 12월 5일 인사를 냈던 포스코 그룹은 장인화 회장의 임기 만료(내년 3월)에 따른 차기 회장 선임 절차와 맞물려 발표 시점이 예년보다 늦어질 수 있다. 재계에서는 내년 인사 판도를 가를 최대 변수로 ‘AI 투자...",
+      "url": "https://www.mydaily.co.kr/page/view/2026112716072752073",
+      "date": "Sun, 29 Nov 2026 10:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3592,26 +3499,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://news.tf.co.kr/read/national/2388868.htm",
-      "title": "경주시 공장 서 크레인 작업 중 60대 근로자 심정지…김천서는 주택 화재 ...",
-      "date": "Sun, 15 Nov 2026 09:24:00 +0900"
-    },
-    {
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=731400",
-      "title": "[Biz&Law] 에코프로 비엠, 日 양극재 특허 취소 불복소송 패소",
-      "date": "Sun, 15 Nov 2026 10:00:00 +0900"
-    },
-    {
-      "url": "http://www.metroseoul.co.kr/article/20261115500020",
-      "title": "경북 도, 울릉군·한국공항공사·주민과 협의…진입로 200m 신설에 30억 원...",
-      "date": "Sun, 15 Nov 2026 09:24:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTlFDMTlJNVNfZ19ob2RaUzFUZkRNVEFUUEdxZXlMQWVoWnh4YVc4Qzc3NTZDeUlxNGh4MUdTVFVrQm9TVDFDLXVaTXhHQ3h1aDJORUJLLV82aExNVzJpR3ZSeXp0SEtXSnFN?oc=5",
-      "title": "영천 스타트업 8개사, 투자유치 발표 나선다 - CNB뉴스",
-      "date": "Sun, 15 Nov 2026 00:13:38 GMT"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyVlU4d2E4d3Npd01FUHZKbGRJM2Znc1NEZnNiMFcwWVNkY0gxdGJWQ3U4WVc4U2lnQklKVG5RMFhpRWRnS0xYN1hSTmF2MUN3NEZ5U0dRblMtM0pUSEVPc2R5dEJoSUhXRE5SU3R3?oc=5",
       "title": "에코프로, 포항 3.3조 투자 성과 한자리…배터리 소재 밸류체인 공개 - 아시아투데이",
@@ -8261,6 +8148,11 @@
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827",
       "title": "포항시의회, 포스코 임금협상 타결 환영…지역경제 안정 기대",
       "date": "Sun, 29 Nov 2026 08:52:00 +0900"
+    },
+    {
+      "url": "https://www.mydaily.co.kr/page/view/2026112716072752073",
+      "title": "작년엔 바꿨고, 올해는 성과 물었다…재계 2027 인사 트렌드는 ‘검증’",
+      "date": "Sun, 29 Nov 2026 10:00:00 +0900"
     }
   ],
   "brief_articles": [
