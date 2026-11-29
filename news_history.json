@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBzUzJVYm4yOHFFcWkyTzNESm1KcUxydk1IZzFzaDc3YS01OGkxcktNNnBsMlQ5Q3hpdzdYNUZSeUdwY3Q2QjJaWUNJc1RIYnA0dzJvS19rb3k4cU9jclRlQnhVMzRrUmd4NXFNODcwSk1Qdw?oc=5": "2026-11-15T19:02:01.214787+09:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzblFQNENPV1FaOEJuQVloOWxkTlNnVE1BRnVyS3laUE56b2tFSk5ST2swcmVJQV9HNnNRTktRMWZkdzBqQ1RNUzlGa0ZWZ19qNVpwM1ZLNzdyeFp2NnRJMFRB?oc=5": "2026-11-15T20:01:45.992816+09:00",
     "https://www.cstimes.com/news/articleView.html?idxno=727925": "2026-11-15T21:01:44.929001+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2018610": "2026-11-15T22:02:13.096493+09:00",
@@ -933,10 +932,10 @@
     "https://www.polinews.co.kr/news/articleView.html?idxno=749543": "2026-11-29T18:09:40.774217+09:00",
     "https://www.newspim.com/news/view/20261129000130": "2026-11-29T18:09:40.774217+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3766633": "2026-11-29T19:07:34.882332+09:00",
-    "https://www.kbmaeil.com/article/20261129500420": "2026-11-29T19:07:34.882332+09:00"
+    "https://www.kbmaeil.com/article/20261129500420": "2026-11-29T19:07:34.882332+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": "2026-11-29T20:09:15.933237+09:00"
   },
   "titles": {
-    "9f1a5ca93a36528988a719a77e4fb2d1fee72427009f28725e8987485fc16d74": "2026-11-15T19:02:01.214787+09:00",
     "2f1489b9652f14109ab01dbf5925f9b263d0153b8b3d0f77f98650581922f98b": "2026-11-15T20:01:45.992816+09:00",
     "2c572734ac757e214ba5e6081d74f6637fcff2adcec0af8289c3b3d96a7ca0ad": "2026-11-15T21:01:44.929001+09:00",
     "d22f19cf83415a85f9ad9861f7f8cf8dae2dc076b7df94a6ec03131436633dbe": "2026-11-15T22:02:13.096493+09:00",
@@ -1869,7 +1868,8 @@
     "1f5b788b1b384de6f1348f2b0113e50a700d4376b71c0a5a60814f9f30edc6ab": "2026-11-29T18:09:40.774217+09:00",
     "9556665114c472eb0810b64a8ec59584d479fa91273922e03f7034d2eba59af5": "2026-11-29T18:09:40.774217+09:00",
     "d80864762118f6ac0ed594a1c85fa7d58f1c49381e9237c7df65379e990a20e3": "2026-11-29T19:07:34.882332+09:00",
-    "a4ba0a05c0036af402b106bd9c5e903c20fc176f009418577832c7bdcce0c7f6": "2026-11-29T19:07:34.882332+09:00"
+    "a4ba0a05c0036af402b106bd9c5e903c20fc176f009418577832c7bdcce0c7f6": "2026-11-29T19:07:34.882332+09:00",
+    "477eb0ff7d3c774f288397ccb83f94f6317436c51cdc112a14f141eadacef21f": "2026-11-29T20:09:15.933237+09:00"
   },
   "pending": {},
   "ai": {
@@ -2899,6 +2899,19 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": {
+      "title": "한수원, 체코 두코바니 원전 건설소 개소…2029년 착공 준비",
+      "summary": "한국수력원자력 이 팀코리아와 함께 체코 두코바니 신규원전 건설의 현지 실행력을 끌어올리며 글로벌 원전 수출의 본궤도에 올랐다. 최일경 사업총괄부사장이 직접 체코를 찾아 발주사와 정부 고위 인사를 면담하고...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516",
+      "date": "Sun, 29 Nov 2026 19:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2914,11 +2927,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzblFQNENPV1FaOEJuQVloOWxkTlNnVE1BRnVyS3laUE56b2tFSk5ST2swcmVJQV9HNnNRTktRMWZkdzBqQ1RNUzlGa0ZWZ19qNVpwM1ZLNzdyeFp2NnRJMFRB?oc=5",
-      "title": "AI·로봇 19조 통큰 투자…구미에 다시 부는 `삼성 르네상스` - 매일신문",
-      "date": "Sun, 15 Nov 2026 10:45:10 GMT"
-    },
     {
       "url": "https://www.cstimes.com/news/articleView.html?idxno=727925",
       "title": "2029년 11월 착공 목표…한수원, 두코바니 원전 프로젝트 이행 현황 점검",
@@ -7578,6 +7586,11 @@
       "url": "https://www.kbmaeil.com/article/20261129500420",
       "title": "포스코 임협 타결, 철강 위기 극복에 총력을",
       "date": "Sun, 29 Nov 2026 18:44:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516",
+      "title": "한수원, 체코 두코바니 원전 건설소 개소…2029년 착공 준비",
+      "date": "Sun, 29 Nov 2026 19:22:00 +0900"
     }
   ],
   "brief_articles": [
