@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.cstimes.com/news/articleView.html?idxno=727925": "2026-11-15T21:01:44.929001+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2018610": "2026-11-15T22:02:13.096493+09:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MMkRObUVya3pOS2tCajI3cGs2YlM3d3lfTkxOaUZaeEMxcFRBZ0FXQi0yRkxSUnVGQm8ycmdVZFBvWmRibFFKZm1JZDBvMHdHT1FWMUZoenZqNGVq?oc=5": "2026-11-16T09:01:57.808367+09:00",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065607174962770": "2026-11-16T09:01:57.808367+09:00",
@@ -935,10 +934,10 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": "2026-11-29T20:09:15.933237+09:00",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5": "2026-11-29T21:07:43.207529+09:00",
     "https://www.newsis.com/view/NISX20261129_0003887828": "2026-11-29T21:07:43.207529+09:00",
-    "https://www.newspim.com/news/view/20261129000158": "2026-11-29T21:07:43.207529+09:00"
+    "https://www.newspim.com/news/view/20261129000158": "2026-11-29T21:07:43.207529+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=566769": "2026-11-29T22:09:53.633027+09:00"
   },
   "titles": {
-    "2c572734ac757e214ba5e6081d74f6637fcff2adcec0af8289c3b3d96a7ca0ad": "2026-11-15T21:01:44.929001+09:00",
     "d22f19cf83415a85f9ad9861f7f8cf8dae2dc076b7df94a6ec03131436633dbe": "2026-11-15T22:02:13.096493+09:00",
     "7664de5e03a01a441c6c7280900d34047657a23d756d350a91ba1f0d7c08b595": "2026-11-16T09:01:57.808367+09:00",
     "6342cddc53c934f52cce9d4d5851a77e1006b90d1a92ca2c4e532d143430272c": "2026-11-16T09:01:57.808367+09:00",
@@ -1873,7 +1872,8 @@
     "477eb0ff7d3c774f288397ccb83f94f6317436c51cdc112a14f141eadacef21f": "2026-11-29T20:09:15.933237+09:00",
     "2ae3a5835fc31be93197eb1098845b8928d06845752dfbb9a2d759c4f5164ad0": "2026-11-29T21:07:43.207529+09:00",
     "863f0232ad8c60e0c6f97136185ac3b6e669b94e90c565bc2821b89382264477": "2026-11-29T21:07:43.207529+09:00",
-    "ebdd9874b10456549572e5ea2a02ec38baa7fd853dab09b5c26b373feafba4b9": "2026-11-29T21:07:43.207529+09:00"
+    "ebdd9874b10456549572e5ea2a02ec38baa7fd853dab09b5c26b373feafba4b9": "2026-11-29T21:07:43.207529+09:00",
+    "e1d5ea21f80bd2d8ee51721c08ea0fec7392ab06d29f073e236d79e90814b51d": "2026-11-29T22:09:53.633027+09:00"
   },
   "pending": {},
   "ai": {
@@ -1884,7 +1884,7 @@
     "2026-11-26": 7,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 6
+    "2026-11-29": 7
   },
   "cursor": 0,
   "archive": {
@@ -2942,6 +2942,32 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=566769": {
+      "title": "경북 교육청, 메이커교육관 이전 건립 본격화",
+      "summary": "경북 교육청은 디지털 대전환 시대에 대응하고 미래교육 기반을 강화하기 위해 이전 건립 을 추진하고 있다. 이번 협의회에서는 학생들의 창작·탐구 활동을 고려한 공간 구성과 동선, 다양한 메이커 활동이 가능한 유연한...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566769",
+      "date": "Sun, 29 Nov 2026 21:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://imnews.imbc.com/news/2026/society/article/6869507_36918.html": {
+      "title": "경북 경산 식품 공장 화재 로 전소‥2시간 반 만에 큰 불길 잡아",
+      "summary": "오늘 오후 5시 반쯤 경북 경산시 진량읍의 한 식품가공 공장 에 불이 나 2시간 반 여 만에 큰 불길이... 이 불로 현재까지 다친 사람은 없지만, 2층 규모의 공장 건물이 모두 탔습니다. 경찰과 소방당국은 정확한 화재 원인을...",
+      "url": "https://imnews.imbc.com/news/2026/society/article/6869507_36918.html",
+      "date": "Sun, 29 Nov 2026 21:11:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2957,11 +2983,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2018610",
-      "title": "대구 서구, 산업단지 대기·폐수 배출사업장 불시 점검해 3곳 적발",
-      "date": "Sun, 15 Nov 2026 21:24:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MMkRObUVya3pOS2tCajI3cGs2YlM3d3lfTkxOaUZaeEMxcFRBZ0FXQi0yRkxSUnVGQm8ycmdVZFBvWmRibFFKZm1JZDBvMHdHT1FWMUZoenZqNGVq?oc=5",
       "title": "[리포트 브리핑]한국가스공사, '해외 자회사 실적 개선에 힘입어 시장 기대치 상회' 목표가 45,000원 - KB증권 - 뉴스핌",
@@ -7631,6 +7652,11 @@
       "url": "https://www.newspim.com/news/view/20261129000158",
       "title": "경산 식품가공공장서 화재 진화 중....현재까지 인명피해 없어",
       "date": "Sun, 29 Nov 2026 20:06:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566769",
+      "title": "경북 교육청, 메이커교육관 이전 건립 본격화",
+      "date": "Sun, 29 Nov 2026 21:24:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7658,7 +7684,7 @@
     "2026-11-26": 5,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 6
+    "2026-11-29": 7
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
