@@ -928,7 +928,11 @@
     "https://www.kbmaeil.com/article/20261129500296": "2026-11-29T12:08:56.866193+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3766424": "2026-11-29T12:08:56.866193+09:00",
     "https://www.joongdo.co.kr/web/view.php?key=20261127010009811": "2026-11-29T13:09:33.380940+09:00",
-    "https://www.joongdo.co.kr/web/view.php?key=20261128010009918": "2026-11-29T13:09:33.380940+09:00"
+    "https://www.joongdo.co.kr/web/view.php?key=20261128010009918": "2026-11-29T13:09:33.380940+09:00",
+    "http://www.inews24.com/view/2031555": "2026-11-29T14:08:51.713203+09:00",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82SUNyRXVEWXZmZzFITE1rUjEwZEtfckUtZDJnRGVBcFZTcVFiR0F2bFpVZGJtVEpoT0RpclNSUVBMdk1LXzh6MXZyX2k?oc=5": "2026-11-29T14:08:51.713203+09:00",
+    "https://sports.donga.com/region/article/all/20261129/135109076/1": "2026-11-29T14:08:51.713203+09:00",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=316489": "2026-11-29T14:08:51.713203+09:00"
   },
   "titles": {
     "0459e528845d5767e896223455a7f8246e6119ac75798b061b330f9cf333b9a7": "2026-11-15T14:02:10.953087+09:00",
@@ -1859,7 +1863,11 @@
     "b6ac55c15cb94e6fda4af68b8652eea4efccad52aef4a4b2cd4aaf48d75e3cd2": "2026-11-29T12:08:56.866193+09:00",
     "fac8a02f8e7e27e0ceab508e3b04b088a9dbfac7298f48f69fe5ea22c0bb04e8": "2026-11-29T12:08:56.866193+09:00",
     "038c7aa3629fc301c4f58ff70cc98731fff1565d134214a55c2dfef3e52a7a22": "2026-11-29T13:09:33.380940+09:00",
-    "b894537f418aa9ddb1d4df395a27bf5b7600fb91c8becd4d36aba715f3ecd870": "2026-11-29T13:09:33.380940+09:00"
+    "b894537f418aa9ddb1d4df395a27bf5b7600fb91c8becd4d36aba715f3ecd870": "2026-11-29T13:09:33.380940+09:00",
+    "9f30215e3ff062b85e67e364578fb828cf3b6ab8e754d43876a24695cdd0c833": "2026-11-29T14:08:51.713203+09:00",
+    "4f8fb38e0816aadc501fd81535bc0b859099c0c21c6166f5d79ef30ad7e6e1c4": "2026-11-29T14:08:51.713203+09:00",
+    "3093205e12e270aba5a0b809802c42b1d24ac1f7a080c178e084ed5783cd6c2f": "2026-11-29T14:08:51.713203+09:00",
+    "3e4bfbe4eea92c5dab969c14e32057253b9a3c3b79e073ab77f24da2e4a2ac6e": "2026-11-29T14:08:51.713203+09:00"
   },
   "pending": {},
   "ai": {
@@ -1870,88 +1878,10 @@
     "2026-11-26": 7,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.gukjenews.com/news/articleView.html?idxno=3765207": {
-      "title": "[단독] 국제자동차 경주 장 계약 심사, 특정 업체 특혜 의혹",
-      "summary": "ⓒ 류연선 기자 전남광주통합특별시 감사위원회의 영암 국제자동차 경주 장 시설물 안전보강사업 계약 심사 과정에서 특정 업체에 유리한 자재 규격이 반영됐다는 의혹이 제기된 가운데 43억원 규모의 시설공사...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765207",
-      "date": "Fri, 27 Nov 2026 13:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.job-post.co.kr/news/articleView.html?idxno=241488": {
-      "title": "에코프로 7만원선 회복…3분기 연결 매출 8107억원",
-      "summary": "에코프로 가 7만원을 넘긴 가운데 오후 거래가는 장중 고가와 150원 차이였다. 전 거래일 종가 64,000원과 비교하면 7,950원(12.42%) 오른 수준이다. 27일 오후 1시 44분 기준 코스닥 시장에서 71,950원에 거래됐다....",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241488",
-      "date": "Fri, 27 Nov 2026 13:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.finomy.com/news/articleView.html?idxno=268152": {
-      "title": "[공시] 한국가스공사 , 182조원 규모 천연가스 공급계약 체결",
-      "summary": "현대경제신문 강나연 기자 | 한국가스공사 (036460)가 삼천리와 서울도시가스 등 국내 도시가스업체 10곳과 약 182조원 규모의 도시가스용 천연가스 공급계약을 체결했다. 27일 금융감독원 전자공시시스템에...",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=268152",
-      "date": "Fri, 27 Nov 2026 13:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사 · 시설 투자/계약",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0cGRhSTB4WWQ0ZmpKRXNQdHV6RWRmVTd2TkdUNXlScEpXMzZpVV9kNjdBYUxhM2ZjV1RVS2NoczdMeUtFcTdLWFpFblUtTDN6R0Z6bnlKUUM?oc=5": {
-      "title": "대구 남구-한국지방세연구원고향사랑기부제 활성화 업무협약(MOU) 체결 - 신경북뉴스",
-      "summary": "대구 남구-한국지방세연구원고향사랑기부제 활성화 업무협약(MOU) 체결 신경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0cGRhSTB4WWQ0ZmpKRXNQdHV6RWRmVTd2TkdUNXlScEpXMzZpVV9kNjdBYUxhM2ZjV1RVS2NoczdMeUtFcTdLWFpFblUtTDN6R0Z6bnlKUUM?oc=5",
-      "date": "Fri, 27 Nov 2026 04:50:05 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrNWpSVDR2WW5rdWdRZjdzcEpjU3pPZGdDWnFYN2JCM2RlSDlJaFhyZUdYajFkOU5DY2hEdk1WV0d5elVjYjZZVkI5U2g5MlZ3anQ3QkFNNmJseTg5M3l5S0NrUVRXRjBnakVz?oc=5": {
-      "title": "경주시, 경북 최초 '나눔명문기업 명예의 전당' 건립…한수원 골드 등급 달성 - 한국사회복지저널",
-      "summary": "경주시, 경북 최초 '나눔명문기업 명예의 전당' 건립…한수원 골드 등급 달성 한국사회복지저널",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrNWpSVDR2WW5rdWdRZjdzcEpjU3pPZGdDWnFYN2JCM2RlSDlJaFhyZUdYajFkOU5DY2hEdk1WV0d5elVjYjZZVkI5U2g5MlZ3anQ3QkFNNmJseTg5M3l5S0NrUVRXRjBnakVz?oc=5",
-      "date": "Fri, 27 Nov 2026 04:27:04 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTWM4Njlydm95WjJEbmRIdGtHbTR4SDVCNG03cU14LVctNnJBeHd1Zy1DdWQxWUZFZ3gwYXk0OGxoUmhNRmltVXpKcUx1Ml9JZWVMUnJ5endqaUQ2?oc=5": {
-      "title": "'교육공무직 파업' 경북 220개교 759명 참여....경북교육청, 급식현장 점검 - 뉴스핌",
-      "summary": "'교육공무직 파업' 경북 220개교 759명 참여....경북교육청, 급식현장 점검 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrTWM4Njlydm95WjJEbmRIdGtHbTR4SDVCNG03cU14LVctNnJBeHd1Zy1DdWQxWUZFZ3gwYXk0OGxoUmhNRmltVXpKcUx1Ml9JZWVMUnJ5endqaUQ2?oc=5",
-      "date": "Fri, 27 Nov 2026 04:42:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4121367": {
       "title": "경북 교육청, 메이커교육관 구미 이전 건립 ...281억 원 투입",
       "summary": "경북 도교육청은 오늘(27일) 구미 금오공업고등학교에서 '메이커교육관 이전 건립 중간설계협의회'를 열었다고 밝혔습니다. 새 메이커교육관은 구미 금오공고 부지에 총사업비 281억 원을 들여 지상 3층, 연면적 5,060.83...",
@@ -3343,6 +3273,71 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "http://www.inews24.com/view/2031555": {
+      "title": "경북 교육청, 281억 투입 메이커교육관 이전 건립 …미래 창의융합교육 거...",
+      "summary": "경북 교육청(교육감 임종식)은 지난 27일 구미 금오공업고등학교 컨퍼런스실에서 설계자와 학교 관계자, 업무 담당자 등 22명이 참석한 가운데 ‘경상북도교육청 메이커교육관 이전 건립 중간설계협의회’를 개최했다....",
+      "url": "http://www.inews24.com/view/2031555",
+      "date": "Sun, 29 Nov 2026 13:49:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261129500454": {
+      "title": "포항시, 포스코 임단협 타결 환영…“사상 첫 파업 딛고 노사 신뢰 회복...",
+      "summary": "포항시가 지난 28일 포스코 노사의 2026년도 임금 및 단체협약(임단협) 교섭 최종 타결에 환영의 뜻을 밝혔다.... 내려주신 포스코 노동조합과 경영진, 임직원 여러분께 감사의 말씀을 드린다”며 “이번 합의가 노사 간...",
+      "url": "https://www.kbmaeil.com/article/20261129500454",
+      "date": "Sun, 29 Nov 2026 13:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://sports.donga.com/region/article/all/20261129/135109076/1": {
+      "title": "포항시의회, 포스코 임금협상 타결 환영…“지역경제 활력 기대”",
+      "summary": "28일 포스코 노사의 2026년도 임금협상이 최종 타결된 데 대해 환영의 뜻을 밝혔다. 시의회는 장기간 교섭 끝에 노사가 대화와 타협으로 합의를 이뤄낸 점을 높이 평가하고, 이번 타결이 포스코 의 안정적인 생산 활동과 지역...",
+      "url": "https://sports.donga.com/region/article/all/20261129/135109076/1",
+      "date": "Sun, 29 Nov 2026 13:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=316489": {
+      "title": "포스코 퓨처엠 노조, 본사 앞 출퇴근 농성 돌입… \"임금 보전 약속 이행...",
+      "summary": "포스코 퓨처엠 노동조합은 지난 26일부터 매일 출퇴근 시간에 맞춰 포항 본사 앞에서 피켓 시위와 천막 농성을 벌이고 있다 2026.11.29 [사진= 포스코 퓨처엠 노동조합] 경북 포항에 본사를 둔 포스코 그룹의 핵심 이차전지...",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316489",
+      "date": "Sun, 29 Nov 2026 13:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코퓨처엠",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82SUNyRXVEWXZmZzFITE1rUjEwZEtfckUtZDJnRGVBcFZTcVFiR0F2bFpVZGJtVEpoT0RpclNSUVBMdk1LXzh6MXZyX2k?oc=5": {
+      "title": "경북교육청, 281억 투입 메이커교육관 이전 건립…미래 창의융합교육 거점 만든다 - 아이뉴스24",
+      "summary": "경북교육청, 281억 투입 메이커교육관 이전 건립…미래 창의융합교육 거점 만든다 아이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82SUNyRXVEWXZmZzFITE1rUjEwZEtfckUtZDJnRGVBcFZTcVFiR0F2bFpVZGJtVEpoT0RpclNSUVBMdk1LXzh6MXZyX2k?oc=5",
+      "date": "Sun, 29 Nov 2026 04:48:26 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3358,26 +3353,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=315394",
-      "title": "경북 도, 울릉공항 직원사택 진입로 200m 신설 추진···사업비 30억 투입",
-      "date": "Sun, 15 Nov 2026 13:46:00 +0900"
-    },
-    {
-      "url": "https://www.kbmaeil.com/article/20261115500356",
-      "title": "경북 도 “울릉공항 사택 진입로 30억 투입 신설”... 예산·병목 해소 ‘...",
-      "date": "Sun, 15 Nov 2026 13:24:00 +0900"
-    },
-    {
-      "url": "https://www.wikitree.co.kr/articles/1174730",
-      "title": "[경북시군소식]울릉군, 청년 전·월세 부동산 중개수수료 ‘전액무료’...",
-      "date": "Sun, 15 Nov 2026 13:10:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9malFHeGVwY3R5TlJRYnFlTFlIODRSd0JMMnV3bE1fS1BUdVNNTWRBLVBuZlVFR3F0bEo3aGprWnl4VWFoOVJqamQ0NHVLVU9mc1FSUGRn?oc=5",
-      "title": "[경북시군소식]울릉군, 청년 전·월세 부동산 중개수수료 ‘전액무료’ 업무협약 등 - 위키트리",
-      "date": "Sun, 15 Nov 2026 04:08:00 GMT"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTWpIY0RVcy1LcG55MGdJRGRwT0Y2emRwV3V2Y05NdlFUREVkMVdSclI4MlYwQVY3RXI3YWhJd19QSndqbmlva0E1XzVUMGlXTmw4ejRjaTBFdzJjYUtkMUdxSUF2TzZUX0tVcVI0SGc?oc=5",
       "title": "경주 선박부품 공장서 크레인 고리 빠져…60대 작업자 사망 - 비즈중앙",
@@ -8002,6 +7977,26 @@
       "url": "https://www.joongdo.co.kr/web/view.php?key=20261128010009918",
       "title": "포스코 , 임금 교섭 최종 타결… 노조원 65% 찬성",
       "date": "Sun, 29 Nov 2026 12:58:00 +0900"
+    },
+    {
+      "url": "http://www.inews24.com/view/2031555",
+      "title": "경북 교육청, 281억 투입 메이커교육관 이전 건립 …미래 창의융합교육 거...",
+      "date": "Sun, 29 Nov 2026 13:49:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82SUNyRXVEWXZmZzFITE1rUjEwZEtfckUtZDJnRGVBcFZTcVFiR0F2bFpVZGJtVEpoT0RpclNSUVBMdk1LXzh6MXZyX2k?oc=5",
+      "title": "경북교육청, 281억 투입 메이커교육관 이전 건립…미래 창의융합교육 거점 만든다 - 아이뉴스24",
+      "date": "Sun, 29 Nov 2026 04:48:26 GMT"
+    },
+    {
+      "url": "https://sports.donga.com/region/article/all/20261129/135109076/1",
+      "title": "포항시의회, 포스코 임금협상 타결 환영…“지역경제 활력 기대”",
+      "date": "Sun, 29 Nov 2026 13:24:00 +0900"
+    },
+    {
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316489",
+      "title": "포스코 퓨처엠 노조, 본사 앞 출퇴근 농성 돌입… \"임금 보전 약속 이행...",
+      "date": "Sun, 29 Nov 2026 13:16:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8029,7 +8024,7 @@
     "2026-11-26": 5,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
