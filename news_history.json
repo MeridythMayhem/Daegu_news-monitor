@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyVlU4d2E4d3Npd01FUHZKbGRJM2Znc1NEZnNiMFcwWVNkY0gxdGJWQ3U4WVc4U2lnQklKVG5RMFhpRWRnS0xYN1hSTmF2MUN3NEZ5U0dRblMtM0pUSEVPc2R5dEJoSUhXRE5SU3R3?oc=5": "2026-11-15T11:02:02.639669+09:00",
-    "https://www.etoday.co.kr/news/view/2648253": "2026-11-15T11:02:02.639669+09:00",
-    "https://www.kbmaeil.com/article/20261115500056": "2026-11-15T11:02:02.639669+09:00",
     "https://dgmbc.com/NewsArticle/873376": "2026-11-15T12:01:58.661916+09:00",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LSnRWMGxkSlpfVnZHNE4wdUZhWE9wbkpuaHIxWmloUUF1dTJZSmhmaFVxS29PdTJwSzVvdU00cHJQV1hQMmtpbDl5Y3Y?oc=5": "2026-11-15T12:01:58.661916+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3752276": "2026-11-15T12:01:58.661916+09:00",
@@ -931,12 +928,11 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5": "2026-11-28T21:09:50.329944+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827": "2026-11-29T09:02:31.137523+09:00",
     "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00"
+    "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00",
+    "https://www.kbmaeil.com/article/20261129500296": "2026-11-29T12:08:56.866193+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3766424": "2026-11-29T12:08:56.866193+09:00"
   },
   "titles": {
-    "849baf6df8ee0c413afbfb26e6efa35dd64e8e386a2ade2d8afa68fb0ae1271b": "2026-11-15T11:02:02.639669+09:00",
-    "d0cba95b06caae6f149a35ab772116e1002be2527bc545ee1879988a18430f3b": "2026-11-15T11:02:02.639669+09:00",
-    "3e51c2a42bf457e39e33b257a15753c312c719edf7fc0290700460d63e6b0f30": "2026-11-15T11:02:02.639669+09:00",
     "dffb88f97c9f104dcbff92964569d25ae1bee8447f89351ad84b827b1931802d": "2026-11-15T12:01:58.661916+09:00",
     "5e3d7c6d69fa90e1aec1ce8e5542ffd9e918f6fc99a351888e85245e58fce232": "2026-11-15T12:01:58.661916+09:00",
     "b401b932a9d10c118ae2082668b20de0e4bf81d11d35f6bb9e54171dd9253288": "2026-11-15T12:01:58.661916+09:00",
@@ -1865,7 +1861,9 @@
     "7e1842533617b4bfe6347d78557ce269d69aae0236edae7238357cf22b207d9e": "2026-11-28T21:09:50.329944+09:00",
     "243795b5f80b8f836560fd486a36c27c97337e36272d86e3b21eee8e8c3eb3f3": "2026-11-29T09:02:31.137523+09:00",
     "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00",
-    "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00"
+    "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00",
+    "b6ac55c15cb94e6fda4af68b8652eea4efccad52aef4a4b2cd4aaf48d75e3cd2": "2026-11-29T12:08:56.866193+09:00",
+    "fac8a02f8e7e27e0ceab508e3b04b088a9dbfac7298f48f69fe5ea22c0bb04e8": "2026-11-29T12:08:56.866193+09:00"
   },
   "pending": {},
   "ai": {
@@ -1875,88 +1873,11 @@
     "2026-11-25": 12,
     "2026-11-26": 7,
     "2026-11-27": 8,
-    "2026-11-28": 3
+    "2026-11-28": 3,
+    "2026-11-29": 1
   },
   "cursor": 0,
   "archive": {
-    "http://www.yonhapnewstv.co.kr/news/AKR20261127110936nuE": {
-      "title": "포항 차량필름 업체 화재 건물 등 4동 피해…\"난로 취급 부주의\"",
-      "summary": "필름지 200매 등이 타 소방서 추산 5천만원의 재산 피해가 났습니다. 경찰과 소방 당국은 난로 취급 부주의로 불이 난 것으로 보고 정확한 화재 원인을 조사하고 있습니다. # 경북 _포항 # 화재 #난로 #화기취급_부주의",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261127110936nuE",
-      "date": "Fri, 27 Nov 2026 11:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000570": {
-      "title": "[ 국세청 장 인사 청문회 이모저모]....\"선후배들이 전화해 좀 살살하라고...",
-      "summary": "안덕수 국세청 장 후보자에 대한 인사 청문회가 마무리됐지만 청문경과보고서 당일 채택은 무산됐다. 국회 재정경제기획위원회는 오는 30일 전체회의를 열어 보고서 채택 여부를 다시 논의할 예정이다. 조승래 재경위원장은...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000570",
-      "date": "Fri, 27 Nov 2026 11:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.pointe.co.kr/news/articleView.html?idxno=88548": {
-      "title": "노동자 74명 임금·퇴직금 11억4000만원 체불…제조업체 대표 구속",
-      "summary": "혐의로 대구 달성군 소재 자동차 부품 제조업체 대표 A씨를 구속 했다. A씨는 사업장을 운영하면서 소속 노동자 74명의 임금 및 연차미사용수당 3억5000만원과 퇴직급여 7억9000만원을 합쳐 총 11억4000만원을 지급하지 않은...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88548",
-      "date": "Fri, 27 Nov 2026 11:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.handmk.com/news/articleView.html?idxno=45480": {
-      "title": "소각 이후까지 현장 맞춤 설계…비산재 처리 고도화 - 코바코 김미경 대...",
-      "summary": "폐기물처리시설 건립 사업에서는 바닥재 배출설비와 비산재 배출·이송, 반출 및 고형화 시스템을 공급했다. 2025년 김해시 자원순환시설 현대화사업에서는 비산재 저장조와 고형화 시스템을 맡았고, 대구 성서...",
-      "url": "https://www.handmk.com/news/articleView.html?idxno=45480",
-      "date": "Fri, 27 Nov 2026 11:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.topdaily.kr/articles/113163": {
-      "title": "파라투스, 2000억 국민성장펀드 시동… 엘앤에프 투자한다",
-      "summary": "그간 쌓아온 2차전지 밸류체인 투자 안목을 바탕으로 첫 투자처를 2차전지 양극재 기업 엘앤에프 로... 투자처로 엘앤에프 가 발행하는 전환사채(CB) 인수를 확정했다. 만기 5년짜리인 일반 CB 160억원, 만기 30년 영구 CB...",
-      "url": "https://www.topdaily.kr/articles/113163",
-      "date": "Fri, 27 Nov 2026 11:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.newswatch.kr/news/articleView.html?idxno=82101": {
-      "title": "[초점] 포스코 장인화, 녹록지 않은 연임 가도…사업장 사망사고·노사...",
-      "summary": "장인화 포스코 그룹 회장. 사진= 포스코 홀딩스 | 뉴스워치= 박현 기자 | 내년 3월 임기가 만료되는 장인화 포스코 회장의 연임 가능성을 놓고 그룹 안팎으로 시선이 엇갈리고 있다. 올들어 가시화된 실적 회복과 주요...",
-      "url": "http://www.newswatch.kr/news/articleView.html?idxno=82101",
-      "date": "Fri, 27 Nov 2026 11:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.huffingtonpost.kr/article/262462": {
       "title": "한수원 최일경 부사장 체코 방문해 원전사업 '적기 착공' 점검 : 현지 관...",
       "summary": "한국수력원자력 (한수원)이 체코 남동부 두코바니에 1천 메가와트(MW)급 한국형 원전 2기를 건설하는 사업의 성공적 이행을 위해 정부 및 발주사와 협력을 강화하고 있다. 한수원은 2027년 4월 원전 건설허가 신청과 2029년...",
@@ -3361,6 +3282,32 @@
       "category": "산재·사업장 사고",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261129500296": {
+      "title": "무기한 파업·1차 부결 위기 넘었다…포항시의회, 포스코 임금협상 타결...",
+      "summary": "포항시의회가 포스코 노사의 2026년도 임금협상 최종 타결에 환영의 뜻을 나타냈다. 포항시의회는 29일... 시의회는 국내외 철강 수요 둔화와 글로벌 보호무역주의 확산 등 엄중한 여건 속에서 이뤄낸 이번 합의가 포스코 와...",
+      "url": "https://www.kbmaeil.com/article/20261129500296",
+      "date": "Sun, 29 Nov 2026 11:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3766424": {
+      "title": "현대엔지니어링, 발전사업 2조2840억원 잇단 수주…용인·호남 건설",
+      "summary": "컨소시엄 대표사인 현대엔지니어링은 설계와 주요 기자재 조달을 맡고 포스코 이앤씨가 시공한다. 착공... 현대엔지니어링 이승원 에너지사업부장과 한국동서발전 권명호 사장, 포스코 이앤씨 송치영 사장 등이...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766424",
+      "date": "Sun, 29 Nov 2026 11:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3376,26 +3323,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://dgmbc.com/NewsArticle/873376",
-      "title": "경북 김천 단독주택에서 화재 ···경주 크레인 작업 중 사고, 상주서는...",
-      "date": "Sun, 15 Nov 2026 11:45:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LSnRWMGxkSlpfVnZHNE4wdUZhWE9wbkpuaHIxWmloUUF1dTJZSmhmaFVxS29PdTJwSzVvdU00cHJQV1hQMmtpbDl5Y3Y?oc=5",
-      "title": "경북 김천 단독주택에서 화재···경주 크레인 작업 중 사고, 상주서는 주택에서 80대 남녀 심정지 - 대구MBC",
-      "date": "Sun, 15 Nov 2026 02:19:48 GMT"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3752276",
-      "title": "경북 도, 울릉공항 직원사택 진입로 신설 합의…개항 가속 속도",
-      "date": "Sun, 15 Nov 2026 11:52:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByN0RzMjFHdlF0cHlWM2VHaXVZUzFUNWRnVjVnTzFVT0ZWTEJjVXc4ZTBUS1JqMWFiSUdKcXh0NU95cU1vVVpsOFJKdG5HNVRoa052Z3J5YXJYMGFrZkVtX0NZRXo4X1VK?oc=5",
-      "title": "포스코이앤씨, 서남권 첨단산업에 재생에너지 전력 공급…고창 해상풍력발전 착공 - 부동산신문",
-      "date": "Sun, 15 Nov 2026 02:39:50 GMT"
-    },
     {
       "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=315394",
       "title": "경북 도, 울릉공항 직원사택 진입로 200m 신설 추진···사업비 30억 투입",
@@ -8020,6 +7947,16 @@
       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430063",
       "title": "상주소방서, 한국형 화재 전술 연구·직원 화합 워크숍",
       "date": "Sun, 29 Nov 2026 10:48:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261129500296",
+      "title": "무기한 파업·1차 부결 위기 넘었다…포항시의회, 포스코 임금협상 타결...",
+      "date": "Sun, 29 Nov 2026 11:40:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766424",
+      "title": "현대엔지니어링, 발전사업 2조2840억원 잇단 수주…용인·호남 건설",
+      "date": "Sun, 29 Nov 2026 11:10:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8046,7 +7983,8 @@
     "2026-11-25": 8,
     "2026-11-26": 5,
     "2026-11-27": 8,
-    "2026-11-28": 3
+    "2026-11-28": 3,
+    "2026-11-29": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
