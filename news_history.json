@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=315394": "2026-11-15T14:02:10.953087+09:00",
-    "https://www.kbmaeil.com/article/20261115500356": "2026-11-15T14:02:10.953087+09:00",
-    "https://www.wikitree.co.kr/articles/1174730": "2026-11-15T14:02:10.953087+09:00",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9malFHeGVwY3R5TlJRYnFlTFlIODRSd0JMMnV3bE1fS1BUdVNNTWRBLVBuZlVFR3F0bEo3aGprWnl4VWFoOVJqamQ0NHVLVU9mc1FSUGRn?oc=5": "2026-11-15T14:02:10.953087+09:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTWpIY0RVcy1LcG55MGdJRGRwT0Y2emRwV3V2Y05NdlFUREVkMVdSclI4MlYwQVY3RXI3YWhJd19QSndqbmlva0E1XzVUMGlXTmw4ejRjaTBFdzJjYUtkMUdxSUF2TzZUX0tVcVI0SGc?oc=5": "2026-11-15T15:01:45.227004+09:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WVHZ0LXdiWkRJN2NrQjU1TmZNekktcjVYTGlQdGtIU0JyclF6QmRnZzZLY29hdkVXMkNpQW5jWnFmQmhGc1daVk5jWUlGS29reV9GalJXWi1qX183VEVjVjdsVlZIdw?oc=5": "2026-11-15T15:01:45.227004+09:00",
     "https://www.g-enews.com/view.php?ud=202611151533415537fbbec65dfb_1": "2026-11-15T16:01:58.537010+09:00",
@@ -932,13 +928,14 @@
     "http://www.inews24.com/view/2031555": "2026-11-29T14:08:51.713203+09:00",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82SUNyRXVEWXZmZzFITE1rUjEwZEtfckUtZDJnRGVBcFZTcVFiR0F2bFpVZGJtVEpoT0RpclNSUVBMdk1LXzh6MXZyX2k?oc=5": "2026-11-29T14:08:51.713203+09:00",
     "https://sports.donga.com/region/article/all/20261129/135109076/1": "2026-11-29T14:08:51.713203+09:00",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=316489": "2026-11-29T14:08:51.713203+09:00"
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=316489": "2026-11-29T14:08:51.713203+09:00",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749539": "2026-11-29T15:08:06.364976+09:00",
+    "https://www.imaeil.com/page/view/2026112914295023405": "2026-11-29T15:08:06.364976+09:00",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncUMtb1dIV1VNbFFrY2hidWdrWjA5S2o1cUpneFlOcWticEI1U0pFQmt5N0lCUGpFa2Z0X05pb21qTERPLUNRUG9KX1M5SGhrdGNPS3FJWG9IWGxV?oc=5": "2026-11-29T15:08:06.364976+09:00",
+    "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990047.html": "2026-11-29T15:08:06.364976+09:00",
+    "https://www.kbmaeil.com/article/20261126500488": "2026-11-29T15:08:06.364976+09:00"
   },
   "titles": {
-    "0459e528845d5767e896223455a7f8246e6119ac75798b061b330f9cf333b9a7": "2026-11-15T14:02:10.953087+09:00",
-    "82e1ea1d10f080b4c2625d54d7f6698f99917400f2dd138fad92fde61da94ab3": "2026-11-15T14:02:10.953087+09:00",
-    "295ce80cb0bbece1aafd28a5c61d5747a2bb77877049e9c8f47a3b647e47a2e9": "2026-11-15T14:02:10.953087+09:00",
-    "2819b83c5f72cee386403a4d510877f0d26d1d28117bc9e5a4fda2c5a745af52": "2026-11-15T14:02:10.953087+09:00",
     "1c64573603165bdce8208a456f417dcd8d82c1d9392c5210c94020b21f38deb5": "2026-11-15T15:01:45.227004+09:00",
     "d6f1f1abbded7cc96e8b30f975a5d1021fd839e15f3ec62e9a487c046f1d1755": "2026-11-15T15:01:45.227004+09:00",
     "287ae75608db417742c1d64a8a6c7e14e95c14b26e08cbbcbf37f4c0c23e6fc5": "2026-11-15T16:01:58.537010+09:00",
@@ -1867,7 +1864,12 @@
     "9f30215e3ff062b85e67e364578fb828cf3b6ab8e754d43876a24695cdd0c833": "2026-11-29T14:08:51.713203+09:00",
     "4f8fb38e0816aadc501fd81535bc0b859099c0c21c6166f5d79ef30ad7e6e1c4": "2026-11-29T14:08:51.713203+09:00",
     "3093205e12e270aba5a0b809802c42b1d24ac1f7a080c178e084ed5783cd6c2f": "2026-11-29T14:08:51.713203+09:00",
-    "3e4bfbe4eea92c5dab969c14e32057253b9a3c3b79e073ab77f24da2e4a2ac6e": "2026-11-29T14:08:51.713203+09:00"
+    "3e4bfbe4eea92c5dab969c14e32057253b9a3c3b79e073ab77f24da2e4a2ac6e": "2026-11-29T14:08:51.713203+09:00",
+    "09f0439f09c86f29a0a3c14a2ea77b0e49fc26a72a1811eb93ad93bb010b2812": "2026-11-29T15:08:06.364976+09:00",
+    "f67238565be73bb38ab05f41409fff740cfbf00aca112ad546b1e9ee9e8b40f7": "2026-11-29T15:08:06.364976+09:00",
+    "9636fff7eabd022fca4a8ab2aebfab2b9661155072c6f2faa667095a3cb220de": "2026-11-29T15:08:06.364976+09:00",
+    "a83d89c06155c200bf27b7da51769755b64e517cbe4a5d61c8ed0dbd6f25aedd": "2026-11-29T15:08:06.364976+09:00",
+    "9ac7f99bfa64c49b9042ae1368b0d6d729381cf618778c310194ee3aab948806": "2026-11-29T15:08:06.364976+09:00"
   },
   "pending": {},
   "ai": {
@@ -1882,305 +1884,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.bbsi.co.kr/news/articleView.html?idxno=4121367": {
-      "title": "경북 교육청, 메이커교육관 구미 이전 건립 ...281억 원 투입",
-      "summary": "경북 도교육청은 오늘(27일) 구미 금오공업고등학교에서 '메이커교육관 이전 건립 중간설계협의회'를 열었다고 밝혔습니다. 새 메이커교육관은 구미 금오공고 부지에 총사업비 281억 원을 들여 지상 3층, 연면적 5,060.83...",
-      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121367",
-      "date": "Fri, 27 Nov 2026 14:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.tfmedia.co.kr/news/article.html?no=209294": {
-      "title": "[인사] 국세청 전체 6급 이하 승진 명단",
-      "summary": "안지영 세무 7 서울청 강정희 세무 6 서울청 김경호 세무 6 서울청 김다민 세무 6 서울청 김대우( 조사 1) 세무 6... 노영명 세무 8 대구 청 공성웅 세무 6 대구 청 김민주 세무 6 대구 청 김민창 세무 6 대구 청 류춘식 세무 6 대구 청...",
-      "url": "https://www.tfmedia.co.kr/news/article.html?no=209294",
-      "date": "Fri, 27 Nov 2026 14:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.sejungilbo.com/news/articleView.html?idxno=61320": {
-      "title": "[인사] 국세청, `26년 하반기 6급 이하 정기 승진인사 단행…총 1363명 승...",
-      "summary": "강정희 ☞ 세무 6 △ 서울청 김경호 ☞ 세무 6 △ 서울청 김다민 ☞ 세무 6 △ 서울청 김대우( 조사 1) ☞ 세무 6... 이형준 ☞ 세무 6 △ 구미 김자헌 ☞ 세무 6 △ 구미 박규진 ☞ 세무 6 △ 김천 오호석 ☞ 세무 6 △ 남대구...",
-      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61320",
-      "date": "Fri, 27 Nov 2026 14:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://www.joseilbo.com/news/news_read.php?uid=580609&class=42&grp=": {
-      "title": "[명단] 2026년 하반기 국세청 6급 이하 승진(1363명)",
-      "summary": "안지영 세무 7 서울청 강정희 세무 6 서울청 김경호 세무 6 서울청 김다민 세무 6 서울청 김대우( 조사 1) 세무 6... 노영명 세무 8 대구 청 공성웅 세무 6 대구 청 김민주 세무 6 대구 청 김민창 세무 6 대구 청 류춘식 세무 6 대구 청...",
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=580609&class=42&grp=",
-      "date": "Fri, 27 Nov 2026 14:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277979": {
-      "title": "국세청 , 6급 이하 1천363명 정기 승진 인사 단행",
-      "summary": "국세청 은 승진 인사 공지에서 정원 확대를 통해 승진 인원을 최대한 확보했음을 밝혔다. 국세청 6급 이하 승진은 해마다 늘어, 지난 2023년 1천243명에서, 2024년 1천601명, 2025년 1천919명 등으로 증가했다....",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277979",
-      "date": "Fri, 27 Nov 2026 14:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277966": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[ 국세청 ]",
-      "summary": "국세청 김나영 세무6 국세청 김민정 세무6 국세청 김병휘 세무6 국세청 김성주 세무6 국세청 김정효 세무6 국세청 김지현 세무6 국세청 김진석 세무6 국세청 김진영 세무6 국세청 김창권 세무6 국세청 김효동 세무6...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277966",
-      "date": "Fri, 27 Nov 2026 14:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277969": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[중부지방 국세청 ]",
-      "summary": "중부청 권택경 세무6 중부청 김광준 세무6 중부청 김남영 세무6 중부청 김보미 세무6 중부청 김상옥 세무6 중부청 김소정 세무6 중부청 김영석 세무6 중부청 김유정 세무6 중부청 김종훈 세무6 중부청 김현일 세무6...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277969",
-      "date": "Fri, 27 Nov 2026 14:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277968": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[서울지방 국세청 ]",
-      "summary": "서울청 강정희 세무6 서울청 김경호 세무6 서울청 김다민 세무6 서울청 김대우(조사1) 세무6 서울청 김대우(조사3) 세무6 서울청 김덕진 세무6 서울청 김명열 세무6 서울청 김명진 세무6 서울청 김세희 세무6 서울청...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277968",
-      "date": "Fri, 27 Nov 2026 14:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277970": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[인천지방 국세청 ]",
-      "summary": "인천청 김지수 세무6 인천청 정다은 세무6 인천청 정현정 세무6 인천청 권병묵 세무6 인천청 박일호 세무6 인천청 박정은 세무6 인천청 이광환 세무6 인천청 임은식 세무6 인천청 전현정 세무6 인천청 남현철 세무6...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277970",
-      "date": "Fri, 27 Nov 2026 14:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000577": {
-      "title": "국세청 , 올 하반기 6급이하 총 1363명 직원 승진 인사 단행",
-      "summary": "국세청 은 11월 27일 2026년 하반기 6급 이하 직원에 대한 정기 승진심사 결과를 발표했다. 이번 인사 에서는 세무직 총 1316명(6급 391명, 7급 385명, 8급 540명)과 전산직 42명, 공업직 4명, 시설직 1명이 승진했으며...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000577",
-      "date": "Fri, 27 Nov 2026 14:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277971": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[대전지방 국세청 ]",
-      "summary": "대전청 강안나 세무6 대전청 강훈 세무6 대전청 김선기 세무6 대전청 김태건 세무6 대전청 박상욱 세무6 대전청 박세환 세무6 대전청 신숙희 세무6 대전청 윤상탁 세무6 대전청 윤석창 세무6 대전청 윤재두 세무6...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277971",
-      "date": "Fri, 27 Nov 2026 14:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277973": {
-      "title": "국세청 6급 이하 직원 승진인사 명단[ 대구 지방 국세청 ]",
-      "summary": "대구 청 공성웅 세무6 대구 청 김민주 세무6 대구 청 김민창 세무6 대구 청 류춘식 세무6 대구 청 유병모 세무6 대구 청 이상욱 세무6 대구 청 이상훈 세무6 대구 청 이슬 세무6 대구 청 조명석 세무6 경산 이경옥 세무6 경주...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277973",
-      "date": "Fri, 27 Nov 2026 14:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277972": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[광주지방 국세청 ]",
-      "summary": "광주청 강경희 세무6 광주청 강윤성 세무6 광주청 김민정 세무6 광주청 김재은 세무6 광주청 박슬기 세무6 광주청 박환 세무6 광주청 성명재 세무6 광주청 송원호 세무6 광주청 정수현 세무6 광주청 정혜화 세무6...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277972",
-      "date": "Fri, 27 Nov 2026 14:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277976": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[국세공무원교육원]",
-      "summary": "교육원 박정우 세무6 교육원 현정용 세무6 교육원 김수민 세무7 교육원 오유석 세무7 -2026. 11. 30.字",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277976",
-      "date": "Fri, 27 Nov 2026 14:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277974": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[부산지방 국세청 ]",
-      "summary": "부산청 김미숙 세무6 부산청 김민정 세무6 부산청 김민진 세무6 부산청 김선경 세무6 부산청 김성기 세무6 부산청 김판신 세무6 부산청 김혜원 세무6 부산청 문하윤 세무6 부산청 박욱현 세무6 부산청 박종군 세무6...",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277974",
-      "date": "Fri, 27 Nov 2026 14:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277978": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[주류면허지원센터]",
-      "summary": "지원센터 문준웅 공업7 지원센터 현준혁 공업8 -2026. 11. 30.字",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277978",
-      "date": "Fri, 27 Nov 2026 14:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.taxtimes.co.kr/news/article.html?no=277977": {
-      "title": "국세청 6급 이하 직원 승진 인사 명단[국세상담센터]",
-      "summary": "상담센터 김선정 세무6 상담센터 김지호 세무6 상담센터 노기숙 세무6 상담센터 이원경 세무6 상담센터 정동환 세무6 상담센터 김해운 세무7 상담센터 서진 세무7 상담센터 안지영 세무7 -2026. 11. 30.字",
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=277977",
-      "date": "Fri, 27 Nov 2026 14:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://www.joseilbo.com/news/news_read.php?uid=580607&class=7&grp=": {
-      "title": "국세청 , 6급 이하 1363명 승진…올해 총 2563명",
-      "summary": "국세청 은 이번 인사 의 특징으로 정원 확대를 통한 승진 가능 인원 최대 확보를 꼽았다. 연간 승진 인원은 2023년 1253명, 2024년 1601명, 2025년 1919명, 2026년 2563명이다. 국세외수입, 체납분석, 인공지능 분야 등 본청...",
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=580607&class=7&grp=",
-      "date": "Fri, 27 Nov 2026 14:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newsis.com/view/NISX20261127_0003886396": {
-      "title": "대구 만촌동 아파트 화재 …진화 작업중",
-      "summary": "대구 소방안전본부에 따르면 이날 오후 1시44분 수성구 만촌동의 한 아파트 에어컨에서 불이 났다는 신고가 접수됐다. 소방당국은 차량 40대와 인력 113명을 동원해 진화에 나섰다. 경찰과 소방당국은 인명피해와 화재 ...",
-      "url": "https://www.newsis.com/view/NISX20261127_0003886396",
-      "date": "Fri, 27 Nov 2026 14:59:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://www.newstomato.com/ReadNews.aspx?no=1322118&inflow=N": {
-      "title": "(단독)적자 늪 빠진 대동 , 부사장 3인 해임…경영체제 재편",
-      "summary": "뉴스토마토 = 변소인 기자 | 대동 (000490)그룹이 미래농업 기업으로의 전환을 이끌어 온 부사장 3명을 해임하기로 했습니다. 인공지능(AI)과 로봇을 성장축으로 삼고 외부 전문가를 중용했던 대동 이 적자가 심화하자...",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1322118&inflow=N",
-      "date": "Fri, 27 Nov 2026 14:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.job-post.co.kr/news/articleView.html?idxno=241545": {
-      "title": "엘앤에프 7만3800원…양극재 매출 늘었지만 3분기 적자",
-      "summary": "엘앤에프 가 오후 7만원대를 나타냈다. 장중 고점은 7만4000원이었다. 전 거래일 기준가격 65,800원과... 엘앤에프 는 5일 3분기 잠정 연결 매출 약 8744억원, 영업손실 265억원을 공시했다. 매출이 전년 같은 분기보다...",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241545",
-      "date": "Fri, 27 Nov 2026 14:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.job-post.co.kr/news/articleView.html?idxno=241513": {
-      "title": "이수페타시스 6만7800원…고사양 기판 수주 구성 변화",
-      "summary": "이수페타시스 가 장중 6만8200원까지 거래됐다. 오후 거래가도 전 거래일보다 4% 넘게 상승했다. 유가증권시장에서 27일 오후 2시 5분 기준 이수페타시스 의 주가는 67,800원을 기록했다. 전 거래일 종가 64,900원 대비...",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241513",
-      "date": "Fri, 27 Nov 2026 14:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50SS15S2FUSFJqdU5Eak9SQzBVXzBjZkZYQXFpVVBxQy1XOXo1cFFuVWlEOXdfT1ZQSmN0b2VjX2VfaFZ6OTh3NC1WSWFNSXFFVlFsMEtDNDBtUXVSRFBhRVJ3cXQ?oc=5": {
-      "title": "대구 남구-한국지방세연구원, 고향사랑기부제 활성화 업무협약(MOU) 체결 - OMATE 시니어",
-      "summary": "대구 남구-한국지방세연구원, 고향사랑기부제 활성화 업무협약(MOU) 체결 OMATE 시니어",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50SS15S2FUSFJqdU5Eak9SQzBVXzBjZkZYQXFpVVBxQy1XOXo1cFFuVWlEOXdfT1ZQSmN0b2VjX2VfaFZ6OTh3NC1WSWFNSXFFVlFsMEtDNDBtUXVSRFBhRVJ3cXQ?oc=5",
-      "date": "Fri, 27 Nov 2026 05:53:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.imaeil.com/page/view/2026112715545471020": {
       "title": "iM뱅크 , 지역재투자 평가 최우수… 제도 개선·인센티브 강화 추진",
       "summary": "iM뱅크 를 포함한 4개 시중은행이 금융당국의 지역재투자 평가에서 최우수 등급을 받았다. 지난해 은행별 지역 내 자금공급, 중소기업 지원, 서민대출 지원 등의 실적을 평가한 결과다. 당국은 은행들의 투자 확대를...",
@@ -3338,6 +3041,71 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990047.html": {
+      "title": "여야 '징계' 내홍 고조…'최민희 중징계' '조작징계 의혹 ' 후폭풍",
+      "summary": "국민의힘도 이른바 조작징계 의혹 을 놓고 충돌하고 있는데요, 정치부 취재기자 연결해 자세히... 징계 내홍 속 장 대표와 지도부는 이 시각 경북 문경에서 조작기소특검법에 반대하는 규탄대회를 열고 대여 공세에 집중하고...",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990047.html",
+      "date": "Sun, 29 Nov 2026 14:11:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261126500488": {
+      "title": "‘원격검침기 납품 대가 뇌물’ 안동시 전 소통비서관 징역 5년",
+      "summary": "안동시 원격검침기 구매 계약과 관련해 업체 관계자로부터 수천만원의 뇌물을 받은 혐의 로 재판에 넘겨진 안동시 전 소통비서관에게 실형이 선고됐다. 대구 지법 안동지원 형사1부(부장판사 이정목)는 26일 특정범죄...",
+      "url": "https://www.kbmaeil.com/article/20261126500488",
+      "date": "Sun, 29 Nov 2026 14:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749539": {
+      "title": "포스코 노사 상생 결단에 포항시의회 '환영' 입장 내… \"지역경제 재도...",
+      "summary": "포항시의회가 포스코 노사의 2026년도 임금·단체협상 최종 타결을 환영하며 이번 합의가 포항 철강산업의... 마무리한 포스코 노사 양측에 감사의 뜻을 전했다. 시의회는 장기간 이어진 교섭과 갈등 속에서 노사가 서로의...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749539",
+      "date": "Sun, 29 Nov 2026 14:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026112914295023405": {
+      "title": "포항시·시의회, 포스코 임단협 타결 환영…'지역경제·협력사 안정 기...",
+      "summary": "창사 이래 첫 파업이라는 진통 끝에 포스코 노사의 '2026년도 임금협상'이 최종 타결되자 경북 포항시와 포항시의회가 한목소리로 환영의 뜻을 밝혔다. 포항시와 시의회는 포스코 노사의 임금협상 잠정합의안이 조합원...",
+      "url": "https://www.imaeil.com/page/view/2026112914295023405",
+      "date": "Sun, 29 Nov 2026 14:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncUMtb1dIV1VNbFFrY2hidWdrWjA5S2o1cUpneFlOcWticEI1U0pFQmt5N0lCUGpFa2Z0X05pb21qTERPLUNRUG9KX1M5SGhrdGNPS3FJWG9IWGxV?oc=5": {
+      "title": "경북교육청, 메이커교육관 이전 건립 미래교육 기반 확충 - 아시아뉴스통신",
+      "summary": "경북교육청, 메이커교육관 이전 건립 미래교육 기반 확충 아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncUMtb1dIV1VNbFFrY2hidWdrWjA5S2o1cUpneFlOcWticEI1U0pFQmt5N0lCUGpFa2Z0X05pb21qTERPLUNRUG9KX1M5SGhrdGNPS3FJWG9IWGxV?oc=5",
+      "date": "Sun, 29 Nov 2026 05:27:41 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3353,16 +3121,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTWpIY0RVcy1LcG55MGdJRGRwT0Y2emRwV3V2Y05NdlFUREVkMVdSclI4MlYwQVY3RXI3YWhJd19QSndqbmlva0E1XzVUMGlXTmw4ejRjaTBFdzJjYUtkMUdxSUF2TzZUX0tVcVI0SGc?oc=5",
-      "title": "경주 선박부품 공장서 크레인 고리 빠져…60대 작업자 사망 - 비즈중앙",
-      "date": "Sun, 15 Nov 2026 05:12:17 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WVHZ0LXdiWkRJN2NrQjU1TmZNekktcjVYTGlQdGtIU0JyclF6QmRnZzZLY29hdkVXMkNpQW5jWnFmQmhGc1daVk5jWUlGS29reV9GalJXWi1qX183VEVjVjdsVlZIdw?oc=5",
-      "title": "박형수 의원, 대구경북 통합신공항 ‘조기 착공’ 해법 모색 - 데일리대구경북뉴스",
-      "date": "Sun, 15 Nov 2026 05:30:05 GMT"
-    },
     {
       "url": "https://www.g-enews.com/view.php?ud=202611151533415537fbbec65dfb_1",
       "title": "1520억 부채 놓고 파산한 포스코 브라질 건설 법인, 모회사 책임 소송전...",
@@ -7997,6 +7755,31 @@
       "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316489",
       "title": "포스코 퓨처엠 노조, 본사 앞 출퇴근 농성 돌입… \"임금 보전 약속 이행...",
       "date": "Sun, 29 Nov 2026 13:16:00 +0900"
+    },
+    {
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749539",
+      "title": "포스코 노사 상생 결단에 포항시의회 '환영' 입장 내… \"지역경제 재도...",
+      "date": "Sun, 29 Nov 2026 14:40:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026112914295023405",
+      "title": "포항시·시의회, 포스코 임단협 타결 환영…'지역경제·협력사 안정 기...",
+      "date": "Sun, 29 Nov 2026 14:34:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ncUMtb1dIV1VNbFFrY2hidWdrWjA5S2o1cUpneFlOcWticEI1U0pFQmt5N0lCUGpFa2Z0X05pb21qTERPLUNRUG9KX1M5SGhrdGNPS3FJWG9IWGxV?oc=5",
+      "title": "경북교육청, 메이커교육관 이전 건립 미래교육 기반 확충 - 아시아뉴스통신",
+      "date": "Sun, 29 Nov 2026 05:27:41 GMT"
+    },
+    {
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990047.html",
+      "title": "여야 '징계' 내홍 고조…'최민희 중징계' '조작징계 의혹 ' 후폭풍",
+      "date": "Sun, 29 Nov 2026 14:11:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261126500488",
+      "title": "‘원격검침기 납품 대가 뇌물’ 안동시 전 소통비서관 징역 5년",
+      "date": "Sun, 29 Nov 2026 14:10:00 +0900"
     }
   ],
   "brief_articles": [
