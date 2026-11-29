@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://news.tf.co.kr/read/national/2388868.htm": "2026-11-15T10:01:53.879261+09:00",
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=731400": "2026-11-15T10:01:53.879261+09:00",
-    "http://www.metroseoul.co.kr/article/20261115500020": "2026-11-15T10:01:53.879261+09:00",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTlFDMTlJNVNfZ19ob2RaUzFUZkRNVEFUUEdxZXlMQWVoWnh4YVc4Qzc3NTZDeUlxNGh4MUdTVFVrQm9TVDFDLXVaTXhHQ3h1aDJORUJLLV82aExNVzJpR3ZSeXp0SEtXSnFN?oc=5": "2026-11-15T10:01:53.879261+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyVlU4d2E4d3Npd01FUHZKbGRJM2Znc1NEZnNiMFcwWVNkY0gxdGJWQ3U4WVc4U2lnQklKVG5RMFhpRWRnS0xYN1hSTmF2MUN3NEZ5U0dRblMtM0pUSEVPc2R5dEJoSUhXRE5SU3R3?oc=5": "2026-11-15T11:02:02.639669+09:00",
     "https://www.etoday.co.kr/news/view/2648253": "2026-11-15T11:02:02.639669+09:00",
     "https://www.kbmaeil.com/article/20261115500056": "2026-11-15T11:02:02.639669+09:00",
@@ -934,13 +930,10 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGVuTHJfSkh3eC1naGtHWUZVdHEwai1wNGg3T3FqcTEzN0JuT3FfeDlncHY3bVV5bmlMVVFWNTNMYmFmcVJ2dUpGMHgzYXdPRzlRcGtxdmdRV3JoTlJPY2Zxc1kyQzlQZkgyTkwtS01id19sS19jVmtTbktwRlF5X0lyOWl6VGktRDc0VWZySTQ?oc=5": "2026-11-28T21:09:50.329944+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5": "2026-11-28T21:09:50.329944+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827": "2026-11-29T09:02:31.137523+09:00",
-    "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00"
+    "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00"
   },
   "titles": {
-    "d7aa800e4fde58ff76b922ee69ee4085634750a5e5f49d406ecc47e1ff0ab5ad": "2026-11-15T10:01:53.879261+09:00",
-    "e4ae41771584d056cf33a122c36884e9f7727edb90856959a6d27ac12cf54ada": "2026-11-15T10:01:53.879261+09:00",
-    "61c000562d9600b7cc0d7fa7b234afbdbaa66e50d6b4057ce507876ef52af590": "2026-11-15T10:01:53.879261+09:00",
-    "52b13a8a6f443adf1b7b8470c40e403d9949fad61370b528c6c0ca2e45a8233a": "2026-11-15T10:01:53.879261+09:00",
     "849baf6df8ee0c413afbfb26e6efa35dd64e8e386a2ade2d8afa68fb0ae1271b": "2026-11-15T11:02:02.639669+09:00",
     "d0cba95b06caae6f149a35ab772116e1002be2527bc545ee1879988a18430f3b": "2026-11-15T11:02:02.639669+09:00",
     "3e51c2a42bf457e39e33b257a15753c312c719edf7fc0290700460d63e6b0f30": "2026-11-15T11:02:02.639669+09:00",
@@ -1871,7 +1864,8 @@
     "4f20424f96ca730adf9c36c1287be836ca875218f356d75fd15ef4e5257cb1ae": "2026-11-28T21:09:50.329944+09:00",
     "7e1842533617b4bfe6347d78557ce269d69aae0236edae7238357cf22b207d9e": "2026-11-28T21:09:50.329944+09:00",
     "243795b5f80b8f836560fd486a36c27c97337e36272d86e3b21eee8e8c3eb3f3": "2026-11-29T09:02:31.137523+09:00",
-    "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00"
+    "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00",
+    "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00"
   },
   "pending": {},
   "ai": {
@@ -1885,136 +1879,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.globalepic.co.kr/view.php?ud=2026112710014424679aeda69934_29": {
-      "title": "경북 콘텐츠 기업, 해외 공략 속도...박람회 상담·수출 판로 확보 성과",
-      "summary": "진흥원)은 ‘ 경북 콘텐츠코리아랩 홍보마케팅 지원사업’에 참여한 도내 콘텐츠 기업 5개사가 국내외 주요 박람회에서 비즈니스 상담 612건과 현장 매출 900만 원을 기록했으며, 해외 업무협약( MOU )과 위탁판매 계약 등...",
-      "url": "https://www.globalepic.co.kr/view.php?ud=2026112710014424679aeda69934_29",
-      "date": "Fri, 27 Nov 2026 10:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.tbc.co.kr/news/view?pno=20261127083432AE09224&id=213865": {
-      "title": "구미 구평동에 지하 3층 규모 동 구미 역 건립",
-      "summary": "대구·경북 광역철도, 이른바 공항철도의 구미 정거장인 동 구미 역이 구미 시 구평동 주택가에 지하 3층 규모로 들어섭니다. 한국개발연구원의 예비타당성조사 최종 보고서에 따르면 공항철도는 서대구역에서...",
-      "url": "https://www.tbc.co.kr/news/view?pno=20261127083432AE09224&id=213865",
-      "date": "Fri, 27 Nov 2026 10:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.heraldcorp.com/article/10951341?ref=naver": {
-      "title": "건설현장 사망 사고 4건 중 1건은 기계·장비 탓…노동부, 사고예방 교육...",
-      "summary": "지난 8월에는 경북 김천시 종교시설 내부 공사현장에서 계단을 내려오던 굴착기에 노동자 가 깔려 숨졌고... 롤러에 노동자 가 부딪혀 사망 했다. 이에 노동부는 안전보건공단과 함께 전국 8개 권역에서 건설현장...",
-      "url": "https://biz.heraldcorp.com/article/10951341?ref=naver",
-      "date": "Fri, 27 Nov 2026 10:01:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbmaeil.com/article/20261127500095": {
-      "title": "부동산 침체 속 대구 주택분 종부세 1만명 돌파… 경북 도 16.5% 늘어",
-      "summary": "올해 대구는 1만462명에게 608억원, 경북 은 6754명에게 267억원이 고지돼 대구 경북 고지액은 모두 875억원으로... 농어촌특별세를 포함한 납부액이 300만원을 넘으면 같은 날까지 홈택스나 관할 세무서 에 분납을 신청할...",
-      "url": "https://www.kbmaeil.com/article/20261127500095",
-      "date": "Fri, 27 Nov 2026 10:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://theopiniontimes.news/%eb%82%a9%ed%92%88%eb%8c%80%ea%b8%88-%eb%b9%bc%eb%8f%8c%eb%a0%a4-%ec%9e%a0%ec%a0%81-11%ec%96%b5-%ec%b2%b4%eb%b6%88-%ec%9e%90%eb%8f%99%ec%b0%a8%eb%b6%80%ed%92%88-%eb%8c%80%ed%91%9c-%ea%b5%ac/": {
-      "title": "납품대금 빼돌려 잠적… 11억 체불 자동차부품 대표 구속",
-      "summary": "대표가 구속 됐다. 대구 에서 자동차 부품을 제조하는 업체를 운영하며 노동자 수십 명의 임금과 퇴직금을 지급하지 않고 잠적한 대표가 구속 됐다. 고용노동부 대구 서부지청은 근로기준법과 근로자퇴직급여 보장법 위반...",
-      "url": "https://theopiniontimes.news/%eb%82%a9%ed%92%88%eb%8c%80%ea%b8%88-%eb%b9%bc%eb%8f%8c%eb%a0%a4-%ec%9e%a0%ec%a0%81-11%ec%96%b5-%ec%b2%b4%eb%b6%88-%ec%9e%90%eb%8f%99%ec%b0%a8%eb%b6%80%ed%92%88-%eb%8c%80%ed%91%9c-%ea%b5%ac/",
-      "date": "Fri, 27 Nov 2026 10:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.chosun.com/industry/company/2026/11/27/BW4ZSK3HZNECXEXXRMKHBKIIEU/": {
-      "title": "포스코 , 인니 제철소 협력사 지분 인수… 증설 속도낸다",
-      "summary": "지주사 포스코홀딩스 는 지난 4월 인도네시아 정부에 투자의향서(LOI)를 제출했다. 생산능력 확대와 고부가가치 철강 제품 생산을 위한 후속 투자 협력을 제안한 것이다. 포스코홀딩스 는 2029년까지 약 43억달러(약...",
-      "url": "https://biz.chosun.com/industry/company/2026/11/27/BW4ZSK3HZNECXEXXRMKHBKIIEU/",
-      "date": "Fri, 27 Nov 2026 10:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.businesspost.co.kr/BP?command=article_view&num=453099": {
-      "title": "현대제철- 포스코 미국 제철소 현지 환경단체 행정소송에 직면, \"대기 배...",
-      "summary": "차량과 크레인이 6월 미국 루이지애나주에 있는 현대제철- 포스코 제철소 부지 냉연코일 야적장 건설에 앞서 지반 침하를 막기 위해 토사를 쌓아 올리는 기초 토목 공사를 진행하고 있다. 현대제철과 포스코 가 미국...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453099",
-      "date": "Fri, 27 Nov 2026 10:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kukinews.com/article/view/kuk202611270073": {
-      "title": "한국가스공사 , 기술 실증부터 금융·수출까지 ‘전 주기 상생’…국무총...",
-      "summary": "쿠키뉴스=최재용 기자 | 한국가스공사 가 핵심 설비 국산화 실증 무대 제공부터 저리 자금 지원, 해외 판로 개척까지 협력 중소기업의 성장을 전방위로 뒷받침한 성과를 인정받았다. 한국가스공사 는 26일 서울 코엑스...",
-      "url": "https://www.kukinews.com/article/view/kuk202611270073",
-      "date": "Fri, 27 Nov 2026 11:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.chosun.com/industry/company/2026/11/27/4UUH5BQ4LRG3PM6HDEIEF6YM4Y/": {
-      "title": "체코 원전 재입찰, 현대건설·삼성물산에 쏠린 눈… 한수원은 ‘시공비...",
-      "summary": "사업을 총괄하는 한국수력원자력 은 글로벌 시장에서 검증된 원전 시공 역량을 갖춘 두 회사의 참여를 바라고 있지만, 경쟁 구도가 사라질 경우 시공비를 산정할 때 불리한 입장에 놓일 수 있어 고민하는 분위기다. 27일...",
-      "url": "https://biz.chosun.com/industry/company/2026/11/27/4UUH5BQ4LRG3PM6HDEIEF6YM4Y/",
-      "date": "Fri, 27 Nov 2026 10:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE82QWZSdUlxcTRPRFE3VC12bzYwakRkbWo0M08tOFRXMjNkYU92UUNKd2NsOE1QR09VQlEzNjh2UXJwLUhQZ1ZZa1JRVjN1Wk5YRGRVRndvaGRabXR0ZkxFQmxCWnpDenJIbUVad2s4RDFRbzhBc2Z5Y200ZlV3Zw?oc=5": {
-      "title": "포항시, 내년도 예산 3조 2,825억 원 편성…민생 회복·지역경제 활력 중점 - 미디어경북",
-      "summary": "포항시, 내년도 예산 3조 2,825억 원 편성…민생 회복·지역경제 활력 중점 미디어경북",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82QWZSdUlxcTRPRFE3VC12bzYwakRkbWo0M08tOFRXMjNkYU92UUNKd2NsOE1QR09VQlEzNjh2UXJwLUhQZ1ZZa1JRVjN1Wk5YRGRVRndvaGRabXR0ZkxFQmxCWnpDenJIbUVad2s4RDFRbzhBc2Z5Y200ZlV3Zw?oc=5",
-      "date": "Fri, 27 Nov 2026 01:05:10 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.yonhapnewstv.co.kr/news/AKR20261127110936nuE": {
       "title": "포항 차량필름 업체 화재 건물 등 4동 피해…\"난로 취급 부주의\"",
       "summary": "필름지 200매 등이 타 소방서 추산 5천만원의 재산 피해가 났습니다. 경찰과 소방 당국은 난로 취급 부주의로 불이 난 것으로 보고 정확한 화재 원인을 조사하고 있습니다. # 경북 _포항 # 화재 #난로 #화기취급_부주의",
@@ -3484,6 +3348,19 @@
       "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://daily.hankooki.com/news/articleView.html?idxno=1430063": {
+      "title": "상주소방서, 한국형 화재 전술 연구·직원 화합 워크숍",
+      "summary": "사진=상주소방서 제공 경북 상주소방서는 26~27일 이틀간 문경시 농암면 STX리조트에서 '2026년 화재 전술 연구 보고 및 직원 화합 워크숍'을 가졌고 29일 밝혔다. 이번 워크숍은 과학적 근거를 바탕으로 화재 대응 전술을...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430063",
+      "date": "Sun, 29 Nov 2026 10:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3499,21 +3376,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyVlU4d2E4d3Npd01FUHZKbGRJM2Znc1NEZnNiMFcwWVNkY0gxdGJWQ3U4WVc4U2lnQklKVG5RMFhpRWRnS0xYN1hSTmF2MUN3NEZ5U0dRblMtM0pUSEVPc2R5dEJoSUhXRE5SU3R3?oc=5",
-      "title": "에코프로, 포항 3.3조 투자 성과 한자리…배터리 소재 밸류체인 공개 - 아시아투데이",
-      "date": "Sun, 15 Nov 2026 01:50:36 GMT"
-    },
-    {
-      "url": "https://www.etoday.co.kr/news/view/2648253",
-      "title": "경북 도, 울릉공항 직원사택 진입로 신설 합의…30억 원 투입",
-      "date": "Sun, 15 Nov 2026 10:36:00 +0900"
-    },
-    {
-      "url": "https://www.kbmaeil.com/article/20261115500056",
-      "title": "영덕 신규원전 2기 발전사업 허가안 원안 의결…2037년 첫 준공 목표",
-      "date": "Sun, 15 Nov 2026 10:28:00 +0900"
-    },
     {
       "url": "https://dgmbc.com/NewsArticle/873376",
       "title": "경북 김천 단독주택에서 화재 ···경주 크레인 작업 중 사고, 상주서는...",
@@ -8153,6 +8015,11 @@
       "url": "https://www.mydaily.co.kr/page/view/2026112716072752073",
       "title": "작년엔 바꿨고, 올해는 성과 물었다…재계 2027 인사 트렌드는 ‘검증’",
       "date": "Sun, 29 Nov 2026 10:00:00 +0900"
+    },
+    {
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430063",
+      "title": "상주소방서, 한국형 화재 전술 연구·직원 화합 워크숍",
+      "date": "Sun, 29 Nov 2026 10:48:00 +0900"
     }
   ],
   "brief_articles": [
