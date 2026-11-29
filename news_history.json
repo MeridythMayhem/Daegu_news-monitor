@@ -1875,7 +1875,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-11-22": 9,
     "2026-11-23": 15,
     "2026-11-24": 18,
     "2026-11-25": 12,
@@ -1886,84 +1885,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://sports.donga.com/region/article/all/20261128/135106666/1": {
-      "title": "경북교육청, 구미 메이커교육관 이전 설계 점검…2029년 2월 준공 목표",
-      "summary": "83㎡ 규모 학생 창작·탐구 활동에 맞춘 공간 배치와 이동 동선 등 논의 경북교육청이 구미 시... 경북교육청은 27일 금오공고 컨퍼런스실에서 ‘경상북도교육청 메이커교육관 이전 건립 중간설계협의회’를 열었다고...",
-      "url": "https://sports.donga.com/region/article/all/20261128/135106666/1",
-      "date": "Sat, 28 Nov 2026 07:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509090": {
-      "title": "AI 투자 돈줄 서버·저장장치로 확산…델·HPE 상승에 이수페타시스 주...",
-      "summary": "AI 서버용 고다층 인쇄회로기판(PCB)을 공급하는 이수페타시스 와 반도체 패키징 기판 관련 기업인 대덕전자 등이 관련 종목으로 거론된다. 데이터센터 구축이 늘어날수록 서버용 기판과 전력·냉각 설비 등 주변...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509090",
-      "date": "Sat, 28 Nov 2026 07:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509086": {
-      "title": "AMD·엔비디아 동반 상승에 AI 투자 열기…테크윙· 이수페타시스 ·ISC도 ...",
-      "summary": "이에 따라 이수페타시스 와 대덕전자 등 기판 관련 기업, 반도체 소재·부품 업체들의 수주와 실적 흐름도 관심을 받을 전망이다. 반도체 외 대형 기술주도 상승세를 보였다. 테슬라는 5.22% 올랐고 메타와 아마존은 각각...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509086",
-      "date": "Sat, 28 Nov 2026 07:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.nocutnews.co.kr/news/6613837": {
-      "title": "포스코 노조, 오늘 2차 잠정합의안 찬반 투표…최종 타결 '전망'",
-      "summary": "포스코 노사 임금단체협약(임단협) 잠정합의안(1차)이 노동조합 조합원 찬반투표에서 사상 처음으로... 포스코 노사는 지난 7일 1차 잠정합의안이 부결된 이후 13일 만인 20일 2차 잠정합의안 도출에 성공했다. 기본급...",
-      "url": "https://www.nocutnews.co.kr/news/6613837",
-      "date": "Sat, 28 Nov 2026 05:01:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LSVBZV2ZFRk5UUXhWN1Vxa2l3bnVIMEdVYWQzMjdMV0RiTnc4aFhBdzV1UWp2WDhZdmVBWmtTaEpYNTFfdVduLWhPV0V4VktteXQ5X3dNYkRMVFZ3dEpxemJCRHlUeDA?oc=5": {
-      "title": "대구 남구-한국지방세연구원 고향사랑기부제 활성화 업무협약(MOU) 체결 - 씨원뉴스",
-      "summary": "대구 남구-한국지방세연구원 고향사랑기부제 활성화 업무협약(MOU) 체결 씨원뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LSVBZV2ZFRk5UUXhWN1Vxa2l3bnVIMEdVYWQzMjdMV0RiTnc4aFhBdzV1UWp2WDhZdmVBWmtTaEpYNTFfdVduLWhPV0V4VktteXQ5X3dNYkRMVFZ3dEpxemJCRHlUeDA?oc=5",
-      "date": "Fri, 27 Nov 2026 20:07:35 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JR2VWUVdvcm9SSl9wb1VxNzdEQkJvdzE2ZnNlcW5oOW82SnUtYjFDamFQY2lmOGxhY1FQYTJENElJbTFHQmNCZGxBcVVfSzg?oc=5": {
-      "title": "대구시 신청사 건립 재원 확보 난항···4천억 원대 공유재산 매각 지지부진 - 뉴스민",
-      "summary": "대구시 신청사 건립 재원 확보 난항···4천억 원대 공유재산 매각 지지부진 뉴스민",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JR2VWUVdvcm9SSl9wb1VxNzdEQkJvdzE2ZnNlcW5oOW82SnUtYjFDamFQY2lmOGxhY1FQYTJENElJbTFHQmNCZGxBcVVfSzg?oc=5",
-      "date": "Fri, 27 Nov 2026 16:37:52 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.tf.co.kr/read/national/2394526.htm": {
       "title": "경북 곳곳서 교통 사고 · 추락 ·화재 잇따라…중상 5명·경상 11명",
       "summary": "경북 지역에서 교통 사고 와 작업장 추락사고 , 아파트 화재, 산불 등이 잇따라 발생해 모두 16명의 인명 피해가 발생했다. 28일 경북 소방본부에 따르면 전날부터 이날 새벽까지 울진과 고령, 경산, 안동, 성주 등에서 각종...",
@@ -2966,20 +2887,149 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261130011739374": {
+      "title": "경주시, 내년 예산 2조2200억원 편성…포스트 APEC·미래산업 투자 확대",
+      "summary": "체육센터 건립 을 추진한다. 청년 주거와 취·창업 지원도 강화해 지역 정착을 유도할 계획이다. 교통망 확충을 위해 외동~울산 국도 7호선 확장 등 권역별 도로망을 정비하고 대구· 경북 및 동남권 광역전철망 구축을...",
+      "url": "https://www.ajunews.com/view/20261130011739374",
+      "date": "Mon, 30 Nov 2026 05:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dkilbo.com/news/articleView.html?idxno=562610": {
+      "title": "주말 밤에도 도내 곳곳 화재 … 경산 공장 ·봉화 산불",
+      "summary": "경산 식품가공 공장 화재 . 경북 소방본부 제공 휴일인 29일 경산과 봉화에서 공장 화재 와 산불이 잇따랐다. 경산에서는 이날 오후 5시 32분께 진량읍 북리의 한 식품가공 공장 에서 불이 났다. 약 965㎡ 규모의 철골 구조 2층...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=562610",
+      "date": "Mon, 30 Nov 2026 00:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=731836": {
+      "title": "[ 대동 USA 보안 쇼크④] 현금보상 총액 25만달러 상한… 집단소송 합의 관...",
+      "summary": "대동 의 미국 자회사 대동 USA(Daedong-USA)가 개인정보 유출 사고로 현지 직원들과 집단소송에 휘말렸다. 원고들은 개인정보 관리 부실과 다크웹 게시 의혹을 제기했지만, 대동 USA는 법적 책임을 부인하며 맞섰다. 양측은...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=731836",
+      "date": "Mon, 30 Nov 2026 06:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.popcornnews.net/news/articleView.html?idxno=141972": {
+      "title": "다올투자증권 \" 에코프로 비엠, 유럽 전기차 수요 회복 기대…목표가↓\"",
+      "summary": "다올투자증권은 30일 에코프로 비엠에 대해 \"유럽 전기차 판매가 회복되는 가운데 헝가리 공장 증설 효과가 더해져 내년부터 실적이 개선될 것\"으로 전망했다. 적정주가는 기존 27만 원에서 14만 원으로 낮췄지만...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=141972",
+      "date": "Mon, 30 Nov 2026 07:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.vegannews.co.kr/news/article.html?no=413531": {
+      "title": "엘앤에프 제10회 전환사채 303억원 납입 완료",
+      "summary": "엘앤에프 (066970)가 제10회 사모 전환사채 303억원의 납입을 마쳤다. 금융감독원 전자공시시스템에 지난... 엘앤에프 는 지난 19일 이사회에서 발행을 결의했다. 회사가 지난 26일 정정 제출한 발행 결정 공시에 따르면...",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413531",
+      "date": "Mon, 30 Nov 2026 01:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://news.mtn.co.kr/article/2026112710095390398": {
+      "title": "포스코 회장 인선 내달 착수…장인화, 실적 '합격점' 공정성 '과제'",
+      "summary": "포스코 그룹 차기 회장 선임 절차가 다음 달 시작된다. 현직 회장 연임 우선심사제를 없앤 뒤 처음 맞는... 30일 재계에 따르면 포스코 홀딩스는 다음 달 중순 이후 독립이사 7명 전원으로 회장후보추천위원회(회추위)를...",
+      "url": "https://news.mtn.co.kr/article/2026112710095390398",
+      "date": "Mon, 30 Nov 2026 06:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271828419710009": {
+      "title": "포스코 , 주요 계열사 사장단 인사 해 넘길 듯",
+      "summary": "29일 재계에 따르면 포스코홀딩스 는 다음 달 회장후보추천위원회를 가동하고 차기 회장 선임 절차에 돌입할 전망이다. 2023년 마련한 지배구조 개선안에 따라 현직 회장의 임기 만료 3개월 전부터 선임 절차를 밟는다....",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271828419710009",
+      "date": "Mon, 30 Nov 2026 05:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.e2news.com/news/articleView.html?idxno=336542": {
+      "title": "보이스피싱연루, 범행 몰랐어도 방조 혐의 가능…초기 진술과 객관적 증...",
+      "summary": "양도하거나 대여 한 경우에는 전 자금 융거래법 위반 혐의가 문제 될 수 있다. 또한 수거한 현금을 여러 계좌로... 법무법인 YK 포항 분사무소 허세정 변호사는 \"보이스피싱연루 혐의를 받게 된 상황이라면 사실관계에 입각한...",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=336542",
+      "date": "Mon, 30 Nov 2026 08:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXZBanhlTDVrczhFLVhVME9SUkh0b2lIYkZkdlJxVUt2OUhBOXBBcmFuOEczV3dpMHJUQTBMejMzb3BtQllxZ2JhYXVhSmx1Mk1hWE90QUtlNFphT0l2aGVDM2VrdEY4TUFLNHh6YlVZWlZsN2ppRnRSM0g1ZUdyWGNZaTZzNXdW?oc=5": {
+      "title": "POSCO Group Expands Venture Investments, Open Innovation - 조선일보",
+      "summary": "POSCO Group Expands Venture Investments, Open Innovation 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXZBanhlTDVrczhFLVhVME9SUkh0b2lIYkZkdlJxVUt2OUhBOXBBcmFuOEczV3dpMHJUQTBMejMzb3BtQllxZ2JhYXVhSmx1Mk1hWE90QUtlNFphT0l2aGVDM2VrdEY4TUFLNHh6YlVZWlZsN2ppRnRSM0g1ZUdyWGNZaTZzNXdW?oc=5",
+      "date": "Sun, 29 Nov 2026 15:39:34 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=68636": "2026-11-29T08:09:03.929096+09:00",
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=366755": "2026-11-29T08:09:03.929096+09:00",
-    "https://www.nocutnews.co.kr/news/6614064": "2026-11-29T08:09:03.929096+09:00"
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271828419710009": "2026-11-30T08:09:22.466569+09:00",
+    "https://www.dkilbo.com/news/articleView.html?idxno=562610": "2026-11-30T08:09:22.466569+09:00",
+    "https://www.vegannews.co.kr/news/article.html?no=413531": "2026-11-30T08:09:22.466569+09:00",
+    "http://www.e2news.com/news/articleView.html?idxno=336542": "2026-11-30T08:09:22.466569+09:00",
+    "http://www.popcornnews.net/news/articleView.html?idxno=141972": "2026-11-30T08:09:22.466569+09:00",
+    "https://news.mtn.co.kr/article/2026112710095390398": "2026-11-30T08:09:22.466569+09:00",
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=731836": "2026-11-30T08:09:22.466569+09:00",
+    "https://www.ajunews.com/view/20261130011739374": "2026-11-30T08:09:22.466569+09:00",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXZBanhlTDVrczhFLVhVME9SUkh0b2lIYkZkdlJxVUt2OUhBOXBBcmFuOEczV3dpMHJUQTBMejMzb3BtQllxZ2JhYXVhSmx1Mk1hWE90QUtlNFphT0l2aGVDM2VrdEY4TUFLNHh6YlVZWlZsN2ppRnRSM0g1ZUdyWGNZaTZzNXdW?oc=5": "2026-11-30T08:09:22.466569+09:00"
   },
   "brief_titles": {
-    "186bb90efdb68fd6b6d8c30aba88ff1172e822cee517bfb5cee4ea2ba2ce9fbb": "2026-11-29T08:09:03.929096+09:00",
-    "d83e631d0ddf70ee6949640eff262569be323d9124d6faa3478c8557799a6420": "2026-11-29T08:09:03.929096+09:00",
-    "feac6025fcf82a93c16f491f4d87bc8a498be1c502620a7ada28a7774851d48b": "2026-11-29T08:09:03.929096+09:00"
+    "f6aadb26ebcdafe975d10d783de07c9719dfd1789e9869e1900bf1fe778e8943": "2026-11-30T08:09:22.466569+09:00",
+    "c28bca2e06cc104afc42f7a703ed9f2216ffc572d72dac871546a9b2d3132e7b": "2026-11-30T08:09:22.466569+09:00",
+    "b7f4a49160124960793dbc43a61af57b03256ff0bdbab3b5d2933ce1efe307a1": "2026-11-30T08:09:22.466569+09:00",
+    "0bab342f43cb44248cc8e788053277a638ff11ea17b8bbf0435296b3bcd6984b": "2026-11-30T08:09:22.466569+09:00",
+    "60d066f41e65824c79210a9981aaaec5bd2952426a5f6b8c7810f60f826b6f4a": "2026-11-30T08:09:22.466569+09:00",
+    "ed6f5d50340c8ae28c8427fcca0ad441b004af1c1a26be96fb520a7fe23da7fe": "2026-11-30T08:09:22.466569+09:00",
+    "b01104fa8f3f0e9037b4c5ed91f979e70185c1bd59da1e06587981004bc0590e": "2026-11-30T08:09:22.466569+09:00",
+    "e579d80c28b76ce6873f4169ca191ef018d8753257228a30f695e614e6ad17b5": "2026-11-30T08:09:22.466569+09:00",
+    "93e8e4998570b28883dab9d8f388433e5c5d8e7c7d07b08c41e75bc866902a88": "2026-11-30T08:09:22.466569+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-11-29",
+  "brief_date": "2026-11-30",
   "sent_articles": [
     {
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MMkRObUVya3pOS2tCajI3cGs2YlM3d3lfTkxOaUZaeEMxcFRBZ0FXQi0yRkxSUnVGQm8ycmdVZFBvWmRibFFKZm1JZDBvMHdHT1FWMUZoenZqNGVq?oc=5",
@@ -7659,23 +7709,52 @@
   ],
   "brief_articles": [
     {
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=68636",
-      "title": "포스코 , 5개월 진통 끝 임단협 타결…노조원 65% \"2차 합의안 찬성\"",
-      "date": "Sun, 29 Nov 2026 07:00:00 +0900"
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271828419710009",
+      "title": "포스코 , 주요 계열사 사장단 인사 해 넘길 듯",
+      "date": "Mon, 30 Nov 2026 05:40:00 +0900"
     },
     {
-      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=366755",
-      "title": "포스코 첫 파업 후 임금교섭 5개월 만에 타결",
-      "date": "Sun, 29 Nov 2026 06:00:00 +0900"
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=562610",
+      "title": "주말 밤에도 도내 곳곳 화재 … 경산 공장 ·봉화 산불",
+      "date": "Mon, 30 Nov 2026 00:10:00 +0900"
     },
     {
-      "url": "https://www.nocutnews.co.kr/news/6614064",
-      "title": "탈탄소 하라고 세금 3천억 줬더니… 결국 소송 당한 포스코[기후로운 경...",
-      "date": "Sun, 29 Nov 2026 05:01:00 +0900"
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413531",
+      "title": "엘앤에프 제10회 전환사채 303억원 납입 완료",
+      "date": "Mon, 30 Nov 2026 01:34:00 +0900"
+    },
+    {
+      "url": "http://www.e2news.com/news/articleView.html?idxno=336542",
+      "title": "보이스피싱연루, 범행 몰랐어도 방조 혐의 가능…초기 진술과 객관적 증...",
+      "date": "Mon, 30 Nov 2026 08:00:00 +0900"
+    },
+    {
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=141972",
+      "title": "다올투자증권 \" 에코프로 비엠, 유럽 전기차 수요 회복 기대…목표가↓\"",
+      "date": "Mon, 30 Nov 2026 07:56:00 +0900"
+    },
+    {
+      "url": "https://news.mtn.co.kr/article/2026112710095390398",
+      "title": "포스코 회장 인선 내달 착수…장인화, 실적 '합격점' 공정성 '과제'",
+      "date": "Mon, 30 Nov 2026 06:02:00 +0900"
+    },
+    {
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=731836",
+      "title": "[ 대동 USA 보안 쇼크④] 현금보상 총액 25만달러 상한… 집단소송 합의 관...",
+      "date": "Mon, 30 Nov 2026 06:00:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261130011739374",
+      "title": "경주시, 내년 예산 2조2200억원 편성…포스트 APEC·미래산업 투자 확대",
+      "date": "Mon, 30 Nov 2026 05:02:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXZBanhlTDVrczhFLVhVME9SUkh0b2lIYkZkdlJxVUt2OUhBOXBBcmFuOEczV3dpMHJUQTBMejMzb3BtQllxZ2JhYXVhSmx1Mk1hWE90QUtlNFphT0l2aGVDM2VrdEY4TUFLNHh6YlVZWlZsN2ppRnRSM0g1ZUdyWGNZaTZzNXdW?oc=5",
+      "title": "POSCO Group Expands Venture Investments, Open Innovation - 조선일보",
+      "date": "Sun, 29 Nov 2026 15:39:34 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-11-22": 9,
     "2026-11-23": 11,
     "2026-11-24": 11,
     "2026-11-25": 8,
