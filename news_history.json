@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261115010005656": "2026-11-15T18:01:57.200096+09:00",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHV1UwTTF5MHZVbHZEdEJ2TUh1VnRxa0Jzc21JZW92ZjFENk5EX0pmWTNRb1hUTHZmUEF6eHV0TWVoS01FejhidXBGclZIYU9XMGlzYm1jV0I2UVRhd0tRblBfbDVPN2hKS2VzSml3?oc=5": "2026-11-15T18:01:57.200096+09:00",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13RV9STWxQRTIybFdWaFoyeVdfNzBUR0liLWhjcDcyalpQNW5SYWxhYk5UN1lpMzladEQwVGoxc004WEZRRkhWeC1rVGl0OS1LSmowTEdPcng?oc=5": "2026-11-15T18:01:57.200096+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=560799": "2026-11-15T18:01:57.200096+09:00",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBzUzJVYm4yOHFFcWkyTzNESm1KcUxydk1IZzFzaDc3YS01OGkxcktNNnBsMlQ5Q3hpdzdYNUZSeUdwY3Q2QjJaWUNJc1RIYnA0dzJvS19rb3k4cU9jclRlQnhVMzRrUmd4NXFNODcwSk1Qdw?oc=5": "2026-11-15T19:02:01.214787+09:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzblFQNENPV1FaOEJuQVloOWxkTlNnVE1BRnVyS3laUE56b2tFSk5ST2swcmVJQV9HNnNRTktRMWZkdzBqQ1RNUzlGa0ZWZ19qNVpwM1ZLNzdyeFp2NnRJMFRB?oc=5": "2026-11-15T20:01:45.992816+09:00",
     "https://www.cstimes.com/news/articleView.html?idxno=727925": "2026-11-15T21:01:44.929001+09:00",
@@ -935,13 +931,11 @@
     "https://www.polinews.co.kr/news/articleView.html?idxno=749545": "2026-11-29T18:09:40.774217+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261129029523348": "2026-11-29T18:09:40.774217+09:00",
     "https://www.polinews.co.kr/news/articleView.html?idxno=749543": "2026-11-29T18:09:40.774217+09:00",
-    "https://www.newspim.com/news/view/20261129000130": "2026-11-29T18:09:40.774217+09:00"
+    "https://www.newspim.com/news/view/20261129000130": "2026-11-29T18:09:40.774217+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3766633": "2026-11-29T19:07:34.882332+09:00",
+    "https://www.kbmaeil.com/article/20261129500420": "2026-11-29T19:07:34.882332+09:00"
   },
   "titles": {
-    "e78d9490718e84a7c527ba9baa34ff8f6def0cd3686e4a0ed63714576798646f": "2026-11-15T18:01:57.200096+09:00",
-    "d166c429c2e77b22adec549eb80a4a4ec957d47dd65522040290a3e13c93e62b": "2026-11-15T18:01:57.200096+09:00",
-    "8655ba3dd5bc886d0c1b980f2d5273632fe0986b081fcb73d5703d08ad87e7db": "2026-11-15T18:01:57.200096+09:00",
-    "322c083cbe3f9a7b02a7af7485a02d6a325d26c0877b79694527dab2bed12a7a": "2026-11-15T18:01:57.200096+09:00",
     "9f1a5ca93a36528988a719a77e4fb2d1fee72427009f28725e8987485fc16d74": "2026-11-15T19:02:01.214787+09:00",
     "2f1489b9652f14109ab01dbf5925f9b263d0153b8b3d0f77f98650581922f98b": "2026-11-15T20:01:45.992816+09:00",
     "2c572734ac757e214ba5e6081d74f6637fcff2adcec0af8289c3b3d96a7ca0ad": "2026-11-15T21:01:44.929001+09:00",
@@ -1873,7 +1867,9 @@
     "4256cde9f79b13b9c334ab99d55c9456ded88b37e043375bece519902b98e8c6": "2026-11-29T18:09:40.774217+09:00",
     "0901e2a005cf5615184aa3e1cfced8f23fe7471d64d0e5478adfbc17a1d1cf34": "2026-11-29T18:09:40.774217+09:00",
     "1f5b788b1b384de6f1348f2b0113e50a700d4376b71c0a5a60814f9f30edc6ab": "2026-11-29T18:09:40.774217+09:00",
-    "9556665114c472eb0810b64a8ec59584d479fa91273922e03f7034d2eba59af5": "2026-11-29T18:09:40.774217+09:00"
+    "9556665114c472eb0810b64a8ec59584d479fa91273922e03f7034d2eba59af5": "2026-11-29T18:09:40.774217+09:00",
+    "d80864762118f6ac0ed594a1c85fa7d58f1c49381e9237c7df65379e990a20e3": "2026-11-29T19:07:34.882332+09:00",
+    "a4ba0a05c0036af402b106bd9c5e903c20fc176f009418577832c7bdcce0c7f6": "2026-11-29T19:07:34.882332+09:00"
   },
   "pending": {},
   "ai": {
@@ -1888,71 +1884,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000590": {
-      "title": "[ 인사 ] 2026 하반기 부산지방 국세청 6급 이하 승진 (2026.11.30)",
-      "summary": "□부산지방 국세청 ▲김민정(세무6) ▲김민진(세무6) ▲▲김선경(세무6) ▲김성기(세무6) ▲김판신(세무6) ▲김혜원(세무6) ▲문하윤(세무6) ▲박욱현(세무6) ▲박종군(세무6) ▲박진희(세무6) ▲어윤필(세무6)...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000590",
-      "date": "Fri, 27 Nov 2026 18:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000589": {
-      "title": "[인사] 2026 하반기 대구 지방 국세청 6급 이하 승진 (2026.11.30)",
-      "summary": "□ 대구 지방 국세청 ▲공성웅(세무6) ▲김민주(세무6) ▲김민창(세무6) ▲류춘식(세무6) ▲유병모(세무6) ▲이상욱(세무6) ▲이상훈(세무6) ▲이슬(세무6) ▲조명석(세무6) ▲김남규(세무7) ▲도이광(세무7) ▲박청진...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000589",
-      "date": "Fri, 27 Nov 2026 18:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000588": {
-      "title": "[ 인사 ] 2026 하반기 광주지방 국세청 6급 이하 승진 (2026.11.30)",
-      "summary": "□광주지방 국세청 ▲강경희(세무6) ▲강윤성(세무6) ▲김민정(세무6) ▲김재은(세무6) ▲박슬기(세무6) ▲박환(세무6) ▲성명재(세무6) ▲송원호(세무6) ▲정수현(세무6) ▲정혜화(세무6) ▲최창무(세무6) ▲최향미...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000588",
-      "date": "Fri, 27 Nov 2026 18:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://fpn119.co.kr/260185": {
-      "title": "대구 서부소방서, 서 대구 산업단지 관계자 대상 겨울철 소방안전교육",
-      "summary": "= 대구 서부소방서(서장 추주희)는 지난 19일 서 대구 산업단지 입주업체 관계자를 대상으로 겨울철 화재 예방 소방안전교육을 실시했다. 이번 교육은 공장 ㆍ창고가 밀집한 산업단지의 화재 특성과 실제 산업시설 화재 사례가...",
-      "url": "http://fpn119.co.kr/260185",
-      "date": "Fri, 27 Nov 2026 18:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ddaily.co.kr/page/view/2026112718065343848": {
-      "title": "스마트팩토리에 보안 내재화…노조미네트웍스, 포스코 DX와 OT 보안 '맞손...",
-      "summary": "노조미네트웍스가 포스코 DX와 손잡고 국내 제조 현장 보안 시장 공략에 나선다. 포스코 DX의 산업현장 제어 솔루션 '포스마스터'에 자사의 설비 가시화·위협 탐지 기술을 결합해 포스코 그룹사와 외부 제조기업에...",
-      "url": "https://www.ddaily.co.kr/page/view/2026112718065343848",
-      "date": "Fri, 27 Nov 2026 18:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.kbmaeil.com/article/20261127500320": {
       "title": "iM뱅크 지역재투자 3년 연속 ‘최우수’… 대구 은행 권 예대율 168.6%",
       "summary": "대구 은행 권의 예대율은 168.6%로 비수도권 평균인 131.7%를 36.9%포인트 웃돌았다. 금융위원회는 27일 지역재투자 평가위원회를 열고 국내 은행 15곳과 상호저축은행 12곳의 지난해 실적을 바탕으로 ‘2026년도 금융회사...",
@@ -2942,6 +2873,32 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3766633": {
+      "title": "[속보] 경북 경산시 진량읍 북리 농업회사법인서 화재",
+      "summary": "경북 경산시 진량읍 북리 소재 한 농업회사법인에서 화재 가 발생해 시 당국이 주민 안전과 차량 우회를 당부했다. 경산시는 29일 오후 6시 21분경 안전안내문자를 통해 이날 오후 5시 32분경 경산시 진량읍 북리 532-2...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766633",
+      "date": "Sun, 29 Nov 2026 18:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261129500420": {
+      "title": "포스코 임협 타결, 철강 위기 극복에 총력을",
+      "summary": "포항지역 사회가 함께 걱정했던 포스코 노사의 임금협상이 최종 합의에 이르렀다. 지난주 이 소식을 전해 들은 지역사회는 노사가 상생의 결단을 내린데 대해 깊은 안도와 함께 환영의 뜻을 밝혔다. 포스코 노조는 28일...",
+      "url": "https://www.kbmaeil.com/article/20261129500420",
+      "date": "Sun, 29 Nov 2026 18:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2957,11 +2914,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-29",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzUzJVYm4yOHFFcWkyTzNESm1KcUxydk1IZzFzaDc3YS01OGkxcktNNnBsMlQ5Q3hpdzdYNUZSeUdwY3Q2QjJaWUNJc1RIYnA0dzJvS19rb3k4cU9jclRlQnhVMzRrUmd4NXFNODcwSk1Qdw?oc=5",
-      "title": "울릉군, 청년 전·월세 부동산 중개수수료 전액 무료 협약 체결 - 웹이코노미",
-      "date": "Sun, 15 Nov 2026 09:53:07 GMT"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzblFQNENPV1FaOEJuQVloOWxkTlNnVE1BRnVyS3laUE56b2tFSk5ST2swcmVJQV9HNnNRTktRMWZkdzBqQ1RNUzlGa0ZWZ19qNVpwM1ZLNzdyeFp2NnRJMFRB?oc=5",
       "title": "AI·로봇 19조 통큰 투자…구미에 다시 부는 `삼성 르네상스` - 매일신문",
@@ -7616,6 +7568,16 @@
       "url": "https://www.newspim.com/news/view/20261129000130",
       "title": "포스코 임금교섭 5개월 만에 타결…2차 잠정안 65% 찬성 '파업 리스크' ...",
       "date": "Sun, 29 Nov 2026 17:06:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766633",
+      "title": "[속보] 경북 경산시 진량읍 북리 농업회사법인서 화재",
+      "date": "Sun, 29 Nov 2026 18:28:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261129500420",
+      "title": "포스코 임협 타결, 철강 위기 극복에 총력을",
+      "date": "Sun, 29 Nov 2026 18:44:00 +0900"
     }
   ],
   "brief_articles": [
