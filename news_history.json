@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://dgmbc.com/NewsArticle/873376": "2026-11-15T12:01:58.661916+09:00",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LSnRWMGxkSlpfVnZHNE4wdUZhWE9wbkpuaHIxWmloUUF1dTJZSmhmaFVxS29PdTJwSzVvdU00cHJQV1hQMmtpbDl5Y3Y?oc=5": "2026-11-15T12:01:58.661916+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3752276": "2026-11-15T12:01:58.661916+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByN0RzMjFHdlF0cHlWM2VHaXVZUzFUNWRnVjVnTzFVT0ZWTEJjVXc4ZTBUS1JqMWFiSUdKcXh0NU95cU1vVVpsOFJKdG5HNVRoa052Z3J5YXJYMGFrZkVtX0NZRXo4X1VK?oc=5": "2026-11-15T12:01:58.661916+09:00",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=315394": "2026-11-15T14:02:10.953087+09:00",
     "https://www.kbmaeil.com/article/20261115500356": "2026-11-15T14:02:10.953087+09:00",
     "https://www.wikitree.co.kr/articles/1174730": "2026-11-15T14:02:10.953087+09:00",
@@ -930,13 +926,11 @@
     "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00",
     "https://www.kbmaeil.com/article/20261129500296": "2026-11-29T12:08:56.866193+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3766424": "2026-11-29T12:08:56.866193+09:00"
+    "https://www.gukjenews.com/news/articleView.html?idxno=3766424": "2026-11-29T12:08:56.866193+09:00",
+    "https://www.joongdo.co.kr/web/view.php?key=20261127010009811": "2026-11-29T13:09:33.380940+09:00",
+    "https://www.joongdo.co.kr/web/view.php?key=20261128010009918": "2026-11-29T13:09:33.380940+09:00"
   },
   "titles": {
-    "dffb88f97c9f104dcbff92964569d25ae1bee8447f89351ad84b827b1931802d": "2026-11-15T12:01:58.661916+09:00",
-    "5e3d7c6d69fa90e1aec1ce8e5542ffd9e918f6fc99a351888e85245e58fce232": "2026-11-15T12:01:58.661916+09:00",
-    "b401b932a9d10c118ae2082668b20de0e4bf81d11d35f6bb9e54171dd9253288": "2026-11-15T12:01:58.661916+09:00",
-    "c387d91fa9cb9513a7ce89ed2d4c6bf4442e7207c6e1a16ea4df833f4c20cbfd": "2026-11-15T12:01:58.661916+09:00",
     "0459e528845d5767e896223455a7f8246e6119ac75798b061b330f9cf333b9a7": "2026-11-15T14:02:10.953087+09:00",
     "82e1ea1d10f080b4c2625d54d7f6698f99917400f2dd138fad92fde61da94ab3": "2026-11-15T14:02:10.953087+09:00",
     "295ce80cb0bbece1aafd28a5c61d5747a2bb77877049e9c8f47a3b647e47a2e9": "2026-11-15T14:02:10.953087+09:00",
@@ -1863,7 +1857,9 @@
     "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00",
     "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00",
     "b6ac55c15cb94e6fda4af68b8652eea4efccad52aef4a4b2cd4aaf48d75e3cd2": "2026-11-29T12:08:56.866193+09:00",
-    "fac8a02f8e7e27e0ceab508e3b04b088a9dbfac7298f48f69fe5ea22c0bb04e8": "2026-11-29T12:08:56.866193+09:00"
+    "fac8a02f8e7e27e0ceab508e3b04b088a9dbfac7298f48f69fe5ea22c0bb04e8": "2026-11-29T12:08:56.866193+09:00",
+    "038c7aa3629fc301c4f58ff70cc98731fff1565d134214a55c2dfef3e52a7a22": "2026-11-29T13:09:33.380940+09:00",
+    "b894537f418aa9ddb1d4df395a27bf5b7600fb91c8becd4d36aba715f3ecd870": "2026-11-29T13:09:33.380940+09:00"
   },
   "pending": {},
   "ai": {
@@ -1874,23 +1870,10 @@
     "2026-11-26": 7,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "cursor": 0,
   "archive": {
-    "https://www.huffingtonpost.kr/article/262462": {
-      "title": "한수원 최일경 부사장 체코 방문해 원전사업 '적기 착공' 점검 : 현지 관...",
-      "summary": "한국수력원자력 (한수원)이 체코 남동부 두코바니에 1천 메가와트(MW)급 한국형 원전 2기를 건설하는 사업의 성공적 이행을 위해 정부 및 발주사와 협력을 강화하고 있다. 한수원은 2027년 4월 원전 건설허가 신청과 2029년...",
-      "url": "https://www.huffingtonpost.kr/article/262462",
-      "date": "Fri, 27 Nov 2026 12:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.gukjenews.com/news/articleView.html?idxno=3765207": {
       "title": "[단독] 국제자동차 경주 장 계약 심사, 특정 업체 특혜 의혹",
       "summary": "ⓒ 류연선 기자 전남광주통합특별시 감사위원회의 영암 국제자동차 경주 장 시설물 안전보강사업 계약 심사 과정에서 특정 업체에 유리한 자재 규격이 반영됐다는 의혹이 제기된 가운데 43억원 규모의 시설공사...",
@@ -3306,6 +3289,58 @@
       ],
       "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
       "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.joongdo.co.kr/web/view.php?key=20261127010009811": {
+      "title": "포항 바이오매스 화력발전소, 영일만3산단 건립 길 열릴까?… 市, 변경계...",
+      "summary": "화력발전소 건립 을 가능토록했다. 포항 신재생에너지는 산업통상자원부의 발전사업 준비기간 만료일인 올해 12월 31일 이전에 산단 계획 변경 승인을 받아 사업권 취소를 피할 수 있었다. 이전엔 도시계획시설...",
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20261127010009811",
+      "date": "Sun, 29 Nov 2026 12:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.joongdo.co.kr/web/view.php?key=20261128010009918": {
+      "title": "포스코 , 임금 교섭 최종 타결… 노조원 65% 찬성",
+      "summary": "포스코 노사의 올해 임금 교섭이 5개월 만에 최종 타결됐다. 1968년 창사 이래 첫 파업에 이어 지난 7일 노조원 전체 투표에서 1차 잠정 합의안이 부결된 지 21일 만이다. 포스코 대표 교섭노조인 한국노총 금속노련...",
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20261128010009918",
+      "date": "Sun, 29 Nov 2026 12:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newsinside.kr/news/articleView.html?idxno=5059452": {
+      "title": "창사 첫 파업에 합의안 부결까지… 포스코 노사, 5개월 갈등 매듭",
+      "summary": "포스코 노사가 창사 이후 첫 파업과 임금협상 잠정합의안 부결이라는 진통 끝에 올해 임금교섭을 마무리했다. 5개월여간 이어진 노사 갈등이 조합원 찬반투표를 통과하면서 일단락됐다. 29일 포스코 에 따르면 대표...",
+      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5059452",
+      "date": "Sun, 29 Nov 2026 12:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=316483": {
+      "title": "포스코 , 창사 첫 파업 겪고 5개월 만에 임금교섭 타결…기본급 2.6% 인상",
+      "summary": "29일 철강업계에 따르면 포스코 대표 교섭노조인 한국노총 금속노련 포스코 노동조합이 전날 실시한 2차 임금교섭 잠정합의안 찬반투표에서 5936명(65.01%)이 찬성하고 3195명(34.99%)이 반대해 합의안이 가결됐다. 사진은...",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316483",
+      "date": "Sun, 29 Nov 2026 12:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
     }
@@ -7957,6 +7992,16 @@
       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766424",
       "title": "현대엔지니어링, 발전사업 2조2840억원 잇단 수주…용인·호남 건설",
       "date": "Sun, 29 Nov 2026 11:10:00 +0900"
+    },
+    {
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20261127010009811",
+      "title": "포항 바이오매스 화력발전소, 영일만3산단 건립 길 열릴까?… 市, 변경계...",
+      "date": "Sun, 29 Nov 2026 12:58:00 +0900"
+    },
+    {
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20261128010009918",
+      "title": "포스코 , 임금 교섭 최종 타결… 노조원 65% 찬성",
+      "date": "Sun, 29 Nov 2026 12:58:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7984,7 +8029,7 @@
     "2026-11-26": 5,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
