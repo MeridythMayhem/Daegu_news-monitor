@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MMkRObUVya3pOS2tCajI3cGs2YlM3d3lfTkxOaUZaeEMxcFRBZ0FXQi0yRkxSUnVGQm8ycmdVZFBvWmRibFFKZm1JZDBvMHdHT1FWMUZoenZqNGVq?oc=5": "2026-11-16T09:01:57.808367+09:00",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065607174962770": "2026-11-16T09:01:57.808367+09:00",
     "https://www.pressian.com/pages/articles/2026111609583042153": "2026-11-16T10:01:57.699450+09:00",
     "https://www.tbc.co.kr/news/view?pno=20261116090057AE08579&id=213382": "2026-11-16T10:01:57.699450+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yNnM0VkM4dTlYQ01jYXhKX2d0QXMwa0Y1Nkg2eHZrQXV5ek1qNGJPLXRsWHBFUEZzZDNGTWFKMzZLTHNxRFNoU3dFakJrbGluMDNhc0FKUE1SZDZHaDEyaTFXTE5CcjFDVzV3?oc=5": "2026-11-16T10:01:57.699450+09:00",
@@ -940,11 +938,13 @@
     "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257": "2026-11-30T09:09:45.337402+09:00",
     "http://www.press9.kr/news/articleView.html?idxno=87206": "2026-11-30T09:09:45.337402+09:00",
     "https://www.news1.kr/industry/distribution/6369795": "2026-11-30T09:09:45.337402+09:00",
-    "https://view.asiae.co.kr/article/2026113008142871455": "2026-11-30T09:09:45.337402+09:00"
+    "https://view.asiae.co.kr/article/2026113008142871455": "2026-11-30T09:09:45.337402+09:00",
+    "http://www.epj.co.kr/news/articleView.html?idxno=39886": "2026-11-30T10:09:39.704605+09:00",
+    "https://sports.donga.com/region/article/all/20261130/135112617/1": "2026-11-30T10:09:39.704605+09:00",
+    "https://economist.co.kr/article/view/ecn202611250038": "2026-11-30T10:09:39.704605+09:00",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZnBaamhpN2NtdFZaa1BIekdkYVNxMnhmTEN5OWc1MHNTa3pGUnp2Rkxqby0xLWZyV29nbkRsTjBjOVJPbFNpMy1LQWFaUjl1anVDRllhaFdYQk1iZlBJMUpTSkJ4M0hEUGNpeDBNcFFrVTA3ZGc?oc=5": "2026-11-30T10:09:39.704605+09:00"
   },
   "titles": {
-    "7664de5e03a01a441c6c7280900d34047657a23d756d350a91ba1f0d7c08b595": "2026-11-16T09:01:57.808367+09:00",
-    "6342cddc53c934f52cce9d4d5851a77e1006b90d1a92ca2c4e532d143430272c": "2026-11-16T09:01:57.808367+09:00",
     "940be5c312a36cc7af70a77bfddde383536f0aec38624b87d24c2534ef3e6689": "2026-11-16T10:01:57.699450+09:00",
     "a1d6ab511e8af2ee556b64fdc00627bef94a04fe16eefe96274b18da3f704b28": "2026-11-16T10:01:57.699450+09:00",
     "3ebd81468619d84ee8b91ad1920e1c1673d7f4b3e88b948b22e9c7f8b301d65a": "2026-11-16T10:01:57.699450+09:00",
@@ -1883,7 +1883,11 @@
     "5cb77e9c6b6fee99c98b94514379d1b75813035ea7ad93d4e5d42eed94010947": "2026-11-30T09:09:45.337402+09:00",
     "66bd60400d233629dad593aaf23cd2875b86cdce3ed70303ec199271591ade61": "2026-11-30T09:09:45.337402+09:00",
     "435b42535229face14c45f8044e39d997abc716775487f4acbb098206f74df5c": "2026-11-30T09:09:45.337402+09:00",
-    "cf810b28e1ac0a87042c153842c16f62a0ec5b48b4da59853df32116f07dc934": "2026-11-30T09:09:45.337402+09:00"
+    "cf810b28e1ac0a87042c153842c16f62a0ec5b48b4da59853df32116f07dc934": "2026-11-30T09:09:45.337402+09:00",
+    "00e0c22a4f23f61204764f3cb9b5573633b4dbbfe8acf52d24450da0aa1f892f": "2026-11-30T10:09:39.704605+09:00",
+    "f68db154699bbb961b0d2b69b080b9679315fc9630956f53bd00faa6b4994278": "2026-11-30T10:09:39.704605+09:00",
+    "7df21b44518271eaabb59fb7c50ab535f5a7f182ffcd5e2c678945b109c48ad4": "2026-11-30T10:09:39.704605+09:00",
+    "20740c9d1c95fa19cf788c36c51be1d27158adec582c5792d2e29bbbd73bd62f": "2026-11-30T10:09:39.704605+09:00"
   },
   "pending": {},
   "ai": {
@@ -1894,7 +1898,7 @@
     "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
-    "2026-11-30": 1
+    "2026-11-30": 2
   },
   "cursor": 0,
   "archive": {
@@ -3095,6 +3099,71 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://economist.co.kr/article/view/ecn202611250038": {
+      "title": "대동 보다 매출 적어도 이익은 12배…TYM은 어떻게 더 남겼나",
+      "summary": "국내 농기계 기업 티와이엠(TYM)이 경쟁사 대동 보다 적은 매출로 더 많은 이익을 냈다. 올해 3분기까지 누적 영업이익은 984억원으로 대동 (79억원)의 약 12배다. 북미 농기계 시장의 불확실성 속에서도 매출과 이익이...",
+      "url": "https://economist.co.kr/article/view/ecn202611250038",
+      "date": "Mon, 30 Nov 2026 09:11:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.g-enews.com/view.php?ud=20261130085350247044093b5d4e_1": {
+      "title": "다올투자증권 \" 에코프로 비엠, 실적 회복 지연.. 목표가 48%↓\"",
+      "summary": "다올투자증권은 30일 에코프로 비엠에 대해 실적 회복이 예상보다 늦어지고 있다며 목표주가를 기존 27만원에서 14만원으로 48.1% 하향 조정했다. 다만 내년부터 유럽 전기차 시장의 수요 회복과 글로벌 완성차...",
+      "url": "https://www.g-enews.com/view.php?ud=20261130085350247044093b5d4e_1",
+      "date": "Mon, 30 Nov 2026 09:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://sports.donga.com/region/article/all/20261130/135112617/1": {
+      "title": "포항시, 포스코 임금협상 타결 환영…“노사 협력, 지역경제의 기반”",
+      "summary": "포항시는 포스코 노사가 지난 28일 2026년도 임금협상을 최종 타결한 데 대해 환영의 뜻을 밝혔다. 시는 글로벌 철강 시장 침체와 어려운 경제 여건 속에서 이뤄진 이번 합의가 포스코 의 경쟁력 강화와 지역경제 안정에 힘을...",
+      "url": "https://sports.donga.com/region/article/all/20261130/135112617/1",
+      "date": "Mon, 30 Nov 2026 09:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.epj.co.kr/news/articleView.html?idxno=39886": {
+      "title": "한수원, 지역 상생 분산형 연료전지 준공 기념 지역사회에 기부",
+      "summary": "한국수력원자력 (사장 김회천)이 창원지역 유휴부지를 활용해 조성한 분산형 연료전지 발전소 준공을 기념해 별도의 준공 행사 대신 지역사회를 위한 뜻깊은 나눔을 실천했다. 한수원은 11월 26일 창원시청에서 '2026...",
+      "url": "http://www.epj.co.kr/news/articleView.html?idxno=39886",
+      "date": "Mon, 30 Nov 2026 09:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZnBaamhpN2NtdFZaa1BIekdkYVNxMnhmTEN5OWc1MHNTa3pGUnp2Rkxqby0xLWZyV29nbkRsTjBjOVJPbFNpMy1LQWFaUjl1anVDRllhaFdYQk1iZlBJMUpTSkJ4M0hEUGNpeDBNcFFrVTA3ZGc?oc=5": {
+      "title": "Daol Cuts EcoPro BM Target Price by Half, From 270,000 to 140,000 Won, Citing Delayed Earnings Recovery - BigGo Finance",
+      "summary": "Daol Cuts EcoPro BM Target Price by Half, From 270,000 to 140,000 Won, Citing Delayed Earnings Recovery BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZnBaamhpN2NtdFZaa1BIekdkYVNxMnhmTEN5OWc1MHNTa3pGUnp2Rkxqby0xLWZyV29nbkRsTjBjOVJPbFNpMy1LQWFaUjl1anVDRllhaFdYQk1iZlBJMUpTSkJ4M0hEUGNpeDBNcFFrVTA3ZGc?oc=5",
+      "date": "Mon, 30 Nov 2026 00:35:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3122,26 +3191,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-30",
   "sent_articles": [
-    {
-      "url": "https://www.pressian.com/pages/articles/2026111609583042153",
-      "title": "에코프로 , 포항 배터리 생태계 경쟁력 과시…3조3000억 투자 성과 조명",
-      "date": "Mon, 16 Nov 2026 09:59:00 +0900"
-    },
-    {
-      "url": "https://www.tbc.co.kr/news/view?pno=20261116090057AE08579&id=213382",
-      "title": "포스코 계열사 실적 희비...이앤씨는 흑자 전환",
-      "date": "Mon, 16 Nov 2026 09:48:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yNnM0VkM4dTlYQ01jYXhKX2d0QXMwa0Y1Nkg2eHZrQXV5ek1qNGJPLXRsWHBFUEZzZDNGTWFKMzZLTHNxRFNoU3dFakJrbGluMDNhc0FKUE1SZDZHaDEyaTFXTE5CcjFDVzV3?oc=5",
-      "title": "AI 데이터센터가 철강업계 새 먹거리로…포스코·현대제철·동국제강 수주 경쟁 - 현대경제",
-      "date": "Mon, 16 Nov 2026 00:36:38 GMT"
-    },
-    {
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=326583",
-      "title": "[이슈체크] 26조 체코 원전 수출에 균열…한수원, 시공계약 파행에 사업...",
-      "date": "Mon, 16 Nov 2026 09:10:00 +0900"
-    },
     {
       "url": "https://www.hidomin.com/news/articleView.html?idxno=729510",
       "title": "첨단산업 투자 훈풍 탄 구미 …주택시장도 회복세",
@@ -7816,6 +7865,26 @@
       "url": "https://view.asiae.co.kr/article/2026113008142871455",
       "title": "신세계프라퍼티, 건축기술 연구조직 신설… 포스코 ·삼성전자와 개발",
       "date": "Mon, 30 Nov 2026 08:24:00 +0900"
+    },
+    {
+      "url": "http://www.epj.co.kr/news/articleView.html?idxno=39886",
+      "title": "한수원, 지역 상생 분산형 연료전지 준공 기념 지역사회에 기부",
+      "date": "Mon, 30 Nov 2026 09:40:00 +0900"
+    },
+    {
+      "url": "https://sports.donga.com/region/article/all/20261130/135112617/1",
+      "title": "포항시, 포스코 임금협상 타결 환영…“노사 협력, 지역경제의 기반”",
+      "date": "Mon, 30 Nov 2026 09:30:00 +0900"
+    },
+    {
+      "url": "https://economist.co.kr/article/view/ecn202611250038",
+      "title": "대동 보다 매출 적어도 이익은 12배…TYM은 어떻게 더 남겼나",
+      "date": "Mon, 30 Nov 2026 09:11:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZnBaamhpN2NtdFZaa1BIekdkYVNxMnhmTEN5OWc1MHNTa3pGUnp2Rkxqby0xLWZyV29nbkRsTjBjOVJPbFNpMy1LQWFaUjl1anVDRllhaFdYQk1iZlBJMUpTSkJ4M0hEUGNpeDBNcFFrVTA3ZGc?oc=5",
+      "title": "Daol Cuts EcoPro BM Target Price by Half, From 270,000 to 140,000 Won, Citing Delayed Earnings Recovery - BigGo Finance",
+      "date": "Mon, 30 Nov 2026 00:35:00 GMT"
     }
   ],
   "brief_articles": [
@@ -7873,7 +7942,7 @@
     "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
-    "2026-11-30": 1
+    "2026-11-30": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
