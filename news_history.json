@@ -934,7 +934,13 @@
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5": "2026-11-29T21:07:43.207529+09:00",
     "https://www.newsis.com/view/NISX20261129_0003887828": "2026-11-29T21:07:43.207529+09:00",
     "https://www.newspim.com/news/view/20261129000158": "2026-11-29T21:07:43.207529+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566769": "2026-11-29T22:09:53.633027+09:00"
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=566769": "2026-11-29T22:09:53.633027+09:00",
+    "https://www.mt.co.kr/stock/2026/11/30/2026113008593747571": "2026-11-30T09:09:45.337402+09:00",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5b0tUSVVqZlFYa184SUlZeXRsMi1Qa2NqX3F4R3BHODlpOGpTVy01TlJ6ajhBRl9pdEdjLTl1WFlnR0VtUDQ0SkNTc2NPN3pZWnB0T2swUnktZU1ZcGFN?oc=5": "2026-11-30T09:09:45.337402+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257": "2026-11-30T09:09:45.337402+09:00",
+    "http://www.press9.kr/news/articleView.html?idxno=87206": "2026-11-30T09:09:45.337402+09:00",
+    "https://www.news1.kr/industry/distribution/6369795": "2026-11-30T09:09:45.337402+09:00",
+    "https://view.asiae.co.kr/article/2026113008142871455": "2026-11-30T09:09:45.337402+09:00"
   },
   "titles": {
     "7664de5e03a01a441c6c7280900d34047657a23d756d350a91ba1f0d7c08b595": "2026-11-16T09:01:57.808367+09:00",
@@ -1871,7 +1877,13 @@
     "2ae3a5835fc31be93197eb1098845b8928d06845752dfbb9a2d759c4f5164ad0": "2026-11-29T21:07:43.207529+09:00",
     "863f0232ad8c60e0c6f97136185ac3b6e669b94e90c565bc2821b89382264477": "2026-11-29T21:07:43.207529+09:00",
     "ebdd9874b10456549572e5ea2a02ec38baa7fd853dab09b5c26b373feafba4b9": "2026-11-29T21:07:43.207529+09:00",
-    "e1d5ea21f80bd2d8ee51721c08ea0fec7392ab06d29f073e236d79e90814b51d": "2026-11-29T22:09:53.633027+09:00"
+    "e1d5ea21f80bd2d8ee51721c08ea0fec7392ab06d29f073e236d79e90814b51d": "2026-11-29T22:09:53.633027+09:00",
+    "1eccc0b6cd0894a1ef63d1e638a7d4cee8cdd8dc316e03ec6f357d3d9ba80d8a": "2026-11-30T09:09:45.337402+09:00",
+    "6aeddec1dc2ea61a41de3d31019d1b3599740693bd08c1d1509077d02293f243": "2026-11-30T09:09:45.337402+09:00",
+    "5cb77e9c6b6fee99c98b94514379d1b75813035ea7ad93d4e5d42eed94010947": "2026-11-30T09:09:45.337402+09:00",
+    "66bd60400d233629dad593aaf23cd2875b86cdce3ed70303ec199271591ade61": "2026-11-30T09:09:45.337402+09:00",
+    "435b42535229face14c45f8044e39d997abc716775487f4acbb098206f74df5c": "2026-11-30T09:09:45.337402+09:00",
+    "cf810b28e1ac0a87042c153842c16f62a0ec5b48b4da59853df32116f07dc934": "2026-11-30T09:09:45.337402+09:00"
   },
   "pending": {},
   "ai": {
@@ -1881,7 +1893,8 @@
     "2026-11-26": 7,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 7
+    "2026-11-29": 7,
+    "2026-11-30": 1
   },
   "cursor": 0,
   "archive": {
@@ -3004,6 +3017,84 @@
       "category": "해외기업 동향",
       "priority": 50,
       "filter_version": 18
+    },
+    "https://www.mt.co.kr/stock/2026/11/30/2026113008593747571": {
+      "title": "에코프로 비엠, 악재는 끝나가지만 이미 너무 떨어진 듯…목표가 48%↓-다...",
+      "summary": "에코프로 비엠이 글로벌 업황 회복과 유상증자 변동성 종료에 힘입어 주가가 회복할 것이라는 분석이 나왔다. 다만, 이미 주가가 크게 빠져있는 상태여서 목표주가는 하향 조정됐다. 유지웅 다올투자증권 연구원은 30일...",
+      "url": "https://www.mt.co.kr/stock/2026/11/30/2026113008593747571",
+      "date": "Mon, 30 Nov 2026 09:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257": {
+      "title": "에코프로 비엠, 목표가 48% 하향…실적 회복 지연에 눈높이 조정-다올",
+      "summary": "다올투자증권이 에코프로 비엠(247540)에 대해 실적 회복 시점이 늦어지는 점을 반영해 목표주가를 기존 27만원에서 14만원으로 48.1% 하향한다고 밝혔다. 올해 영업이익 추정치를 66억원으로 제시하는 등 단기 실적...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257",
+      "date": "Mon, 30 Nov 2026 08:37:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.press9.kr/news/articleView.html?idxno=87206": {
+      "title": "에코프로 비엠, 내년 전기차 수요 회복...실적 반등-다올투자證",
+      "summary": "에코프로 비엠이 유럽 전기차 시장의 성장과 헝가리 공장 증설 효과를 기반으로 내년부터 실적 개선세를 보일 것이란 전망이 나왔다. 30일 다올투자증권은 에코프로 비엠에 대한 투자의견 매수를 유지하고...",
+      "url": "http://www.press9.kr/news/articleView.html?idxno=87206",
+      "date": "Mon, 30 Nov 2026 08:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/industry/distribution/6369795": {
+      "title": "신세계프라퍼티, '건축R&D' 조직 신설… 포스코 ·삼성전자와 '공간 혁신'...",
+      "summary": "포스코 와는 기둥 간격을 넓히는 구조기술을, 삼성전자·삼우종합건축사사무소와는 공조실을 줄여 유효면적을... 포스코 와는 지난해 5월 업무협약을 맺고 적은 소재로도 고하중을 견딜 수 있는 기둥 간 구조 시스템을 개발...",
+      "url": "https://www.news1.kr/industry/distribution/6369795",
+      "date": "Mon, 30 Nov 2026 08:27:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://view.asiae.co.kr/article/2026113008142871455": {
+      "title": "신세계프라퍼티, 건축기술 연구조직 신설… 포스코 ·삼성전자와 개발",
+      "summary": "철강기업 포스코 와는 기둥 사이의 간격을 넓히는 구조 기술을 개발 중이다. 두 회사는 지난해 5월 업무협약을 맺고 적은 양의 자재로도 큰 하중을 견딜 수 있는 구조를 연구해 왔다. 기둥 수가 줄면 실내 공간을 넓게 쓸 수...",
+      "url": "https://view.asiae.co.kr/article/2026113008142871455",
+      "date": "Mon, 30 Nov 2026 08:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5b0tUSVVqZlFYa184SUlZeXRsMi1Qa2NqX3F4R3BHODlpOGpTVy01TlJ6ajhBRl9pdEdjLTl1WFlnR0VtUDQ0SkNTc2NPN3pZWnB0T2swUnktZU1ZcGFN?oc=5": {
+      "title": "대구 건설·소비 '부진' 속 생산 '호조'…건설수주액 2845억↓ - 뉴스1",
+      "summary": "대구 건설·소비 '부진' 속 생산 '호조'…건설수주액 2845억↓ 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5b0tUSVVqZlFYa184SUlZeXRsMi1Qa2NqX3F4R3BHODlpOGpTVy01TlJ6ajhBRl9pdEdjLTl1WFlnR0VtUDQ0SkNTc2NPN3pZWnB0T2swUnktZU1ZcGFN?oc=5",
+      "date": "Sun, 29 Nov 2026 23:43:41 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3031,16 +3122,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-30",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MMkRObUVya3pOS2tCajI3cGs2YlM3d3lfTkxOaUZaeEMxcFRBZ0FXQi0yRkxSUnVGQm8ycmdVZFBvWmRibFFKZm1JZDBvMHdHT1FWMUZoenZqNGVq?oc=5",
-      "title": "[리포트 브리핑]한국가스공사, '해외 자회사 실적 개선에 힘입어 시장 기대치 상회' 목표가 45,000원 - KB증권 - 뉴스핌",
-      "date": "Sun, 15 Nov 2026 23:34:00 GMT"
-    },
-    {
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065607174962770",
-      "title": "에코프로 , 포항에 3.3조 투자 성과 공개…차세대 배터리 소재 경쟁력 강...",
-      "date": "Mon, 16 Nov 2026 08:16:00 +0900"
-    },
     {
       "url": "https://www.pressian.com/pages/articles/2026111609583042153",
       "title": "에코프로 , 포항 배터리 생태계 경쟁력 과시…3조3000억 투자 성과 조명",
@@ -7705,6 +7786,36 @@
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566769",
       "title": "경북 교육청, 메이커교육관 이전 건립 본격화",
       "date": "Sun, 29 Nov 2026 21:24:00 +0900"
+    },
+    {
+      "url": "https://www.mt.co.kr/stock/2026/11/30/2026113008593747571",
+      "title": "에코프로 비엠, 악재는 끝나가지만 이미 너무 떨어진 듯…목표가 48%↓-다...",
+      "date": "Mon, 30 Nov 2026 09:00:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5b0tUSVVqZlFYa184SUlZeXRsMi1Qa2NqX3F4R3BHODlpOGpTVy01TlJ6ajhBRl9pdEdjLTl1WFlnR0VtUDQ0SkNTc2NPN3pZWnB0T2swUnktZU1ZcGFN?oc=5",
+      "title": "대구 건설·소비 '부진' 속 생산 '호조'…건설수주액 2845억↓ - 뉴스1",
+      "date": "Sun, 29 Nov 2026 23:43:41 GMT"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257",
+      "title": "에코프로 비엠, 목표가 48% 하향…실적 회복 지연에 눈높이 조정-다올",
+      "date": "Mon, 30 Nov 2026 08:37:00 +0900"
+    },
+    {
+      "url": "http://www.press9.kr/news/articleView.html?idxno=87206",
+      "title": "에코프로 비엠, 내년 전기차 수요 회복...실적 반등-다올투자證",
+      "date": "Mon, 30 Nov 2026 08:36:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/industry/distribution/6369795",
+      "title": "신세계프라퍼티, '건축R&D' 조직 신설… 포스코 ·삼성전자와 '공간 혁신'...",
+      "date": "Mon, 30 Nov 2026 08:27:00 +0900"
+    },
+    {
+      "url": "https://view.asiae.co.kr/article/2026113008142871455",
+      "title": "신세계프라퍼티, 건축기술 연구조직 신설… 포스코 ·삼성전자와 개발",
+      "date": "Mon, 30 Nov 2026 08:24:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7761,7 +7872,8 @@
     "2026-11-26": 5,
     "2026-11-27": 8,
     "2026-11-28": 3,
-    "2026-11-29": 7
+    "2026-11-29": 7,
+    "2026-11-30": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
