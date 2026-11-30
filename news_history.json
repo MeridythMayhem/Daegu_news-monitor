@@ -935,7 +935,13 @@
     "https://kpenews.com/View.aspx?No=4335107": "2026-11-30T11:07:09.142754+09:00",
     "https://www.safetynews.co.kr/news/articleView.html?idxno=251859": "2026-11-30T12:08:23.298885+09:00",
     "http://www.whitepaper.co.kr/news/articleView.html?idxno=269294": "2026-11-30T12:08:23.298885+09:00",
-    "http://www.metroseoul.co.kr/article/20261130500071": "2026-11-30T12:08:23.298885+09:00"
+    "http://www.metroseoul.co.kr/article/20261130500071": "2026-11-30T12:08:23.298885+09:00",
+    "https://ilyo.co.kr/?ac=article_view&entry_id=513853": "2026-11-30T14:06:04.194597+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SLWtobnhaSTVCZjNhQWRrQndNaXFZbWNnRnFfYnJObml3VTl3RjBKMTZ0S2ZTMUpLWUdGMC15WjJseUhKbmwyWW0xd0ZpMXVUUnI3anJ5VURFam44Mk92ZFZJdzNIUQ?oc=5": "2026-11-30T14:06:04.194597+09:00",
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261127152400102869": "2026-11-30T14:06:04.194597+09:00",
+    "https://www.geconomy.co.kr/news/article.html?no=326278": "2026-11-30T14:06:04.194597+09:00",
+    "https://www.fnnews.com/news/202611301324335433": "2026-11-30T14:06:04.194597+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZWYxSU8wXzNHTlRTZ1FRY0hlUGxGWldZT3hERjNfS0NrTEJ3R0RoLW9QSmdxRFZVYzBaWFZpNGFNSkxPMDBzTUJUZ2wyb2MzVWlXOTlZczFOamc5N29CZXZ1OEd1OVhF0gFrQVVfeXFMTXJyTzR6UDFSd1ZSNS1vRHZPdmxnWXJJa0JEektKeXp2NXpaNTEwMjBlei1JRmp3VlY4aUJWY0dNdTFoM290ZG1MQ0hYYXZWQlZCT0RVNl92SF9lUG5oMzVtLTdOTE8tOHlrSVk?oc=5": "2026-11-30T14:06:04.194597+09:00"
   },
   "titles": {
     "83ed3a2624a353bfbdb07bbbec0bb3eb9d4dc8e7578157158c2f8ec314e5058b": "2026-11-16T14:01:58.976978+09:00",
@@ -1873,7 +1879,13 @@
     "55533ba43e35722f43ea99e9ae05e939c280e410303fc70010f4b4ff858ca6d1": "2026-11-30T11:07:09.142754+09:00",
     "218d2ac61712113f129ba8146afa2afa89fcac81830fe5f38998b1ec35ffbadc": "2026-11-30T12:08:23.298885+09:00",
     "ba57f9a0288380a08daa401e0fc2e160b6331af4c0031ba2046ebea44c8ad867": "2026-11-30T12:08:23.298885+09:00",
-    "4e75a40022f215d048fdd027de5bcd891837cc6b531061e64752efb9d852f411": "2026-11-30T12:08:23.298885+09:00"
+    "4e75a40022f215d048fdd027de5bcd891837cc6b531061e64752efb9d852f411": "2026-11-30T12:08:23.298885+09:00",
+    "8c8a5bd278d1624e31c1be8ec53371719664dcf2c33e32759ce674d374242264": "2026-11-30T14:06:04.194597+09:00",
+    "e59e359f559288cbc04239c1af053b7395b933bff62528cbad75533f5b9a7e27": "2026-11-30T14:06:04.194597+09:00",
+    "e1fe544be2330c495b620d25d0251d7c7164176f6eb0aa2f218e6135b2697556": "2026-11-30T14:06:04.194597+09:00",
+    "38bc8a0ab92cf01d73fa8a3f36085fdfb1c03290d9d0111215dac396c378c872": "2026-11-30T14:06:04.194597+09:00",
+    "2adc7809c702e42a01361767360dda27aeeb96ad16db45ee517c14a736c92219": "2026-11-30T14:06:04.194597+09:00",
+    "3642030f15c2ddbbc9cb3ead4e2a746933bc065998a661f77f38a5119c452d15": "2026-11-30T14:06:04.194597+09:00"
   },
   "pending": {},
   "ai": {
@@ -1884,7 +1896,7 @@
     "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
-    "2026-11-30": 4
+    "2026-11-30": 5
   },
   "cursor": 0,
   "archive": {
@@ -3293,6 +3305,84 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://ilyo.co.kr/?ac=article_view&entry_id=513853": {
+      "title": "[단독] 경북 경찰청 총경 '승진 대가' 수백만원 뇌물수수 혐의로 대기발...",
+      "summary": "대구 지법은 2025년 1월 경찰관 출신 브로커를 통해 승진 청탁과 함께 금품을 수수한 혐의 등으로 기소된 전직 경북 경찰청 장에게 징역 1년 2개월과 추징금 3400만 원을 선고했다. 인사 브로커 역할을 한 전직 경찰 간부에게도...",
+      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513853",
+      "date": "Mon, 30 Nov 2026 13:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261127152400102869": {
+      "title": "[더벨][인사이드 헤지펀드] 에이원운용, 엘앤에프 CB 담는 프로젝트펀드...",
+      "summary": "에이원자산운용이 엘앤에프 전환사채(CB)에 투자하는 프로젝트 펀드를 결성했다. 한중엔시에스 CB 펀드에... 펀드 자금 대부분을 엘앤에프 가 이달 발행하는 CB에 투자한다. 프로젝트 펀드는 투자 대상을 먼저 정해 놓고...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261127152400102869",
+      "date": "Mon, 30 Nov 2026 13:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.geconomy.co.kr/news/article.html?no=326278": {
+      "title": "포스코 노사 5개월 교섭 마무리…광양 지역경제도 한숨 돌리나",
+      "summary": "걸친 포스코 노사 단체교섭이 마무리되면서 제철소를 중심으로 형성된 광양 지역경제에도 안정을 되찾을 것이라는 기대가 나오고 있다. 포스코 와 한국노총 금속노련 포스코 노동조합은 지난 28일 조합원 찬반투표에서...",
+      "url": "https://www.geconomy.co.kr/news/article.html?no=326278",
+      "date": "Mon, 30 Nov 2026 13:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.fnnews.com/news/202611301324335433": {
+      "title": "한수원·한전 등 내년 자체 연구개발 1.89조원 투자 권고",
+      "summary": "한국수력원자력 , 한국전력공사 등 39개 공공기관이 내년 약 1조8899억원을 자체 연구개발에 투자하게 된다. 과학기술정보통신부는 제90회 국가과학기술자문회의 운영위원회를 개최해 '2027년도 공공기관에 대한...",
+      "url": "https://www.fnnews.com/news/202611301324335433",
+      "date": "Mon, 30 Nov 2026 13:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZWYxSU8wXzNHTlRTZ1FRY0hlUGxGWldZT3hERjNfS0NrTEJ3R0RoLW9QSmdxRFZVYzBaWFZpNGFNSkxPMDBzTUJUZ2wyb2MzVWlXOTlZczFOamc5N29CZXZ1OEd1OVhF0gFrQVVfeXFMTXJyTzR6UDFSd1ZSNS1vRHZPdmxnWXJJa0JEektKeXp2NXpaNTEwMjBlei1JRmp3VlY4aUJWY0dNdTFoM290ZG1MQ0hYYXZWQlZCT0RVNl92SF9lUG5oMzVtLTdOTE8tOHlrSVk?oc=5": {
+      "title": "울릉군, 출향인 및 연고자 여객선 운임지원 MOU 체결 - 시사통신",
+      "summary": "울릉군, 출향인 및 연고자 여객선 운임지원 MOU 체결 시사통신",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZWYxSU8wXzNHTlRTZ1FRY0hlUGxGWldZT3hERjNfS0NrTEJ3R0RoLW9QSmdxRFZVYzBaWFZpNGFNSkxPMDBzTUJUZ2wyb2MzVWlXOTlZczFOamc5N29CZXZ1OEd1OVhF0gFrQVVfeXFMTXJyTzR6UDFSd1ZSNS1vRHZPdmxnWXJJa0JEektKeXp2NXpaNTEwMjBlei1JRmp3VlY4aUJWY0dNdTFoM290ZG1MQ0hYYXZWQlZCT0RVNl92SF9lUG5oMzVtLTdOTE8tOHlrSVk?oc=5",
+      "date": "Mon, 30 Nov 2026 04:18:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SLWtobnhaSTVCZjNhQWRrQndNaXFZbWNnRnFfYnJObml3VTl3RjBKMTZ0S2ZTMUpLWUdGMC15WjJseUhKbmwyWW0xd0ZpMXVUUnI3anJ5VURFam44Mk92ZFZJdzNIUQ?oc=5": {
+      "title": "[단독] 경북경찰청 총경 ‘승진 대가’ 수백만원 뇌물수수 혐의로 대기발령 - 일요신문",
+      "summary": "[단독] 경북경찰청 총경 ‘승진 대가’ 수백만원 뇌물수수 혐의로 대기발령 일요신문",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SLWtobnhaSTVCZjNhQWRrQndNaXFZbWNnRnFfYnJObml3VTl3RjBKMTZ0S2ZTMUpLWUdGMC15WjJseUhKbmwyWW0xd0ZpMXVUUnI3anJ5VURFam44Mk92ZFZJdzNIUQ?oc=5",
+      "date": "Mon, 30 Nov 2026 04:19:23 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3320,21 +3410,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-30",
   "sent_articles": [
-    {
-      "url": "https://view.asiae.co.kr/article/2026111613280152825",
-      "title": "청도 세계음악회·경산 가족공연·영천 경로당 준공으로 지역사회에 '활...",
-      "date": "Mon, 16 Nov 2026 13:37:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2018967",
-      "title": "경주시, 뉴욕한인회·H마트와 협약…미국 투자·수출 협력 추진",
-      "date": "Mon, 16 Nov 2026 13:30:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91dExmT3VsZFRsLXc2WEJuREFiZWtveXdGUEJnZkN4ci14MlBCelJ5LURRd2t3RTNRbjBjVW40WkZKemdJcXlvM0RUUGgzYlhXY3BkemFDVjdsZDVOQnpyS2VKX2Jmb0xrclFPY0h0QkRDSTQ?oc=5",
-      "title": "경북 이전기업도 투자 대상…대구한의대, 160억 펀드 추진 - 오늘경제",
-      "date": "Mon, 16 Nov 2026 04:06:18 GMT"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1td1Y3R3RBQW1SVE1pSzNxNW16RXY4dlptWW1pLVJMRk5YYmlhbk5tWVd0S3AtMUIxRWNsY0dydHRfTXpuTWdRYTFaQWZLcXhpcTJVTEVUVG1yTVJhV0lRWjAwYUtPZ2PSAWtBVV95cUxOQkl0RDI2S1NkemxCRk94bEFKNjEzOEQ2bFZmVmJnc2lBME9weGtITk9IUW1Iak1lRnpkRTJBQ2ZkNkt5VXB5WERSZV9MeXhwRkV1SF9pYmtkZk9GclFfWVp4OXpVZDJ2bXdwVQ?oc=5",
       "title": "송치영 포스코이앤씨 대표, 9년 만의 적자 4,515억…부채비율 172%로 흔들린 재무 - CEO저널",
@@ -7999,6 +8074,36 @@
       "url": "http://www.metroseoul.co.kr/article/20261130500071",
       "title": "영덕 정승식품, 일본 수출길 개척…월 1억엔 규모 시장 진출",
       "date": "Mon, 30 Nov 2026 11:16:00 +0900"
+    },
+    {
+      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513853",
+      "title": "[단독] 경북 경찰청 총경 '승진 대가' 수백만원 뇌물수수 혐의로 대기발...",
+      "date": "Mon, 30 Nov 2026 13:20:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SLWtobnhaSTVCZjNhQWRrQndNaXFZbWNnRnFfYnJObml3VTl3RjBKMTZ0S2ZTMUpLWUdGMC15WjJseUhKbmwyWW0xd0ZpMXVUUnI3anJ5VURFam44Mk92ZFZJdzNIUQ?oc=5",
+      "title": "[단독] 경북경찰청 총경 ‘승진 대가’ 수백만원 뇌물수수 혐의로 대기발령 - 일요신문",
+      "date": "Mon, 30 Nov 2026 04:19:23 GMT"
+    },
+    {
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261127152400102869",
+      "title": "[더벨][인사이드 헤지펀드] 에이원운용, 엘앤에프 CB 담는 프로젝트펀드...",
+      "date": "Mon, 30 Nov 2026 13:38:00 +0900"
+    },
+    {
+      "url": "https://www.geconomy.co.kr/news/article.html?no=326278",
+      "title": "포스코 노사 5개월 교섭 마무리…광양 지역경제도 한숨 돌리나",
+      "date": "Mon, 30 Nov 2026 13:40:00 +0900"
+    },
+    {
+      "url": "https://www.fnnews.com/news/202611301324335433",
+      "title": "한수원·한전 등 내년 자체 연구개발 1.89조원 투자 권고",
+      "date": "Mon, 30 Nov 2026 13:40:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GZWYxSU8wXzNHTlRTZ1FRY0hlUGxGWldZT3hERjNfS0NrTEJ3R0RoLW9QSmdxRFZVYzBaWFZpNGFNSkxPMDBzTUJUZ2wyb2MzVWlXOTlZczFOamc5N29CZXZ1OEd1OVhF0gFrQVVfeXFMTXJyTzR6UDFSd1ZSNS1vRHZPdmxnWXJJa0JEektKeXp2NXpaNTEwMjBlei1JRmp3VlY4aUJWY0dNdTFoM290ZG1MQ0hYYXZWQlZCT0RVNl92SF9lUG5oMzVtLTdOTE8tOHlrSVk?oc=5",
+      "title": "울릉군, 출향인 및 연고자 여객선 운임지원 MOU 체결 - 시사통신",
+      "date": "Mon, 30 Nov 2026 04:18:00 GMT"
     }
   ],
   "brief_articles": [
@@ -8056,7 +8161,7 @@
     "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
-    "2026-11-30": 3
+    "2026-11-30": 4
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
