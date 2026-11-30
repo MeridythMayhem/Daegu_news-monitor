@@ -1,13 +1,5 @@
 {
   "sent": {
-    "http://www.inews24.com/view/2026673": "2026-11-16T16:10:21.165015+09:00",
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261116010006056": "2026-11-16T16:10:21.165015+09:00",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3082843": "2026-11-16T16:10:21.165015+09:00",
-    "http://www.newstomato.com/ReadNews.aspx?no=1320580&inflow=N": "2026-11-16T16:10:21.165015+09:00",
-    "https://www.kbsm.net/news/view.php?idx=541950": "2026-11-16T16:10:21.165015+09:00",
-    "https://www.pressian.com/pages/articles/2026111614483265769": "2026-11-16T16:10:21.165015+09:00",
-    "https://www.imaeil.com/page/view/2026111514490026356": "2026-11-16T16:10:21.165015+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3753327": "2026-11-16T16:10:21.165015+09:00",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=903248": "2026-11-16T17:02:15.349144+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaM29wcWRGT0RFVFloTHlvWnFEWDBlMTQ1VzV5VDBpMnpPY0NhaVJ1Sk5HVEs0dzM5QzdvTDBXRDlmbWlGS25vOHctOTVHMjZfamNnbDhaOEVVdlZyUGlsdkEtNTA5VVMyd24ybA?oc=5": "2026-11-16T17:02:15.349144+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=560947": "2026-11-16T17:02:15.349144+09:00",
@@ -940,17 +932,11 @@
     "https://www.job-post.co.kr/news/articleView.html?idxno=241831": "2026-11-30T15:08:59.967602+09:00",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084804": "2026-11-30T16:03:23.389839+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2025144": "2026-11-30T16:03:23.389839+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=731674": "2026-11-30T16:03:23.389839+09:00"
+    "https://www.hidomin.com/news/articleView.html?idxno=731674": "2026-11-30T16:03:23.389839+09:00",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=453272": "2026-11-30T17:02:58.111851+09:00",
+    "https://www.viva100.com/article/20261130501207": "2026-11-30T17:02:58.111851+09:00"
   },
   "titles": {
-    "3abc6b6fb9e434be1ed74613320e8b9ff22fabf8bbd10dd5947584f28269f2b5": "2026-11-16T16:10:21.165015+09:00",
-    "dde404ca831264fe68191b56c750abc4fbdb255a62115737a093743ee10b5052": "2026-11-16T16:10:21.165015+09:00",
-    "3abd7c17febb3dae2a169d86aada5d79405a5141ae40e703906e4301b7300e41": "2026-11-16T16:10:21.165015+09:00",
-    "338808fa4c6f14d36f7c2eda489d4ad93d3eba218866c5a9563290ecd0f0b7af": "2026-11-16T16:10:21.165015+09:00",
-    "28b8eed81a3fd30c96e61042c5364e5fb8dd8e491b543b75e8a0e499f97fe8f0": "2026-11-16T16:10:21.165015+09:00",
-    "d7b9fe69a6a3ad5e866cdb070aa074055cc3091ba8e5c9d87efa4c6af511f503": "2026-11-16T16:10:21.165015+09:00",
-    "f8329e0bc8bac5b96606731ebbe3d07ed2a5700c8cd8faa3bae11ef432c98d3f": "2026-11-16T16:10:21.165015+09:00",
-    "550b7ba3ecf8dc86a2ee7fcf72a15b682e776931e60cd614d65800fad26cadbc": "2026-11-16T16:10:21.165015+09:00",
     "e06fd89721ce093a05408e1225ca531516b1b7a0d248c6bd9dfbea8d1a3a9880": "2026-11-16T17:02:15.349144+09:00",
     "7c4ac2887ffd50baffc6e85edd9265bdc5c40ed77f1e65c9e57784666fbd750c": "2026-11-16T17:02:15.349144+09:00",
     "07b2079c145f84f6f420c7498b0ba6351a5d1253d78b6530e696be59b3c76ff4": "2026-11-16T17:02:15.349144+09:00",
@@ -1883,7 +1869,9 @@
     "39865ed46ca07aae765130940a6d1f4bdf69b2c0c437141d07e5db371f2704e4": "2026-11-30T15:08:59.967602+09:00",
     "c82f37c6c93d26f1fea3bad5407619d0308d6acc27460a5f1c11400bf62ec3be": "2026-11-30T16:03:23.389839+09:00",
     "4b34f7c856c3a4958c108eee91a1552bc9465d2d8dd1333ba6ec926f8fbe074c": "2026-11-30T16:03:23.389839+09:00",
-    "fcd3aff2b97d55376bef6fcf8442f8be98ead1df22c5824fdad158e04721617a": "2026-11-30T16:03:23.389839+09:00"
+    "fcd3aff2b97d55376bef6fcf8442f8be98ead1df22c5824fdad158e04721617a": "2026-11-30T16:03:23.389839+09:00",
+    "6a70adab44ad806c062750950311aaeb0791b357c81809c2d6f6cc1613683b05": "2026-11-30T17:02:58.111851+09:00",
+    "c41e2a5ebf2942267d39a0a0c823eae2f1aaacc9325ffe25a746b524a392b7b1": "2026-11-30T17:02:58.111851+09:00"
   },
   "pending": {},
   "ai": {
@@ -1894,7 +1882,7 @@
     "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
-    "2026-11-30": 7
+    "2026-11-30": 10
   },
   "cursor": 0,
   "archive": {
@@ -3745,6 +3733,149 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "http://fpn119.co.kr/260235": {
+      "title": "경북 경산시 식품 가공 공장 화재 … 1동 전소",
+      "summary": "= 29일 오후 5시 32분께 경북 경산시 진량읍의 한 식품 가공 공장 에서 화재 가 발생했다. 소방은 약 2시간 20분 만인 오후 7시 53분께 불길을 잡았다. 이 화재 로 일반철골구조 2층 공장 건물 1개 동이 전소됐다.",
+      "url": "http://fpn119.co.kr/260235",
+      "date": "Mon, 30 Nov 2026 16:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.businesspost.co.kr/BP?command=article_view&num=453272": {
+      "title": "콩고 코발트 수출 중단에 양극재 업계 비상, 엘앤에프 허제홍 LS그룹과...",
+      "summary": "허제홍 엘앤에프 대표이사 사장(사진)은 LS그룹과 협력을 통해 코발트 등 양극재 원료를 안정적으로... 이에 따라 허제홍 엘앤에프 대표이사 사장은 LS그룹과 구축한 배터리 소재 공급망을 통해 코발트 수급 불안에...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453272",
+      "date": "Mon, 30 Nov 2026 16:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328077": {
+      "title": "화재 무릅쓰고 숙박객 대피 시킨 박진용씨 포스코 히어로즈 선정",
+      "summary": "사진= 포스코 화재 현장에서 외국인 투숙객을 대피시킨 시민 박진용씨가 포스코 청암재단 ' 포스코 히어로즈'에 선정됐다. 재단은 30일 지난 1일 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328077",
+      "date": "Mon, 30 Nov 2026 16:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.dailian.co.kr/news/view/1721468/?sc=Naver": {
+      "title": "관악구 화재 현장서 투숙객 16명 대피시킨 박진용씨, ‘ 포스코 히어로즈...",
+      "summary": "포스코 청암재단이 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 박진용씨를 포스코 히어로즈로 선정했다. 재단은 30일 서울 포스코 센터에서 박씨에게 상패와 상금을 전달했다고 밝혔다. 박씨는...",
+      "url": "https://www.dailian.co.kr/news/view/1721468/?sc=Naver",
+      "date": "Mon, 30 Nov 2026 16:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.popcornnews.net/news/articleView.html?idxno=142137": {
+      "title": "포스코 청암재단, 화재 현장서 외국인 16명 구한 박진용씨 ' 포스코 히어로...",
+      "summary": "박진용씨가 포스코 히어로즈로 선정됐다. 특히 박씨는 불길이 번지는 건물에 직접 들어가 투숙객들에게 화재 사실을 알리고 대피를 도왔다. 위험을 무릅쓰고 인명피해를 막은 행동이 의인 선정으로 이어졌다. 30일 포스코 ...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=142137",
+      "date": "Mon, 30 Nov 2026 16:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.techholic.co.kr/news/articleView.html?idxno=223879": {
+      "title": "포스코 청암재단, 관악구 화재 의인 박진용씨 ' 포스코 히어로즈 선정'",
+      "summary": "포스코 청암재단(이사장 장인화)은 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 시민 박진용(37)씨를 포스코 히어로즈로 선정하고, 30일 포스코 센터에서 상패와 상금을 전달했다고 밝혔다. 박씨는...",
+      "url": "http://www.techholic.co.kr/news/articleView.html?idxno=223879",
+      "date": "Mon, 30 Nov 2026 16:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3767656": {
+      "title": "박진용씨, 화재 현장서 외국인 16명 대피시켜 ' 포스코 히어로즈'로 선정",
+      "summary": "사진은 최근 화재현장에서 투숙객 16명을 대피시켜 포스코 히어로즈로 선정된 시민 박진용씨 모습. (사진 = 포스코 창암재단) 포스코 청암재단은 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 시민...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767656",
+      "date": "Mon, 30 Nov 2026 16:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.thebigdata.co.kr/view.php?ud=202611301609377217570d99e4c8_23": {
+      "title": "관악구 화재 의인 박진용 씨 ‘ 포스코 히어로즈 선정’",
+      "summary": "포스코 청암재단은 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 시민 박진용 씨를 포스코 히어로즈로 선정하고, 30일 서울 대치동 포스코 센터에서 상패와 상금을 전달했다고 밝혔다. 박 씨는 지난...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202611301609377217570d99e4c8_23",
+      "date": "Mon, 30 Nov 2026 16:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2025213": {
+      "title": "관악구 화재서 외국인 16명 대피시킨 박진용 씨 ' 포스코 히어로즈' 선정",
+      "summary": "매일일보 = 정경화 기자 | 포스코 청암재단이 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 시민 박진용(37) 씨를 포스코 히어로즈로 선정했다. 포스코 청암재단은 30일 포스코 센터에서 박진용...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025213",
+      "date": "Mon, 30 Nov 2026 16:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.viva100.com/article/20261130501207": {
+      "title": "철강 위기 속 포스코 노사 대타협…박성현 광양시장, 노사의 결단에 박...",
+      "summary": "박성현 광양시장이 포스코 노사의 임금·단체협약 잠정합의안 가결을 축하하며 노사 양측에 감사의 뜻을 전했다. 광양시는 박 시장이 30일 포스코 노사에 서한문을 전달하고, 오랜 협상 끝에 도출한 잠정합의안이 조합원...",
+      "url": "https://www.viva100.com/article/20261130501207",
+      "date": "Mon, 30 Nov 2026 16:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.thepublic.kr/news/articleView.html?idxno=329094": {
+      "title": "창사 첫 파업 겪은 포스코 , 5개월 만에 임금협상 타결…철강업계 한숨 ...",
+      "summary": "포스코 노사가 창사 이후 첫 파업과 잠정합의안 부결 등 진통 끝에 올해 임금협상을 마무리했다. 이에 따라... 30일 철강업계에 따르면 포스코 노동조합이 지난 28일 실시한 2차 임금협상 잠정합의안 찬반투표에서 전체...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329094",
+      "date": "Mon, 30 Nov 2026 16:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3772,56 +3903,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-30",
   "sent_articles": [
-    {
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=903248",
-      "title": "李대통령, 이용철 법무장관·안덕수 국세청 장 인사 청문요청안 재가",
-      "date": "Mon, 16 Nov 2026 16:52:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaM29wcWRGT0RFVFloTHlvWnFEWDBlMTQ1VzV5VDBpMnpPY0NhaVJ1Sk5HVEs0dzM5QzdvTDBXRDlmbWlGS25vOHctOTVHMjZfamNnbDhaOEVVdlZyUGlsdkEtNTA5VVMyd24ybA?oc=5",
-      "title": "포스코홀딩스, 사업구조 재편 속도···해외 철강법인 지분 포스코에 매각 - 스마트비즈",
-      "date": "Mon, 16 Nov 2026 07:55:12 GMT"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=560947",
-      "title": "대구 한의대, 160억 규모 투자펀드 조성…\"K-MEDI 산업 글로벌 도약\"",
-      "date": "Mon, 16 Nov 2026 17:00:00 +0900"
-    },
-    {
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16277890",
-      "title": "에코프로 에이치엔, 200억원 규모 온실가스 저감 설비 공급 계약 체결",
-      "date": "Mon, 16 Nov 2026 16:58:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DZjRoNnNVYlVXWWpUTXhaVHRtay1nWHVhMFA2OWdDV3MwdTRMN1NvQWY4S0hMZzZDUG5na0FEeU94NVRvZUpWcFowZHExa2FwNU5UQ1ZkWk9yNktPU3d6Qg?oc=5",
-      "title": "한국가스공사, 수소버스 온실가스 감축실적 확보 위한 업무협약 체결 - NSP통신",
-      "date": "Mon, 16 Nov 2026 07:55:49 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJMXlDdFpQUXRiZVhrOThZaVFleURmVjBONnNwRFltbGVxaDJwclNEb2dvNi1nbHByY04yamdwcWpFdEZ1eWM0dnJpcHR4MTJPYmxxcjlnU2p2V05oUFRxd01HVklUbmNtQ1JMRXozeml3bEk?oc=5",
-      "title": "대구 수성못 수상공연장 300억 원 사업 본격화… 토지주 반발 변수 - 코리아이글뉴스",
-      "date": "Mon, 16 Nov 2026 07:45:00 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94SXRMTkkzMm1SZUs0RGpVOXB6Y0c4SnpLR1lLb3RoWEkyRnhJSlhVeWRJZ1l6UklpQWVObDlqeXhZUDE2bmR4VlhUWW0yVkNzRjBwZUVKQUZ4SVZBSkxiLW85a3NHOHl3S0FN?oc=5",
-      "title": "경주시, 미국서 투자 수출 관련 업무협약 잇따라 체결하며 투자유치 행보 - 프레시안",
-      "date": "Mon, 16 Nov 2026 07:40:25 GMT"
-    },
-    {
-      "url": "http://www.iminju.net/news/articleView.html?idxno=172540",
-      "title": "한국가스공사 , 수소버스 온실가스 감축실적 확보 위한 협력 확대",
-      "date": "Mon, 16 Nov 2026 16:40:00 +0900"
-    },
-    {
-      "url": "https://www.thebk.co.kr/news/articleView.html?idxno=312845",
-      "title": "경산시, 중국·인도 무역사절단 '거대 시장' 중국·인도 뚫었다… 1180억...",
-      "date": "Mon, 16 Nov 2026 16:34:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qOGhWT2h1bkk0aTBLcnYtSW9xRkFJT1p5VERKbVdsc2lGY1BVSjFNVzZVdnBvbkFSNjJVaW5oLV9VbUdfa3RRVlp5TUhSVklQQVB0a2Rzc0VIV0ZoNUJGeTdmUDhOYy1mREE?oc=5",
-      "title": "경산시, 중국·인도 무역사절단 ‘거대 시장’ 중국·인도 뚫었다… 1180억 규모 수출길 활짝 - 뷰티경제",
-      "date": "Mon, 16 Nov 2026 07:32:29 GMT"
-    },
     {
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4090967",
       "title": "포스코 노조, 17일 상경집회 예고…실질적 재교섭 촉구",
@@ -8436,6 +8517,16 @@
       "url": "https://www.hidomin.com/news/articleView.html?idxno=731674",
       "title": "서울 관악구 숙박시설 화재…자칫 외국인 화재 참사 막은 의인 박진용씨...",
       "date": "Mon, 30 Nov 2026 15:26:00 +0900"
+    },
+    {
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453272",
+      "title": "콩고 코발트 수출 중단에 양극재 업계 비상, 엘앤에프 허제홍 LS그룹과...",
+      "date": "Mon, 30 Nov 2026 16:24:00 +0900"
+    },
+    {
+      "url": "https://www.viva100.com/article/20261130501207",
+      "title": "철강 위기 속 포스코 노사 대타협…박성현 광양시장, 노사의 결단에 박...",
+      "date": "Mon, 30 Nov 2026 16:16:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8493,7 +8584,7 @@
     "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
-    "2026-11-30": 6
+    "2026-11-30": 7
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
