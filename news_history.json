@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=565504": "2026-11-16T22:10:30.182532+09:00",
     "http://www.yonhapnewstv.co.kr/news/MYH20261116221138b7z": "2026-11-16T23:02:00.849291+09:00",
     "https://www.viva100.com/article/20261116501401": "2026-11-16T23:02:00.849291+09:00",
     "https://www.kmib.co.kr/article/20261117500070": "2026-11-17T09:02:29.053026+09:00",
@@ -917,10 +916,10 @@
     "https://www.idaegu.co.kr/news/articleView.html?idxno=566911": "2026-11-30T22:08:10.948161+09:00",
     "https://www.klnews.co.kr/news/articleView.html?idxno=323783": "2026-11-30T22:08:10.948161+09:00",
     "http://www.breaknews.com/1255428": "2026-11-30T22:08:10.948161+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682": "2026-11-30T22:08:10.948161+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682": "2026-11-30T22:08:10.948161+09:00",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5": "2026-11-30T23:10:22.185536+09:00"
   },
   "titles": {
-    "397c52829bfad97a05540933e919aaebeba4eb42dd2414aa8e29273a5552dcf0": "2026-11-16T22:10:30.182532+09:00",
     "6df23651cf41ec652c8fa3ee2c8269b2fbf6279034b3293a6a1870001b3b8767": "2026-11-16T23:02:00.849291+09:00",
     "16b94d9b9f5333b44e34a1cea9cdab648ab6028f54f7b6dc7ee4f6d47e4c7aa0": "2026-11-16T23:02:00.849291+09:00",
     "a53b8ce017a70b935c121c230bee8c8b36fbf08ddfec0c019a83c33dc2e28552": "2026-11-17T09:02:29.053026+09:00",
@@ -1837,7 +1836,8 @@
     "3b77217dd7623ed9056acfdea83b3495377cc51c546bea4f80982510ace22f1e": "2026-11-30T22:08:10.948161+09:00",
     "ee97bbcd939901fbde3a26ba419bca5e1a56be2742a38cd390717102b08a0826": "2026-11-30T22:08:10.948161+09:00",
     "dfcf90ac6f2ef4f99008d9600135122d0dd554eb0255bcee596ec79d2591d36a": "2026-11-30T22:08:10.948161+09:00",
-    "2b6362d1cf7ff862457eff3410c8896ea70a2260f68a4c7c221f4d1b3fd1e51a": "2026-11-30T22:08:10.948161+09:00"
+    "2b6362d1cf7ff862457eff3410c8896ea70a2260f68a4c7c221f4d1b3fd1e51a": "2026-11-30T22:08:10.948161+09:00",
+    "bd69c115a33278865f1a6c76d9b067218ff1f0cdec6752c2f4de2f425ea48a00": "2026-11-30T23:10:22.185536+09:00"
   },
   "pending": {},
   "ai": {
@@ -3699,6 +3699,19 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5": {
+      "title": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared - Minichart",
+      "summary": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared Minichart",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5",
+      "date": "Mon, 30 Nov 2026 13:19:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3726,16 +3739,6 @@
   "brief_pending": {},
   "brief_date": "2026-11-30",
   "sent_articles": [
-    {
-      "url": "http://www.yonhapnewstv.co.kr/news/MYH20261116221138b7z",
-      "title": "이 대통령, 법무장관· 국세청 장 인사 청문요청안 재가",
-      "date": "Mon, 16 Nov 2026 22:12:00 +0900"
-    },
-    {
-      "url": "https://www.viva100.com/article/20261116501401",
-      "title": "포스코 홀딩스, 中·캐나다 법인 지분 2894억 포스코 에 매각⋯ “경영효...",
-      "date": "Mon, 16 Nov 2026 22:58:00 +0900"
-    },
     {
       "url": "https://www.kmib.co.kr/article/20261117500070",
       "title": "“필리핀에 이어 대만까지”… 경북 도, ‘대한민국 포도 수출 1억 달러’...",
@@ -8310,6 +8313,11 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682",
       "title": "멈췄던 의성 공장 다시 돈다…소담푸드 33억 투자 ·18명 채용",
       "date": "Mon, 30 Nov 2026 21:34:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5",
+      "title": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared - Minichart",
+      "date": "Mon, 30 Nov 2026 13:19:00 GMT"
     }
   ],
   "brief_articles": [
