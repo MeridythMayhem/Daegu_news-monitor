@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.kmib.co.kr/article/20261117500070": "2026-11-17T09:02:29.053026+09:00",
-    "https://biz.heraldcorp.com/article/10939194?ref=naver": "2026-11-17T09:02:29.053026+09:00",
     "https://www.donga.com/news/Economy/article/all/20261117/135037292/2": "2026-11-17T10:01:53.654967+09:00",
     "https://www.widedaily.com/news/articleView.html?idxno=303837": "2026-11-17T10:01:53.654967+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6356316": "2026-11-17T10:01:53.654967+09:00",
@@ -921,11 +919,15 @@
     "https://www.khan.co.kr/article/202612010825001": "2026-12-01T09:02:53.137043+09:00",
     "https://www.newspim.com/news/view/20261201000062": "2026-12-01T09:02:53.137043+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6371225": "2026-12-01T09:02:53.137043+09:00",
-    "https://www.hapt.co.kr/news/articleView.html?idxno=170135": "2026-12-01T09:02:53.137043+09:00"
+    "https://www.hapt.co.kr/news/articleView.html?idxno=170135": "2026-12-01T09:02:53.137043+09:00",
+    "https://www.kukinews.com/article/view/kuk202612010026": "2026-12-01T10:09:34.466840+09:00",
+    "https://news.tf.co.kr/read/national/2395282.htm": "2026-12-01T10:09:34.466840+09:00",
+    "http://www.ttlnews.com/news/articleView.html?idxno=3168053": "2026-12-01T10:09:34.466840+09:00",
+    "https://www.newsis.com/view/NISX20261201_0003889969": "2026-12-01T10:09:34.466840+09:00",
+    "https://www.theguru.co.kr/news/article.html?no=110368": "2026-12-01T10:09:34.466840+09:00",
+    "https://thetracker.co.kr/View.aspx?No=4337051": "2026-12-01T10:09:34.466840+09:00"
   },
   "titles": {
-    "a53b8ce017a70b935c121c230bee8c8b36fbf08ddfec0c019a83c33dc2e28552": "2026-11-17T09:02:29.053026+09:00",
-    "119c39c2ae81d3bc51515e1e406341e502d1d871d1aafaee061f060da39d4394": "2026-11-17T09:02:29.053026+09:00",
     "3fe289b9f26179032d68002e5783bbeb1581e475a60f1b8e5a7e4cb9464d5a03": "2026-11-17T10:01:53.654967+09:00",
     "3d1194c963e96aca5afbfa466cf0911a760cf5847d71690ab614f081e8264fe9": "2026-11-17T10:01:53.654967+09:00",
     "162a015cc6cefd864fbc91e6522aae375d4e6785547dca6d67e6486fcebb8fe8": "2026-11-17T10:01:53.654967+09:00",
@@ -1845,7 +1847,13 @@
     "50cce8f48e19902d8119e8e8788b4589f0241f86346265ded4b3e7f7d1f586d6": "2026-12-01T09:02:53.137043+09:00",
     "db53792b717ad319e8ab3225b878e6e09531279aff18b79b59a22b65ebf8622c": "2026-12-01T09:02:53.137043+09:00",
     "f65170c4c1ceb5cbb7e51aa2f21f2651f664cd0db4f2196c4577be981cb57df4": "2026-12-01T09:02:53.137043+09:00",
-    "f4fe9509e1b56c8ec4ebe22504834e197fdc060f56d76b4c6db67f00dfc9f89b": "2026-12-01T09:02:53.137043+09:00"
+    "f4fe9509e1b56c8ec4ebe22504834e197fdc060f56d76b4c6db67f00dfc9f89b": "2026-12-01T09:02:53.137043+09:00",
+    "3d2926eab03ed77d7fbfaab11a84b39f65bc4fe1646c11d18620e33557f4fb91": "2026-12-01T10:09:34.466840+09:00",
+    "939d7e4fc9b8d5c93bb2a15346918fcf0cba4010f5f3c5a1d0b2c8f1784d3601": "2026-12-01T10:09:34.466840+09:00",
+    "3227a051095129d5fe5490334fc675e348728443e492e260de0f27508a42c824": "2026-12-01T10:09:34.466840+09:00",
+    "361998b4778ce219239d34f8fc154c8155c7b89b771887dcc50f1b9667019e19": "2026-12-01T10:09:34.466840+09:00",
+    "6ed561269e9398b24cb3fabb58e2bebdfc82e436d610c9b975d7aea6d4908643": "2026-12-01T10:09:34.466840+09:00",
+    "d12c2189f713ea262fe932b4ff78821610209107bdf776472e3fc65fcd4371f0": "2026-12-01T10:09:34.466840+09:00"
   },
   "pending": {},
   "ai": {
@@ -1856,23 +1864,10 @@
     "2026-11-28": 3,
     "2026-11-29": 7,
     "2026-11-30": 13,
-    "2026-12-01": 3
+    "2026-12-01": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.mydaily.co.kr/page/view/2026112716072752073": {
-      "title": "작년엔 바꿨고, 올해는 성과 물었다…재계 2027 인사 트렌드는 ‘검증’",
-      "summary": "지난해 12월 5일 인사를 냈던 포스코 그룹은 장인화 회장의 임기 만료(내년 3월)에 따른 차기 회장 선임 절차와 맞물려 발표 시점이 예년보다 늦어질 수 있다. 재계에서는 내년 인사 판도를 가를 최대 변수로 ‘AI 투자...",
-      "url": "https://www.mydaily.co.kr/page/view/2026112716072752073",
-      "date": "Sun, 29 Nov 2026 10:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://daily.hankooki.com/news/articleView.html?idxno=1430063": {
       "title": "상주소방서, 한국형 화재 전술 연구·직원 화합 워크숍",
       "summary": "사진=상주소방서 제공 경북 상주소방서는 26~27일 이틀간 문경시 농암면 STX리조트에서 '2026년 화재 전술 연구 보고 및 직원 화합 워크숍'을 가졌고 29일 밝혔다. 이번 워크숍은 과학적 근거를 바탕으로 화재 대응 전술을...",
@@ -3888,6 +3883,110 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.segye.com/newsView/20261201505054?OutUrl=naver": {
+      "title": "경북 경산시 다용도 공장 서 화재 … 관계자 1명 중상 [사건수첩]",
+      "summary": "경산시 압량동 다용도 공장 화재 모습. 경북 소방본부 제공 이 불로 공장 내 주거 용도로 사용 중인 곳에 고립된 공장 관계자 50대 여성 1명이 소방 구조대에 구조돼 심정지 상태로 인근 병원으로 긴급 이송됐다. 해당...",
+      "url": "https://www.segye.com/newsView/20261201505054?OutUrl=naver",
+      "date": "Tue, 01 Dec 2026 09:55:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.kukinews.com/article/view/kuk202612010026": {
+      "title": "경산 공장 불길 3시간 만에 잡혀…50대 여성 심정지 상태 구조",
+      "summary": "쿠키뉴스=최태욱 기자 | 경북 경산시 압량읍의 한 공장 에서 밤사이 불이 나 공장 안 주거 공간에 있던 50대... 가재도구 등도 불에 탔다. 경찰과 소방 당국은 정확한 화재 원인과 구체적인 피해 규모를 확인하고 있다.",
+      "url": "https://www.kukinews.com/article/view/kuk202612010026",
+      "date": "Tue, 01 Dec 2026 09:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.tf.co.kr/read/national/2395282.htm": {
+      "title": "경산 공장 ·상주 고속도로서 잇단 화재 …1명 중상·차량 1대 전소",
+      "summary": "경북 경산과 상주에서 밤사이 공장 과 고속도로를 달리던 탱크로리 차량에서 잇따라 화재 가 발생해 1명이 중상을 입고 차량 1대가 전소됐다. 1일 경북 소방본부 등에 따르면 지난달 30일 오후 10시 27분쯤 경산시 압량읍...",
+      "url": "https://news.tf.co.kr/read/national/2395282.htm",
+      "date": "Tue, 01 Dec 2026 09:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.newsis.com/view/NISX20261201_0003889969": {
+      "title": "경산 압량읍 공장 서 불…50대 여성 중상",
+      "summary": "경북 경산의 한 공장 에서 불이 나 50대 여성이 중상을 입었다. 1일 경북 소방본부에 따르면 전날 오후... 2층 건물 1개동과 컨테이너 2개동 등을 태웠다. 경찰과 소방 당국은 정확한 화재 원인 등을 조사 중이다.",
+      "url": "https://www.newsis.com/view/NISX20261201_0003889969",
+      "date": "Tue, 01 Dec 2026 09:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.ttlnews.com/news/articleView.html?idxno=3168053": {
+      "title": "포항 폐기물업체 사망사고, 직원은 금고형·사업주는 미입건…\"안전시설...",
+      "summary": "대구 지법 포항지원 판결문에 따르면 사고는 지난해 4월 25일 오전 8시 40분쯤 이 업체 폐기물 처리장에서... 재판부는 지난 4월 두 사람에게 업무상과실치사 혐의 로 각각 금고 8개월에 집행유예 2년을 선고했다. 반면 판결문...",
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3168053",
+      "date": "Tue, 01 Dec 2026 09:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://thetracker.co.kr/View.aspx?No=4337051": {
+      "title": "KT는 연임 문턱 높였는데… 포스코 , 장인화 회장 연임 심사 공정성 논란",
+      "summary": "더트래커 장진 기­자 jjin@thetracker.co.kr 더트래커 = 장진 기자 포스코 그룹이 차기 회장 선임 절차에 대해... 1일 업계에 따르면 포스코 그룹과 KT는 경영권을 가진 특정 대주주가 없는 '소유분산기업'이다. 양사는 2023년 현직...",
+      "url": "https://thetracker.co.kr/View.aspx?No=4337051",
+      "date": "Tue, 01 Dec 2026 09:37:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.theguru.co.kr/news/article.html?no=110368": {
+      "title": "스페인 카탈루냐 경제사절단, 네이버·HD현대로보틱스· 포스코 와 AI·로...",
+      "summary": "HD현대로보틱스, 포스코 등을 방문했다. 무역투자청 서울·중국 상하이 사무소가 공동으로 주관한 프로그램... 포스코 의 포항제철소도 둘러봤다. 포항제철소는 AI와 빅데이터 등을 활용해 철강 생산 공정을 자동화하고...",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110368",
+      "date": "Tue, 01 Dec 2026 09:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE14WmFSNGRmY2J6Q1pqY0Nnb0hZN2dpTnhRcUt5VHdfakJSLUdkcEUxSjZsQ3lsb0Q5VnhkTW44d2JESVJZZ1VNbVNEb205VnBoQnZkQTd6SEF2RHZzOUZZSlF2RktnS3pucW1F?oc=5": {
+      "title": "포항 폐기물업체 사망사고, 직원은 금고형·사업주는 미입건…“안전시설 없었는데 책임 떠넘겨” - 퍼블릭뉴스통신",
+      "summary": "포항 폐기물업체 사망사고, 직원은 금고형·사업주는 미입건…“안전시설 없었는데 책임 떠넘겨” 퍼블릭뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14WmFSNGRmY2J6Q1pqY0Nnb0hZN2dpTnhRcUt5VHdfakJSLUdkcEUxSjZsQ3lsb0Q5VnhkTW44d2JESVJZZ1VNbVNEb205VnBoQnZkQTd6SEF2RHZzOUZZSlF2RktnS3pucW1F?oc=5",
+      "date": "Tue, 01 Dec 2026 00:27:58 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3915,41 +4014,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-01",
   "sent_articles": [
-    {
-      "url": "https://www.donga.com/news/Economy/article/all/20261117/135037292/2",
-      "title": "TYM, 올 3분기 질주… 영업이익 경쟁사 대동 의 12배",
-      "date": "Tue, 17 Nov 2026 09:58:00 +0900"
-    },
-    {
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=303837",
-      "title": "평화산업 , 수주 차종 판매 호조에 3분기 누적 영업익 117.9% 급증",
-      "date": "Tue, 17 Nov 2026 09:54:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6356316",
-      "title": "경북 포도 수출 7294만 달러…10월까지 전국 80.5%",
-      "date": "Tue, 17 Nov 2026 09:51:00 +0900"
-    },
-    {
-      "url": "https://www.kukinews.com/article/view/kuk202611170018",
-      "title": "경북 포도, 전국 수출액 80.5% 차지…1억 달러 수출 견인",
-      "date": "Tue, 17 Nov 2026 09:36:00 +0900"
-    },
-    {
-      "url": "https://www.etoday.co.kr/news/view/2649064",
-      "title": "예천 ‘시골잔대’ 건강식품, 베트남서 50만 달러 수출길 열었다",
-      "date": "Tue, 17 Nov 2026 09:28:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5084122",
-      "title": "경북 도, 전국 포도 수출 80.5% 차지…해외시장 개척 가속",
-      "date": "Tue, 17 Nov 2026 09:38:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5084126",
-      "title": "경산시, 중국·인도 무역사절단 파견…8490만 달러 수출상담 성과",
-      "date": "Tue, 17 Nov 2026 09:08:00 +0900"
-    },
     {
       "url": "https://sateconomy.co.kr/news/view/1065575144662386",
       "title": "포스코 홀딩스, 中·캐나다 철강·원료 법인 지분 2894억원 포스코 에 이전",
@@ -8514,6 +8578,36 @@
       "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170135",
       "title": "아파트 조명 교체 중 50대 추락 사…안전관리 주의 요망",
       "date": "Tue, 01 Dec 2026 08:38:00 +0900"
+    },
+    {
+      "url": "https://www.kukinews.com/article/view/kuk202612010026",
+      "title": "경산 공장 불길 3시간 만에 잡혀…50대 여성 심정지 상태 구조",
+      "date": "Tue, 01 Dec 2026 09:36:00 +0900"
+    },
+    {
+      "url": "https://news.tf.co.kr/read/national/2395282.htm",
+      "title": "경산 공장 ·상주 고속도로서 잇단 화재 …1명 중상·차량 1대 전소",
+      "date": "Tue, 01 Dec 2026 09:32:00 +0900"
+    },
+    {
+      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3168053",
+      "title": "포항 폐기물업체 사망사고, 직원은 금고형·사업주는 미입건…\"안전시설...",
+      "date": "Tue, 01 Dec 2026 09:28:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261201_0003889969",
+      "title": "경산 압량읍 공장 서 불…50대 여성 중상",
+      "date": "Tue, 01 Dec 2026 09:12:00 +0900"
+    },
+    {
+      "url": "https://www.theguru.co.kr/news/article.html?no=110368",
+      "title": "스페인 카탈루냐 경제사절단, 네이버·HD현대로보틱스· 포스코 와 AI·로...",
+      "date": "Tue, 01 Dec 2026 09:08:00 +0900"
+    },
+    {
+      "url": "https://thetracker.co.kr/View.aspx?No=4337051",
+      "title": "KT는 연임 문턱 높였는데… 포스코 , 장인화 회장 연임 심사 공정성 논란",
+      "date": "Tue, 01 Dec 2026 09:37:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8571,7 +8665,7 @@
     "2026-11-28": 3,
     "2026-11-29": 7,
     "2026-11-30": 10,
-    "2026-12-01": 2
+    "2026-12-01": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
