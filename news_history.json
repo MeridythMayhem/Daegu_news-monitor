@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.hidomin.com/news/articleView.html?idxno=729872": "2026-11-17T21:02:38.400973+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091207": "2026-11-17T21:02:38.400973+09:00",
     "https://www.vegannews.co.kr/news/article.html?no=406677": "2026-11-17T22:10:17.486126+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=565667": "2026-11-17T22:10:17.486126+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=565623": "2026-11-17T22:10:17.486126+09:00",
@@ -898,11 +896,11 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092774": "2026-12-01T19:09:28.177020+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A": "2026-12-01T20:11:40.330415+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173": "2026-12-01T20:11:40.330415+09:00",
-    "http://www.fieldnews.kr/news/articleView.html?idxno=33575": "2026-12-01T21:08:59.910322+09:00"
+    "http://www.fieldnews.kr/news/articleView.html?idxno=33575": "2026-12-01T21:08:59.910322+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaDZ4RjRtWWtwaUJVSzRwYWtZX1FjR2NueURpSmJXU0JXWXRFVXRwSkZnZnZxUE04NFFEVklSSW54NWtTWmVPblA3UnpTaEtQQndKWWlhX0pLME5jdXJLWUdiOWtuZDhx?oc=5": "2026-12-01T22:09:41.207316+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567047": "2026-12-01T22:09:41.207316+09:00"
   },
   "titles": {
-    "4beb74178c19f02f7f453c69c1f0a8f3a4d8b63f8b71925a9c0c30557832ab8c": "2026-11-17T21:02:38.400973+09:00",
-    "016c5730a08e2e3439e7bfc9a1cfc224a6d3aceb3d28e07d8298187b17a3b968": "2026-11-17T21:02:38.400973+09:00",
     "85c68aa3a9e9d7bf1825a8905bda389e76fa9b21db7c8ef60febefc71cfeb4c4": "2026-11-17T22:10:17.486126+09:00",
     "44a3da947fadadace511efc751c3e44a967728004ca41118be2e07ccfca6fe59": "2026-11-17T22:10:17.486126+09:00",
     "01c374f75e8dd168e08cc85c57bbd1819fa6e778330da20c12374238b012f61a": "2026-11-17T22:10:17.486126+09:00",
@@ -1799,7 +1797,9 @@
     "2774d9c2dc4ea9c25974ea2eb3a037710105ad2edfdc504df6421a0825cb080c": "2026-12-01T19:09:28.177020+09:00",
     "1d27e5df53ce907a9307bf877dff9b634ecb26ac4fffb94ed09e098cb620d976": "2026-12-01T20:11:40.330415+09:00",
     "76a18da67e911596ce82fb8d2bf2549c7c878d393f98c96fbdbb57f8d4cc5f85": "2026-12-01T20:11:40.330415+09:00",
-    "d6b0b374df52cd3c36647ab66fd1b6d710f93ffaa65455d163fecb0b6f33dff0": "2026-12-01T21:08:59.910322+09:00"
+    "d6b0b374df52cd3c36647ab66fd1b6d710f93ffaa65455d163fecb0b6f33dff0": "2026-12-01T21:08:59.910322+09:00",
+    "2270d8009ef7e7a3a97fb8d7ffdc34a055d7a785e89f9c60843ea1186f58aed4": "2026-12-01T22:09:41.207316+09:00",
+    "8d7f07a2051099b67db5eea627bacc927d0f0c6781d391f3e8c490516bc67e0d": "2026-12-01T22:09:41.207316+09:00"
   },
   "pending": {},
   "ai": {
@@ -1810,36 +1810,10 @@
     "2026-11-28": 3,
     "2026-11-29": 7,
     "2026-11-30": 13,
-    "2026-12-01": 13
+    "2026-12-01": 15
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566769": {
-      "title": "경북 교육청, 메이커교육관 이전 건립 본격화",
-      "summary": "경북 교육청은 디지털 대전환 시대에 대응하고 미래교육 기반을 강화하기 위해 이전 건립 을 추진하고 있다. 이번 협의회에서는 학생들의 창작·탐구 활동을 고려한 공간 구성과 동선, 다양한 메이커 활동이 가능한 유연한...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566769",
-      "date": "Sun, 29 Nov 2026 21:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://imnews.imbc.com/news/2026/society/article/6869507_36918.html": {
-      "title": "경북 경산 식품 공장 화재 로 전소‥2시간 반 만에 큰 불길 잡아",
-      "summary": "오늘 오후 5시 반쯤 경북 경산시 진량읍의 한 식품가공 공장 에 불이 나 2시간 반 여 만에 큰 불길이... 이 불로 현재까지 다친 사람은 없지만, 2층 규모의 공장 건물이 모두 탔습니다. 경찰과 소방당국은 정확한 화재 원인을...",
-      "url": "https://imnews.imbc.com/news/2026/society/article/6869507_36918.html",
-      "date": "Sun, 29 Nov 2026 21:11:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.ajunews.com/view/20261130011739374": {
       "title": "경주시, 내년 예산 2조2200억원 편성…포스트 APEC·미래산업 투자 확대",
       "summary": "체육센터 건립 을 추진한다. 청년 주거와 취·창업 지원도 강화해 지역 정착을 유도할 계획이다. 교통망 확충을 위해 외동~울산 국도 7호선 확장 등 권역별 도로망을 정비하고 대구· 경북 및 동남권 광역전철망 구축을...",
@@ -4362,6 +4336,45 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567047": {
+      "title": "HS화성, 서울 수주로 입증된 '에크라', 대구 첫선",
+      "summary": "궁전맨션, 대구 랜드마크로 조성 조경 브랜드 '에버스케이프' 접목 환기시스템·층간소음 알리미 등 첨단... 화성은 1958년 창업 이래 전국에 약 8만 6천 호를 건립 해 온 주택사업 경험과 시공 노하우를 바탕으로 국내...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567047",
+      "date": "Tue, 01 Dec 2026 21:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ksmnews.co.kr/news/view.php?idx=631851": {
+      "title": "포항 시, 3조2천억원 규모 AI 데이터센터 2단계 투자협약 체결",
+      "summary": "포항 시가 3조2천억원의 건축비가 투입되는 260MW급 인공지능(AI) 데이터센터 건립 투자를 끌어내며, 기존 1단계(40MW)를 합쳐 총 300MW 규모의 핵심 AI 연산 거점으로 거듭나게 됐다.1일 시에 따르면 이날 네오AI클라우드...",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=631851",
+      "date": "Tue, 01 Dec 2026 21:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaDZ4RjRtWWtwaUJVSzRwYWtZX1FjR2NueURpSmJXU0JXWXRFVXRwSkZnZnZxUE04NFFEVklSSW54NWtTWmVPblA3UnpTaEtQQndKWWlhX0pLME5jdXJLWUdiOWtuZDhx?oc=5": {
+      "title": "포항시, 3조 2천억 원 AI 데이터센터 투자 유치···대한민국 AI 산업 거점 도약 - 시사코리아저널",
+      "summary": "포항시, 3조 2천억 원 AI 데이터센터 투자 유치···대한민국 AI 산업 거점 도약 시사코리아저널",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaDZ4RjRtWWtwaUJVSzRwYWtZX1FjR2NueURpSmJXU0JXWXRFVXRwSkZnZnZxUE04NFFEVklSSW54NWtTWmVPblA3UnpTaEtQQndKWWlhX0pLME5jdXJLWUdiOWtuZDhx?oc=5",
+      "date": "Tue, 01 Dec 2026 12:26:36 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4389,21 +4402,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-01",
   "sent_articles": [
-    {
-      "url": "https://www.vegannews.co.kr/news/article.html?no=406677",
-      "title": "피에이치에이 3분기 영업이익 84억6000만원, 11.2% 감소",
-      "date": "Tue, 17 Nov 2026 21:54:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565667",
-      "title": "대구 수성못 수상공연장 건립 , 예상 웃도는 땅값에 '골머리'",
-      "date": "Tue, 17 Nov 2026 21:34:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565623",
-      "title": "경북 도, 포도 수출 '1억 달러 시대' 견인",
-      "date": "Tue, 17 Nov 2026 21:24:00 +0900"
-    },
     {
       "url": "https://www.ekn.kr/web/view.php?key=20261118027461227",
       "title": "에스엘 , 원재료 가격 상승에 수익성 부담…목표가 하향 [NH투자증권]",
@@ -8873,6 +8871,16 @@
       "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33575",
       "title": "안덕수 신임 국세청 장, 2일 오후 취임식…'안덕수호' 공식 출범",
       "date": "Tue, 01 Dec 2026 20:18:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaDZ4RjRtWWtwaUJVSzRwYWtZX1FjR2NueURpSmJXU0JXWXRFVXRwSkZnZnZxUE04NFFEVklSSW54NWtTWmVPblA3UnpTaEtQQndKWWlhX0pLME5jdXJLWUdiOWtuZDhx?oc=5",
+      "title": "포항시, 3조 2천억 원 AI 데이터센터 투자 유치···대한민국 AI 산업 거점 도약 - 시사코리아저널",
+      "date": "Tue, 01 Dec 2026 12:26:36 GMT"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567047",
+      "title": "HS화성, 서울 수주로 입증된 '에크라', 대구 첫선",
+      "date": "Tue, 01 Dec 2026 21:24:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8930,7 +8938,7 @@
     "2026-11-28": 3,
     "2026-11-29": 7,
     "2026-11-30": 10,
-    "2026-12-01": 8
+    "2026-12-01": 9
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
