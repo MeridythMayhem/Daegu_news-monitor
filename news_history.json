@@ -1,12 +1,5 @@
 {
   "sent": {
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=884300": "2026-11-17T19:09:12.106954+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=95758": "2026-11-17T19:09:12.106954+09:00",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=884163": "2026-11-17T19:09:12.106954+09:00",
-    "http://www.finomy.com/news/articleView.html?idxno=266963": "2026-11-17T19:09:12.106954+09:00",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbmZuWU9OMVZWZGJUYk9Zc0ZoVUZPYVRXTGdiWnE2eVNMWnJWZUVld1Z5RU40RHRSdENIZjVNNXR2OFI4UmhrNThlQVk0QlFpTTJGUTc0N0FoTllUN1dLV29SN2kyTi1JWGlzVUV4M2ZJeTZYMm5qVHVHc1VleFZRSHFzWmpVZkZJd25RWnpXRE5wcE9RMVlOdTFhS2doUl9wMTFWNXV3NzNXOG5iak1nZGNWYXFmazhhYzBvdEQ5eFJiTDQ3ellqRHVHclFCWElweUJJ?oc=5": "2026-11-17T19:09:12.106954+09:00",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LbHpQRVVMYThteklDUTl3cHF1eUJKdFB0Vk45LU84MTZFQ1BkcGJlNkU1LTNKeFRsQTNBMHNERjdQVzYwNHVFY2hYa25kbm5fVW1YZERtZWdTdDY4SWtKd1NfYnNkbEVSSVBhSXNjc2UwSXA2Y2pmN1NsVXU?oc=5": "2026-11-17T19:09:12.106954+09:00",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YQy1tdDM5U2JzTHQ4VC02VHRjeTNqWkRHT1NMa2lhRmdXbTZzSUhXNEI0RmwxQmVrd2VBV1FmWHFPYlhvNXM2Zm00LVpIdmRhWDdzQnpLaTZiTkU?oc=5": "2026-11-17T19:09:12.106954+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091162": "2026-11-17T20:15:52.040137+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=729872": "2026-11-17T21:02:38.400973+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091207": "2026-11-17T21:02:38.400973+09:00",
@@ -903,16 +896,11 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=632365": "2026-12-01T19:09:28.177020+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3768828": "2026-12-01T19:09:28.177020+09:00",
     "http://www.gndomin.com/news/articleView.html?idxno=499235": "2026-12-01T19:09:28.177020+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092774": "2026-12-01T19:09:28.177020+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092774": "2026-12-01T19:09:28.177020+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A": "2026-12-01T20:11:40.330415+09:00",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173": "2026-12-01T20:11:40.330415+09:00"
   },
   "titles": {
-    "04e1e8378415db99522af385bdc90ee6094e6af4c6969d6186f76438388d3a75": "2026-11-17T19:09:12.106954+09:00",
-    "cd654059c7177da69386b4f072010b88ea24321928bee4c96f344be70329f92c": "2026-11-17T19:09:12.106954+09:00",
-    "37994b875ce6d840a30793641b27621dbc83fe7eac2c1a42fa2456c3f58779f6": "2026-11-17T19:09:12.106954+09:00",
-    "593ad66bf0c762aa18e4f43a339dd7ad8a57a12e8ae94e2b34ea1e71ec5142eb": "2026-11-17T19:09:12.106954+09:00",
-    "a97b5ccdeb831786ecfdecad2dc56f44ff976f994de93b5ecf5a187e180b93da": "2026-11-17T19:09:12.106954+09:00",
-    "edb3ccbdd2535e7d74895eae7ffbe042767aed58b783c1540703c2fb2e97cf9d": "2026-11-17T19:09:12.106954+09:00",
-    "006b1933e202eca21d6e1d70132694e8b77ffcbae1bd116c9cfe5b37584e632c": "2026-11-17T19:09:12.106954+09:00",
     "41f39caad79aac16a71a285abd482f37af34acbad78ea21e44d16520e367ca67": "2026-11-17T20:15:52.040137+09:00",
     "4beb74178c19f02f7f453c69c1f0a8f3a4d8b63f8b71925a9c0c30557832ab8c": "2026-11-17T21:02:38.400973+09:00",
     "016c5730a08e2e3439e7bfc9a1cfc224a6d3aceb3d28e07d8298187b17a3b968": "2026-11-17T21:02:38.400973+09:00",
@@ -1809,7 +1797,9 @@
     "8a686be52d77d5f8a992cba0befe9b73b0d9fbab69814b4320b2a05265fb5bd6": "2026-12-01T19:09:28.177020+09:00",
     "cc1cb21b07df3896c5e84392026b823023586e0151068c3dc76c69ddc7d146b8": "2026-12-01T19:09:28.177020+09:00",
     "870faf31328672833cc54fb13d2e6f71ba5a137bd844af7364ad9d52ae3c7efd": "2026-12-01T19:09:28.177020+09:00",
-    "2774d9c2dc4ea9c25974ea2eb3a037710105ad2edfdc504df6421a0825cb080c": "2026-12-01T19:09:28.177020+09:00"
+    "2774d9c2dc4ea9c25974ea2eb3a037710105ad2edfdc504df6421a0825cb080c": "2026-12-01T19:09:28.177020+09:00",
+    "1d27e5df53ce907a9307bf877dff9b634ecb26ac4fffb94ed09e098cb620d976": "2026-12-01T20:11:40.330415+09:00",
+    "76a18da67e911596ce82fb8d2bf2549c7c878d393f98c96fbdbb57f8d4cc5f85": "2026-12-01T20:11:40.330415+09:00"
   },
   "pending": {},
   "ai": {
@@ -1824,19 +1814,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": {
-      "title": "한수원, 체코 두코바니 원전 건설소 개소…2029년 착공 준비",
-      "summary": "한국수력원자력 이 팀코리아와 함께 체코 두코바니 신규원전 건설의 현지 실행력을 끌어올리며 글로벌 원전 수출의 본궤도에 올랐다. 최일경 사업총괄부사장이 직접 체코를 찾아 발주사와 정부 고위 인사를 면담하고...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516",
-      "date": "Sun, 29 Nov 2026 19:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.newsis.com/view/NISX20261129_0003887828": {
       "title": "경산 식품가공 공장 서 화재 …건물 1동 전소",
       "summary": "29일 오후 5시32분께 경북 경산시 진량읍 북리 한 식품 가공 공장 에서 화재 가 났다. 소방당국은 인력과 장비를 투입해 오후 7시53분께 불길을 잡았다. 이 불로 일반철골구조 2층 공장 건물 1개 동이 전소됐다. 인명피해는...",
@@ -4385,6 +4362,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A": {
+      "title": "[뉴스초대석] 국립경국대, 경북 국립의대 신설 확정…의미와 기대 효과...",
+      "summary": "경북 은 넓은 면적에 비해 의료 접근성 문제가 꾸준히 제기돼 왔는데요. 이번 의대 신설이 경북 지역 의료에... 또 건립 비용 마련 등 과제가 많습니다. 어떻게 준비해 나갈 계획입니까? [앵커] 지역 의료인력의 안정적인...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A",
+      "date": "Tue, 01 Dec 2026 19:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173": {
+      "title": "AI 반도체 투자 열기 확산…한미반도체·코세스· 이수페타시스 '눈에 띄...",
+      "summary": "이수페타시스 와 티엘비는 AI 서버 및 고성능 반도체에 필요한 기판 수요 확대 기대가 부각됐다. 한미반도체와 SFA반도체, 피에스케이홀딩스, 두산테스나, 네패스, 네패스아크 등 후공정 관련 기업들도 강세를 나타냈다....",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173",
+      "date": "Tue, 01 Dec 2026 19:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4412,11 +4415,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-01",
   "sent_articles": [
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091162",
-      "title": "경북 포도 수출, 10월까지 7294만 달러…전국의 80.5% 차지",
-      "date": "Tue, 17 Nov 2026 19:30:00 +0900"
-    },
     {
       "url": "https://www.hidomin.com/news/articleView.html?idxno=729872",
       "title": "포항 철강경기 2년 침체 딛고 반등 조짐… 설비투자는 뒷걸음질",
@@ -8896,6 +8894,16 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092774",
       "title": "포항시, 3조 2천억 원 규모 AI 데이터센터 2단계 투자협약",
       "date": "Tue, 01 Dec 2026 18:06:00 +0900"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A",
+      "title": "[뉴스초대석] 국립경국대, 경북 국립의대 신설 확정…의미와 기대 효과...",
+      "date": "Tue, 01 Dec 2026 19:30:00 +0900"
+    },
+    {
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173",
+      "title": "AI 반도체 투자 열기 확산…한미반도체·코세스· 이수페타시스 '눈에 띄...",
+      "date": "Tue, 01 Dec 2026 19:18:00 +0900"
     }
   ],
   "brief_articles": [
