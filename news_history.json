@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091339": "2026-11-18T20:09:06.305745+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3756258": "2026-11-18T20:09:06.305745+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=630181": "2026-11-18T21:09:04.234023+09:00",
     "http://www.phmbc.co.kr/www/news/desk_news?idx=205499&mode=view": "2026-11-18T21:09:04.234023+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091346": "2026-11-18T21:09:04.234023+09:00",
@@ -916,11 +914,11 @@
     "https://biz.heraldcorp.com/article/10957246?ref=naver": "2026-12-02T20:09:37.874020+09:00",
     "https://www.donga.com/news/Economy/article/all/20261202/135133509/1": "2026-12-02T20:09:37.874020+09:00",
     "https://www.sentv.co.kr/article/view/sentv202612020233": "2026-12-02T20:09:37.874020+09:00",
-    "https://www.segye.com/newsView/20261202519243?OutUrl=naver": "2026-12-02T20:09:37.874020+09:00"
+    "https://www.segye.com/newsView/20261202519243?OutUrl=naver": "2026-12-02T20:09:37.874020+09:00",
+    "https://www.dailian.co.kr/news/view/1722712/?sc=Naver": "2026-12-02T21:09:36.660867+09:00",
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": "2026-12-02T21:09:36.660867+09:00"
   },
   "titles": {
-    "9e80494a2a606aa30c7f479b9f229fab36c92d5e37dbf4e2753b0b88e00be470": "2026-11-18T20:09:06.305745+09:00",
-    "6bfc45bdb6c076de339891321917bc91e4c9373ed4f379370a5382fded7bf937": "2026-11-18T20:09:06.305745+09:00",
     "3f0c7b219490c199f024b2d08024188771645ea58fcb1ae777e5f4b6dcd4eba1": "2026-11-18T21:09:04.234023+09:00",
     "ddc97a8857d1691ea022f231d378f79ec3fb68e484e273f9cd17bcf94635ac7c": "2026-11-18T21:09:04.234023+09:00",
     "73dc2fbdc7bd62908db4e8c56a27e2da6bba07f3a925a68cc4fa158d3dd0313f": "2026-11-18T21:09:04.234023+09:00",
@@ -1835,7 +1833,9 @@
     "d40ae3bf669f8ce0014b42a42c4a15f674b2482326a8102d22be703f7379cea6": "2026-12-02T20:09:37.874020+09:00",
     "60b65f48f3f32a592671fb01300b4ec902f569d28a672dae45c89d68df0031ca": "2026-12-02T20:09:37.874020+09:00",
     "de3c050886c0b78120f7c5bb1c5d78d4a0866a991799839437a16db6c8733a63": "2026-12-02T20:09:37.874020+09:00",
-    "232d9031da0469ae8a4022f0dbfe4b0d5f79506976d7c03951e38b8fa74435c4": "2026-12-02T20:09:37.874020+09:00"
+    "232d9031da0469ae8a4022f0dbfe4b0d5f79506976d7c03951e38b8fa74435c4": "2026-12-02T20:09:37.874020+09:00",
+    "e9daae6faa7e2ec90da73c6919fd3888e0d169be7ef5302b3ceb32934f9c7910": "2026-12-02T21:09:36.660867+09:00",
+    "be1c25a996cd55a9ae934803b1637dd574d8b722011410b319c7e6dc23bb0cd0": "2026-12-02T21:09:36.660867+09:00"
   },
   "pending": {},
   "ai": {
@@ -1846,36 +1846,10 @@
     "2026-11-29": 7,
     "2026-11-30": 13,
     "2026-12-01": 15,
-    "2026-12-02": 13
+    "2026-12-02": 14
   },
   "cursor": 0,
   "archive": {
-    "https://dgmbc.com/NewsArticle/876142": {
-      "title": "대구 시 정책 '실효성' 의문···규제 혁신·조직 신설 등 변화 촉구",
-      "summary": "◀리포트▶ 대구 시의회는 대구 시가 산업의 AI 전환을 추진하고 있지만, 정작 기업이 체감하지 못한다고 꼬집었습니다. 수성 알파 시티와 AI 로봇 글로벌 혁신 특구, 테크노폴리스 , 국가 로봇 테스트 필드 등 다양한 실증...",
-      "url": "https://dgmbc.com/NewsArticle/876142",
-      "date": "Mon, 30 Nov 2026 20:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS3BSVF9DTFlQRzUwTE83VGdyTnA4T0doQTVyLU1ZUW5GQ2JWZkhES0U1UkY0dklBekxGVTBkblRScTBsUzBEV0Vkc092aUxTYXNiOVh5bHIxUTVESHBuVjcwTjV1YTVMTU01cm4zb3FXUEdXaEpDdzhyb1c3bWxZUjV6U0xiWmY4MHlaajN5SkRmNjd2cURoeS1DRXdZbC1DcmMybUZxaDdFV1ZPNnA4ZFRuUQ?oc=5": {
-      "title": "Nine-month operating cash flow fell to KRW 1.74T at POSCO Holdings (PKX) even as profit rose. - Stock Titan",
-      "summary": "Nine-month operating cash flow fell to KRW 1.74T at POSCO Holdings (PKX) even as profit rose. Stock Titan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS3BSVF9DTFlQRzUwTE83VGdyTnA4T0doQTVyLU1ZUW5GQ2JWZkhES0U1UkY0dklBekxGVTBkblRScTBsUzBEV0Vkc092aUxTYXNiOVh5bHIxUTVESHBuVjcwTjV1YTVMTU01cm4zb3FXUEdXaEpDdzhyb1c3bWxZUjV6U0xiWmY4MHlaajN5SkRmNjd2cURoeS1DRXdZbC1DcmMybUZxaDdFV1ZPNnA4ZFRuUQ?oc=5",
-      "date": "Mon, 30 Nov 2026 11:04:08 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682": {
       "title": "멈췄던 의성 공장 다시 돈다…소담푸드 33억 투자 ·18명 채용",
       "summary": "가동을 멈췄던 경북 의성 단밀농공단지의 한 공장이 다시 문을 열었다. 칠곡에서 생산시설을 옮긴 곡물 가공식품 제조기업이 투자협약 체결 4개월여 만에 약 33억원을 투자 하고 신규 인력 채용과 지역 농산물 구매에...",
@@ -5126,6 +5100,58 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.dailian.co.kr/news/view/1722712/?sc=Naver": {
+      "title": "안덕수 국세청 장 취임…“악의적 고액·상습 체납 끝까지 추적”",
+      "summary": "안덕수 제28대 국세청 장이 2일 취임하면서 민생 중심 세정 혁신과 불공정 탈세 엄단을 국세행정 주요 과제로... 관행적으로 수행하던 불필요한 업무를 줄이고 격무부서 인력 보강과 부서 간 업무 조정, 공정한 인사 운영 등을...",
+      "url": "https://www.dailian.co.kr/news/view/1722712/?sc=Naver",
+      "date": "Wed, 02 Dec 2026 20:09:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.newsinside.kr/news/articleView.html?idxno=5062458": {
+      "title": "포스코 노사, 창사 첫 파업 진통 끝에 임금협상 마무리",
+      "summary": "포스코 노사가 창사 이후 첫 파업과 잠정합의안 부결 등 우여곡절 끝에 5개월여간 이어진 올해 임금교섭을 마무리했다. 포스코 는 2일 서울 강남구 포스코 센터에서 '2026년 단체교섭 조인식'을 개최했다고 밝혔다. 이날...",
+      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5062458",
+      "date": "Wed, 02 Dec 2026 20:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": {
+      "title": "포스코 노사, '상생과 화합으로 철강 위기 돌파'... 단체교섭 조인식 성...",
+      "summary": "포스코 (대표이사 이희근) 노사는 2일 '2026년 단체교섭 조인식'을 공식 개최하고 지난 5개월여 간 이어온 단체교섭 대장정에 성공적인 마침표를 찍었다고 밝혔다. 이날 열린 조인식 현장에는 이희근 포스코 대표이사와...",
+      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517598",
+      "date": "Wed, 02 Dec 2026 20:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.s-journal.co.kr/news/articleView.html?idxno=45909": {
+      "title": "포스코 , 첫 파업 진통 끝 노사 교섭 마무리… 기본급 2.6% 인상",
+      "summary": "포스코 가 창사 이래 첫 파업과 잠정합의안 부결 등 진통을 겪었던 올해 노사 교섭을 마무리했다. 노사는 경영 불확실성을 해소하고 철강산업 경쟁력 회복에 힘을 모으기로 했다. 포스코 는 2일 서울 강남구...",
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=45909",
+      "date": "Wed, 02 Dec 2026 20:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5153,21 +5179,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-02",
   "sent_articles": [
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=630181",
-      "title": "포항 영일대에 28층 ‘4성급 특급호텔’ 건립 본격화",
-      "date": "Wed, 18 Nov 2026 21:00:00 +0900"
-    },
-    {
-      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205499&mode=view",
-      "title": "임금 체불하고 수사 불응한 사업주 체포",
-      "date": "Wed, 18 Nov 2026 20:42:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091346",
-      "title": "포항시 수출지원센터, 지역 6개 기업 화상 수출상담 성과 점검",
-      "date": "Wed, 18 Nov 2026 20:22:00 +0900"
-    },
     {
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565807",
       "title": "출근 안 한 친형에 '억대 급여' ... 경주 아스콘사 대표 배임 의혹",
@@ -9727,6 +9738,16 @@
       "url": "https://www.segye.com/newsView/20261202519243?OutUrl=naver",
       "title": "포스코 노사, 철강위기 극복에 ‘맞손’…단체교섭 조인식 개최",
       "date": "Wed, 02 Dec 2026 19:02:00 +0900"
+    },
+    {
+      "url": "https://www.dailian.co.kr/news/view/1722712/?sc=Naver",
+      "title": "안덕수 국세청 장 취임…“악의적 고액·상습 체납 끝까지 추적”",
+      "date": "Wed, 02 Dec 2026 20:09:00 +0900"
+    },
+    {
+      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517598",
+      "title": "포스코 노사, '상생과 화합으로 철강 위기 돌파'... 단체교섭 조인식 성...",
+      "date": "Wed, 02 Dec 2026 20:20:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9784,7 +9805,7 @@
     "2026-11-29": 7,
     "2026-11-30": 10,
     "2026-12-01": 9,
-    "2026-12-02": 9
+    "2026-12-02": 10
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
