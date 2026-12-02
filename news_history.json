@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=565807": "2026-11-18T22:09:18.176090+09:00",
-    "https://www.insight.co.kr/news/582640": "2026-11-18T22:09:18.176090+09:00",
-    "https://www.farminsight.net/news/articleView.html?idxno=17231": "2026-11-18T22:09:18.176090+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3756274": "2026-11-18T22:09:18.176090+09:00",
     "https://www.newsis.com/view/NISX20261118_0003873414": "2026-11-19T09:09:04.930523+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=505709": "2026-11-19T09:09:04.930523+09:00",
     "https://www.sidae.com/article/2026111820215516641": "2026-11-19T09:09:04.930523+09:00",
@@ -918,10 +914,6 @@
     "https://www.polinews.co.kr/news/articleView.html?idxno=749844": "2026-12-02T22:09:15.230321+09:00"
   },
   "titles": {
-    "0131a4c60361c3d5faf1b07189bd7bec25dabfb293270569ababc254ebe5c0bf": "2026-11-18T22:09:18.176090+09:00",
-    "98ff1957ae23db309496cbcba954ab1ca898f2266ac7855f6138c2272a90ed81": "2026-11-18T22:09:18.176090+09:00",
-    "dee92b87974efe24b0a5b3d2719ac41862550e88aa459c36e2afa16277a3c37e": "2026-11-18T22:09:18.176090+09:00",
-    "f35b22ad38e052b77c428fa09d9e6765e908b79b5eaa52ebaf3420a4578c7e8b": "2026-11-18T22:09:18.176090+09:00",
     "7b9ade2c5cd6916909da9f0ebe36080286cb27cb739dc43f8e27eaa6324b7de9": "2026-11-19T09:09:04.930523+09:00",
     "b69de0ab8583d623e4251b728df356260a068a252beafc0419e2c7e95521a96e": "2026-11-19T09:09:04.930523+09:00",
     "087a18968ab09bedad4328cbdf7cff7228e39abcd576bc702f402b66af95ee39": "2026-11-19T09:09:04.930523+09:00",
@@ -1848,19 +1840,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5": {
-      "title": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared - Minichart",
-      "summary": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared Minichart",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5",
-      "date": "Mon, 30 Nov 2026 13:19:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
     "https://www.seoul.co.kr/news/society/2026/12/01/20261201500010?wlog_tag3=naver": {
       "title": "경산시 다용도 공장 서 불…50대 여성 중상",
       "summary": "경북 경산시의 다용도 공장 에서 불이 나 관계자 1명이 중상을 입는 사고가 났다. 1일 경산시 등에 따르면... 모두 태운 뒤 3시간여 만인 이날 오전 1시 47분쯤 모두 꺼졌다. 소방 당국은 정확한 화재 원인을 조사하고 있다.",
