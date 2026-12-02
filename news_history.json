@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://daily.hankooki.com/news/articleView.html?idxno=1426323": "2026-11-18T10:09:27.593500+09:00",
-    "https://www.kbmaeil.com/article/20261118500086": "2026-11-18T10:09:27.593500+09:00",
     "https://www.nocutnews.co.kr/news/6608642": "2026-11-18T11:06:25.900902+09:00",
     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVMWdMWUZPLVhzNTU0dUVfdldoTXBHSVdWdTVEcFY3MUw5TUtWMURIZnduTmktZEZFNzhZak5yNTdmb2pHVE51Y0x6Z3RvWG93T0dyUHp1Q3piTkVlMVZ0blNNXzNFUGJpT1Ixd2Z0dEc4cVVSemswUExwR2lqQQ?oc=5": "2026-11-18T11:06:25.900902+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5084631": "2026-11-18T11:06:25.900902+09:00",
@@ -908,11 +906,19 @@
     "https://biz.heraldcorp.com/article/10956196?ref=naver": "2026-12-02T10:10:08.462063+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=562946": "2026-12-02T10:10:08.462063+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BWE1UUldORXdicUNfRkZ2dnZBUWZyNHhPd2pfLUV5OUVJNlpSaU1uM0pqNjZ6RF9WcUdjMkJIT19aV1AzMUNmem50X0RkaGJkMlhjYlVBWEdtN3BKR2I4cFNTV1pJQnpha05sSmF3?oc=5": "2026-12-02T10:10:08.462063+09:00",
-    "https://www.tournews21.com/news/articleView.html?idxno=149689": "2026-12-02T10:10:08.462063+09:00"
+    "https://www.tournews21.com/news/articleView.html?idxno=149689": "2026-12-02T10:10:08.462063+09:00",
+    "https://www.cstimes.com/news/articleView.html?idxno=730317": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.newspim.com/news/view/20261202000474": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.etoday.co.kr/news/view/2655688": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.ajunews.com/view/20261202095834469": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.widedaily.com/news/articleView.html?idxno=305291": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.lcnews.co.kr/news/articleView.html?idxno=212401": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.lawissue.co.kr/view.php?ud=20261202102823407567191f6c6e_12": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.e-science.co.kr/news/articleView.html?idxno=141242": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.newsis.com/view/NISX20261202_0003891961": "2026-12-02T11:09:03.647476+09:00",
+    "https://www.newsis.com/view/NISX20261202_0003891948": "2026-12-02T11:09:03.647476+09:00"
   },
   "titles": {
-    "e2a7a246800430458a1f84ac3d90d0d42cc9f5a9e0fb0e41394cecfdc0fe1b5e": "2026-11-18T10:09:27.593500+09:00",
-    "6b5ceede1002897361c9b84686dd913b230fcd41b7d53f5a5225fe783cd8b076": "2026-11-18T10:09:27.593500+09:00",
     "a52999255c00f5f437719324f74264c79f6d331bbccb1941b56370b7abd590a3": "2026-11-18T11:06:25.900902+09:00",
     "541ddd38fa77054fffa494626a29da071c6a9c95c63e69f5344d2f05bf5ebf9c": "2026-11-18T11:06:25.900902+09:00",
     "04b33530c4431c5d65d5d2d9b979e6bd289556c0dae8feb9c85003ae255bf4f4": "2026-11-18T11:06:25.900902+09:00",
@@ -1819,23 +1825,19 @@
     "73c2108ef081ba5a7c6af90c2be40ee0803a4570e83f9986a2fc3297e11bbfac": "2026-12-02T10:10:08.462063+09:00",
     "2596a0e9ec4ce9179860b7e482ecebf2c05652dc8c99c0bf33f20ee9dc2dd8a9": "2026-12-02T10:10:08.462063+09:00",
     "a0b829a6fd38304642eebe3488f82a17e966d658e5f9133850fadb99de4949a8": "2026-12-02T10:10:08.462063+09:00",
-    "e0edb616b0bc03cb8c1db86bac361bf0b3fc3778ba95936bf5abb09377aa674e": "2026-12-02T10:10:08.462063+09:00"
+    "e0edb616b0bc03cb8c1db86bac361bf0b3fc3778ba95936bf5abb09377aa674e": "2026-12-02T10:10:08.462063+09:00",
+    "fcb513e1d532d1c69c60a41318542cb28ec7861d66dd326fe4fe1bd27c17383b": "2026-12-02T11:09:03.647476+09:00",
+    "b60ec57bad1c18cd1b158c5af1d86f9578f2cd2fe5edfcb3b89976d9fe346c60": "2026-12-02T11:09:03.647476+09:00",
+    "6cf0e9161a6dbd943926c477bc4a78a1c0bffb80395ed4233076c1cd04b3bb73": "2026-12-02T11:09:03.647476+09:00",
+    "9a82bcf87d30882e427cc45c4921c8d8d412cb6121647a9514bc7a9abcfc3b58": "2026-12-02T11:09:03.647476+09:00",
+    "2f550e0537b4ea7272e72b1487fce398bdb7905499daf71aef07ca7ad14f44dd": "2026-12-02T11:09:03.647476+09:00",
+    "1bce3b086b4a7483b56134a86d39553dc8b0a74b631758b5652caf9fd3650063": "2026-12-02T11:09:03.647476+09:00",
+    "f4bfa5a0bb878bd2ca254d2ea8a4fc4aa42a7ad701537d8f16059153370aaa3e": "2026-12-02T11:09:03.647476+09:00",
+    "e8c840f22dae068601969df9d84cafb70d49d30f0bd3054af27da9f2cb22a12b": "2026-12-02T11:09:03.647476+09:00",
+    "8b55b5fa41dfbea7d8a193bca24f3a7d07fcd9dea5051079e24a9e0e54af7717": "2026-12-02T11:09:03.647476+09:00",
+    "df29278f258769bc3e3761bd66aa7d2f88c8b66a82b6323a3287cd5a5d82f3a9": "2026-12-02T11:09:03.647476+09:00"
   },
-  "pending": {
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NnRfcDExY0phN0VfeXhHOUNIQzZXR19TT2FhZUZxaFJRRTRKZDZKdW1sZVFCVDRBd3JEaFpoOVF4UVdFMkY3NUtSNHV5Mk5nT1puMGluRUxTWmxMNjNQc0dmWDhfV3FY?oc=5": {
-      "title": "단일 프로젝트 역대 최대…오텍캐리어, 구미 AI 데이터센터 1000억원 규모 수주 - www.ebn.co.kr",
-      "summary": "단일 프로젝트 역대 최대…오텍캐리어, 구미 AI 데이터센터 1000억원 규모 수주 www.ebn.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3NnRfcDExY0phN0VfeXhHOUNIQzZXR19TT2FhZUZxaFJRRTRKZDZKdW1sZVFCVDRBd3JEaFpoOVF4UVdFMkY3NUtSNHV5Mk5nT1puMGluRUxTWmxMNjNQc0dmWDhfV3FY?oc=5",
-      "date": "Wed, 02 Dec 2026 00:10:33 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    }
-  },
+  "pending": {},
   "ai": {
     "2026-11-25": 12,
     "2026-11-26": 7,
@@ -1848,123 +1850,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6370158": {
-      "title": "직원 74명 임금·퇴직금 11억 체불… 대구 차부품업체 대표 구속",
-      "summary": "고용노동부 대구 서부지청은 30일 직원들의 임금과 퇴직급여 등 11억여 원을 체불한 혐의(근로기준법, 근로자퇴직급여 보장법 위반)로 대구 달성군에 있는 자동차부품 제조업체 대표 A 씨를 구속 했다고 밝혔다. A 씨는...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6370158",
-      "date": "Mon, 30 Nov 2026 10:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306110": {
-      "title": "\" 포스코 인터내셔널, 팜 투자 확대에 순부채 6.5조 육박…내년 FCF 1.2조 →...",
-      "summary": "포스코 인터내셔널은 신규 농장 인수와 정제공장 준공으로 팜 밸류체인을 확장했다. 하나증권은 30일 포스코 인터내셔널에 대해 인도네시아 팜 밸류체인 확장에도 불구하고 단기 기후 악화와 팜오일(CPO) 가격...",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306110",
-      "date": "Mon, 30 Nov 2026 10:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=732374": {
-      "title": "'창사 첫 파업' 포스코 노사, 5개월 만에 임금교섭 타결",
-      "summary": "포스코 노사가 5개월여 만에 올해 임금교섭을 최종 타결했다. 창사 이후 첫 파업과 1차 잠정합의안 부결 등... 30일 철강업계에 따르면 포스코 대표 교섭노조인 한국노총 금속노련 포스코 노동조합이 지난 28일 실시한...",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732374",
-      "date": "Mon, 30 Nov 2026 10:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.busan.com/view/busan/view.php?code=2026113010404471926": {
-      "title": "첫 파업 겪은 포스코 임금협상 타결…철강 3사 교섭 마무리",
-      "summary": "포스코 노사가 창사 이후 첫 파업과 1차 합의안 부결을 겪은 끝에 올해 임금교섭을 매듭지으면서 국내 주요 철강 3사의 교섭이 모두 마무리됐다. 30일 철강업계에 따르면 한국노총 금속노련 포스코 노동조합은 지난...",
-      "url": "https://www.busan.com/view/busan/view.php?code=2026113010404471926",
-      "date": "Mon, 30 Nov 2026 10:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=904897": {
-      "title": "신세계프라퍼티, 건축기술 R&D 조직 신설… 포스코 ·삼성전자와 공동개발",
-      "summary": "포스코 와는 기둥 간격을 넓히는 구조 기술 공동개발에 속도를 낸다. 양사는 지난해 5월 업무협약을 맺고 대형 복합시설에 쓸 구조 기술과 철강 소재 활용 방안을 협의해 왔다. 내년까지 개발을 마치고 실증을 거쳐...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904897",
-      "date": "Mon, 30 Nov 2026 10:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://kpenews.com/View.aspx?No=4335107": {
-      "title": "현대제철· 포스코 美 제철소 건설 탄력..항만시설 자금조달 재개",
-      "summary": "한국정경신문 박준수 기­자 milkiza@kakao.com [한국정경신문=박준수 기자] 현대제철과 포스코 가 미국... 현대제철· 포스코 합작 제철소의 항만시설 건설을 위한 최대 4억달러 규모의 채권 발행 관련 공청회를 개최한다. 당초...",
-      "url": "https://kpenews.com/View.aspx?No=4335107",
-      "date": "Mon, 30 Nov 2026 10:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjVnljQTAzNFpDS3hvZW8tMkg0am5FUF9PeFo4UUFlb2ItU2ZvZGxkcE9oYVVSdHhtcFppZ3ZiX0lfbUNLZWt6WDVjRGFhNXhJc1VmcTdMaEpSalRqZXdnc2RnWHVxUG5mWUE?oc=5": {
-      "title": "김천 미래직업교육관 건립 순항 - 밝은미래신문",
-      "summary": "김천 미래직업교육관 건립 순항 밝은미래신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjVnljQTAzNFpDS3hvZW8tMkg0am5FUF9PeFo4UUFlb2ItU2ZvZGxkcE9oYVVSdHhtcFppZ3ZiX0lfbUNLZWt6WDVjRGFhNXhJc1VmcTdMaEpSalRqZXdnc2RnWHVxUG5mWUE?oc=5",
-      "date": "Mon, 30 Nov 2026 01:18:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SRzVGYWJ2NW5STlNrdVdqNFdIVHRGYWZScEdKZDBmcXotX190d3NCSUVYU3hXTUVJMzRTb1JybFBZMmJnQTFkX2JwYm0zTFU2a0QxTTl2bXZnX0JFc2lkZTl5aw?oc=5": {
-      "title": "대구 민간 건설수주 98% 급감…생산 호조에도 내수·부동산 ‘한파’ - 쿠키뉴스",
-      "summary": "대구 민간 건설수주 98% 급감…생산 호조에도 내수·부동산 ‘한파’ 쿠키뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SRzVGYWJ2NW5STlNrdVdqNFdIVHRGYWZScEdKZDBmcXotX190d3NCSUVYU3hXTUVJMzRTb1JybFBZMmJnQTFkX2JwYm0zTFU2a0QxTTl2bXZnX0JFc2lkZTl5aw?oc=5",
-      "date": "Mon, 30 Nov 2026 01:32:29 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wbUJnLUY5VjFZUmNxU1k2T2ZWRFl0Rm5lT3lnS1pLV1R3MldLZ2ZCNnpFNWJ5VGdoU19mMFcyMnBtdXRyb2VaUHlyQzhmSHBPOGRJelItTGx1b3lMOTlpWWpxaXpzM3hCdlpGZGRuZi1YTlFiV2pJVA?oc=5": {
-      "title": "안동 역사·문화 콘텐츠, 지역기업 손잡고 상품화…베트남 수출 성과 - 더피플매거진",
-      "summary": "안동 역사·문화 콘텐츠, 지역기업 손잡고 상품화…베트남 수출 성과 더피플매거진",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wbUJnLUY5VjFZUmNxU1k2T2ZWRFl0Rm5lT3lnS1pLV1R3MldLZ2ZCNnpFNWJ5VGdoU19mMFcyMnBtdXRyb2VaUHlyQzhmSHBPOGRJelItTGx1b3lMOTlpWWpxaXpzM3hCdlpGZGRuZi1YTlFiV2pJVA?oc=5",
-      "date": "Mon, 30 Nov 2026 01:28:49 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.metroseoul.co.kr/article/20261130500071": {
       "title": "영덕 정승식품, 일본 수출길 개척…월 1억엔 규모 시장 진출",
       "summary": "경북 영덕의 향토기업 정승식품(대표 김주락)이 지역 특산물을 앞세워 일본 식품시장에 진출한다.... 업무협약( MOU )을 체결했다. 이번 협약을 계기로 양사는 제품 공급과 현지 유통에 필요한 세부 거래 조건을 협의하며...",
@@ -4578,6 +4463,136 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.newsis.com/view/NISX20261202_0003891948": {
+      "title": "별세한 '투자의 전설' 워런 버핏, 두 번 찾은 대구텍 인연",
+      "summary": "됐던 대구텍 과의 인연이 재조명되고 있다. 버핏이 생전 한국을 찾은 것은 2007년 10월과 2011년 3월 두 차례다. 두 번 모두 대구 달성군 가창면에 있는 초경합금 절삭공구 제조업체 대구텍 을 방문하기 위해서였다. 서울...",
+      "url": "https://www.newsis.com/view/NISX20261202_0003891948",
+      "date": "Wed, 02 Dec 2026 10:03:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대구텍",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.lcnews.co.kr/news/articleView.html?idxno=212401": {
+      "title": "신용보증기금, iM금융· 산업단지 공단과 대구 · 경북 교육 협력",
+      "summary": "신용보증기금(이사장 강승준, 신보)은 지난 1일 대구 본점에서 iM금융그룹, 한국 산업단지 공단과 ' 대구 · 경북 지역 교육·홍보 업무 활성화를 위한 업무협약'을 체결했다고 2일 밝혔다. 이번 협약은 세 기관이 보유한 홍보...",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212401",
+      "date": "Wed, 02 Dec 2026 10:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.cstimes.com/news/articleView.html?idxno=730317": {
+      "title": "[특징주] 엘앤에프 , 2000억 규모 전환사채 발행에 '급락'",
+      "summary": "컨슈머타임스=김지훈 기자 | 엘앤에프 가 2000억원 규모의 해외 전환사채(CB) 발행 소식에 주가가 급락했다. 2일 오전 10시 36분 기준 엘앤에프 는 전 거래일보다 6100원(8.16%) 내린 6만8700원에 거래 중이다. 주가...",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730317",
+      "date": "Wed, 02 Dec 2026 10:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.newspim.com/news/view/20261202000474": {
+      "title": "[특징주] 엘앤에프 , 2000억원대 해외 CB 발행에 7%대 하락",
+      "summary": "엘앤에프 가 약 2000억원 규모의 해외 전환사채(CB) 발행을 결정한 가운데 주가가 7% 넘게 하락하고 있다.... 2일 한국거래소에 따르면 이날 오전 10시 19분 기준 엘앤에프 는 전 거래일보다 5900원(7.89%) 내린 6만8900원에...",
+      "url": "https://www.newspim.com/news/view/20261202000474",
+      "date": "Wed, 02 Dec 2026 10:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.etoday.co.kr/news/view/2655688": {
+      "title": "[특징주] 엘앤에프 8% 급락⋯2000억 규모 전환사채 발행",
+      "summary": "엘앤에프 가 2000억원 규모의 해외 전환사채(CB) 발행 소식에 급락세를 보이고 있다. 향후 지분 희석 우려가 투자심리에 부담으로 작용한 것으로 풀이된다. 2일 한국거래소에 따르면 오전 10시 22분 기준 엘앤에프 는 전...",
+      "url": "https://www.etoday.co.kr/news/view/2655688",
+      "date": "Wed, 02 Dec 2026 10:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261202095834469": {
+      "title": "[특징주] 엘앤에프 , 채무상환 목적 2001억 CB 발행…8%대 급락",
+      "summary": "[사진=연합뉴스] 2일 엘앤에프 주가가 전 거래일 대비 8% 이상 하락하며 투자자들의 관심을 모으고 있다. 이날 한국거래소에 따르면 오전 9시 54분 기준 엘앤에프 주가는 전 거래일 대비 8.42% 하락한...",
+      "url": "https://www.ajunews.com/view/20261202095834469",
+      "date": "Wed, 02 Dec 2026 10:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.widedaily.com/news/articleView.html?idxno=305291": {
+      "title": "워런 버핏 별세에 포스코 등 한국 기업과의 각별한 투자 인연 재조명",
+      "summary": "주목했던 포스코 를 비롯한 한국 주요 기업들과의 오랜 투자 인연이 다시금 조명을 받고 있다. 버크셔... 그중에서도 가장 대표적인 기업은 포스코 (현 포스코 홀딩스)다. 버핏은 2007년 5월 열린 버크셔 해서웨이...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=305291",
+      "date": "Wed, 02 Dec 2026 10:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newsis.com/view/NISX20261202_0003891961": {
+      "title": "'투자의 귀재' 워런 버핏 별세… 포스코 와 오랜 인연 '재조명'",
+      "summary": "'투자의 귀재'로 불리는 워런 버핏 버크셔 해서웨이 명예회장이 향년 96세로 별세하면서 포스코 등 국내... 대표적인 기업이 포스코 (현 포스코 홀딩스)다. 버핏은 2007년 5월 버크셔 해서웨이 주주총회에서 포스코 를...",
+      "url": "https://www.newsis.com/view/NISX20261202_0003891961",
+      "date": "Wed, 02 Dec 2026 10:19:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.lawissue.co.kr/view.php?ud=20261202102823407567191f6c6e_12": {
+      "title": "현대제철, 한수원과 CCUS·청정수소 기술협력 MOU",
+      "summary": "현대제철이 한국수력원자력 과 탄소중립 실현을 위한 기술협력에 나선다. 현대제철은 지난 1일 정유동 연구개발본부장과 한수원 정병수 재생수력사업본부장 등이 참석한 가운데 당진제철소에서 ‘CCUS 및 저탄소 에너지...",
+      "url": "https://www.lawissue.co.kr/view.php?ud=20261202102823407567191f6c6e_12",
+      "date": "Wed, 02 Dec 2026 10:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.e-science.co.kr/news/articleView.html?idxno=141242": {
+      "title": "현대제철, 한수원과 CCUS·저탄소 에너지 사업모델 개발 MOU 체결",
+      "summary": "현대제철은 한국수력원자력 (한수원)과 'CCUS 및 저탄소 에너지 사업모델 개발을 위한 업무협약(MOU)'을 체결했다고 밝혔다. 협약식은 현대제철 당진제철소에서 열렸다. 현대제철 정유동 연구개발본부장과 한수원 정병수...",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141242",
+      "date": "Wed, 02 Dec 2026 10:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4605,36 +4620,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-02",
   "sent_articles": [
-    {
-      "url": "https://www.nocutnews.co.kr/news/6608642",
-      "title": "임금 1천만원 체불 출석요구 불응…울진 60대 건설업체 대표 체포",
-      "date": "Wed, 18 Nov 2026 10:35:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVMWdMWUZPLVhzNTU0dUVfdldoTXBHSVdWdTVEcFY3MUw5TUtWMURIZnduTmktZEZFNzhZak5yNTdmb2pHVE51Y0x6Z3RvWG93T0dyUHp1Q3piTkVlMVZ0blNNXzNFUGJpT1Ixd2Z0dEc4cVVSemswUExwR2lqQQ?oc=5",
-      "title": "구미시, 역사박물관과 `구미산업화역사관` 건립 협력 - 경북문화신문",
-      "date": "Wed, 18 Nov 2026 01:33:38 GMT"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5084631",
-      "title": "구미 시, 대한민국역사박물관과 손잡고 ' 구미 산업화역사관' 건립 추진",
-      "date": "Wed, 18 Nov 2026 10:32:00 +0900"
-    },
-    {
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/11/18/2026111850081.html",
-      "title": "문경시, 문경약돌온천과 호텔신축 협력 MOU",
-      "date": "Wed, 18 Nov 2026 10:22:00 +0900"
-    },
-    {
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8715882&ref=A",
-      "title": "[전격시사] 조작기소특검법, 총리 ‘대리 의결’? (이용우) “대통령 외...",
-      "date": "Wed, 18 Nov 2026 10:06:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03a0pTalg1UlV4blI2OXE4cWt5eVA4d3BTOGV0T2hHQmxySUNtbEIzVkF2MWprc2hraUpOUThleVd3RUZSbElNV1hhSmVwdTkxcXhMNVNB?oc=5",
-      "title": "POSCO International eyed for $747mn rare earth investment - mkbn.mk.co.kr",
-      "date": "Wed, 18 Nov 2026 01:56:25 GMT"
-    },
     {
       "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=903470",
       "title": "포스코 임단협 또 연말까지…실적 괴리·용광로 리스크·노조 권력 '3중...",
@@ -9139,6 +9124,56 @@
       "url": "https://www.tournews21.com/news/articleView.html?idxno=149689",
       "title": "'철강도시' 포항, AI 데이터센터로 산업 지도 바꾼다…3조2천억 투자 유...",
       "date": "Wed, 02 Dec 2026 09:14:00 +0900"
+    },
+    {
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730317",
+      "title": "[특징주] 엘앤에프 , 2000억 규모 전환사채 발행에 '급락'",
+      "date": "Wed, 02 Dec 2026 10:44:00 +0900"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261202000474",
+      "title": "[특징주] 엘앤에프 , 2000억원대 해외 CB 발행에 7%대 하락",
+      "date": "Wed, 02 Dec 2026 10:28:00 +0900"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2655688",
+      "title": "[특징주] 엘앤에프 8% 급락⋯2000억 규모 전환사채 발행",
+      "date": "Wed, 02 Dec 2026 10:26:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261202095834469",
+      "title": "[특징주] 엘앤에프 , 채무상환 목적 2001억 CB 발행…8%대 급락",
+      "date": "Wed, 02 Dec 2026 10:04:00 +0900"
+    },
+    {
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=305291",
+      "title": "워런 버핏 별세에 포스코 등 한국 기업과의 각별한 투자 인연 재조명",
+      "date": "Wed, 02 Dec 2026 10:42:00 +0900"
+    },
+    {
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212401",
+      "title": "신용보증기금, iM금융· 산업단지 공단과 대구 · 경북 교육 협력",
+      "date": "Wed, 02 Dec 2026 10:32:00 +0900"
+    },
+    {
+      "url": "https://www.lawissue.co.kr/view.php?ud=20261202102823407567191f6c6e_12",
+      "title": "현대제철, 한수원과 CCUS·청정수소 기술협력 MOU",
+      "date": "Wed, 02 Dec 2026 10:30:00 +0900"
+    },
+    {
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141242",
+      "title": "현대제철, 한수원과 CCUS·저탄소 에너지 사업모델 개발 MOU 체결",
+      "date": "Wed, 02 Dec 2026 10:26:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261202_0003891961",
+      "title": "'투자의 귀재' 워런 버핏 별세… 포스코 와 오랜 인연 '재조명'",
+      "date": "Wed, 02 Dec 2026 10:19:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261202_0003891948",
+      "title": "별세한 '투자의 전설' 워런 버핏, 두 번 찾은 대구텍 인연",
+      "date": "Wed, 02 Dec 2026 10:03:00 +0900"
     }
   ],
   "brief_articles": [
