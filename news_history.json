@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.munhwa.com/article/11632357?ref=naver": "2026-11-18T19:07:03.031615+09:00",
-    "http://www.ttlnews.com/news/articleView.html?idxno=3163951": "2026-11-18T19:07:03.031615+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091339": "2026-11-18T20:09:06.305745+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3756258": "2026-11-18T20:09:06.305745+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=630181": "2026-11-18T21:09:04.234023+09:00",
@@ -913,11 +911,14 @@
     "https://www.fnnews.com/news/202612021819182701": "2026-12-02T19:08:16.647263+09:00",
     "http://www.newsprime.co.kr/news/article.html?no=757533": "2026-12-02T19:08:16.647263+09:00",
     "https://www.wikitree.co.kr/articles/1179838": "2026-12-02T19:08:16.647263+09:00",
-    "https://www.nocutnews.co.kr/news/6616212": "2026-12-02T19:08:16.647263+09:00"
+    "https://www.nocutnews.co.kr/news/6616212": "2026-12-02T19:08:16.647263+09:00",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGZfM0VfdUhXNm5oRVh6aXljVW1mSEJSQUFXYlVWREpycFFUb1FRWjRZNWsyWUJTcV9uWVk5SnlNTEdwR21CRVlRaDZnSGJodGRoRnFwd2hhaGc?oc=5": "2026-12-02T20:09:37.874020+09:00",
+    "https://biz.heraldcorp.com/article/10957246?ref=naver": "2026-12-02T20:09:37.874020+09:00",
+    "https://www.donga.com/news/Economy/article/all/20261202/135133509/1": "2026-12-02T20:09:37.874020+09:00",
+    "https://www.sentv.co.kr/article/view/sentv202612020233": "2026-12-02T20:09:37.874020+09:00",
+    "https://www.segye.com/newsView/20261202519243?OutUrl=naver": "2026-12-02T20:09:37.874020+09:00"
   },
   "titles": {
-    "0d520671d172d27b3194b60b4b9d93462bbc42f62d1e8d8dfa237a9e1b22c49a": "2026-11-18T19:07:03.031615+09:00",
-    "21224e726fbaa27b060ed39e03d7cb72ca0b5ea76173670b16e51e91ca688c87": "2026-11-18T19:07:03.031615+09:00",
     "9e80494a2a606aa30c7f479b9f229fab36c92d5e37dbf4e2753b0b88e00be470": "2026-11-18T20:09:06.305745+09:00",
     "6bfc45bdb6c076de339891321917bc91e4c9373ed4f379370a5382fded7bf937": "2026-11-18T20:09:06.305745+09:00",
     "3f0c7b219490c199f024b2d08024188771645ea58fcb1ae777e5f4b6dcd4eba1": "2026-11-18T21:09:04.234023+09:00",
@@ -1829,101 +1830,14 @@
     "249ffc922d1a1381deb212da7e2a8f24242738941416a1f174b4bde472be14c7": "2026-12-02T19:08:16.647263+09:00",
     "fe56367068efa6cb38c2a3e4cf111502afb25774fdd0ec791b06ff99d1546a16": "2026-12-02T19:08:16.647263+09:00",
     "fba95f999bdac9a00b555f8ab4916b47bdfd5d6a6c3eef55c33ac27ed4dde005": "2026-12-02T19:08:16.647263+09:00",
-    "f259bb394baa8d297702af60374150330bfc5060e19cdbdf6617a9c7086474f7": "2026-12-02T19:08:16.647263+09:00"
+    "f259bb394baa8d297702af60374150330bfc5060e19cdbdf6617a9c7086474f7": "2026-12-02T19:08:16.647263+09:00",
+    "4786763e75b62e0e7b99f56c555aa9c0b9ea8464c085da910ab6f23ed8dee2c6": "2026-12-02T20:09:37.874020+09:00",
+    "d40ae3bf669f8ce0014b42a42c4a15f674b2482326a8102d22be703f7379cea6": "2026-12-02T20:09:37.874020+09:00",
+    "60b65f48f3f32a592671fb01300b4ec902f569d28a672dae45c89d68df0031ca": "2026-12-02T20:09:37.874020+09:00",
+    "de3c050886c0b78120f7c5bb1c5d78d4a0866a991799839437a16db6c8733a63": "2026-12-02T20:09:37.874020+09:00",
+    "232d9031da0469ae8a4022f0dbfe4b0d5f79506976d7c03951e38b8fa74435c4": "2026-12-02T20:09:37.874020+09:00"
   },
-  "pending": {
-    "https://www.edaily.co.kr/News/Read?newsId=04303366645674584&mediaCodeNo=257": {
-      "title": "삼전· 포스코 투자하고 대구선 한복 입었다…버핏의 한국 인연",
-      "summary": "버크셔는 2007년 초 공개한 주주서한에서 2006년 말 기준 포스코 주식 348만6006주(지분율 4.0%)를 보유했다고 밝혔다. 취득 원가는 5억7200만달러로 연말 평가액은 11억5800만달러였다. 버핏은 포스코 에 더 많이 투자하지...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=04303366645674584&mediaCodeNo=257",
-      "date": "Wed, 02 Dec 2026 18:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.segye.com/newsView/20261202517253?OutUrl=naver": {
-      "title": "2번 방한… 포스코·대구 기업에 투자 인연 [워런 버핏 1930~2026]",
-      "summary": "계열사인 대구텍 을 두 차례 찾는 등 한국과도 인연이 깊다. '투자의 귀재' 워런 버핏 버크셔 해서웨이 회장이 2011년 3월 21일 대구시 달성군 가창면의 대구텍 에서 한복을 입고 기자회견을 하고 있다. 연합뉴스 버핏은...",
-      "url": "https://www.segye.com/newsView/20261202517253?OutUrl=naver",
-      "date": "Wed, 02 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ddaily.co.kr/page/view/2026120218035518798": {
-      "title": "포스코 노사, 5개월만에 단체교섭 조인식…\"철강 위기 극복하자\"",
-      "summary": "포스코 노사가 기본임금 2.6% 인상과 격려금 지급 등에 합의하며 약 5개월간 이어진 올해 임금·단체협상을 마무리했다. 포스코 는 이희근 포스코 사장과 김성호 포스코 노동조합위원장을 비롯한 노사 교섭위원들이...",
-      "url": "https://www.ddaily.co.kr/page/view/2026120218035518798",
-      "date": "Wed, 02 Dec 2026 18:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.yonhapnewstv.co.kr/news/AKR20261202180456th9": {
-      "title": "포스코 노사, 5개월 단체교섭 마침표…\"철강위기 극복\"",
-      "summary": "포스코 노사가 약 5개월간 이어온 단체교섭에 마침표를 찍었습니다. 포스코 노사는 오늘(2일) 서울 강남구 포스코 센터에서 '2026년 단체교섭 조인식'을 열었습니다. 노사의 임금협상 잠정 합의안은 지난달 28일 노조의...",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261202180456th9",
-      "date": "Wed, 02 Dec 2026 18:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ytn.co.kr/_ln/0102_202612021804180976": {
-      "title": "[기업] 포스코 노사, 2026년 단체교섭 조인식...\"철강 위기 극복\"",
-      "summary": "포스코 노사가 2026년 단체교섭 조인식을 열고, 5개월 넘게 이어온 단체교섭을 마무리했습니다. 포스코 노사는 단체교섭 조인식에서 기본임금 2.6% 인상과 목표달성 격려금 350만 원, 노사화합장려금 220만 원 등이 포함된...",
-      "url": "https://www.ytn.co.kr/_ln/0102_202612021804180976",
-      "date": "Wed, 02 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZWlyUU5uWmxFOURqSTN5amJ1bTFNc1NOYXFZZ3J0OGJaSTlEel9keDZvVjdPSDV4eUdUcndHeGVNR1NwbFZQS1RHNnE5UnlFcFRtelhXVTltaktS?oc=5": {
-      "title": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 - 경북뉴스",
-      "summary": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZWlyUU5uWmxFOURqSTN5amJ1bTFNc1NOYXFZZ3J0OGJaSTlEel9keDZvVjdPSDV4eUdUcndHeGVNR1NwbFZQS1RHNnE5UnlFcFRtelhXVTltaktS?oc=5",
-      "date": "Wed, 02 Dec 2026 09:05:47 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yUS15Q1lGSGp0Y0JrZ3U2NGxpTERKbnBwWGdMWjhSM2Zra3hTUmhKS1dKMFFCekR6QzI1ektTRWR6ZkxuQ28xMFYzMlA1VVdlVGdoTVBpWHJmajlYRERmdFlyOEs1UQ?oc=5": {
-      "title": "경북교육청, 구미 강동지역 고교 교육시설 확충 나선다…‘해마루고등학교’ 건립 본격화 - 이로운넷",
-      "summary": "경북교육청, 구미 강동지역 고교 교육시설 확충 나선다…‘해마루고등학교’ 건립 본격화 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yUS15Q1lGSGp0Y0JrZ3U2NGxpTERKbnBwWGdMWjhSM2Zra3hTUmhKS1dKMFFCekR6QzI1ektTRWR6ZkxuQ28xMFYzMlA1VVdlVGdoTVBpWHJmajlYRERmdFlyOEs1UQ?oc=5",
-      "date": "Wed, 02 Dec 2026 09:07:07 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    }
-  },
+  "pending": {},
   "ai": {
     "2026-11-25": 12,
     "2026-11-26": 7,
@@ -5147,6 +5061,71 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://biz.heraldcorp.com/article/10957246?ref=naver": {
+      "title": "엘앤에프 , 해외 CB 발행 추진…“중장기 재무안전성 강화”",
+      "summary": "글로벌 이차전지 소재 전문기업 엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다고 2일 밝혔다. 엘앤에프 는 지난 1일 이사회를...",
+      "url": "https://biz.heraldcorp.com/article/10957246?ref=naver",
+      "date": "Wed, 02 Dec 2026 19:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.donga.com/news/Economy/article/all/20261202/135133509/1": {
+      "title": "엘앤에프 해외 전환사채 발행 추진… 2700억 규모 교환사채 상환",
+      "summary": "엘앤에프 가 기존에 발행한 해외 교환사채(EB)의 상환 부담을 줄이기 위해 해외 전환사채(CB) 발행에 나선다.... 엘앤에프 는 지난 1일 이사회를 열고 기존 해외 교환사채 중 약 2억530만 달러(약 2723억 원) 규모의 상환...",
+      "url": "https://www.donga.com/news/Economy/article/all/20261202/135133509/1",
+      "date": "Wed, 02 Dec 2026 19:55:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.sentv.co.kr/article/view/sentv202612020233": {
+      "title": "엘앤에프 , 해외 CB 발행으로 기존 교환사채 상환 추진",
+      "summary": "엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담을 줄이고 중장기 재무 안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다. 엘앤에프 는 지난 1일 이사회를 열고 기존 해외 EB 중 약 2억530만달러의 상환...",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612020233",
+      "date": "Wed, 02 Dec 2026 19:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.segye.com/newsView/20261202519243?OutUrl=naver": {
+      "title": "포스코 노사, 철강위기 극복에 ‘맞손’…단체교섭 조인식 개최",
+      "summary": "포항 시와 광양시 등 제철소 인근 지역경제 활성화를 위해 지역사랑상품권 50만 원을 지급하기로 했다. 이와 함께 K-철강 혁신 가속화를 위한 특별조정분 및 의료비 지원 개선 등도 합의 내용에 담겼다. 포스코 관계자는...",
+      "url": "https://www.segye.com/newsView/20261202519243?OutUrl=naver",
+      "date": "Wed, 02 Dec 2026 19:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGZfM0VfdUhXNm5oRVh6aXljVW1mSEJSQUFXYlVWREpycFFUb1FRWjRZNWsyWUJTcV9uWVk5SnlNTEdwR21CRVlRaDZnSGJodGRoRnFwd2hhaGc?oc=5": {
+      "title": "안덕수 국세청장 취임…“국민께 신뢰받는 공정하고 든든한 국세청” - 위메이크뉴스",
+      "summary": "안덕수 국세청장 취임…“국민께 신뢰받는 공정하고 든든한 국세청” 위메이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGZfM0VfdUhXNm5oRVh6aXljVW1mSEJSQUFXYlVWREpycFFUb1FRWjRZNWsyWUJTcV9uWVk5SnlNTEdwR21CRVlRaDZnSGJodGRoRnFwd2hhaGc?oc=5",
+      "date": "Wed, 02 Dec 2026 11:00:50 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5174,16 +5153,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-02",
   "sent_articles": [
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091339",
-      "title": "경북도의회 건설소방위, 신공항 지연에 의성 주민 토지 보상 촉구",
-      "date": "Wed, 18 Nov 2026 19:52:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3756258",
-      "title": "문경시, ㈜문경약돌온천과 관광호텔 신축 MOU …420억원 투입",
-      "date": "Wed, 18 Nov 2026 19:02:00 +0900"
-    },
     {
       "url": "https://www.ksmnews.co.kr/news/view.php?idx=630181",
       "title": "포항 영일대에 28층 ‘4성급 특급호텔’ 건립 본격화",
@@ -9733,6 +9702,31 @@
       "url": "https://www.nocutnews.co.kr/news/6616212",
       "title": "포스코 , 2026년 단체교섭 조인식…상생·화합으로 위기 돌파",
       "date": "Wed, 02 Dec 2026 18:13:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGZfM0VfdUhXNm5oRVh6aXljVW1mSEJSQUFXYlVWREpycFFUb1FRWjRZNWsyWUJTcV9uWVk5SnlNTEdwR21CRVlRaDZnSGJodGRoRnFwd2hhaGc?oc=5",
+      "title": "안덕수 국세청장 취임…“국민께 신뢰받는 공정하고 든든한 국세청” - 위메이크뉴스",
+      "date": "Wed, 02 Dec 2026 11:00:50 GMT"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10957246?ref=naver",
+      "title": "엘앤에프 , 해외 CB 발행 추진…“중장기 재무안전성 강화”",
+      "date": "Wed, 02 Dec 2026 19:58:00 +0900"
+    },
+    {
+      "url": "https://www.donga.com/news/Economy/article/all/20261202/135133509/1",
+      "title": "엘앤에프 해외 전환사채 발행 추진… 2700억 규모 교환사채 상환",
+      "date": "Wed, 02 Dec 2026 19:55:00 +0900"
+    },
+    {
+      "url": "https://www.sentv.co.kr/article/view/sentv202612020233",
+      "title": "엘앤에프 , 해외 CB 발행으로 기존 교환사채 상환 추진",
+      "date": "Wed, 02 Dec 2026 19:44:00 +0900"
+    },
+    {
+      "url": "https://www.segye.com/newsView/20261202519243?OutUrl=naver",
+      "title": "포스코 노사, 철강위기 극복에 ‘맞손’…단체교섭 조인식 개최",
+      "date": "Wed, 02 Dec 2026 19:02:00 +0900"
     }
   ],
   "brief_articles": [
