@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.ksmnews.co.kr/news/view.php?idx=630181": "2026-11-18T21:09:04.234023+09:00",
-    "http://www.phmbc.co.kr/www/news/desk_news?idx=205499&mode=view": "2026-11-18T21:09:04.234023+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091346": "2026-11-18T21:09:04.234023+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=565807": "2026-11-18T22:09:18.176090+09:00",
     "https://www.insight.co.kr/news/582640": "2026-11-18T22:09:18.176090+09:00",
     "https://www.farminsight.net/news/articleView.html?idxno=17231": "2026-11-18T22:09:18.176090+09:00",
@@ -916,12 +913,11 @@
     "https://www.sentv.co.kr/article/view/sentv202612020233": "2026-12-02T20:09:37.874020+09:00",
     "https://www.segye.com/newsView/20261202519243?OutUrl=naver": "2026-12-02T20:09:37.874020+09:00",
     "https://www.dailian.co.kr/news/view/1722712/?sc=Naver": "2026-12-02T21:09:36.660867+09:00",
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": "2026-12-02T21:09:36.660867+09:00"
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": "2026-12-02T21:09:36.660867+09:00",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=632730": "2026-12-02T22:09:15.230321+09:00",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749844": "2026-12-02T22:09:15.230321+09:00"
   },
   "titles": {
-    "3f0c7b219490c199f024b2d08024188771645ea58fcb1ae777e5f4b6dcd4eba1": "2026-11-18T21:09:04.234023+09:00",
-    "ddc97a8857d1691ea022f231d378f79ec3fb68e484e273f9cd17bcf94635ac7c": "2026-11-18T21:09:04.234023+09:00",
-    "73dc2fbdc7bd62908db4e8c56a27e2da6bba07f3a925a68cc4fa158d3dd0313f": "2026-11-18T21:09:04.234023+09:00",
     "0131a4c60361c3d5faf1b07189bd7bec25dabfb293270569ababc254ebe5c0bf": "2026-11-18T22:09:18.176090+09:00",
     "98ff1957ae23db309496cbcba954ab1ca898f2266ac7855f6138c2272a90ed81": "2026-11-18T22:09:18.176090+09:00",
     "dee92b87974efe24b0a5b3d2719ac41862550e88aa459c36e2afa16277a3c37e": "2026-11-18T22:09:18.176090+09:00",
@@ -1835,7 +1831,9 @@
     "de3c050886c0b78120f7c5bb1c5d78d4a0866a991799839437a16db6c8733a63": "2026-12-02T20:09:37.874020+09:00",
     "232d9031da0469ae8a4022f0dbfe4b0d5f79506976d7c03951e38b8fa74435c4": "2026-12-02T20:09:37.874020+09:00",
     "e9daae6faa7e2ec90da73c6919fd3888e0d169be7ef5302b3ceb32934f9c7910": "2026-12-02T21:09:36.660867+09:00",
-    "be1c25a996cd55a9ae934803b1637dd574d8b722011410b319c7e6dc23bb0cd0": "2026-12-02T21:09:36.660867+09:00"
+    "be1c25a996cd55a9ae934803b1637dd574d8b722011410b319c7e6dc23bb0cd0": "2026-12-02T21:09:36.660867+09:00",
+    "1d3b6d1373d44994203c1a2d814d0da25cb8d0f2012908b19ce3256347311484": "2026-12-02T22:09:15.230321+09:00",
+    "530b7ee36d909e834ab8e6e1eb07dccf72fb9002c8b8b1408a437a7c47ee7547": "2026-12-02T22:09:15.230321+09:00"
   },
   "pending": {},
   "ai": {
@@ -1850,71 +1848,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682": {
-      "title": "멈췄던 의성 공장 다시 돈다…소담푸드 33억 투자 ·18명 채용",
-      "summary": "가동을 멈췄던 경북 의성 단밀농공단지의 한 공장이 다시 문을 열었다. 칠곡에서 생산시설을 옮긴 곡물 가공식품 제조기업이 투자협약 체결 4개월여 만에 약 33억원을 투자 하고 신규 인력 채용과 지역 농산물 구매에...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682",
-      "date": "Mon, 30 Nov 2026 21:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.breaknews.com/1255428": {
-      "title": "하중환 대구 시의회 운영위원장, “기업 유치 발목 잡는 지방투자촉진보...",
-      "summary": "핵심 산업단지 지역들이 대부분 ‘균형발전 상위지역’으로 묶여 오히려 지원에서 역차별을 받고 있다는 점이다. 실제 대구 의 경우 핵심 산단이 몰려 있는...",
-      "url": "http://www.breaknews.com/1255428",
-      "date": "Mon, 30 Nov 2026 21:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.klnews.co.kr/news/articleView.html?idxno=323783": {
-      "title": "포스코 DX-노조미네트웍스, 산업현장 OT·IoT 보안사업 협력",
-      "summary": "△노조미네트웍스 박지용 지사장(왼쪽)과 포스코 DX 최양훈 상무가 기념촬영을 하고 있다(사진제공=노조미네트웍스) 포스코 DX(대표 심민석)와 노조미네트웍스(한국지사장 박지용)는 지난 27일 'OT·IoT 보안 분야 기술협력...",
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323783",
-      "date": "Mon, 30 Nov 2026 21:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.paxetv.com/news/articleView.html?idxno=288281": {
-      "title": "포스코 청암재단, 화재 현장서 외국인 16명 대피시킨 시민 ' 포스코 히어로...",
-      "summary": "포스코 히어로즈 박진용 씨 [사진= 포스코 청암재단] 포스코 청암재단이 서울 관악구의 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 박진용(37) 씨를 ' 포스코 히어로즈'로 선정하고, 30일 서울 포스코 센터에서...",
-      "url": "http://www.paxetv.com/news/articleView.html?idxno=288281",
-      "date": "Mon, 30 Nov 2026 21:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566911": {
-      "title": "포스코 '산불 방패' 포항·안동 가동…산불 초기 대응 '쉴드' 사업 추진",
-      "summary": "포스코 1%나눔재단이 포스코 그룹의 AI 기술과 철강 소재, 건설 역량을 활용해 산불 취약지역의 재난 대응체계 강화에 나섰다. 포항 중산리에 설치된 AI산불감지시스템. 포스코 1%나눔재단이 포스코 그룹의 AI 기술과 철강...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566911",
-      "date": "Mon, 30 Nov 2026 21:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5": {
       "title": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared - Minichart",
       "summary": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared Minichart",
@@ -5152,6 +5085,32 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.cbci.co.kr/news/articleView.html?idxno=632730": {
+      "title": "엘앤에프 , 2667억원 규모 전환사채 발행…전환가액 8만6020원",
+      "summary": "엘앤에프 (066970)가 2667억4000만원 규모의 해외 전환사채(CB) 발행에 나선다. 조달 자금 전액은 기존 해외... 엘앤에프 는 지난 1일 이사회를 열고 제13회 기명식 무보증 해외 전환사채 발행을 결정했다고 공시했다. 발행...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632730",
+      "date": "Wed, 02 Dec 2026 21:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749844": {
+      "title": "포스코 노사, 5개월 진통 끝 '상생의 손' 맞잡았다… \"지역경제에도 온...",
+      "summary": "포스코 노사가 기본임금 2.6% 인상과 각종 격려금 지급에 합의하고 5개월여간 이어온 2026년 단체교섭을... 포스코 는 2일 이희근 대표이사와 김성호 노동조합 위원장을 비롯한 노사 교섭위원들이 참석한 가운데 '2026년...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749844",
+      "date": "Wed, 02 Dec 2026 21:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5179,26 +5138,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-02",
   "sent_articles": [
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565807",
-      "title": "출근 안 한 친형에 '억대 급여' ... 경주 아스콘사 대표 배임 의혹",
-      "date": "Wed, 18 Nov 2026 21:34:00 +0900"
-    },
-    {
-      "url": "https://www.insight.co.kr/news/582640",
-      "title": "술 취해 여성 사택 침입한 한수원 20대 직원 경찰에 체포",
-      "date": "Wed, 18 Nov 2026 21:28:00 +0900"
-    },
-    {
-      "url": "https://www.farminsight.net/news/articleView.html?idxno=17231",
-      "title": "대구 경북한우협회 \"민경천 위원장, 자녀 특혜채용 책임지고 즉각 사퇴하...",
-      "date": "Wed, 18 Nov 2026 21:04:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3756274",
-      "title": "\"K-푸드·뷰티 열풍 통했다\"… 경북 도, 수출상담회서 476만 달러 성과",
-      "date": "Wed, 18 Nov 2026 21:02:00 +0900"
-    },
     {
       "url": "https://www.newsis.com/view/NISX20261118_0003873414",
       "title": "대구 경찰 '사적보복 대행업체' 운영 일당 검거…8명 구속",
@@ -9748,6 +9687,16 @@
       "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517598",
       "title": "포스코 노사, '상생과 화합으로 철강 위기 돌파'... 단체교섭 조인식 성...",
       "date": "Wed, 02 Dec 2026 20:20:00 +0900"
+    },
+    {
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632730",
+      "title": "엘앤에프 , 2667억원 규모 전환사채 발행…전환가액 8만6020원",
+      "date": "Wed, 02 Dec 2026 21:16:00 +0900"
+    },
+    {
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749844",
+      "title": "포스코 노사, 5개월 진통 끝 '상생의 손' 맞잡았다… \"지역경제에도 온...",
+      "date": "Wed, 02 Dec 2026 21:24:00 +0900"
     }
   ],
   "brief_articles": [
