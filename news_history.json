@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.yeongnam.com/web/view.php?key=20261119028141705": "2026-11-19T21:09:34.090552+09:00",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQclpCWk5VYmFBNGZJMFZXTlJ0UnFWdlNScDhacEo2czFGbWRnVUkzRkIwYkdISHo3eE9Xd2xIMkpVSlZlRDhCWGNvOXRNOVZZRmNTWkdTb0docHp5N1BOWlJfRjNrYjU5aHljV09rMF9QVjFxcnZ4bFRMRE45TGx4T2xXUXdQUl8yY3B3?oc=5": "2026-11-19T21:09:34.090552+09:00",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065614260142185": "2026-11-19T22:08:34.880498+09:00",
     "https://vop.co.kr/A00001697680.html": "2026-11-19T22:08:34.880498+09:00",
     "https://www.joongang.co.kr/article/25480268": "2026-11-19T23:09:15.216351+09:00",
@@ -941,11 +939,12 @@
     "https://www.ksmnews.co.kr/news/view.php?idx=632169": "2026-12-03T21:09:05.633087+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=632172": "2026-12-03T21:09:05.633087+09:00",
     "https://www.sentv.co.kr/article/view/sentv202612030276": "2026-12-03T21:09:05.633087+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3771805": "2026-12-03T21:09:05.633087+09:00"
+    "https://www.gukjenews.com/news/articleView.html?idxno=3771805": "2026-12-03T21:09:05.633087+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567293": "2026-12-03T22:09:15.963062+09:00",
+    "https://www.mhns.co.kr/news/articleView.html?idxno=771586": "2026-12-03T22:09:15.963062+09:00",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5": "2026-12-03T22:09:15.963062+09:00"
   },
   "titles": {
-    "f1b4a524f579c83dc9b54dbe00dae49c6e06858ae2299699724b3bf196564f46": "2026-11-19T21:09:34.090552+09:00",
-    "3c6a6ee8f2bb634db29cd780256afc867f1fd81d55e0f72d52efee45cc554b55": "2026-11-19T21:09:34.090552+09:00",
     "3318fbc02aa98eabb3f7832420ea8367408922108c732226374c294496842627": "2026-11-19T22:08:34.880498+09:00",
     "7e495c1a39cf3e05eb81884aee8050e239abb1fec0d083ae6b15c01183465709": "2026-11-19T22:08:34.880498+09:00",
     "6eabc0396165919864b6462a89dacafe7e20c12a02333354228fdb6e84bcf065": "2026-11-19T23:09:15.216351+09:00",
@@ -1885,7 +1884,10 @@
     "78ec10655ff831d66ede1dcd2f0ede237439cf86764712c1c12dcc02b9550d69": "2026-12-03T21:09:05.633087+09:00",
     "e555c104e1a59027be8b42cd405319ff11a59ff2cb5994aa994954176d25c21d": "2026-12-03T21:09:05.633087+09:00",
     "0ad3d1bfa2f51ba91d963879b67e941741ece41cad8130bd78a6ac4d869cf284": "2026-12-03T21:09:05.633087+09:00",
-    "3744c88a1542a0fdadbc44ee1280f6db88a0ac85c2d9c05d934944d8321ddebb": "2026-12-03T21:09:05.633087+09:00"
+    "3744c88a1542a0fdadbc44ee1280f6db88a0ac85c2d9c05d934944d8321ddebb": "2026-12-03T21:09:05.633087+09:00",
+    "06ee39755e4813122acb0f35dc88d4a908afe585363031db0fa7e382e643f183": "2026-12-03T22:09:15.963062+09:00",
+    "5bac873bb9c00771d67a07fd6425c09485e7aa380f57329a3ecc5756181c35b4": "2026-12-03T22:09:15.963062+09:00",
+    "da6b604dfdb396fd0bd0307277c3fdc1c98724b4401cde833ba026862daa39cd": "2026-12-03T22:09:15.963062+09:00"
   },
   "pending": {},
   "ai": {
@@ -1896,49 +1898,10 @@
     "2026-11-30": 13,
     "2026-12-01": 15,
     "2026-12-02": 14,
-    "2026-12-03": 6
+    "2026-12-03": 7
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567047": {
-      "title": "HS화성, 서울 수주로 입증된 '에크라', 대구 첫선",
-      "summary": "궁전맨션, 대구 랜드마크로 조성 조경 브랜드 '에버스케이프' 접목 환기시스템·층간소음 알리미 등 첨단... 화성은 1958년 창업 이래 전국에 약 8만 6천 호를 건립 해 온 주택사업 경험과 시공 노하우를 바탕으로 국내...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567047",
-      "date": "Tue, 01 Dec 2026 21:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ksmnews.co.kr/news/view.php?idx=631851": {
-      "title": "포항 시, 3조2천억원 규모 AI 데이터센터 2단계 투자협약 체결",
-      "summary": "포항 시가 3조2천억원의 건축비가 투입되는 260MW급 인공지능(AI) 데이터센터 건립 투자를 끌어내며, 기존 1단계(40MW)를 합쳐 총 300MW 규모의 핵심 AI 연산 거점으로 거듭나게 됐다.1일 시에 따르면 이날 네오AI클라우드...",
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=631851",
-      "date": "Tue, 01 Dec 2026 21:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaDZ4RjRtWWtwaUJVSzRwYWtZX1FjR2NueURpSmJXU0JXWXRFVXRwSkZnZnZxUE04NFFEVklSSW54NWtTWmVPblA3UnpTaEtQQndKWWlhX0pLME5jdXJLWUdiOWtuZDhx?oc=5": {
-      "title": "포항시, 3조 2천억 원 AI 데이터센터 투자 유치···대한민국 AI 산업 거점 도약 - 시사코리아저널",
-      "summary": "포항시, 3조 2천억 원 AI 데이터센터 투자 유치···대한민국 AI 산업 거점 도약 시사코리아저널",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlaDZ4RjRtWWtwaUJVSzRwYWtZX1FjR2NueURpSmJXU0JXWXRFVXRwSkZnZnZxUE04NFFEVklSSW54NWtTWmVPblA3UnpTaEtQQndKWWlhX0pLME5jdXJLWUdiOWtuZDhx?oc=5",
-      "date": "Tue, 01 Dec 2026 12:26:36 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.google.com/rss/articles/CBMickFVX3lxTE04aDNBbk9nTFVrNjRZQm1qM0Zxem9NQ1VWSnEwbzFmX0ttTHYydlV2eUloaFRRWUY0ZGN0MUJCbFFnWndyQy1ua1NpSFplYkVBMTBNcmlCS0pNREFsM2czUHkwdDBSWThTQkhYUVp1YmdyQQ?oc=5": {
       "title": "포항시, 3조 2천억 원 규모 AI 데이터센터 투자 유치 - 웹이코노미",
       "summary": "포항시, 3조 2천억 원 규모 AI 데이터센터 투자 유치 웹이코노미",
@@ -5826,6 +5789,58 @@
       "category": "세무 조사·혐의 관련",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.bzeronews.com/news/articleView.html?idxno=826307": {
+      "title": "구미 해마루고 착공…학교용지 지정 24년 만에 첫 삽",
+      "summary": "구미시는 2일 (가칭)해마루고등학교 착공식을 열고 본격적인 건립 공사를 시작했다고 밝혔다. 학교 신설은... 경북 교육청이 추진하는 해마루고등학교는 1만9896㎡ 부지에 사업비 281억원을 투입해 조성된다. 2028년 개교가...",
+      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826307",
+      "date": "Thu, 03 Dec 2026 21:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.mhns.co.kr/news/articleView.html?idxno=771586": {
+      "title": "대구 광역시, '2026년 투자 유치 우수 지자체' 선정… 광역시 최초 4회 수...",
+      "summary": "특히 이수페타시스는 지난 11월 2일 대구 국가산업단지 내 민선 9기 최대 투자 액인 5,000억 원 규모의 제7공장 신설 투자협약 을 체결하며 지역 경제에 활력을 불어넣고 있다. 이와 함께 '규제&기업애로 119 통합센터'를...",
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771586",
+      "date": "Thu, 03 Dec 2026 21:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567293": {
+      "title": "엘앤에프 , 해외 CB 통해 재무안정성 강화",
+      "summary": "이차전지 소재 전문기업 엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다. 사진은 엘앤에프 구지3공장 전경. 글로벌 이차전지 소재...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567293",
+      "date": "Thu, 03 Dec 2026 21:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5": {
+      "title": "문경시, ㈜머큐리광통신과 130억 투자유치 MOU 체결 - 웹이코노미",
+      "summary": "문경시, ㈜머큐리광통신과 130억 투자유치 MOU 체결 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5",
+      "date": "Thu, 03 Dec 2026 12:18:33 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5859,16 +5874,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-03",
   "sent_articles": [
-    {
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065614260142185",
-      "title": "엘앤에프 , 1515억원 전환사채 발행…NCM·LFP 양극재 생산 확대 속도",
-      "date": "Thu, 19 Nov 2026 21:04:00 +0900"
-    },
-    {
-      "url": "https://vop.co.kr/A00001697680.html",
-      "title": "리튬 투자 공들인 포스코 그룹, CATL과 장기공급계약",
-      "date": "Thu, 19 Nov 2026 21:20:00 +0900"
-    },
     {
       "url": "https://www.joongang.co.kr/article/25480268",
       "title": "與 ‘조희대 탄핵’에 여야 대표 충돌…“역사적 결단” “자살 폭탄”",
@@ -10558,6 +10563,21 @@
       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771805",
       "title": "문경시, 머큐리광통신서 130억 투자 유치…광케이블 공장 이전",
       "date": "Thu, 03 Dec 2026 20:06:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567293",
+      "title": "엘앤에프 , 해외 CB 통해 재무안정성 강화",
+      "date": "Thu, 03 Dec 2026 21:24:00 +0900"
+    },
+    {
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771586",
+      "title": "대구 광역시, '2026년 투자 유치 우수 지자체' 선정… 광역시 최초 4회 수...",
+      "date": "Thu, 03 Dec 2026 21:38:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5",
+      "title": "문경시, ㈜머큐리광통신과 130억 투자유치 MOU 체결 - 웹이코노미",
+      "date": "Thu, 03 Dec 2026 12:18:33 GMT"
     }
   ],
   "brief_articles": [
@@ -10630,7 +10650,7 @@
     "2026-11-30": 10,
     "2026-12-01": 9,
     "2026-12-02": 10,
-    "2026-12-03": 5
+    "2026-12-03": 6
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
