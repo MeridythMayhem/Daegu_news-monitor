@@ -911,7 +911,14 @@
     "https://www.dailian.co.kr/news/view/1722712/?sc=Naver": "2026-12-02T21:09:36.660867+09:00",
     "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": "2026-12-02T21:09:36.660867+09:00",
     "https://www.cbci.co.kr/news/articleView.html?idxno=632730": "2026-12-02T22:09:15.230321+09:00",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=749844": "2026-12-02T22:09:15.230321+09:00"
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749844": "2026-12-02T22:09:15.230321+09:00",
+    "https://www.epnc.co.kr/news/articleView.html?idxno=410651": "2026-12-03T09:09:00.834635+09:00",
+    "https://zdnet.co.kr/view/?no=20261203083927": "2026-12-03T09:09:00.834635+09:00",
+    "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941": "2026-12-03T09:09:00.834635+09:00",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SSS1rWTJjQWROaktMeUl0ZkUwSS03Sk1Ba1BQdHROZUpyMW9rbjRLVWhFQ1V4UW1HLS1CcHdVTmlHd3p1RkZHaTVIdVRmTnk5Z2U4?oc=5": "2026-12-03T09:09:00.834635+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqYnA3S202Rkd4Um4wOFIzTXhDNEdMTk82Rm1ZRy1kci1HTlBGcnpoSHExTV9zMTY5cHZDczJzdUhzM0pTdmhyb2gwdXpLNHBtMnNXRjBqWUNvYUktbjlJMWVzNUUyZw?oc=5": "2026-12-03T09:09:00.834635+09:00",
+    "https://kpenews.com/View.aspx?No=4341033": "2026-12-03T09:09:00.834635+09:00",
+    "http://www.metroseoul.co.kr/article/20261203500044": "2026-12-03T09:09:00.834635+09:00"
   },
   "titles": {
     "7b9ade2c5cd6916909da9f0ebe36080286cb27cb739dc43f8e27eaa6324b7de9": "2026-11-19T09:09:04.930523+09:00",
@@ -1825,7 +1832,14 @@
     "e9daae6faa7e2ec90da73c6919fd3888e0d169be7ef5302b3ceb32934f9c7910": "2026-12-02T21:09:36.660867+09:00",
     "be1c25a996cd55a9ae934803b1637dd574d8b722011410b319c7e6dc23bb0cd0": "2026-12-02T21:09:36.660867+09:00",
     "1d3b6d1373d44994203c1a2d814d0da25cb8d0f2012908b19ce3256347311484": "2026-12-02T22:09:15.230321+09:00",
-    "530b7ee36d909e834ab8e6e1eb07dccf72fb9002c8b8b1408a437a7c47ee7547": "2026-12-02T22:09:15.230321+09:00"
+    "530b7ee36d909e834ab8e6e1eb07dccf72fb9002c8b8b1408a437a7c47ee7547": "2026-12-02T22:09:15.230321+09:00",
+    "309ba195647e2dc2887b2088ce4b9cb7f2c5207a72c4b4bd7b285a0f675f069f": "2026-12-03T09:09:00.834635+09:00",
+    "4c540d6e4f8e4e3c7ed5d5e8f21fe12fb2344af8f728a1efecd4aafd41b7244e": "2026-12-03T09:09:00.834635+09:00",
+    "91514c22d50bf26e4726e65c70aa14d9be8660ff659e58cf9008741bb2ec148b": "2026-12-03T09:09:00.834635+09:00",
+    "1a4d153fc3e1fb1e84b05ae0f9e025dde67dd5ab7dc448dd0916bb2653a81347": "2026-12-03T09:09:00.834635+09:00",
+    "f90946ee23ad69f94d8dda478305bf90c02e6bcc4a9b5d4655b5793f89c7512d": "2026-12-03T09:09:00.834635+09:00",
+    "63de99e3f8073ebd18829acf189232fe52c71d97ff19342271d2ebf39214e7bb": "2026-12-03T09:09:00.834635+09:00",
+    "8cb1c67717e05579490d4e818cfdd5b0959341ac5403371977adc95968f7c2ab": "2026-12-03T09:09:00.834635+09:00"
   },
   "pending": {},
   "ai": {
@@ -1840,97 +1854,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://dgmbc.com/NewsArticle/876310": {
-      "title": "경북 경산 공장 화재 ···1명 부상, 4천여 만원 피해 발생",
-      "summary": "화재 로 공장 안에 있던 50대 여성이 부상을 입고 병원으로 옮겨져 치료를 받고 있습니다. 소방 당국은 공장 안에 주거 용도로 사용하던 곳에 불이 났다는 신고를 접수하고 출동해 3시간 20여 분 만인 12월 1일 오전 1시...",
-      "url": "https://dgmbc.com/NewsArticle/876310",
-      "date": "Tue, 01 Dec 2026 08:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://www.yonhapnewstv.co.kr/news/AKR20261201082602ZtG": {
-      "title": "경북 경산 공장 화재 고립된 50대 여성 구조·중상",
-      "summary": "이 불로 공장 건물 일부와 컨테이너 2동, 기계와 가재도구 등이 불에 탔습니다. 경찰과 소방 당국은 정확한 화재 원인과 피해 규모를 조사하고 있습니다. # 경북 _경산 # 공장 _ 화재 #고립_구조 #심정지_회복",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261201082602ZtG",
-      "date": "Tue, 01 Dec 2026 08:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.khan.co.kr/article/202612010825001": {
-      "title": "경북 경산 공장 서 불···내부에 고립된 50대 여성 중상",
-      "summary": "경북 경산의 한 공장 에서 불이 나 50대 여성이 크게 다쳤다. 1일 소방당국에 따르면 전날 오후 10시27분쯤... 만인 이날 오전 1시47분쯤 불을 완전히 껐다. 소방당국은 정확한 화재 원인과 피해 규모를 조사하고 있다.",
-      "url": "https://www.khan.co.kr/article/202612010825001",
-      "date": "Tue, 01 Dec 2026 08:25:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newspim.com/news/view/20261201000062": {
-      "title": "경산 공장 서 화재 50대 여성 심정지 상태 구조…병원 이송",
-      "summary": "경북 경산시 압량읍의 한 공장 에서 불이 나 50대 여성 1명이 심정지 상태로 구조돼 병원으로 옮겨졌다. 이... 정확한 재산 피해 규모를 집계 중이다. 소방과 경찰은 정확한 화재 원인과 경위를 조사하고 있다.",
-      "url": "https://www.newspim.com/news/view/20261201000062",
-      "date": "Tue, 01 Dec 2026 08:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6371225": {
-      "title": "경산 공장 서 불…고립된 50대 여성 심정지 상태 구조",
-      "summary": "지난 30일 오후 10시 27분쯤 경산시 압량읍 압량리의 한 공장 에서 불이 났다. 1일 경북 소방본부에 따르면... 호이스트, 가재도구 등이 불에 탔다. 경찰과 소방 당국은 정확한 화재 원인과 피해 규모 등을 조사하고 있다.",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6371225",
-      "date": "Tue, 01 Dec 2026 08:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.hapt.co.kr/news/articleView.html?idxno=170135": {
-      "title": "아파트 조명 교체 중 50대 추락 사…안전관리 주의 요망",
-      "summary": "경북 경주시 한 아파트에서 천장 조명 교체 작업 중 이동식 사다리에서 추락 해 치료받던 50대 노동자가 숨지면서 공동주택 관리현장의 사다리 작업 안전관리에 대한 경각심이 높아지고 있다. 사고 는 지난달 20일 오후 2시...",
-      "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170135",
-      "date": "Tue, 01 Dec 2026 08:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.betanews.net/article/view/beta202611300171": {
-      "title": "포스코 청암재단, 관악구 화재 현장에서 외국인 16명 구한 박진용 씨 '포...",
-      "summary": "포스코 청암재단(이사장 장인화)은 서울 관악구 숙박업소 화재 현장에서 외국인 투숙객 16명을 대피시킨 시민 박진용(37) 씨를 포스코 히어로즈로 선정하고, 서울 강남구 포스코 센터에서 상패와 상금을 전달했다고 30일...",
-      "url": "https://www.betanews.net/article/view/beta202611300171",
-      "date": "Tue, 01 Dec 2026 08:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.segye.com/newsView/20261201505054?OutUrl=naver": {
       "title": "경북 경산시 다용도 공장 서 화재 … 관계자 1명 중상 [사건수첩]",
       "summary": "경산시 압량동 다용도 공장 화재 모습. 경북 소방본부 제공 이 불로 공장 내 주거 용도로 사용 중인 곳에 고립된 공장 관계자 50대 여성 1명이 소방 구조대에 구조돼 심정지 상태로 인근 병원으로 긴급 이송됐다. 해당...",
@@ -5129,6 +5052,97 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "http://www.metroseoul.co.kr/article/20261203500044": {
+      "title": "경북 교육청, 구미 해마루고(가칭) 건립 에 281억 원 투입…2028년 3월 개교...",
+      "summary": "해마루고는 구미시 옥계동 923번지 일원에 대지면적 19,896㎡, 연면적 8,792㎡, 지상 3층 규모로 건립 된다. 총 281억 원이 투입되는 이번 사업은 지난 10월 30일 공사에 착수했으며, 2028년 3월 개교를 목표로 한다. 경북 교육청은...",
+      "url": "http://www.metroseoul.co.kr/article/20261203500044",
+      "date": "Thu, 03 Dec 2026 08:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.epnc.co.kr/news/articleView.html?idxno=410651": {
+      "title": "엘앤에프 , 해외 CB 발행으로 기존 해외 EB 상환 재원 확보…중장기 재무...",
+      "summary": "엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다. 엘앤에프 는 지난 1일 이사회를 열고 이번 해외 CB 발행을 통해 기존 해외 EB 중 약...",
+      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410651",
+      "date": "Thu, 03 Dec 2026 09:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://zdnet.co.kr/view/?no=20261203083927": {
+      "title": "엘앤에프 , 해외 전환사채 발행 추진…교환사채 상환 재원 확보",
+      "summary": "엘앤에프 가 기존 해외 교환사채(EB) 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다. 엘앤에프 는 지난 1일 이사회를 열고 이번 해외 CB 발행으로 기존 해외 EB 중 약 2억...",
+      "url": "https://zdnet.co.kr/view/?no=20261203083927",
+      "date": "Thu, 03 Dec 2026 08:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941": {
+      "title": "포스코 노사, 5개월 교섭 끝 타결…철강위기 극복 위한 상생 협약",
+      "summary": "포스코 노사가 5개월여에 걸친 2026년 단체교섭을 마무리하고 철강산업 위기 극복을 위한 상생과 화합 의지를 재확인했다. 포스코 는 2일 이희근 대표이사와 김성호 노동조합 위원장 등 노사 교섭위원들이 참석한 가운데...",
+      "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941",
+      "date": "Thu, 03 Dec 2026 08:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://kpenews.com/View.aspx?No=4341033": {
+      "title": "\"상생과 화합으로 철강위기 돌파\" 포스코 노사, 2026년 단체교섭 조인식...",
+      "summary": "한국정경신문 최창윤 기­자 desk0223@nate.com [한국정경신문=최창윤 기자] 포스코 노사가 상생과 화합으로 철강위기 돌파에 나선다. 포스코 (대표이사 이희근) 노사가 ‘2026년 단체교섭 조인식’을 개최하고 5개월여 간...",
+      "url": "https://kpenews.com/View.aspx?No=4341033",
+      "date": "Thu, 03 Dec 2026 08:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqYnA3S202Rkd4Um4wOFIzTXhDNEdMTk82Rm1ZRy1kci1HTlBGcnpoSHExTV9zMTY5cHZDczJzdUhzM0pTdmhyb2gwdXpLNHBtMnNXRjBqWUNvYUktbjlJMWVzNUUyZw?oc=5": {
+      "title": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 - 데일리대구경북뉴스",
+      "summary": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqYnA3S202Rkd4Um4wOFIzTXhDNEdMTk82Rm1ZRy1kci1HTlBGcnpoSHExTV9zMTY5cHZDczJzdUhzM0pTdmhyb2gwdXpLNHBtMnNXRjBqWUNvYUktbjlJMWVzNUUyZw?oc=5",
+      "date": "Wed, 02 Dec 2026 23:45:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SSS1rWTJjQWROaktMeUl0ZkUwSS03Sk1Ba1BQdHROZUpyMW9rbjRLVWhFQ1V4UW1HLS1CcHdVTmlHd3p1RkZHaTVIdVRmTnk5Z2U4?oc=5": {
+      "title": "경상북도, 141억 원 출자로 1조 5,453억 원 지역 투자 이끌어 - CBN뉴스",
+      "summary": "경상북도, 141억 원 출자로 1조 5,453억 원 지역 투자 이끌어 CBN뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SSS1rWTJjQWROaktMeUl0ZkUwSS03Sk1Ba1BQdHROZUpyMW9rbjRLVWhFQ1V4UW1HLS1CcHdVTmlHd3p1RkZHaTVIdVRmTnk5Z2U4?oc=5",
+      "date": "Wed, 02 Dec 2026 23:45:51 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5162,26 +5176,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-03",
   "sent_articles": [
-    {
-      "url": "https://www.newsis.com/view/NISX20261118_0003873414",
-      "title": "대구 경찰 '사적보복 대행업체' 운영 일당 검거…8명 구속",
-      "date": "Thu, 19 Nov 2026 09:00:00 +0900"
-    },
-    {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=505709",
-      "title": "AI 반도체 투자축 넓어지나…한미반도체· 이수페타시스 눈여겨봐라",
-      "date": "Thu, 19 Nov 2026 08:50:00 +0900"
-    },
-    {
-      "url": "https://www.sidae.com/article/2026111820215516641",
-      "title": "의성 군노인회 업무추진비, 지회장 개인계좌 입금 논란",
-      "date": "Thu, 19 Nov 2026 08:12:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNajlLMHhBNDYxZWRLa0JEQWQxbHREVEhZUFBaMmZjWlAtYWtnVk9qSkp4Q1VscDgtdGtmS0Zfa1U2M2lWUHJscDhJLTd3a2hyLWtJVEJFaUlqTy1LQ2FwU0VDaDQxbDc2TXBkOThTNmZTWFJycUI0LXBUV0RhZkdITNIBlAFBVV95cUxQQ3IweURpSTh0WDNuaERsSDFUQnB1bWRRYnczMnpmNkIxUGhBZDQzVnJ1dlVTck44YjdGVjNnaC1rWXZoN3NrY1R1OFZwS284MGU2Ty0zWGhQSjlnOG13UmY4WEZNWFBZMk5MN01ZYnZ0OGlWblVtc1JXNTRFZXdIcGJGeW9uZVdPZ0cxSlZYNUFzemdM?oc=5",
-      "title": "DB Securities cuts ISU Petasys target despite record profit forecast - Chosunbiz",
-      "date": "Wed, 18 Nov 2026 23:53:00 GMT"
-    },
     {
       "url": "https://www.kado.net/news/articleView.html?idxno=2085823",
       "title": "[속보] 돈만 주면 집 앞에 오물·욕설 낙서…사적 보복 조직원 8명 구속 ...",
@@ -9721,6 +9715,41 @@
       "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749844",
       "title": "포스코 노사, 5개월 진통 끝 '상생의 손' 맞잡았다… \"지역경제에도 온...",
       "date": "Wed, 02 Dec 2026 21:24:00 +0900"
+    },
+    {
+      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410651",
+      "title": "엘앤에프 , 해외 CB 발행으로 기존 해외 EB 상환 재원 확보…중장기 재무...",
+      "date": "Thu, 03 Dec 2026 09:00:00 +0900"
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20261203083927",
+      "title": "엘앤에프 , 해외 전환사채 발행 추진…교환사채 상환 재원 확보",
+      "date": "Thu, 03 Dec 2026 08:40:00 +0900"
+    },
+    {
+      "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941",
+      "title": "포스코 노사, 5개월 교섭 끝 타결…철강위기 극복 위한 상생 협약",
+      "date": "Thu, 03 Dec 2026 08:58:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SSS1rWTJjQWROaktMeUl0ZkUwSS03Sk1Ba1BQdHROZUpyMW9rbjRLVWhFQ1V4UW1HLS1CcHdVTmlHd3p1RkZHaTVIdVRmTnk5Z2U4?oc=5",
+      "title": "경상북도, 141억 원 출자로 1조 5,453억 원 지역 투자 이끌어 - CBN뉴스",
+      "date": "Wed, 02 Dec 2026 23:45:51 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqYnA3S202Rkd4Um4wOFIzTXhDNEdMTk82Rm1ZRy1kci1HTlBGcnpoSHExTV9zMTY5cHZDczJzdUhzM0pTdmhyb2gwdXpLNHBtMnNXRjBqWUNvYUktbjlJMWVzNUUyZw?oc=5",
+      "title": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 - 데일리대구경북뉴스",
+      "date": "Wed, 02 Dec 2026 23:45:00 GMT"
+    },
+    {
+      "url": "https://kpenews.com/View.aspx?No=4341033",
+      "title": "\"상생과 화합으로 철강위기 돌파\" 포스코 노사, 2026년 단체교섭 조인식...",
+      "date": "Thu, 03 Dec 2026 08:34:00 +0900"
+    },
+    {
+      "url": "http://www.metroseoul.co.kr/article/20261203500044",
+      "title": "경북 교육청, 구미 해마루고(가칭) 건립 에 281억 원 투입…2028년 3월 개교...",
+      "date": "Thu, 03 Dec 2026 08:30:00 +0900"
     }
   ],
   "brief_articles": [
