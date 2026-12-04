@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.todayenergy.kr/news/articleView.html?idxno=305835": "2026-11-20T12:10:03.267361+09:00",
-    "https://www.1conomynews.co.kr/news/articleView.html?idxno=51421": "2026-11-20T12:10:03.267361+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVEZoakNsWWw1enBMc1pOR3dOSmtCdHN4NXZ1QktEZXhEUzF5NkFaYlljSUZXdG1yMzUtaWJMamQ3UG1mLW14bnV0SUVhbDJaSmhyVmViVWgyeEJtSnpmbkIwTDhnZWJEbWF3?oc=5": "2026-11-20T13:14:34.053565+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5085815": "2026-11-20T14:03:34.988768+09:00",
     "https://www.hankookilbo.com/news/article/A2026112009220003675?did=NA": "2026-11-20T15:09:12.396644+09:00",
@@ -944,11 +942,10 @@
     "https://www.mk.co.kr/article/12226068": "2026-12-04T12:09:28.515919+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=02666646645675240&mediaCodeNo=257": "2026-12-04T12:09:28.515919+09:00",
     "https://www.the-today.com/news/articleView.html?idxno=94544": "2026-12-04T12:09:28.515919+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6376200": "2026-12-04T12:09:28.515919+09:00"
+    "https://www.news1.kr/local/daegu-gyeongbuk/6376200": "2026-12-04T12:09:28.515919+09:00",
+    "https://www.viva100.com/article/20261204500412": "2026-12-04T13:08:49.830360+09:00"
   },
   "titles": {
-    "b82bb36c3010aac9ca1efd67bfdb2b4012e8cd217828953650634dc7535b17ae": "2026-11-20T12:10:03.267361+09:00",
-    "85adecdabc96151d62c99f55d7d0402d6f04f166d47fdc47a6f47c9d7ba0d99e": "2026-11-20T12:10:03.267361+09:00",
     "4f75bd390a26a2eaacafae8c54ed33085384fd05c109b98704a2a76412b99e3a": "2026-11-20T13:14:34.053565+09:00",
     "590741b7fd65f0b3f200d14bdc01b9722c0e2a03560d2032de5fbc350a29f379": "2026-11-20T14:03:34.988768+09:00",
     "fd9a374dfc2166e9722fd6b7c09d607d0ddcf2a51187b20aaefa8eb8143ceb02": "2026-11-20T15:09:12.396644+09:00",
@@ -1891,7 +1888,8 @@
     "c98c582427a1a9b36d8187c543d85e77dc787d046bce921bd2556fcb1310b350": "2026-12-04T12:09:28.515919+09:00",
     "3e4c4493d514b7d63dd30b1e3421905477e1e6414e7f2148eb590f21634ad7e1": "2026-12-04T12:09:28.515919+09:00",
     "b9bfe499db9058138fe2d1218989ae074fdaf1c07beea44abdca24c16b95b694": "2026-12-04T12:09:28.515919+09:00",
-    "8e52438e5bdc97a395d12c459ce243f5804eb8d0e794ea53c40a8d1a1a86614a": "2026-12-04T12:09:28.515919+09:00"
+    "8e52438e5bdc97a395d12c459ce243f5804eb8d0e794ea53c40a8d1a1a86614a": "2026-12-04T12:09:28.515919+09:00",
+    "34abdb5cc5c5789dbe216fe7f2f29cc8e6b66253698f4fba997e73ecdbd41f53": "2026-12-04T13:08:49.830360+09:00"
   },
   "pending": {},
   "ai": {
@@ -1906,58 +1904,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.hankyung.com/article/202612024391h": {
-      "title": "HS화성, 대구 대표 랜드마크 ‘궁전맨션 재건축’ 수주 나선다",
-      "summary": "HS화성(회장 이종원)이 대구 수성구의 대표적인 주거 입지로 꼽히는 궁전맨션 재건축사업 수주에... HS화성은 1958년 창업 이래, 전국에 약 8만 6000 호를 건립 해 온 주택사업 경험과 시공 노하우를 바탕으로 국내...",
-      "url": "https://www.hankyung.com/article/202612024391h",
-      "date": "Wed, 02 Dec 2026 12:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mt.co.kr/stock/2026/12/02/2026120212010793322": {
-      "title": "포스코·대한제분·삼성전자까지…버핏이 투자했던 한국 기업은?",
-      "summary": "이어 같은 해 10월 버크셔 해서웨이 손자회사인 ' 대구텍 ' 방문을 위해 처음 한국에 온 버핏은 기아, INI스틸... 현재 버크셔 해서웨이가 지분을 보유한 것으로 공식 확인되는 한국 기업은 비상장사인 대구텍 뿐이다....",
-      "url": "https://www.mt.co.kr/stock/2026/12/02/2026120212010793322",
-      "date": "Wed, 02 Dec 2026 12:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.the-today.com/news/articleView.html?idxno=94450": {
-      "title": "[속보] 현대제철· 포스코 美 제철소 부두채권, 소송 두 번 모두 각하",
-      "summary": "현대제철과 포스코 가 미국 루이지애나주에 추진 중인 전기로 제철소의 전용 부두 건설비를 조달하기 위한... 두 단체는 안건에 사업 예정지인 어센션 패리시나 사업 주체인 현대· 포스코 가 명시되지 않았다고...",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=94450",
-      "date": "Wed, 02 Dec 2026 12:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://m.skyedaily.com/news_view.html?ID=315579": {
-      "title": "현대제철·한수원 MOU… 이산화탄소 표집 기술 공동 개발",
-      "summary": "(앞줄 왼쪽에서 세 번째 정병수 한국수력원자력 재생수력사업본부장, 네 번째 정유동 현대제철 연구개발본부장). 현대제철 제공 탄소중립 실현을 위한 주요 기술협력을 현대제철이 한국수력원자력 과 함께 추진한다....",
-      "url": "https://m.skyedaily.com/news_view.html?ID=315579",
-      "date": "Wed, 02 Dec 2026 12:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.g-enews.com/view.php?ud=202612021056591738f7ba87f45b_1": {
       "title": "25억 횡령 피해 영천 시, 전자대금청구 시범운영...지역 업체 실무교육",
       "summary": "통합 콜센터(1522-7536)를 통해 회원가입과 대금 청구 절차 등을 안내받을 수 있다. # 영천 시 #전자대금청구시스템 #이호조빌, #지방재정 #회계관리 #수의계약, #지역업체 #공금 횡령 예방 #행정안전부 박근호 글로벌이코노믹 기자",
@@ -5599,6 +5545,19 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.viva100.com/article/20261204500412": {
+      "title": "[기자수첩] 경북 의료 혁신, 국립의대 신설로 시작",
+      "summary": "함께 건립 될 예정이다. 그러나 의대 신설이 곧바로 지역 의료의 변화를 의미하지는 않는다. 지난 11월 4일 국립경국대학교 의과대학 신설이 최종 확정됐다. 경북 도민의 오랜 숙원이었던 만큼, 지난 3일 열린 도민...",
+      "url": "https://www.viva100.com/article/20261204500412",
+      "date": "Fri, 04 Dec 2026 12:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5618,11 +5577,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-04",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVEZoakNsWWw1enBMc1pOR3dOSmtCdHN4NXZ1QktEZXhEUzF5NkFaYlljSUZXdG1yMzUtaWJMamQ3UG1mLW14bnV0SUVhbDJaSmhyVmViVWgyeEJtSnpmbkIwTDhnZWJEbWF3?oc=5",
-      "title": "김천시, 산업용지 평당 70만원 승부수...기업 투자유치 본격 시동 - 프레시안",
-      "date": "Fri, 20 Nov 2026 03:21:30 GMT"
-    },
     {
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5085815",
       "title": "포스코 노조, 포항 취약계층 청소년·학대피해아동에 1억원 후원",
@@ -10332,6 +10286,11 @@
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6376200",
       "title": "대구 학교비정규직 노조 \"학생 하교 후 돌봄 노동자 단독근무 없애야\"",
       "date": "Fri, 04 Dec 2026 11:09:00 +0900"
+    },
+    {
+      "url": "https://www.viva100.com/article/20261204500412",
+      "title": "[기자수첩] 경북 의료 혁신, 국립의대 신설로 시작",
+      "date": "Fri, 04 Dec 2026 12:12:00 +0900"
     }
   ],
   "brief_articles": [
