@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://news.jtbc.co.kr/article/NB12329123?influxDiv=NAVER": "2026-11-20T18:08:49.594902+09:00",
-    "https://www.mhns.co.kr/news/articleView.html?idxno=770077": "2026-11-20T18:08:49.594902+09:00",
-    "https://www.mhns.co.kr/news/articleView.html?idxno=770074": "2026-11-20T18:08:49.594902+09:00",
-    "http://digitalchosun.dizzo.com/site/data/html_dir/2026/11/20/2026112080175.html": "2026-11-20T18:08:49.594902+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2021513": "2026-11-20T18:08:49.594902+09:00",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SUWNwMXY3N3hwUnp4M0tKc3Y4SWRGVk42TVFKemFmc0RLY082Y0JIcWNxUmdDZEVuVHFzMjhjNEZpWEFqLTBMX1JQVkJBeElENWhiUjEwd1FiTE01NjgxTQ?oc=5": "2026-11-20T19:09:23.079113+09:00",
     "https://www.namdonews.com/news/articleView.html?idxno=929955": "2026-11-20T19:09:23.079113+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=04198406645647688&mediaCodeNo=257": "2026-11-20T19:09:23.079113+09:00",
@@ -950,14 +945,10 @@
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fMFVrSWVJOEN5bEhveXZyUERGS1Z2WFJpbUdxdUxZVlg2R2tfMkVGNU50TXduV1hXWWlMZjRrb3AyMDV1dDFCWldkMmo?oc=5": "2026-12-04T18:17:42.323224+09:00",
     "https://www.imaeil.com/page/view/2026120417283360552": "2026-12-04T18:17:42.323224+09:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zY0QwbWxHXzdCaVZTRnBiaWt2cUpScW5mZml1TmdLdVNNazVpV2ptM21BMkljZ3N6aWl3R1EwVnFlcGRlZFNrLWh2cHRJTlVvbXBpUGZlVVVqQXhRbWZ6TE5R?oc=5": "2026-12-04T18:17:42.323224+09:00",
-    "https://www.g-enews.com/view.php?ud=202612041712141256de70f162d1_1": "2026-12-04T18:17:42.323224+09:00"
+    "https://www.g-enews.com/view.php?ud=202612041712141256de70f162d1_1": "2026-12-04T18:17:42.323224+09:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5": "2026-12-04T19:08:38.303498+09:00"
   },
   "titles": {
-    "ac6408ba33bbe2cca923b413e1cab7dc0bedc42644571fc818b8dec75f0eae71": "2026-11-20T18:08:49.594902+09:00",
-    "f848f87cd50655dd67b12a885a9d6d3f130bdc734930306ea7768e11839bf045": "2026-11-20T18:08:49.594902+09:00",
-    "078d86422c2a1d83cd0d4e1df53150f55cfe8a17e769e881b0cc5661772db469": "2026-11-20T18:08:49.594902+09:00",
-    "eead4d02caddeee2397d63d888622639f8dc78ea763e759123e419d480229956": "2026-11-20T18:08:49.594902+09:00",
-    "3ab71a359fbc25196310524badc05b9c288d7e3319bc135d5ad9ff03a2157ad7": "2026-11-20T18:08:49.594902+09:00",
     "6303d7f63cf6c932413b11a486cb826e326fc2791d96573dd993a80d0e80d333": "2026-11-20T19:09:23.079113+09:00",
     "bd0612e92c016edffcb7c239e24b67acbeb70aa2e514be7269aaedcac322f28d": "2026-11-20T19:09:23.079113+09:00",
     "fc01b0ba81556280e5e0c02575d34985ba9473ca641800058bba957126633bd0": "2026-11-20T19:09:23.079113+09:00",
@@ -1903,7 +1894,8 @@
     "a130d9d61321befd010a0920aa75644bbd622d1e8ccf10ff9855debc7126d522": "2026-12-04T18:17:42.323224+09:00",
     "516a8a162ccab44c3b476adb711ef38e1719d378ac8708d7a869d91f7946f7b1": "2026-12-04T18:17:42.323224+09:00",
     "cb719af1b8efe8b5f2bf0bcef37e1eb3cc8bd780a44721d8b68243f2c373e3b9": "2026-12-04T18:17:42.323224+09:00",
-    "38b91ea0da4a8b4317c3b50c2ece27685d38433bf66fd727c3797591c35b1808": "2026-12-04T18:17:42.323224+09:00"
+    "38b91ea0da4a8b4317c3b50c2ece27685d38433bf66fd727c3797591c35b1808": "2026-12-04T18:17:42.323224+09:00",
+    "2b5b6bfc3864f9425f4ab8dbf802bd9b1a97aedfd02a82d02aeb5b21fcbb0f0c": "2026-12-04T19:08:38.303498+09:00"
   },
   "pending": {},
   "ai": {
@@ -1914,244 +1906,10 @@
     "2026-12-01": 15,
     "2026-12-02": 14,
     "2026-12-03": 7,
-    "2026-12-04": 5
+    "2026-12-04": 6
   },
   "cursor": 0,
   "archive": {
-    "https://www.mdtoday.co.kr/news/articleView.html?idxno=629055": {
-      "title": "李 대통령, 경국대 의대 신설에 힘 실어…\" 경북 도는 돈 걱정 안 해도 돼...",
-      "summary": "한편 이 지사는 이날 간담회에서 국립경국대 의대 부속병원 건립 뿐 아니라 대구 경북 행정통합, 신공항 건설, 농어촌기본소득 국비 지원 확대 등 주요 지역 현안에 대한 정부 지원도 요청했다.",
-      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629055",
-      "date": "Wed, 02 Dec 2026 18:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.gndomin.com/news/articleView.html?idxno=499436": {
-      "title": "안덕수 국세청 장 취임 \"신뢰받는 국세청 구현\"",
-      "summary": "공정한 인사 운영과 성과에 따른 포상 강화를 통해 직원 동기 부여에도 집중할 방침이다. 안 청장은 국세청 을 직원 모두에게 '따뜻한 울타리'로 만들겠다는 강한 의지를 내비쳤다. 마지막으로 안덕수 청장은 루쉰의 소설...",
-      "url": "http://www.gndomin.com/news/articleView.html?idxno=499436",
-      "date": "Wed, 02 Dec 2026 18:11:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.fnnews.com/news/202612021819182701": {
-      "title": "한국선 포스코 담아 3.7배 불려…'버핏식 투자' 일으켰다 [워런 버핏 타...",
-      "summary": "■ 포스코 투자로 큰 '성공' 2일 버크셔해서웨이의 2006·2007년 주주서한에 따르면 버크셔가 5억7200만달러에 사들인 포스코 주식 348만6006주의 평가액은 2007년 말 21억3600만달러에 달했다. 매입액의 3.7배다. 2006년 말...",
-      "url": "https://www.fnnews.com/news/202612021819182701",
-      "date": "Wed, 02 Dec 2026 18:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=04303366645674584&mediaCodeNo=257": {
-      "title": "삼전· 포스코 투자하고 대구선 한복 입었다…버핏의 한국 인연",
-      "summary": "버크셔는 2007년 초 공개한 주주서한에서 2006년 말 기준 포스코 주식 348만6006주(지분율 4.0%)를 보유했다고 밝혔다. 취득 원가는 5억7200만달러로 연말 평가액은 11억5800만달러였다. 버핏은 포스코 에 더 많이 투자하지...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=04303366645674584&mediaCodeNo=257",
-      "date": "Wed, 02 Dec 2026 18:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.segye.com/newsView/20261202517253?OutUrl=naver": {
-      "title": "2번 방한… 포스코·대구 기업에 투자 인연 [워런 버핏 1930~2026]",
-      "summary": "계열사인 대구텍 을 두 차례 찾는 등 한국과도 인연이 깊다. '투자의 귀재' 워런 버핏 버크셔 해서웨이 회장이 2011년 3월 21일 대구시 달성군 가창면의 대구텍 에서 한복을 입고 기자회견을 하고 있다. 연합뉴스 버핏은...",
-      "url": "https://www.segye.com/newsView/20261202517253?OutUrl=naver",
-      "date": "Wed, 02 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.youngnong.co.kr/news/articleView.html?idxno=72435": {
-      "title": "대동 , 563억원 유상증자…차입금 상환·북미 수출시장 대응에 집중",
-      "summary": "대동 이 563억원 규모의 유상증자를 통해 재무구조 개선과 농기계 사업의 운영자금 확보에 나선다. 조달... 대동 (공동대표 김준식·원유현)은 30일 주주배정 후 실권주 일반공모 방식으로 563억원 규모의 유상증자를...",
-      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72435",
-      "date": "Wed, 02 Dec 2026 18:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092963": {
-      "title": "포항 배터리 엑스포, 내년 포엑스서 판로·투자 상담 강화",
-      "summary": "포스코 퓨처엠은 배터리 핵심 소재인 양극재와 음극재를 모두 생산하는 역량과 포스코 그룹의 이차전지 소재 공급망을 선보였다. 포항시는 'K-배터리 허브관'과 '전기추진선박 글로벌 혁신특구관'을 운영해 지역 배터리...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092963",
-      "date": "Wed, 02 Dec 2026 18:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.newstomato.com/ReadNews.aspx?no=1322803&inflow=N": {
-      "title": "포스코 “상생·화합으로 철강위기 극복”…단체교섭 마침표",
-      "summary": "뉴스토마토 = 안정훈 기자 | 포스코 (005490) 노사가 5개월간 이어진 단체교섭에 마침표를 찍었습니다. 포스코 는 이번 교섭을 계기로 노사 상생과 화합을 바탕으로 철강산업의 위기를 극복하겠다고 강조했습니다. 이희근...",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1322803&inflow=N",
-      "date": "Wed, 02 Dec 2026 18:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.thebigdata.co.kr/view.php?ud=202612021825027208570d99e4c8_23": {
-      "title": "[ 포스코 외국인-하]外人 지분율 포스코 그룹 차기회장 선임에 미칠 영향은...",
-      "summary": "다행히도 포스코홀딩스가 2026년 들어 리튬 사업의 적자가 축소됐으며, 포스코퓨처엠 이 흑자로 전환하는 등 부 사업에서 수익성이 개선되고 있다는 점을 눈여겨 볼만 다. 2026~2028년 주주환원율 35~40% 목표도 발표했다....",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612021825027208570d99e4c8_23",
-      "date": "Wed, 02 Dec 2026 18:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.kmib.co.kr/article/20261202501653": {
-      "title": "창사 첫 파업 딛고… 포스코 노사 교섭 최종 마무리",
-      "summary": "포스코 노사가 5개월여간 이어온 단체교섭을 공식 마무리했다. 창사 이후 첫 파업과 1차 잠정합의안 부결 등의 진통 끝에 현장 안정과 철강 경쟁력 회복에 힘을 모으기로 했다. 포스코 는 2일 서울 강남구...",
-      "url": "https://www.kmib.co.kr/article/20261202501653",
-      "date": "Wed, 02 Dec 2026 18:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.newsprime.co.kr/news/article.html?no=757533": {
-      "title": "철강 위기 속 노사 손잡았다… 포스코 , 5개월 교섭 끝 합의 공식화",
-      "summary": "포스코 노사가 5개월 넘게 이어온 올해 단체교섭을 매듭지었다. 포스코 노사는 2일 '2026년 단체교섭 조인식'을 열고 합의를 공식화했다. 조인식은 노사가 합의안에 서명하며 교섭 종료를 알리는 자리다. 이희근 대표이사와...",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=757533",
-      "date": "Wed, 02 Dec 2026 18:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.wikitree.co.kr/articles/1179838": {
-      "title": "포스코 노사, 철강위기 돌파에 '맞손'...단체교섭 조인식 개최",
-      "summary": "포항 시와 광양시 등 제철소 인근 지역경제 활성화를 위해 지역사랑상품권 50만 원을 지급하기로 했으며, 이와 함께 K-철강 혁신 가속화를 위한 특별조정분 및 의료비 지원 개선 등도 합의 내용에 담겼다. 포스코 관계자는...",
-      "url": "https://www.wikitree.co.kr/articles/1179838",
-      "date": "Wed, 02 Dec 2026 18:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.nocutnews.co.kr/news/6616212": {
-      "title": "포스코 , 2026년 단체교섭 조인식…상생·화합으로 위기 돌파",
-      "summary": "포스코 노사가 '2026년 단체교섭 조인식'을 개최하고 5개월여간 이어온 단체교섭을 마무리했다. 포스코 노사는 2일 이희근 대표이사와 김성호 노동조합 위원장을 비롯한 노사 교섭위원들이 참석한 가운데 단체교섭...",
-      "url": "https://www.nocutnews.co.kr/news/6616212",
-      "date": "Wed, 02 Dec 2026 18:13:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ddaily.co.kr/page/view/2026120218035518798": {
-      "title": "포스코 노사, 5개월만에 단체교섭 조인식…\"철강 위기 극복하자\"",
-      "summary": "포스코 노사가 기본임금 2.6% 인상과 격려금 지급 등에 합의하며 약 5개월간 이어진 올해 임금·단체협상을 마무리했다. 포스코 는 이희근 포스코 사장과 김성호 포스코 노동조합위원장을 비롯한 노사 교섭위원들이...",
-      "url": "https://www.ddaily.co.kr/page/view/2026120218035518798",
-      "date": "Wed, 02 Dec 2026 18:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.yonhapnewstv.co.kr/news/AKR20261202180456th9": {
-      "title": "포스코 노사, 5개월 단체교섭 마침표…\"철강위기 극복\"",
-      "summary": "포스코 노사가 약 5개월간 이어온 단체교섭에 마침표를 찍었습니다. 포스코 노사는 오늘(2일) 서울 강남구 포스코 센터에서 '2026년 단체교섭 조인식'을 열었습니다. 노사의 임금협상 잠정 합의안은 지난달 28일 노조의...",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261202180456th9",
-      "date": "Wed, 02 Dec 2026 18:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ytn.co.kr/_ln/0102_202612021804180976": {
-      "title": "[기업] 포스코 노사, 2026년 단체교섭 조인식...\"철강 위기 극복\"",
-      "summary": "포스코 노사가 2026년 단체교섭 조인식을 열고, 5개월 넘게 이어온 단체교섭을 마무리했습니다. 포스코 노사는 단체교섭 조인식에서 기본임금 2.6% 인상과 목표달성 격려금 350만 원, 노사화합장려금 220만 원 등이 포함된...",
-      "url": "https://www.ytn.co.kr/_ln/0102_202612021804180976",
-      "date": "Wed, 02 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZWlyUU5uWmxFOURqSTN5amJ1bTFNc1NOYXFZZ3J0OGJaSTlEel9keDZvVjdPSDV4eUdUcndHeGVNR1NwbFZQS1RHNnE5UnlFcFRtelhXVTltaktS?oc=5": {
-      "title": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 - 경북뉴스",
-      "summary": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZWlyUU5uWmxFOURqSTN5amJ1bTFNc1NOYXFZZ3J0OGJaSTlEel9keDZvVjdPSDV4eUdUcndHeGVNR1NwbFZQS1RHNnE5UnlFcFRtelhXVTltaktS?oc=5",
-      "date": "Wed, 02 Dec 2026 09:05:47 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yUS15Q1lGSGp0Y0JrZ3U2NGxpTERKbnBwWGdMWjhSM2Zra3hTUmhKS1dKMFFCekR6QzI1ektTRWR6ZkxuQ28xMFYzMlA1VVdlVGdoTVBpWHJmajlYRERmdFlyOEs1UQ?oc=5": {
-      "title": "경북교육청, 구미 강동지역 고교 교육시설 확충 나선다…‘해마루고등학교’ 건립 본격화 - 이로운넷",
-      "summary": "경북교육청, 구미 강동지역 고교 교육시설 확충 나선다…‘해마루고등학교’ 건립 본격화 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yUS15Q1lGSGp0Y0JrZ3U2NGxpTERKbnBwWGdMWjhSM2Zra3hTUmhKS1dKMFFCekR6QzI1ektTRWR6ZkxuQ28xMFYzMlA1VVdlVGdoTVBpWHJmajlYRERmdFlyOEs1UQ?oc=5",
-      "date": "Wed, 02 Dec 2026 09:07:07 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://biz.heraldcorp.com/article/10957246?ref=naver": {
       "title": "엘앤에프 , 해외 CB 발행 추진…“중장기 재무안전성 강화”",
       "summary": "글로벌 이차전지 소재 전문기업 엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다고 2일 밝혔다. 엘앤에프 는 지난 1일 이사회를...",
@@ -5208,6 +4966,45 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085650": {
+      "title": "대구 도시공사 한파 화재 위험 겨울철 건설현장 안전관리 강화",
+      "summary": "대구 도시개발공사,한파,결빙 대구 도시개발공사는 지난 2일 대구 대공원 조성공사 현장을 방문해 겨울철... 지속적으로 실시해 위험요인을 선제적으로 제거하고 중대재해 없는 안전한 건설현장을 만들어 나가겠다\"고 밝혔다.",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085650",
+      "date": "Fri, 04 Dec 2026 18:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261204182305406": {
+      "title": "건설현장 화재 ·한파 원천 차단… 대구 도시개발공사, ' 대구 대공원 동절기...",
+      "summary": "이번 점검은 최근 강원 강릉 산불 등으로 화재 경각심이 높아진 가운데 산림과 맞닿은 대구 대공원 현장의 입지 특성을 고려해 마련됐다. 현장 내 화재 ·산불 예방 태세와 한파 대비 안전관리 실태를 직접 확인하는 데...",
+      "url": "https://www.ajunews.com/view/20261204182305406",
+      "date": "Fri, 04 Dec 2026 18:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5": {
+      "title": "“경북의 오랜 숙원 ‘국립의대’, 생명의 씨앗으로 피어났다”… 경북도·안동·예천·국립경국대, 신설 축하 도민 보고회 - 이뉴스투데이",
+      "summary": "“경북의 오랜 숙원 ‘국립의대’, 생명의 씨앗으로 피어났다”… 경북도·안동·예천·국립경국대, 신설 축하 도민 보고회 이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5",
+      "date": "Fri, 04 Dec 2026 09:30:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5227,41 +5024,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-04",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SUWNwMXY3N3hwUnp4M0tKc3Y4SWRGVk42TVFKemFmc0RLY082Y0JIcWNxUmdDZEVuVHFzMjhjNEZpWEFqLTBMX1JQVkJBeElENWhiUjEwd1FiTE01NjgxTQ?oc=5",
-      "title": "포항 환호지구에 4800억 원 투자…5성급 호텔·리조트 들어선다 - NSP통신",
-      "date": "Fri, 20 Nov 2026 09:55:14 GMT"
-    },
-    {
-      "url": "https://www.namdonews.com/news/articleView.html?idxno=929955",
-      "title": "포스코 노사, 임금교섭 재합의…노조 찬반투표 '주목'",
-      "date": "Fri, 20 Nov 2026 18:50:00 +0900"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=04198406645647688&mediaCodeNo=257",
-      "title": "포스코 노사, 2차 임금교섭 잠정합의안 도출…\"철강산업 위기 뜻모아\"",
-      "date": "Fri, 20 Nov 2026 18:44:00 +0900"
-    },
-    {
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/11/20/2026112050297.html",
-      "title": "대구 시, 중소기업 25개사 시상·지정…지역경제 성장 주역 격려",
-      "date": "Fri, 20 Nov 2026 18:36:00 +0900"
-    },
-    {
-      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314080",
-      "title": "포스코 노사, 임금협상 잠정합의안 재도출…노조 재투표 예정",
-      "date": "Fri, 20 Nov 2026 18:34:00 +0900"
-    },
-    {
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=305549",
-      "title": "\"영업이익 늘어도 현금은 줄줄… 포스코 퓨처엠, '3000억 순손실·차입금...",
-      "date": "Fri, 20 Nov 2026 18:22:00 +0900"
-    },
-    {
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=315863",
-      "title": "포항 환호지구에 4800억 투입 5성급 호텔·리조트 건립",
-      "date": "Fri, 20 Nov 2026 18:14:00 +0900"
-    },
     {
       "url": "https://www.dongponews.net/news/articleView.html?idxno=61798",
       "title": "경북, 포항 에 5성급 호텔·리조트 4800억 투자유치...동해안 관광판 바꾼...",
@@ -9956,6 +9718,11 @@
       "url": "https://www.g-enews.com/view.php?ud=202612041712141256de70f162d1_1",
       "title": "울릉경찰서, 신청사 건립 본격화…2030년 말 완공 목표",
       "date": "Fri, 04 Dec 2026 17:22:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5",
+      "title": "“경북의 오랜 숙원 ‘국립의대’, 생명의 씨앗으로 피어났다”… 경북도·안동·예천·국립경국대, 신설 축하 도민 보고회 - 이뉴스투데이",
+      "date": "Fri, 04 Dec 2026 09:30:00 GMT"
     }
   ],
   "brief_articles": [
@@ -9993,7 +9760,7 @@
     "2026-12-01": 9,
     "2026-12-02": 10,
     "2026-12-03": 6,
-    "2026-12-04": 5
+    "2026-12-04": 6
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
