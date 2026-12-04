@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBTdXIyb1c0ZmpQWDROQUJsR2RGUEJNaENiQWJsSk45MEdHeUhaYUIzUE1FUDRnOGdFUzZUV1p0SkJlRGxUbmVweEM5NTZ0RWh3NFVxVHNwelBCOGp2TXRZcG9qeHNveWZ2dWFnemM0V1dBUQ?oc=5": "2026-11-20T22:10:20.178025+09:00",
-    "https://www.bzeronews.com/news/articleView.html?idxno=825628": "2026-11-20T22:10:20.178025+09:00",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFa2V1c2hUV2FLTkNNOEZlMFlkZzB5eEJSRWg5SDlBblV1UnFWcjF3OXB4eS1sX082SDUyTW9XdEx6Yll3TjhEMC1VSVBfQ0g0b0RYVGJKYllrenBVOEhwNXN6LWw?oc=5": "2026-11-20T22:10:20.178025+09:00",
     "https://www.imaeil.com/page/view/2026112015070241931": "2026-11-20T23:08:57.403721+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTVhhT00yel9aMUZabjhINXhqTkstMWVFRzNFMDBTNmtrMjdaVlVaamc2aVNhcGlWNktzVUdSMnE1eG5PQU0zX2V3cjFKb21NbU53MmgtcWk?oc=5": "2026-11-21T09:07:05.524063+09:00",
     "https://www.gokorea.kr/news/articleView.html?idxno=886704": "2026-11-21T10:09:07.939195+09:00",
@@ -941,9 +938,6 @@
     "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00"
   },
   "titles": {
-    "edcd5691d9937d9f29e4730b2863b39cda1e0d0c259fc03938667b97d7383720": "2026-11-20T22:10:20.178025+09:00",
-    "ab2b0dbba021a6396b33c92b252b44065f4bb102d5329a691808975654db74ef": "2026-11-20T22:10:20.178025+09:00",
-    "4c79f1a9e9ab44960f333d0319ee5e2540c658eacfffe78c979703c8339e513b": "2026-11-20T22:10:20.178025+09:00",
     "47c41224ea7b67a534a9b015ff88712ffeaa4b323910d131b4d1c232ad1635e7": "2026-11-20T23:08:57.403721+09:00",
     "96da91ec99d1a08d5ce224da97ada5fd6d2fa6b8c1352ab71439f9b9ea3f26a2": "2026-11-21T09:07:05.524063+09:00",
     "6c794735910d519b4d01877c759ce53ae1775c99b40a61771b9dabeea9c12fb7": "2026-11-21T10:09:07.939195+09:00",
@@ -1890,7 +1884,7 @@
     "2026-12-01": 15,
     "2026-12-02": 14,
     "2026-12-03": 7,
-    "2026-12-04": 7
+    "2026-12-04": 8
   },
   "cursor": 0,
   "archive": {
@@ -4885,6 +4879,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWDZReGZBU05qczR6MHVKeVAyME1wdGhTMmlyNTJNd29ZRHR6NGF6UXhmNWlyMW01NmctQjkwUXNSYm55TDJFSXd2SVctVi0wYVR3S0I4WndoTlc4UFE?oc=5": {
+      "title": "㈜보백씨엔에스, 연매출 1,000억 원 돌파 ··· 구미시와 투자협력 효과 가시화 - 구미일보",
+      "summary": "㈜보백씨엔에스, 연매출 1,000억 원 돌파 ··· 구미시와 투자협력 효과 가시화 구미일보",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWDZReGZBU05qczR6MHVKeVAyME1wdGhTMmlyNTJNd29ZRHR6NGF6UXhmNWlyMW01NmctQjkwUXNSYm55TDJFSXd2SVctVi0wYVR3S0I4WndoTlc4UFE?oc=5",
+      "date": "Fri, 04 Dec 2026 13:43:13 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4904,11 +4911,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-04",
   "sent_articles": [
-    {
-      "url": "https://www.imaeil.com/page/view/2026112015070241931",
-      "title": "포항 에 385실 규모 고급 숙박시설…한화호텔앤드리조트 4천800억원 투자",
-      "date": "Fri, 20 Nov 2026 22:43:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTVhhT00yel9aMUZabjhINXhqTkstMWVFRzNFMDBTNmtrMjdaVlVaamc2aVNhcGlWNktzVUdSMnE1eG5PQU0zX2V3cjFKb21NbU53MmgtcWk?oc=5",
       "title": "경북도립미술관 건립 방향 구체화...'제8차 경북 문화관광 워킹그룹' 한자리 - 경북신문",
@@ -9620,7 +9622,7 @@
     "2026-12-01": 9,
     "2026-12-02": 10,
     "2026-12-03": 6,
-    "2026-12-04": 7
+    "2026-12-04": 8
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
