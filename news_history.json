@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnVEZoakNsWWw1enBMc1pOR3dOSmtCdHN4NXZ1QktEZXhEUzF5NkFaYlljSUZXdG1yMzUtaWJMamQ3UG1mLW14bnV0SUVhbDJaSmhyVmViVWgyeEJtSnpmbkIwTDhnZWJEbWF3?oc=5": "2026-11-20T13:14:34.053565+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5085815": "2026-11-20T14:03:34.988768+09:00",
     "https://www.hankookilbo.com/news/article/A2026112009220003675?did=NA": "2026-11-20T15:09:12.396644+09:00",
     "http://www.yonhapnewstv.co.kr/news/AKR202611201458139i8": "2026-11-20T15:09:12.396644+09:00",
@@ -943,10 +942,13 @@
     "https://www.edaily.co.kr/News/Read?newsId=02666646645675240&mediaCodeNo=257": "2026-12-04T12:09:28.515919+09:00",
     "https://www.the-today.com/news/articleView.html?idxno=94544": "2026-12-04T12:09:28.515919+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6376200": "2026-12-04T12:09:28.515919+09:00",
-    "https://www.viva100.com/article/20261204500412": "2026-12-04T13:08:49.830360+09:00"
+    "https://www.viva100.com/article/20261204500412": "2026-12-04T13:08:49.830360+09:00",
+    "https://www.news1.kr/local/gwangju-jeonnam/6376379": "2026-12-04T14:08:56.836937+09:00",
+    "http://www.inews24.com/view/2033872": "2026-12-04T14:08:56.836937+09:00",
+    "https://www.newsmin.co.kr/news/139606/": "2026-12-04T14:08:56.836937+09:00",
+    "https://www.naeil.com/news/read/611172?ref=naver": "2026-12-04T14:08:56.836937+09:00"
   },
   "titles": {
-    "4f75bd390a26a2eaacafae8c54ed33085384fd05c109b98704a2a76412b99e3a": "2026-11-20T13:14:34.053565+09:00",
     "590741b7fd65f0b3f200d14bdc01b9722c0e2a03560d2032de5fbc350a29f379": "2026-11-20T14:03:34.988768+09:00",
     "fd9a374dfc2166e9722fd6b7c09d607d0ddcf2a51187b20aaefa8eb8143ceb02": "2026-11-20T15:09:12.396644+09:00",
     "d903bc4596af013dc432eb1b60c03bd79557f805c19eeb795c0dce83918cd507": "2026-11-20T15:09:12.396644+09:00",
@@ -1889,7 +1891,11 @@
     "3e4c4493d514b7d63dd30b1e3421905477e1e6414e7f2148eb590f21634ad7e1": "2026-12-04T12:09:28.515919+09:00",
     "b9bfe499db9058138fe2d1218989ae074fdaf1c07beea44abdca24c16b95b694": "2026-12-04T12:09:28.515919+09:00",
     "8e52438e5bdc97a395d12c459ce243f5804eb8d0e794ea53c40a8d1a1a86614a": "2026-12-04T12:09:28.515919+09:00",
-    "34abdb5cc5c5789dbe216fe7f2f29cc8e6b66253698f4fba997e73ecdbd41f53": "2026-12-04T13:08:49.830360+09:00"
+    "34abdb5cc5c5789dbe216fe7f2f29cc8e6b66253698f4fba997e73ecdbd41f53": "2026-12-04T13:08:49.830360+09:00",
+    "936436a1090ce9a2e00c5eb416caaf3867070bccc08b87125d9a178efa2e5901": "2026-12-04T14:08:56.836937+09:00",
+    "85cbb9066c12fd880a0cae23fa4aea5e0347e218f373aa33e6d0032aab7e4f0e": "2026-12-04T14:08:56.836937+09:00",
+    "c7c9f093b59e3fd504b7b1622af4b4fec53e80b9317e175ee30c5de1c2c52714": "2026-12-04T14:08:56.836937+09:00",
+    "d74e3f213fa3f2fa3e91a3bcf552e77823c9e582260f754e0f4e28747bed4a77": "2026-12-04T14:08:56.836937+09:00"
   },
   "pending": {},
   "ai": {
@@ -1904,97 +1910,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.g-enews.com/view.php?ud=202612021056591738f7ba87f45b_1": {
-      "title": "25억 횡령 피해 영천 시, 전자대금청구 시범운영...지역 업체 실무교육",
-      "summary": "통합 콜센터(1522-7536)를 통해 회원가입과 대금 청구 절차 등을 안내받을 수 있다. # 영천 시 #전자대금청구시스템 #이호조빌, #지방재정 #회계관리 #수의계약, #지역업체 #공금 횡령 예방 #행정안전부 박근호 글로벌이코노믹 기자",
-      "url": "https://www.g-enews.com/view.php?ud=202612021056591738f7ba87f45b_1",
-      "date": "Wed, 02 Dec 2026 13:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.job-post.co.kr/news/articleView.html?idxno=242473": {
-      "title": "이수페타시스 8만800원…대구 신공장 금액·기간은 검토 중",
-      "summary": "이수페타시스 는 2일 장중 8만3000원대를 기록한 뒤 오후 8만원대 초반에서 거래됐다. 이날 장중 저가도 전 거래일 종가를 1100원 웃돌았다. 2일 오후 1시38분 기준 유가증권시장에서 이수페타시스 의 거래가는...",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242473",
-      "date": "Wed, 02 Dec 2026 13:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304529": {
-      "title": "포스코에 7.6억달러 투자 , 대구 텍 두 차례 방문… 버핏이 주목한 韓 기업...",
-      "summary": "IMC그룹은 2024년 대구 시와 1300억원 규모의 투자협약 을 체결하고 반도체 특 수가스 제조에 사용되는 텅스텐 분말 생산시설을 구축하기로 했다. 국내 주요 그룹 총수들과의 교류도 있었다. 신동빈 롯데그룹 회장은...",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304529",
-      "date": "Wed, 02 Dec 2026 13:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대구텍",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.koreareport.co.kr/news/articleView.html?idxno=55439": {
-      "title": "버핏 '대구텍' 투자로 2번 방한…한복 입고 기자회견",
-      "summary": "버크셔는 2007년에 공개한 사업보고서에서 포스코 주식 350만 주(지분율 4%)를 보유하고 있다고 공개했고, 정준양 당시 회장이 2010년 버크셔 본사를 방문했을 때 \" 포스코 를 좀 더 일찍 알았다면 더 많이 투자했을 것...",
-      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55439",
-      "date": "Wed, 02 Dec 2026 13:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대구텍",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.yonhapnewstv.co.kr/news/AKR20261202130731pZc": {
-      "title": "버핏, 한복 입고 찾았던 대구 인연 재조명…국내기업 투자도",
-      "summary": "버핏은 자신이 투자한 기업인 대구텍 을 찾기 위해 지난 2007년 처음 대구를 방문한데 이어 2011년에는 제2공장 착공식에 참석했습니다. 두 번째 방한 당시 한복을 입고 기자회견을 열기도 했습니다. 버핏은 자신을...",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261202130731pZc",
-      "date": "Wed, 02 Dec 2026 13:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=905289": {
-      "title": "[특징주] 2000억 해외 CB 발행 결정에… 엘앤에프 9%↓",
-      "summary": "엘앤에프 가 대규모 해외 전환사채(CB)를 발행한다는 소식에 장중 약세를 보이고 있다. 2일 한국거래소에 따르면 오후 1시 5분 기준 엘앤에프 는 전일 대비 7000원(-9.36%) 내린 6만7800원에 거래 중이다. 엘앤에프 는...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905289",
-      "date": "Wed, 02 Dec 2026 13:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.naeil.com/news/read/610850?ref=naver": {
-      "title": "포스코 차기회장 선임 막 오른다",
-      "summary": "2일 재계에 따르면 포스코홀딩스 는 현직 회장 임기만료 3개월 전 이사회 결의로 회장후보추천위원회(후추위)를 꾸려야 한다. 장 회장은 2024년 3월 21일 주총에서 선임됐다. 내년 3월 20일이 토요일인 만큼 정기주총은 19일...",
-      "url": "https://www.naeil.com/news/read/610850?ref=naver",
-      "date": "Wed, 02 Dec 2026 13:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.joongangenews.com/news/articleView.html?idxno=568222": {
       "title": "iM뱅크 , AI 에이전트 결제 공동실증 MOU…17개 기관 참여",
       "summary": "|중앙이코노미뉴스 정재혁 기자| iM뱅크 는 범금융권이 안전한 AI 에이전트 금융거래 환경을 함께 만들기 위한 'AI 에이전트 결제 공동실증 추진을 위한 업무협약(MOU)'을 맺었다고 2일 밝혔다. [사진= iM뱅크 ] iM뱅크 는...",
@@ -5558,6 +5473,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.newsmin.co.kr/news/139606/": {
+      "title": "학생 떠난 학교, 홀로 남는 돌봄 노동자 ··· 대구 학비노조, 안전대책 촉...",
+      "summary": "최근 세종시 한 중학교에서 외부인 침입으로 교직원이 사망 하거나 중상을 입는 사건이 발생하면서 대구 지역 학교비정규직 노동자 들이 저녁돌봄 노동자 의 안전대책 마련을 촉구하고 나섰다. 학교장을 비롯한 대부분의...",
+      "url": "https://www.newsmin.co.kr/news/139606/",
+      "date": "Fri, 04 Dec 2026 13:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.inews24.com/view/2033872": {
+      "title": "대구 도시개발공사, 한파·산불 ‘선제 차단’…CEO가 직접 건설현장 챙...",
+      "summary": "특히 최근 강원 강릉 산불 등으로 화재 에 대한 경각심이 높아진 가운데 산림과 인접한 대구 대공원 건설현장의 지리적 특성을 고려해 화재 ·산불 예방과 한파 대응체계를 집중적으로 살폈다. 이재용 사장은 이날 현장에...",
+      "url": "http://www.inews24.com/view/2033872",
+      "date": "Fri, 04 Dec 2026 13:35:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.naeil.com/news/read/611172?ref=naver": {
+      "title": "[다산목민대상 본상(행안부장관상) | 대구 달성군] 교육·보육 투자, 아...",
+      "summary": "있지만 대구 달성군은 10년 연속 전국 군 단위 지방정부 가운데 출생아 수 1위를 기록하고 있다. 20~40대 인구가 전체 인구의 40%에 육박해 전국 82개 군 가운데 가장 젊다. 신도시와 산업단지 개발로 유입된 인구가 지역에...",
+      "url": "https://www.naeil.com/news/read/611172?ref=naver",
+      "date": "Fri, 04 Dec 2026 13:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/local/gwangju-jeonnam/6376379": {
+      "title": "대동 문화재단, '세계를 취재한 기자가 본 우리 문화유산' 송년 특강",
+      "summary": "대동 문화재단이 시민 인문학 강좌 '풍류사랑방' 송년특강을 전남광주 동구 복합문화공간에서 개최했다고... 대동 문화재단의 송년특강 '풍류사랑방'은 오는 12월 23일까지 릴레이 인문학 강좌로 진행된다. 오는 10일 (사)...",
+      "url": "https://www.news1.kr/local/gwangju-jeonnam/6376379",
+      "date": "Fri, 04 Dec 2026 13:55:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5577,11 +5544,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-04",
   "sent_articles": [
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5085815",
-      "title": "포스코 노조, 포항 취약계층 청소년·학대피해아동에 1억원 후원",
-      "date": "Fri, 20 Nov 2026 13:36:00 +0900"
-    },
     {
       "url": "https://www.hankookilbo.com/news/article/A2026112009220003675?did=NA",
       "title": "엘앤에프 , 전환사채 1515억 원 발행… 이차전지 양극재 생산 확대",
@@ -10291,6 +10253,26 @@
       "url": "https://www.viva100.com/article/20261204500412",
       "title": "[기자수첩] 경북 의료 혁신, 국립의대 신설로 시작",
       "date": "Fri, 04 Dec 2026 12:12:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/gwangju-jeonnam/6376379",
+      "title": "대동 문화재단, '세계를 취재한 기자가 본 우리 문화유산' 송년 특강",
+      "date": "Fri, 04 Dec 2026 13:55:00 +0900"
+    },
+    {
+      "url": "http://www.inews24.com/view/2033872",
+      "title": "대구 도시개발공사, 한파·산불 ‘선제 차단’…CEO가 직접 건설현장 챙...",
+      "date": "Fri, 04 Dec 2026 13:35:00 +0900"
+    },
+    {
+      "url": "https://www.newsmin.co.kr/news/139606/",
+      "title": "학생 떠난 학교, 홀로 남는 돌봄 노동자 ··· 대구 학비노조, 안전대책 촉...",
+      "date": "Fri, 04 Dec 2026 13:58:00 +0900"
+    },
+    {
+      "url": "https://www.naeil.com/news/read/611172?ref=naver",
+      "title": "[다산목민대상 본상(행안부장관상) | 대구 달성군] 교육·보육 투자, 아...",
+      "date": "Fri, 04 Dec 2026 13:04:00 +0900"
     }
   ],
   "brief_articles": [
