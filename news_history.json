@@ -938,7 +938,15 @@
     "https://www.gukjenews.com/news/articleView.html?idxno=3771805": "2026-12-03T21:09:05.633087+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567293": "2026-12-03T22:09:15.963062+09:00",
     "https://www.mhns.co.kr/news/articleView.html?idxno=771586": "2026-12-03T22:09:15.963062+09:00",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5": "2026-12-03T22:09:15.963062+09:00"
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5": "2026-12-03T22:09:15.963062+09:00",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091207": "2026-12-04T09:09:28.958888+09:00",
+    "http://www.newsprime.co.kr/news/article.html?no=757771": "2026-12-04T09:09:28.958888+09:00",
+    "http://www.lkp.news/news/articleView.html?idxno=86768": "2026-12-04T09:09:28.958888+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdUlSanRKNHJQYlg1cG03azZYUXZLOGxKYkFrVDhGLUNoMzRfZTZ1WmU0SjFDVmItUWdjcERaRE5aR0ZEZHhSTUsxQ2pabUxkS3FaRjFrSFBGSFIzNDhhdnc0cGlhZw?oc=5": "2026-12-04T09:09:28.958888+09:00",
+    "https://www.sidae.com/article/2026120320391334694": "2026-12-04T09:09:28.958888+09:00",
+    "https://biz.heraldcorp.com/article/10958776?ref=naver": "2026-12-04T09:09:28.958888+09:00",
+    "http://www.metroseoul.co.kr/article/20261203500585": "2026-12-04T09:09:28.958888+09:00",
+    "http://www.metroseoul.co.kr/article/20261203500577": "2026-12-04T09:09:28.958888+09:00"
   },
   "titles": {
     "8c8436c49de2444bd08d61f23a0deefb25d5ca5b88f9570d86183002d32233ab": "2026-11-20T09:09:50.694875+09:00",
@@ -1879,7 +1887,15 @@
     "3744c88a1542a0fdadbc44ee1280f6db88a0ac85c2d9c05d934944d8321ddebb": "2026-12-03T21:09:05.633087+09:00",
     "06ee39755e4813122acb0f35dc88d4a908afe585363031db0fa7e382e643f183": "2026-12-03T22:09:15.963062+09:00",
     "5bac873bb9c00771d67a07fd6425c09485e7aa380f57329a3ecc5756181c35b4": "2026-12-03T22:09:15.963062+09:00",
-    "da6b604dfdb396fd0bd0307277c3fdc1c98724b4401cde833ba026862daa39cd": "2026-12-03T22:09:15.963062+09:00"
+    "da6b604dfdb396fd0bd0307277c3fdc1c98724b4401cde833ba026862daa39cd": "2026-12-03T22:09:15.963062+09:00",
+    "12a285642c864b25a708dd2a39d8f72a835fac407be0d5f34687fd428518fb8b": "2026-12-04T09:09:28.958888+09:00",
+    "03da007687fd622db9f57e4beee35db4fc24b3e44e9928061399633056510616": "2026-12-04T09:09:28.958888+09:00",
+    "0998c81a777a4b7008f82caf9c33b7608b1b611c39b4a591f71b0d64f1528595": "2026-12-04T09:09:28.958888+09:00",
+    "5001dbca32fc21995c4f2ef11b310e493141b2114613e5cb12a1b196d57452d1": "2026-12-04T09:09:28.958888+09:00",
+    "4c2c5e97c8db00fb206bdd55d70373f77edbff450859a00f1532d2b38383aac5": "2026-12-04T09:09:28.958888+09:00",
+    "9cb6760a54bfe599cb28dadcf9720dc446ff2d62795d01069e415129c64e1b02": "2026-12-04T09:09:28.958888+09:00",
+    "b2a2dd2e21466b8324e0860b690082c76372c8c05b666ebcb80193595076aabf": "2026-12-04T09:09:28.958888+09:00",
+    "c9236a91a9db6013327ebbe3a900a128ff7304e4a21a97d83fa2104f22857ed7": "2026-12-04T09:09:28.958888+09:00"
   },
   "pending": {},
   "ai": {
@@ -1889,140 +1905,11 @@
     "2026-11-30": 13,
     "2026-12-01": 15,
     "2026-12-02": 14,
-    "2026-12-03": 7
+    "2026-12-03": 7,
+    "2026-12-04": 1
   },
   "cursor": 0,
   "archive": {
-    "https://www.newspim.com/news/view/20261202000063": {
-      "title": "상주 초산동 공장서 화재 1시간40분만에 진화...인명피해 없어",
-      "summary": "1일 오후 10시53분쯤 상주시 초산동의 한 공장에서 원인을 알 수 없는 화재 가 났다.[사진= 경북 소방본부]2026.12.02 nulcheon@newspim.com 신고를 받은 소방은 진화 인력과 장비를 급파해 발화 1시간 40여 분 만인 2일 오전...",
-      "url": "https://www.newspim.com/news/view/20261202000063",
-      "date": "Wed, 02 Dec 2026 08:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090211": {
-      "title": "경북 도·나라셀라 투자 협력 3년 만에 안동소주 신제품 출시",
-      "summary": "경북 도와 주류 전문 기업 나라셀라가 2023년 추진한 안동소주 세계화 투자 협력이 신제품 출시로 이어졌다.... 세계적인 명주로 육성하고, 농업인과 식품 기업 이 함께 성장할 수 있도록 적극 지원하겠다\"고 말했다. [신아 일보 ]",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090211",
-      "date": "Wed, 02 Dec 2026 08:42:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etoday.co.kr/news/view/2655565": {
-      "title": "[전일 주요공시] 유진투자증권ㆍ크래프톤ㆍ삼성중공업ㆍ 포스코 홀딩스 ...",
-      "summary": "31% 취득 결정 △크래프톤, AI 데이터센터 법인에 2500억원 출자⋯ GPU·부대설비 2770억원에 취득 결정 △삼성중공업, 3326억원 규모 LNG운반선 1척 수주 △대한조선, 2508억원 규모 원유운반선 2척 수주 △ 포스코 홀딩...",
-      "url": "https://www.etoday.co.kr/news/view/2655565",
-      "date": "Wed, 02 Dec 2026 08:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://sports.donga.com/region/article/all/20261202/135126928/1": {
-      "title": "포항시, 3조2000억 원 규모 AI 데이터센터 투자협약",
-      "summary": "포항시는 1일 시청 대회의실에서 네오AI클라우드, 포레스트자산운용, SC Capital Partners, 우리은행, 우리자산운용, 마스턴투자운용, 효성중공업, 에코프로 파트너스 등 8개 기업과 2단계 AI 데이터센터 구축을 위한 투자...",
-      "url": "https://sports.donga.com/region/article/all/20261202/135126928/1",
-      "date": "Wed, 02 Dec 2026 08:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270957114320103225": {
-      "title": "[더벨]EB 상환 우려에도… 엘앤에프 CB 투자자들 셈법은",
-      "summary": "엘앤에프 가 추진한 1715억원 규모의 전환사채(CB) 발행에 사모펀드(PEF) 운용사와 자산운용사, 증권사... ◇25개 투자 주체 참여…파라투스·키움PE·시냅틱·나우IB 투자 27일 투자은행(IB) 업계에 따르면 엘앤에프 는 최근...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270957114320103225",
-      "date": "Wed, 02 Dec 2026 08:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.tbc.co.kr/news/view?pno=20261201163030AE09418&id=214030": {
-      "title": "포항 광명산단에 3조 2천억 AI 데이터센터 건립",
-      "summary": "포항 시가 어제(1일) 시청에서 네오AI클라우드를 비롯한 8개 기업과, 260메가와트 규모의 AI 데이터센터 2단계 구축을 위한 투자 업무 협약 을 체결했습니다. 3조 2천억 원이 투입되는 이번 사업은 내년(2027년) 3월...",
-      "url": "https://www.tbc.co.kr/news/view?pno=20261201163030AE09418&id=214030",
-      "date": "Wed, 02 Dec 2026 08:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://kpenews.com/View.aspx?No=4339111": {
-      "title": "체코 원전 재입찰 앞둔 한수원..'10년 실적' 기준 유지 땐 선택지 축소",
-      "summary": "한국정경신문 정아람 기­자 ottokaeee@gmail.com [한국정경신문=정아람 기자] 체코 원전 시공사 재입찰을 앞두고 입찰 자격 문턱이 원전 건설업계의 쟁점으로 떠올랐다.2일 업계에 따르면 한국수력원자력 은 내년 1월 사전...",
-      "url": "https://kpenews.com/View.aspx?No=4339111",
-      "date": "Wed, 02 Dec 2026 08:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEtyVVFXQnAwRDhtMlUydHFHaElPSDJraUtfVUF2dkJtN2xMYWZrZGlSWmwtT1pVVWdFWDdTU1YyS3VQTHEzRHVkSEhfSTdNYkJoVE81TjYyOEc0dGR5cllhOHhSLVUtTUVqV1hSWjYtOG5DMUQ2azNhWHNsQTNoVkl0bGFUOVNjbjE3eWtWZU5xT2dvRDY4SkJRdGVwb1pYYUQ5dHlnMkxQY2REZFhrck5pYkE4YnZMX0E?oc=5": {
-      "title": "ISU Petasys stock: Daegu Factory 7 terms remain under review - ad-hoc-news.de",
-      "summary": "ISU Petasys stock: Daegu Factory 7 terms remain under review ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEtyVVFXQnAwRDhtMlUydHFHaElPSDJraUtfVUF2dkJtN2xMYWZrZGlSWmwtT1pVVWdFWDdTU1YyS3VQTHEzRHVkSEhfSTdNYkJoVE81TjYyOEc0dGR5cllhOHhSLVUtTUVqV1hSWjYtOG5DMUQ2azNhWHNsQTNoVkl0bGFUOVNjbjE3eWtWZU5xT2dvRDY4SkJRdGVwb1pYYUQ5dHlnMkxQY2REZFhrck5pYkE4YnZMX0E?oc=5",
-      "date": "Tue, 01 Dec 2026 23:44:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzA4MkdhUDNuUlhTd3NNTjlNLVZydW1nY0RTZWxsNDNFSFBPd3ZhYW15YS1RUjBhcDNJTWVSaVNycnBxU3dzU3Qxby00Vk0wLWxtRE1reWxyWnktc1o0TXBtRGlLcE0yRUxlT1I2RWxoUGxZLUpGX1N3NU9tQWNtSg?oc=5": {
-      "title": "경상북도. 나라셀라, 안동소주 세계화 투자 협력 3년의 결실! 안동소주 ‘NARA 25’ 출시 - CBN뉴스",
-      "summary": "경상북도. 나라셀라, 안동소주 세계화 투자 협력 3년의 결실! 안동소주 ‘NARA 25’ 출시 CBN뉴스",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzA4MkdhUDNuUlhTd3NNTjlNLVZydW1nY0RTZWxsNDNFSFBPd3ZhYW15YS1RUjBhcDNJTWVSaVNycnBxU3dzU3Qxby00Vk0wLWxtRE1reWxyWnktc1o0TXBtRGlLcE0yRUxlT1I2RWxoUGxZLUpGX1N3NU9tQWNtSg?oc=5",
-      "date": "Tue, 01 Dec 2026 23:08:47 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUGljMFFXLTFXVE9Oc1dLOXNSdUdxUzR5OUNHRWVVY2Z1NGpVVzNnSmp5RW8zTl90ekJZRVlQeE96SmNsLU9id3pvOFpaVFA1S0wyb0pURTJqLXpiQ3hNVEo5UVh6S3BRUzhJUA?oc=5": {
-      "title": "안덕수 국세청장, 최측근 정책보좌관에 ‘전진 서울국세청 조사4국2과장’ 임명 - 세정일보",
-      "summary": "안덕수 국세청장, 최측근 정책보좌관에 ‘전진 서울국세청 조사4국2과장’ 임명 세정일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUGljMFFXLTFXVE9Oc1dLOXNSdUdxUzR5OUNHRWVVY2Z1NGpVVzNnSmp5RW8zTl90ekJZRVlQeE96SmNsLU9id3pvOFpaVFA1S0wyb0pURTJqLXpiQ3hNVEo5UVh6S3BRUzhJUA?oc=5",
-      "date": "Tue, 01 Dec 2026 23:57:15 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.dkilbo.com/news/articleView.html?idxno=562946": {
       "title": "겨울철 대구· 경북 축산시설 화재 잇따라…피해 속출",
       "summary": "본격적인 겨울철에 접어들면서 대구· 경북 지역의 축산 관련 시설에서 잇따라 화재 가 발생해 각별한... 같은 날 오후 10시 53분께에는 상주시 초산동의 한 닭 가공 공장 에서도 화재 가 발생했다. 불길이 거세지면서 한때...",
@@ -5767,6 +5654,111 @@
       "category": "산재·사업장 사고",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091207": {
+      "title": "문경시, 머큐리광통신 130억원 투자 유치…첨단산업 육성 시동",
+      "summary": "경북 문경시가 광케이블 전문기업인 ㈜머큐리광통신의 130억원 규모 투자를 유치하며 첨단 통신산업 기반... 양해각서( MOU )를 체결했다고 밝혔다. 협약에 따라 머큐리광통신은 문경시 공평동 일원 약 9000평 부지에 총...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091207",
+      "date": "Fri, 04 Dec 2026 08:58:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.sidae.com/article/2026120320391334694": {
+      "title": "경북 국립의대 신설 본격화…\"2030년 첫 신입생 모집\"",
+      "summary": "이날 경북 도와 국립경국대는 대구· 경북 지역 6개 의과대학과 '국립의대 설립 공동협력 업무협약( MOU )'을 체결하고 성공적인 의과대학 설립을 위한 협력체계 구축에 나섰다. 김훈 SK바이오사이언스 글로벌 Biz 대표도...",
+      "url": "https://www.sidae.com/article/2026120320391334694",
+      "date": "Fri, 04 Dec 2026 08:41:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://biz.heraldcorp.com/article/10958776?ref=naver": {
+      "title": "[단독] 선관위 특검, ‘입찰비리’ 업체 구속영장에 ‘친인척 들러리’...",
+      "summary": "한모씨와 경북 소재 업체 대표 송모씨, 인천 소재 업체 등의 실질적 대표인 노모씨에 대한 구속영장을 청구 했... 노씨 배우자 박씨는 지난 7월 국회 국정조사에 증인으로 출석해 ‘(C업체) 대표이사로 돼 있는데 감사 로 돼...",
+      "url": "https://biz.heraldcorp.com/article/10958776?ref=naver",
+      "date": "Fri, 04 Dec 2026 08:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.newsprime.co.kr/news/article.html?no=757771": {
+      "title": "영천시, 영천역 환승센터 건립 본격화···국비 1억원 확보",
+      "summary": "영천시는 영천역 환승센터 건립 사업과 관련해 2027년도 정부 예산에서 실시설계 용역비 1억원을 확보했다.... 추가 재원 확보에도 적극 대응해 영천역을 경북 동남권의 광역교통 중심지로 발전시켜 나가겠다\"고 밝혔다.",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=757771",
+      "date": "Fri, 04 Dec 2026 08:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.metroseoul.co.kr/article/20261203500585": {
+      "title": "포항 시, 2027년도 국가투자예산 1조 5,637억 원 확보…정부안 대비 383억...",
+      "summary": "일반 분야는 157건 6,422억 원으로 ▲환동해 호국역사 문화관 건립 30억 원 ▲흥해 오도 주상절리 탐방로 조성 74억 원 ▲양 포항 정비사업 108억 원 ▲ 포항 영일대지구 연안정비 91억 원 등이다. 포항 시는 어려운...",
+      "url": "http://www.metroseoul.co.kr/article/20261203500585",
+      "date": "Fri, 04 Dec 2026 08:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.metroseoul.co.kr/article/20261203500577": {
+      "title": "영천시, 영천역 환승센터 건립 국비 확보…2030년 준공 목표",
+      "summary": "영천시는 영천역 환승센터 건립 을 위한 2027년도 실시설계 용역비 1억 원을 국비로 최종 확보했다고 밝혔다.... 영천역은 중앙선 복선전철화로 철도교통 여건이 개선되고 있으며 대구 권 광역교통망 확충도 추진되고...",
+      "url": "http://www.metroseoul.co.kr/article/20261203500577",
+      "date": "Fri, 04 Dec 2026 08:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.lkp.news/news/articleView.html?idxno=86768": {
+      "title": "포스코 노사, 파업 진통 끝 2026년 임단협 최종 타결…수익성 개선 과제...",
+      "summary": "포스코 노사가 수개월간 이어진 갈등과 창사 이래 첫 부분파업이라는 진통을 딛고 2026년 임금 및 단체교섭을... ◆ 창사 첫 부분파업과 1차 부결 진통…일시금 보완으로 접점 찾아 포스코 노사의 2026년 교섭은 지난 6월...",
+      "url": "http://www.lkp.news/news/articleView.html?idxno=86768",
+      "date": "Fri, 04 Dec 2026 08:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdUlSanRKNHJQYlg1cG03azZYUXZLOGxKYkFrVDhGLUNoMzRfZTZ1WmU0SjFDVmItUWdjcERaRE5aR0ZEZHhSTUsxQ2pabUxkS3FaRjFrSFBGSFIzNDhhdnc0cGlhZw?oc=5": {
+      "title": "문경시, ㈜머큐리광통신과 투자유치 양해각서(MOU) 체결 - 데일리대구경북뉴스",
+      "summary": "문경시, ㈜머큐리광통신과 투자유치 양해각서(MOU) 체결 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdUlSanRKNHJQYlg1cG03azZYUXZLOGxKYkFrVDhGLUNoMzRfZTZ1WmU0SjFDVmItUWdjcERaRE5aR0ZEZHhSTUsxQ2pabUxkS3FaRjFrSFBGSFIzNDhhdnc0cGlhZw?oc=5",
+      "date": "Thu, 03 Dec 2026 23:48:05 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5786,56 +5778,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-04",
   "sent_articles": [
-    {
-      "url": "https://www.itbiznews.com/news/articleView.html?idxno=232205",
-      "title": "엘앤에프 , 1,515억원 규모 CB 발행…\"NCM·LFP 사업 재원 확보\"",
-      "date": "Fri, 20 Nov 2026 09:00:00 +0900"
-    },
-    {
-      "url": "https://www.g-enews.com/view.php?ud=20261120083948914844093b5d4e_1",
-      "title": "신한투자증권 \" 포스코 DX, 자동화 수주.. 내년 영업익 72% 급증\"",
-      "date": "Fri, 20 Nov 2026 09:00:00 +0900"
-    },
-    {
-      "url": "https://www.mt.co.kr/stock/2026/11/20/2026112008225688924",
-      "title": "\" 엘앤에프 , 설비투자 위해 추가 자금조달 불가피… 목표가↓\"-대신",
-      "date": "Fri, 20 Nov 2026 08:57:00 +0900"
-    },
-    {
-      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=305826",
-      "title": "포스코 그룹, CATL과 리튬 장기공급계약 체결",
-      "date": "Fri, 20 Nov 2026 08:56:00 +0900"
-    },
-    {
-      "url": "https://www.newspim.com/news/view/20261120000117",
-      "title": "[모닝 리포트] \" 엘앤에프 , LFP 성장 위한 자금조달 가시화\"",
-      "date": "Fri, 20 Nov 2026 08:54:00 +0900"
-    },
-    {
-      "url": "https://www.newsway.co.kr/news/view?ud=2026112008274735137",
-      "title": "엘앤에프 목표가 줄하향…자금조달 부담·업종 평가 하락 반영[애널리스...",
-      "date": "Fri, 20 Nov 2026 08:42:00 +0900"
-    },
-    {
-      "url": "http://www.press9.kr/news/articleView.html?idxno=86714",
-      "title": "하나은행, 대구 광역치매센터와 치매안심 금융 MOU",
-      "date": "Fri, 20 Nov 2026 08:40:00 +0900"
-    },
-    {
-      "url": "https://www.ekn.kr/web/view.php?key=20261120027462238",
-      "title": "구미시, 삼성 19조 투자에 로봇 특화 단지 까지…휴머노이드 산업 중심지...",
-      "date": "Fri, 20 Nov 2026 08:40:00 +0900"
-    },
-    {
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=140832",
-      "title": "교보증권 \" 엘앤에프 , 하이니켈·ESS용 양극재 공급 확대…내년 매출 4조...",
-      "date": "Fri, 20 Nov 2026 08:30:00 +0900"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01961446645647688&mediaCodeNo=257",
-      "title": "포스코 DX, 자동화 수주 회복…2027년 영업익 72% 증가 전망-신한",
-      "date": "Fri, 20 Nov 2026 08:24:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBKeWRQbGZOQ0c2ckZianU1eDlsSF80ZVVKaEZhOGd0RU5IYVdSTklNUGtSOUxsRWUzN1d3T1d1dDY?oc=5",
       "title": "국세청, 인사행보 면면을 한 걸음 더 들어 가 보기(?)...26일 안덕수 국세청장 내정자 인사청문회 개최(?) - 온투데이",
@@ -10480,6 +10422,46 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5",
       "title": "문경시, ㈜머큐리광통신과 130억 투자유치 MOU 체결 - 웹이코노미",
       "date": "Thu, 03 Dec 2026 12:18:33 GMT"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091207",
+      "title": "문경시, 머큐리광통신 130억원 투자 유치…첨단산업 육성 시동",
+      "date": "Fri, 04 Dec 2026 08:58:00 +0900"
+    },
+    {
+      "url": "http://www.newsprime.co.kr/news/article.html?no=757771",
+      "title": "영천시, 영천역 환승센터 건립 본격화···국비 1억원 확보",
+      "date": "Fri, 04 Dec 2026 08:54:00 +0900"
+    },
+    {
+      "url": "http://www.lkp.news/news/articleView.html?idxno=86768",
+      "title": "포스코 노사, 파업 진통 끝 2026년 임단협 최종 타결…수익성 개선 과제...",
+      "date": "Fri, 04 Dec 2026 08:54:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdUlSanRKNHJQYlg1cG03azZYUXZLOGxKYkFrVDhGLUNoMzRfZTZ1WmU0SjFDVmItUWdjcERaRE5aR0ZEZHhSTUsxQ2pabUxkS3FaRjFrSFBGSFIzNDhhdnc0cGlhZw?oc=5",
+      "title": "문경시, ㈜머큐리광통신과 투자유치 양해각서(MOU) 체결 - 데일리대구경북뉴스",
+      "date": "Thu, 03 Dec 2026 23:48:05 GMT"
+    },
+    {
+      "url": "https://www.sidae.com/article/2026120320391334694",
+      "title": "경북 국립의대 신설 본격화…\"2030년 첫 신입생 모집\"",
+      "date": "Fri, 04 Dec 2026 08:41:00 +0900"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10958776?ref=naver",
+      "title": "[단독] 선관위 특검, ‘입찰비리’ 업체 구속영장에 ‘친인척 들러리’...",
+      "date": "Fri, 04 Dec 2026 08:14:00 +0900"
+    },
+    {
+      "url": "http://www.metroseoul.co.kr/article/20261203500585",
+      "title": "포항 시, 2027년도 국가투자예산 1조 5,637억 원 확보…정부안 대비 383억...",
+      "date": "Fri, 04 Dec 2026 08:10:00 +0900"
+    },
+    {
+      "url": "http://www.metroseoul.co.kr/article/20261203500577",
+      "title": "영천시, 영천역 환승센터 건립 국비 확보…2030년 준공 목표",
+      "date": "Fri, 04 Dec 2026 08:10:00 +0900"
     }
   ],
   "brief_articles": [
@@ -10516,7 +10498,8 @@
     "2026-11-30": 10,
     "2026-12-01": 9,
     "2026-12-02": 10,
-    "2026-12-03": 6
+    "2026-12-03": 6,
+    "2026-12-04": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
