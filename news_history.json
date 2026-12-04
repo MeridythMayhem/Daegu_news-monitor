@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.dongponews.net/news/articleView.html?idxno=61798": "2026-11-20T20:02:29.100279+09:00",
-    "https://www.mt.co.kr/industry/2026/11/20/2026112018233126305": "2026-11-20T20:02:29.100279+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5eUlRd2pOTFBkcW1BSUluMUZRc2otelRPeXQzYmJ5TDNyaGFVdDVpTE80VHB1eThPYUNmTUpqaVJPT2hBUVMwUVZUUE9jaXB0SW9sYm5uQ3hINmk0MktCdHZHTE9KRWtVRnc?oc=5": "2026-11-20T21:07:08.557226+09:00",
     "https://view.asiae.co.kr/article/2026112019585385429": "2026-11-20T21:07:08.557226+09:00",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBTdXIyb1c0ZmpQWDROQUJsR2RGUEJNaENiQWJsSk45MEdHeUhaYUIzUE1FUDRnOGdFUzZUV1p0SkJlRGxUbmVweEM5NTZ0RWh3NFVxVHNwelBCOGp2TXRZcG9qeHNveWZ2dWFnemM0V1dBUQ?oc=5": "2026-11-20T22:10:20.178025+09:00",
@@ -941,11 +939,10 @@
     "https://www.g-enews.com/view.php?ud=202612041712141256de70f162d1_1": "2026-12-04T18:17:42.323224+09:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5": "2026-12-04T19:08:38.303498+09:00",
     "http://www.sisacast.kr/news/articleView.html?idxno=102743": "2026-12-04T20:09:29.731253+09:00",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": "2026-12-04T20:09:29.731253+09:00"
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": "2026-12-04T20:09:29.731253+09:00",
+    "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00"
   },
   "titles": {
-    "bebe77680728d8867c07c8147346cc685989a67753f0bb1c0df66c8ffdf82584": "2026-11-20T20:02:29.100279+09:00",
-    "d152ecacd796f6b86b2f07f150dcc595d94404a718b38753a99517627ac4315f": "2026-11-20T20:02:29.100279+09:00",
     "14b449d8ef84b3308a961ae275c4e759b0ba91a33904a8722ec40b0dfff9c1df": "2026-11-20T21:07:08.557226+09:00",
     "08336f93cd0c46305378732a0ee62a6ab1e18e52b70cb08a5506844fde698e90": "2026-11-20T21:07:08.557226+09:00",
     "edcd5691d9937d9f29e4730b2863b39cda1e0d0c259fc03938667b97d7383720": "2026-11-20T22:10:20.178025+09:00",
@@ -1885,7 +1882,8 @@
     "38b91ea0da4a8b4317c3b50c2ece27685d38433bf66fd727c3797591c35b1808": "2026-12-04T18:17:42.323224+09:00",
     "2b5b6bfc3864f9425f4ab8dbf802bd9b1a97aedfd02a82d02aeb5b21fcbb0f0c": "2026-12-04T19:08:38.303498+09:00",
     "7b2d04c1acf3d7e8ee4d21a7552aa06dd6197abdb638d090947a27012561f347": "2026-12-04T20:09:29.731253+09:00",
-    "d29f24b4327d7ab58fa49a46e6f372abec6176c7769a03457d8d1dab004066cb": "2026-12-04T20:09:29.731253+09:00"
+    "d29f24b4327d7ab58fa49a46e6f372abec6176c7769a03457d8d1dab004066cb": "2026-12-04T20:09:29.731253+09:00",
+    "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00"
   },
   "pending": {},
   "ai": {
@@ -1896,75 +1894,10 @@
     "2026-12-01": 15,
     "2026-12-02": 14,
     "2026-12-03": 7,
-    "2026-12-04": 6
+    "2026-12-04": 7
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGZfM0VfdUhXNm5oRVh6aXljVW1mSEJSQUFXYlVWREpycFFUb1FRWjRZNWsyWUJTcV9uWVk5SnlNTEdwR21CRVlRaDZnSGJodGRoRnFwd2hhaGc?oc=5": {
-      "title": "안덕수 국세청장 취임…“국민께 신뢰받는 공정하고 든든한 국세청” - 위메이크뉴스",
-      "summary": "안덕수 국세청장 취임…“국민께 신뢰받는 공정하고 든든한 국세청” 위메이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGZfM0VfdUhXNm5oRVh6aXljVW1mSEJSQUFXYlVWREpycFFUb1FRWjRZNWsyWUJTcV9uWVk5SnlNTEdwR21CRVlRaDZnSGJodGRoRnFwd2hhaGc?oc=5",
-      "date": "Wed, 02 Dec 2026 11:00:50 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.dailian.co.kr/news/view/1722712/?sc=Naver": {
-      "title": "안덕수 국세청 장 취임…“악의적 고액·상습 체납 끝까지 추적”",
-      "summary": "안덕수 제28대 국세청 장이 2일 취임하면서 민생 중심 세정 혁신과 불공정 탈세 엄단을 국세행정 주요 과제로... 관행적으로 수행하던 불필요한 업무를 줄이고 격무부서 인력 보강과 부서 간 업무 조정, 공정한 인사 운영 등을...",
-      "url": "https://www.dailian.co.kr/news/view/1722712/?sc=Naver",
-      "date": "Wed, 02 Dec 2026 20:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newsinside.kr/news/articleView.html?idxno=5062458": {
-      "title": "포스코 노사, 창사 첫 파업 진통 끝에 임금협상 마무리",
-      "summary": "포스코 노사가 창사 이후 첫 파업과 잠정합의안 부결 등 우여곡절 끝에 5개월여간 이어진 올해 임금교섭을 마무리했다. 포스코 는 2일 서울 강남구 포스코 센터에서 '2026년 단체교섭 조인식'을 개최했다고 밝혔다. 이날...",
-      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5062458",
-      "date": "Wed, 02 Dec 2026 20:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": {
-      "title": "포스코 노사, '상생과 화합으로 철강 위기 돌파'... 단체교섭 조인식 성...",
-      "summary": "포스코 (대표이사 이희근) 노사는 2일 '2026년 단체교섭 조인식'을 공식 개최하고 지난 5개월여 간 이어온 단체교섭 대장정에 성공적인 마침표를 찍었다고 밝혔다. 이날 열린 조인식 현장에는 이희근 포스코 대표이사와...",
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517598",
-      "date": "Wed, 02 Dec 2026 20:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.s-journal.co.kr/news/articleView.html?idxno=45909": {
-      "title": "포스코 , 첫 파업 진통 끝 노사 교섭 마무리… 기본급 2.6% 인상",
-      "summary": "포스코 가 창사 이래 첫 파업과 잠정합의안 부결 등 진통을 겪었던 올해 노사 교섭을 마무리했다. 노사는 경영 불확실성을 해소하고 철강산업 경쟁력 회복에 힘을 모으기로 했다. 포스코 는 2일 서울 강남구...",
-      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=45909",
-      "date": "Wed, 02 Dec 2026 20:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.cbci.co.kr/news/articleView.html?idxno=632730": {
       "title": "엘앤에프 , 2667억원 규모 전환사채 발행…전환가액 8만6020원",
       "summary": "엘앤에프 (066970)가 2667억4000만원 규모의 해외 전환사채(CB) 발행에 나선다. 조달 자금 전액은 기존 해외... 엘앤에프 는 지난 1일 이사회를 열고 제13회 기명식 무보증 해외 전환사채 발행을 결정했다고 공시했다. 발행...",
@@ -4969,6 +4902,19 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": {
+      "title": "영천시, 영천역 환승센터 설계비 국비 1억원 확보…2030년 준공 추진",
+      "summary": "경북 영천시가 영천역 환승센터 건립 을 위한 2027년도 국비 1억원을 확보하면서 사업 추진에 필요한 설계... 중앙선 복선전철화 등으로 영천역의 철도 이용 여건이 개선되고 있고, 대구 권 광역교통망 확충도 진행되고 있어...",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7",
+      "date": "Fri, 04 Dec 2026 20:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4988,16 +4934,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-04",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5eUlRd2pOTFBkcW1BSUluMUZRc2otelRPeXQzYmJ5TDNyaGFVdDVpTE80VHB1eThPYUNmTUpqaVJPT2hBUVMwUVZUUE9jaXB0SW9sYm5uQ3hINmk0MktCdHZHTE9KRWtVRnc?oc=5",
-      "title": "영천시, K-POP 돔 건립 위한 일본 볼파크 벤치마킹 - 디트NEWS24",
-      "date": "Fri, 20 Nov 2026 11:18:19 GMT"
-    },
-    {
-      "url": "https://view.asiae.co.kr/article/2026112019585385429",
-      "title": "포항 환호지구에 4800억 들여 5성급 호텔·프리미엄 리조트 건립",
-      "date": "Fri, 20 Nov 2026 20:05:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTdXIyb1c0ZmpQWDROQUJsR2RGUEJNaENiQWJsSk45MEdHeUhaYUIzUE1FUDRnOGdFUzZUV1p0SkJlRGxUbmVweEM5NTZ0RWh3NFVxVHNwelBCOGp2TXRZcG9qeHNveWZ2dWFnemM0V1dBUQ?oc=5",
       "title": "문경시, 북부생활권 육아종합지원센터 건립 주민설명회 열어 - 웹이코노미",
@@ -9687,6 +9623,11 @@
       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063",
       "title": "[더벨][News Briefing] \"PRS는 대출\"…25조 자금조달 시장 막히나",
       "date": "Fri, 04 Dec 2026 19:08:00 +0900"
+    },
+    {
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7",
+      "title": "영천시, 영천역 환승센터 설계비 국비 1억원 확보…2030년 준공 추진",
+      "date": "Fri, 04 Dec 2026 20:20:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9724,7 +9665,7 @@
     "2026-12-01": 9,
     "2026-12-02": 10,
     "2026-12-03": 6,
-    "2026-12-04": 6
+    "2026-12-04": 7
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
