@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.imaeil.com/page/view/2026112015070241931": "2026-11-20T23:08:57.403721+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTVhhT00yel9aMUZabjhINXhqTkstMWVFRzNFMDBTNmtrMjdaVlVaamc2aVNhcGlWNktzVUdSMnE1eG5PQU0zX2V3cjFKb21NbU53MmgtcWk?oc=5": "2026-11-21T09:07:05.524063+09:00",
     "https://www.gokorea.kr/news/articleView.html?idxno=886704": "2026-11-21T10:09:07.939195+09:00",
     "https://www.thepublic.kr/news/articleView.html?idxno=327832": "2026-11-21T10:09:07.939195+09:00",
@@ -938,7 +937,6 @@
     "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00"
   },
   "titles": {
-    "47c41224ea7b67a534a9b015ff88712ffeaa4b323910d131b4d1c232ad1635e7": "2026-11-20T23:08:57.403721+09:00",
     "96da91ec99d1a08d5ce224da97ada5fd6d2fa6b8c1352ab71439f9b9ea3f26a2": "2026-11-21T09:07:05.524063+09:00",
     "6c794735910d519b4d01877c759ce53ae1775c99b40a61771b9dabeea9c12fb7": "2026-11-21T10:09:07.939195+09:00",
     "cd62edd0f0bb1b3f0518ca4e312f9690d2c88577512caf16409ed6b4b0c90693": "2026-11-21T10:09:07.939195+09:00",
@@ -1877,7 +1875,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
     "2026-11-30": 13,
@@ -1888,175 +1885,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=316829": {
-      "title": "경북교육청, 해마루고 신축공사 착공 및 안전 다짐",
-      "summary": "경북교육청은 2일 구미 시 양포동에서 (가칭)해마루고등학교 신축공사 착공식과 안전다짐식을 열고 새로운... 이번 신축 공사는 단순한 시설 건립 을 넘어 미래 세대가 마음껏 꿈을 키우고 안전하게 성장할 수 있는 환경을...",
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316829",
-      "date": "Thu, 03 Dec 2026 07:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.autodaily.co.kr/news/articleView.html?idxno=602684": {
-      "title": "엘앤에프 , 해외 CB 발행해 기존 교환사채 차환⋯재무구조 개선 추진",
-      "summary": "이차전지 양극재 제조기업 엘앤에프 가 해외 전환사채(CB)를 발행해 기존 해외 교환사채(EB)의 만기 전... 엘앤에프 는 지난 1일 이사회를 열고 해외 전환사채 발행을 결정했다고 2일 밝혔다. 공개된 주요사항보고서에...",
-      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602684",
-      "date": "Wed, 02 Dec 2026 23:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/03/20261203031003?wlog_tag3=naver": {
-      "title": "버핏 “삼성전자로 수억 달러 벌어”… 포스코 등도 투자해 상당한 수익",
-      "summary": "버크셔 명의로 투자한 대표적인 한국 기업은 포스코(현 포스코홀딩스 )다. 2007년 공개된 버크셔의 포스코 지분율은 한때 5.2%까지 높아졌다. 버크셔는 2014년 2분기 포스코 지분을 전량 매각한 것으로 알려졌다. 당시...",
-      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/03/20261203031003?wlog_tag3=naver",
-      "date": "Thu, 03 Dec 2026 05:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.polinews.co.kr/news/articleView.html?idxno=749847": {
-      "title": "[기자수첩] 포스코 노사, 갈등 넘어 상생의 길로… 철강위기 극복 위한...",
-      "summary": "5개월여 동안 이어진 포스코 노사의 긴 줄다리기가 마침내 마침표를 찍었다. 기본임금 2.6% 인상과 목표달성... 지금 포스코 가 마주한 경영환경은 결코 녹록치 않다. 글로벌 철강수요 둔화와 보호무역주의 확산, 저가 수입재...",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749847",
-      "date": "Thu, 03 Dec 2026 01:29:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.newsbrite.net/news/articleView.html?idxno=201892": {
-      "title": "포스코 노사, 올 단체교섭 타결… \"상생-화합으로 철강위기 돌파\"",
-      "summary": "포스코 노사는 지난 2일 올 단체교섭 조인식을 갖고 5개월여간 이어온 협상에 마침표를 찍었다. 조인식에는 이희근 대표와 김성호 노동조합 위원장, 노사 교섭위원들이 참석해 공식 합의를 마무리했다. 포스코 노사는...",
-      "url": "http://www.newsbrite.net/news/articleView.html?idxno=201892",
-      "date": "Thu, 03 Dec 2026 00:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kmib.co.kr/article/20261202502454": {
-      "title": "창사 첫 파업 털고… 포스코 노사 교섭 최종 마무리",
-      "summary": "포스코 노사가 5개월여간 이어온 단체교섭을 공식 마무리했다. 창사 이후 첫 파업과 1차 잠정합의안 부결 등의 진통 끝에 현장 안정과 철강 경쟁력 회복에 힘을 모으기로 했다. 포스코 는 2일 서울 강남구...",
-      "url": "https://www.kmib.co.kr/article/20261202502454",
-      "date": "Thu, 03 Dec 2026 00:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.cstimes.com/news/articleView.html?idxno=730415": {
-      "title": "한수원, 현대제철과 'CCUS 및 저탄소 에너지 사업모델 개발' MOU 체결",
-      "summary": "컨슈머타임스=안성렬 기자 | 한국수력원자력 (한수원)과 현대제철이 발전과 제철 공정에서 발생하는 온실가스를 줄이기 위해 이산화탄소 포집·활용·저장(CCUS) 기술 고도화 및 저탄소 에너지 사업모델 구축에 힘을...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=730415",
-      "date": "Thu, 03 Dec 2026 07:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHVkVzljSnJ0eDgtVTlHaksxQjRCOGYzRm9PandPT2gxbmJPd3g1bExuR0M3TEEtR0hESjVoSV9qTmZfRlBFWWh0VFhLVmJfTFJfYTUzN2JuWG1TbjBVa0R3YkJsUmNnZ1dOWEVmQ3lkbUJyS1BmTFBzd1lYZDFBVTczOGtTVzFWT0oteVR4ZzhCZHZvQVVmODVtNDNqM28yNzUwSlE5SGgwalh4NXloeFVYc3VIVW1qUUpITg?oc=5": {
-      "title": "Port of South Louisiana greenlights $400M bond to build megadock for Hyundai-Posco steel plant - WBRZ",
-      "summary": "Port of South Louisiana greenlights $400M bond to build megadock for Hyundai-Posco steel plant WBRZ",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHVkVzljSnJ0eDgtVTlHaksxQjRCOGYzRm9PandPT2gxbmJPd3g1bExuR0M3TEEtR0hESjVoSV9qTmZfRlBFWWh0VFhLVmJfTFJfYTUzN2JuWG1TbjBVa0R3YkJsUmNnZ1dOWEVmQ3lkbUJyS1BmTFBzd1lYZDFBVTczOGtTVzFWT0oteVR4ZzhCZHZvQVVmODVtNDNqM28yNzUwSlE5SGgwalh4NXloeFVYc3VIVW1qUUpITg?oc=5",
-      "date": "Wed, 02 Dec 2026 16:10:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WWG94YmVESFZsSFZMNXNfYkhsOTdMb25fZUt5RG04Qk9mNmwzTjA2N0hNT1hXeVU1V0htQXdleW5mWFk1dTBGYUh3ZmZsN0RXdEk4dm5zYjM?oc=5": {
-      "title": "대구 중구 도심재생문화재단-경북예고 예술인재 양성 MOU - 대구광역일보",
-      "summary": "대구 중구 도심재생문화재단-경북예고 예술인재 양성 MOU 대구광역일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WWG94YmVESFZsSFZMNXNfYkhsOTdMb25fZUt5RG04Qk9mNmwzTjA2N0hNT1hXeVU1V0htQXdleW5mWFk1dTBGYUh3ZmZsN0RXdEk4dm5zYjM?oc=5",
-      "date": "Wed, 02 Dec 2026 16:27:59 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE43RTZkemdOeFZucDdRNlMtTGVEX25sMlBpSEJYbllLV05pcGhxRE52N0dnYU1xN2hzUTJVWlNlbGJDaURWZEpYaVlucDhLblFNX1ZfeXpod0p0TUtIdDBMM0hxdE8zbi1aSk96XzYtSDQ?oc=5": {
-      "title": "엘앤에프, 해외 CB 2667억원으로 확대…연 이자 부담 62억원 증가 - 비즈중앙",
-      "summary": "엘앤에프, 해외 CB 2667억원으로 확대…연 이자 부담 62억원 증가 비즈중앙",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43RTZkemdOeFZucDdRNlMtTGVEX25sMlBpSEJYbllLV05pcGhxRE52N0dnYU1xN2hzUTJVWlNlbGJDaURWZEpYaVlucDhLblFNX1ZfeXpod0p0TUtIdDBMM0hxdE8zbi1aSk96XzYtSDQ?oc=5",
-      "date": "Wed, 02 Dec 2026 21:05:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KYkNBTzBXUk1PYUtiLVhlNmpVYzFHZUdfbWFnZ044X3dUTmE2SDE1dEJPMi1jalBqOHNZUzNHeHU2RkhrM3lCOFNUZXFGazR5U2lTV2wtbkpWWW12b3BDRWVwYUNJcUZ1T0NTU2NaRVhSZ3FNek4teGFXVjI?oc=5": {
-      "title": "엘앤에프 주가 전망, 2667억원 전환사채 발행·8만6020원 전환가액 영향 확인하세요 > 뉴스 - 진해신문",
-      "summary": "엘앤에프 주가 전망, 2667억원 전환사채 발행·8만6020원 전환가액 영향 확인하세요 > 뉴스 진해신문",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KYkNBTzBXUk1PYUtiLVhlNmpVYzFHZUdfbWFnZ044X3dUTmE2SDE1dEJPMi1jalBqOHNZUzNHeHU2RkhrM3lCOFNUZXFGazR5U2lTV2wtbkpWWW12b3BDRWVwYUNJcUZ1T0NTU2NaRVhSZ3FNek4teGFXVjI?oc=5",
-      "date": "Wed, 02 Dec 2026 16:30:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TUldieXI1LTdRUUFIdVdGZER2MlJlUW9MVHFFM1NYOUZHUi05THlyU1pmU3ZXQ09Odl9wRW5Ic01XX2ViLUp6dklYM01XUExhWTFTSVFtd2ZhU3ZqbEFIeWVnREM5dGF3dGZ3ci13?oc=5": {
-      "title": "[기자수첩] 포스코 노사, 갈등 넘어 상생의 길로… 철강위기 극복 위한 '아름다운 동행'에 박수를! - 폴리뉴스 Polinews",
-      "summary": "[기자수첩] 포스코 노사, 갈등 넘어 상생의 길로… 철강위기 극복 위한 '아름다운 동행'에 박수를! 폴리뉴스 Polinews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TUldieXI1LTdRUUFIdVdGZER2MlJlUW9MVHFFM1NYOUZHUi05THlyU1pmU3ZXQ09Odl9wRW5Ic01XX2ViLUp6dklYM01XUExhWTFTSVFtd2ZhU3ZqbEFIeWVnREM5dGF3dGZ3ci13?oc=5",
-      "date": "Wed, 02 Dec 2026 16:29:53 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRFQ5emhDWW9kUDRFMndRN3kweG9TZ0JLamdyNWFHNmxIOVJJWDFla3dtcjJyRFloVGNIUEt2Rl9mX3IxN0VoYnVPOGEtZ0tMTHdlNnBGdDg?oc=5": {
-      "title": "창사 첫 파업 털고⋯ 포스코 노사 교섭 최종 마무리 - 국민일보",
-      "summary": "창사 첫 파업 털고⋯ 포스코 노사 교섭 최종 마무리 국민일보",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JRFQ5emhDWW9kUDRFMndRN3kweG9TZ0JLamdyNWFHNmxIOVJJWDFla3dtcjJyRFloVGNIUEt2Rl9mX3IxN0VoYnVPOGEtZ0tMTHdlNnBGdDg?oc=5",
-      "date": "Wed, 02 Dec 2026 15:26:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.metroseoul.co.kr/article/20261203500044": {
       "title": "경북 교육청, 구미 해마루고(가칭) 건립 에 281억 원 투입…2028년 3월 개교...",
       "summary": "해마루고는 구미시 옥계동 923번지 일원에 대지면적 19,896㎡, 연면적 8,792㎡, 지상 3층 규모로 건립 된다. 총 281억 원이 투입되는 이번 사업은 지난 10월 30일 공사에 착수했으며, 2028년 3월 개교를 목표로 한다. 경북 교육청은...",
@@ -4892,24 +4720,89 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbEd5aGF3LUZWV1hiY3B4VVowc2NXdjB5VGNTRXpXTnU5MmVkaGNWbEpxRHBQOURQc1ByejlkZWZLdVJoYjlOLURVZHJDdjU5THFNSUVNbkFXM3d4TUd2YmNmMmhIVG1FRUE?oc=5": {
+      "title": "문경시, ㈜머큐리광통신 MOU 체결...민선 9기 첫 성과 - 경북구미신문",
+      "summary": "문경시, ㈜머큐리광통신 MOU 체결...민선 9기 첫 성과 경북구미신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbEd5aGF3LUZWV1hiY3B4VVowc2NXdjB5VGNTRXpXTnU5MmVkaGNWbEpxRHBQOURQc1ByejlkZWZLdVJoYjlOLURVZHJDdjU5THFNSUVNbkFXM3d4TUd2YmNmMmhIVG1FRUE?oc=5",
+      "date": "Fri, 04 Dec 2026 16:03:24 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42TUg3NVJ0dXVYaHBVLVNlV04yM2ZiQVJ6X1ZNNFJkcmF6X2p2cUFFNllQY2M0Mk1BNGQ1LVFYUkprQ01uRWxhZk9JSmx1TUhQX1BSY2htR3ZvamtMc2pCeGRRdlAtQQ?oc=5": {
+      "title": "구미에 투자한 보백씨엔에스, 매출 1,000억 원 돌파…지역 일자리도 2배로 - 포커스데일리",
+      "summary": "구미에 투자한 보백씨엔에스, 매출 1,000억 원 돌파…지역 일자리도 2배로 포커스데일리",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42TUg3NVJ0dXVYaHBVLVNlV04yM2ZiQVJ6X1ZNNFJkcmF6X2p2cUFFNllQY2M0Mk1BNGQ1LVFYUkprQ01uRWxhZk9JSmx1TUhQX1BSY2htR3ZvamtMc2pCeGRRdlAtQQ?oc=5",
+      "date": "Fri, 04 Dec 2026 22:09:16 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE80d25FY1ZwUjRLZGRvdTY3X3BwVDhrdWlmSnpJS0MtU3VreWdPRWlLT2pnRGlrZmJreVg5ekJmelRQN2I5dU9xaHltNDBIX1FyRmgxREs1d0h6cUM4OGRkR0V5dDZ3SHVNQ1BzVmxRUQ?oc=5": {
+      "title": "대구시, 2026년 투자유치 우수 지자체 선정돼 광역시 최초 4회 수상 !! - 내외일보",
+      "summary": "대구시, 2026년 투자유치 우수 지자체 선정돼 광역시 최초 4회 수상 !! 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80d25FY1ZwUjRLZGRvdTY3X3BwVDhrdWlmSnpJS0MtU3VreWdPRWlLT2pnRGlrZmJreVg5ekJmelRQN2I5dU9xaHltNDBIX1FyRmgxREs1d0h6cUM4OGRkR0V5dDZ3SHVNQ1BzVmxRUQ?oc=5",
+      "date": "Fri, 04 Dec 2026 14:14:41 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE54ay1DVG5IYkpHaDZDMjZjS2xRZEN6dWl6bnVRdkxwSGQ2OVhncVdHblJCeWtxTjBLNk45UFB5SHFPWlV1QTRQbDBSSzdpV2dOUTJzMXh3MUY0LWdERW9ZYVpDdGVwYjM2azhaU01Kaw?oc=5": {
+      "title": "포항시, 내년도 국가투자예산 1조 5,637억 원 확보…민생회복·미래 성장 발판 마련 !! - 내외일보",
+      "summary": "포항시, 내년도 국가투자예산 1조 5,637억 원 확보…민생회복·미래 성장 발판 마련 !! 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54ay1DVG5IYkpHaDZDMjZjS2xRZEN6dWl6bnVRdkxwSGQ2OVhncVdHblJCeWtxTjBLNk45UFB5SHFPWlV1QTRQbDBSSzdpV2dOUTJzMXh3MUY0LWdERW9ZYVpDdGVwYjM2azhaU01Kaw?oc=5",
+      "date": "Fri, 04 Dec 2026 14:06:52 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZ3ZLS2tDWEZLbC1SS2xkWTdVQXRYQ2doVDJrUVNXRjJ1T1RlLXNtcG1ZcUI3SUp5ekJKTFRjMlBVQlVmb19mSllScUliYms1Y2NyUVd4NExHQ3JxOFd1eTdIemlVMzNtRC05MGIxaHB3b1p40gF0QVVfeXFMUExndktLa0NYRktsLVJLbGRZN1VBdFhDZ2hUMmtRU1dGMnVPVGUtc21wbVlxQjdJSnl6QkpMVGMyUFVCVWZvX2ZKWVJxSWJiazVjY3JRV3g0TEdDcnE4V3V5N0h6aVUzM21ELTkwYjFocHdvWng?oc=5": {
+      "title": "포스코 김창수 상무, 무역의 날 철탑산업훈장 - 스틸데일리",
+      "summary": "포스코 김창수 상무, 무역의 날 철탑산업훈장 스틸데일리",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZ3ZLS2tDWEZLbC1SS2xkWTdVQXRYQ2doVDJrUVNXRjJ1T1RlLXNtcG1ZcUI3SUp5ekJKTFRjMlBVQlVmb19mSllScUliYms1Y2NyUVd4NExHQ3JxOFd1eTdIemlVMzNtRC05MGIxaHB3b1p40gF0QVVfeXFMUExndktLa0NYRktsLVJLbGRZN1VBdFhDZ2hUMmtRU1dGMnVPVGUtc21wbVlxQjdJSnl6QkpMVGMyUFVCVWZvX2ZKWVJxSWJiazVjY3JRV3g0TEdDcnE4V3V5N0h6aVUzM21ELTkwYjFocHdvWng?oc=5",
+      "date": "Fri, 04 Dec 2026 14:34:22 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://biz.heraldcorp.com/article/10958717?ref=naver": "2026-12-04T08:06:13.213729+09:00",
-    "https://www.ceoscoredaily.com/page/view/2026120313235615834": "2026-12-04T08:06:13.213729+09:00",
-    "https://www.ngonews.kr/news/articleView.html?idxno=244985": "2026-12-04T08:06:13.213729+09:00",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889493": "2026-12-04T08:06:13.213729+09:00",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889497": "2026-12-04T08:06:13.213729+09:00"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42TUg3NVJ0dXVYaHBVLVNlV04yM2ZiQVJ6X1ZNNFJkcmF6X2p2cUFFNllQY2M0Mk1BNGQ1LVFYUkprQ01uRWxhZk9JSmx1TUhQX1BSY2htR3ZvamtMc2pCeGRRdlAtQQ?oc=5": "2026-12-05T08:17:05.845198+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbEd5aGF3LUZWV1hiY3B4VVowc2NXdjB5VGNTRXpXTnU5MmVkaGNWbEpxRHBQOURQc1ByejlkZWZLdVJoYjlOLURVZHJDdjU5THFNSUVNbkFXM3d4TUd2YmNmMmhIVG1FRUE?oc=5": "2026-12-05T08:17:05.845198+09:00",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZ3ZLS2tDWEZLbC1SS2xkWTdVQXRYQ2doVDJrUVNXRjJ1T1RlLXNtcG1ZcUI3SUp5ekJKTFRjMlBVQlVmb19mSllScUliYms1Y2NyUVd4NExHQ3JxOFd1eTdIemlVMzNtRC05MGIxaHB3b1p40gF0QVVfeXFMUExndktLa0NYRktsLVJLbGRZN1VBdFhDZ2hUMmtRU1dGMnVPVGUtc21wbVlxQjdJSnl6QkpMVGMyUFVCVWZvX2ZKWVJxSWJiazVjY3JRV3g0TEdDcnE4V3V5N0h6aVUzM21ELTkwYjFocHdvWng?oc=5": "2026-12-05T08:17:05.845198+09:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE80d25FY1ZwUjRLZGRvdTY3X3BwVDhrdWlmSnpJS0MtU3VreWdPRWlLT2pnRGlrZmJreVg5ekJmelRQN2I5dU9xaHltNDBIX1FyRmgxREs1d0h6cUM4OGRkR0V5dDZ3SHVNQ1BzVmxRUQ?oc=5": "2026-12-05T08:17:05.845198+09:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE54ay1DVG5IYkpHaDZDMjZjS2xRZEN6dWl6bnVRdkxwSGQ2OVhncVdHblJCeWtxTjBLNk45UFB5SHFPWlV1QTRQbDBSSzdpV2dOUTJzMXh3MUY0LWdERW9ZYVpDdGVwYjM2azhaU01Kaw?oc=5": "2026-12-05T08:17:05.845198+09:00"
   },
   "brief_titles": {
-    "9b87e594417c4b77087a051ab862694a8a606e087201422ffa7bfe33659cb1ef": "2026-12-04T08:06:13.213729+09:00",
-    "b343e5b0348439fd1cba392c8875ce346e558f8dbce19d0fe5b2997a0e28635b": "2026-12-04T08:06:13.213729+09:00",
-    "10d0b9cb6b556d14f85d6462d422dc624f660a1aea31834f6db0308c569afccc": "2026-12-04T08:06:13.213729+09:00",
-    "c3256a8fe422bc686ef3c3adf9a22feecda3772c64fe44938e5379305e81a5e7": "2026-12-04T08:06:13.213729+09:00",
-    "a41ce926e303ac9c819c3bf1e13100bb316a4abc73e2cbbe03da08583c88d2be": "2026-12-04T08:06:13.213729+09:00"
+    "85aaf3fc63439b9b73a9bd974fdbe37c8a499bdeb0860fa6342b8273ac1a4e3c": "2026-12-05T08:17:05.845198+09:00",
+    "8e667370260ddd697b8831ca00f07d00acdd0ad443c5dd15c5df1ec9dc5960c2": "2026-12-05T08:17:05.845198+09:00",
+    "e4065546d0c62db03ce078f28b5d77a3e1721d17b3fa7d6e8c6d0748f020a550": "2026-12-05T08:17:05.845198+09:00",
+    "008b38421b8b84f0224a8c83f0647255f72db27a9558942432ac3c2776d587a6": "2026-12-05T08:17:05.845198+09:00",
+    "ede6f72fde2c7c0480994816c7c388870cef3f15c8e5b79a3c55139496e1ec41": "2026-12-05T08:17:05.845198+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-04",
+  "brief_date": "2026-12-05",
   "sent_articles": [
     {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTVhhT00yel9aMUZabjhINXhqTkstMWVFRzNFMDBTNmtrMjdaVlVaamc2aVNhcGlWNktzVUdSMnE1eG5PQU0zX2V3cjFKb21NbU53MmgtcWk?oc=5",
@@ -9589,33 +9482,32 @@
   ],
   "brief_articles": [
     {
-      "url": "https://biz.heraldcorp.com/article/10958717?ref=naver",
-      "title": "문경시, 민선 9기 첫 기업유치 성과…머큐리광통신 130억 투자",
-      "date": "Fri, 04 Dec 2026 07:27:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42TUg3NVJ0dXVYaHBVLVNlV04yM2ZiQVJ6X1ZNNFJkcmF6X2p2cUFFNllQY2M0Mk1BNGQ1LVFYUkprQ01uRWxhZk9JSmx1TUhQX1BSY2htR3ZvamtMc2pCeGRRdlAtQQ?oc=5",
+      "title": "구미에 투자한 보백씨엔에스, 매출 1,000억 원 돌파…지역 일자리도 2배로 - 포커스데일리",
+      "date": "Fri, 04 Dec 2026 22:09:16 GMT"
     },
     {
-      "url": "https://www.ceoscoredaily.com/page/view/2026120313235615834",
-      "title": "에코프로 2세 이승환, 6222억 해외투자 전면에 나섰다…싱가포르에 투자...",
-      "date": "Fri, 04 Dec 2026 07:02:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbEd5aGF3LUZWV1hiY3B4VVowc2NXdjB5VGNTRXpXTnU5MmVkaGNWbEpxRHBQOURQc1ByejlkZWZLdVJoYjlOLURVZHJDdjU5THFNSUVNbkFXM3d4TUd2YmNmMmhIVG1FRUE?oc=5",
+      "title": "문경시, ㈜머큐리광통신 MOU 체결...민선 9기 첫 성과 - 경북구미신문",
+      "date": "Fri, 04 Dec 2026 16:03:24 GMT"
     },
     {
-      "url": "https://www.ngonews.kr/news/articleView.html?idxno=244985",
-      "title": "반복되는 제철소 하청 사망사고, 법적 책임 공방 넘어 안전 시스템 재점...",
-      "date": "Fri, 04 Dec 2026 00:22:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZ3ZLS2tDWEZLbC1SS2xkWTdVQXRYQ2doVDJrUVNXRjJ1T1RlLXNtcG1ZcUI3SUp5ekJKTFRjMlBVQlVmb19mSllScUliYms1Y2NyUVd4NExHQ3JxOFd1eTdIemlVMzNtRC05MGIxaHB3b1p40gF0QVVfeXFMUExndktLa0NYRktsLVJLbGRZN1VBdFhDZ2hUMmtRU1dGMnVPVGUtc21wbVlxQjdJSnl6QkpMVGMyUFVCVWZvX2ZKWVJxSWJiazVjY3JRV3g0TEdDcnE4V3V5N0h6aVUzM21ELTkwYjFocHdvWng?oc=5",
+      "title": "포스코 김창수 상무, 무역의 날 철탑산업훈장 - 스틸데일리",
+      "date": "Fri, 04 Dec 2026 14:34:22 GMT"
     },
     {
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889493",
-      "title": "대구 시, 투자유치 우수 지자체 4번째 영예...광역시 최다 기록 경신",
-      "date": "Thu, 03 Dec 2026 23:10:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80d25FY1ZwUjRLZGRvdTY3X3BwVDhrdWlmSnpJS0MtU3VreWdPRWlLT2pnRGlrZmJreVg5ekJmelRQN2I5dU9xaHltNDBIX1FyRmgxREs1d0h6cUM4OGRkR0V5dDZ3SHVNQ1BzVmxRUQ?oc=5",
+      "title": "대구시, 2026년 투자유치 우수 지자체 선정돼 광역시 최초 4회 수상 !! - 내외일보",
+      "date": "Fri, 04 Dec 2026 14:14:41 GMT"
     },
     {
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889497",
-      "title": "20만 8천 톤 '쓰레기산'의 기적…의성군, 생태휴식처 'Mount208K' 베일 벗...",
-      "date": "Thu, 03 Dec 2026 23:08:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54ay1DVG5IYkpHaDZDMjZjS2xRZEN6dWl6bnVRdkxwSGQ2OVhncVdHblJCeWtxTjBLNk45UFB5SHFPWlV1QTRQbDBSSzdpV2dOUTJzMXh3MUY0LWdERW9ZYVpDdGVwYjM2azhaU01Kaw?oc=5",
+      "title": "포항시, 내년도 국가투자예산 1조 5,637억 원 확보…민생회복·미래 성장 발판 마련 !! - 내외일보",
+      "date": "Fri, 04 Dec 2026 14:06:52 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-11-27": 8,
     "2026-11-28": 3,
     "2026-11-29": 7,
     "2026-11-30": 10,
