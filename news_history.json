@@ -938,7 +938,12 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYnJqTlBtaUNHUDRueUV0WU0tU2hLUncxM21PVEl6RXhRcjVtUWU5OFR3SVRsTXpfNmJZUFdkOGZOVnJqVjhhOWQ0cHphQWhLOU1WdElleXJEN1RpTm9UWnVFOA?oc=5": "2026-12-04T10:22:30.114529+09:00",
     "https://www.hankyung.com/article/202612025356i": "2026-12-04T10:22:30.114529+09:00",
     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291088&CMPT_CD=P0010": "2026-12-04T10:22:30.114529+09:00",
-    "https://www.imaeil.com/page/view/2026120316560467244": "2026-12-04T10:22:30.114529+09:00"
+    "https://www.imaeil.com/page/view/2026120316560467244": "2026-12-04T10:22:30.114529+09:00",
+    "https://www.kukinews.com/article/view/kuk202612040055": "2026-12-04T11:09:30.893074+09:00",
+    "https://www.tbc.co.kr/news/view?pno=20261204083643AE09599&id=214152": "2026-12-04T11:09:30.893074+09:00",
+    "https://www.ceoscoredaily.com/page/view/2026120410484972853": "2026-12-04T11:09:30.893074+09:00",
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html": "2026-12-04T11:09:30.893074+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSmczTlo5WS0xNkd1UTBkQy0zcEtWOFhZNDBCUWNkTFE3Y2hFRk41SmhVNEthSzlkRDV4MjBnZ2tfS1pyTFNLdm5sTExMdTJZczBTRlNvT0VfSVIxdUFRWktPNFFhQQ?oc=5": "2026-12-04T11:09:30.893074+09:00"
   },
   "titles": {
     "ab2f55fbad548b75e8586b3317fd88084f433ec0e2930f5e95157ac287164d96": "2026-11-20T11:03:16.524073+09:00",
@@ -1879,7 +1884,12 @@
     "8a9f1147a4ab43daec34604e730ecc1b0901caf83bc5334984662d005308e19e": "2026-12-04T10:22:30.114529+09:00",
     "7747f9d7559ebd5bec8200bff2943efdb5929be2d1b56097d827c06af4b7b24a": "2026-12-04T10:22:30.114529+09:00",
     "981d3ad9354a3a354a330a5ee0d94f71dce6292407d2f6acf70c316f5f91184b": "2026-12-04T10:22:30.114529+09:00",
-    "6f76b37d55a14db036c38ce1261598483958ed878bcc7ad55b6cf325f0a00383": "2026-12-04T10:22:30.114529+09:00"
+    "6f76b37d55a14db036c38ce1261598483958ed878bcc7ad55b6cf325f0a00383": "2026-12-04T10:22:30.114529+09:00",
+    "0ad2b0130f6a6c05828f9862986c152fb47bae37a24a3825aa8a26869f95bcf5": "2026-12-04T11:09:30.893074+09:00",
+    "d0b7ee07d3178aa3393edc177710d9d3c77bcd70cccefb71bece92ecf896de12": "2026-12-04T11:09:30.893074+09:00",
+    "1a4a70b0289f672e664173f5c67b6fef2d6e0e1c0e604e96cc03673d78e5c038": "2026-12-04T11:09:30.893074+09:00",
+    "3e2cb8ae13ccbdc75077e3c03b819a036050129fc5e964952ffde7e432eb573e": "2026-12-04T11:09:30.893074+09:00",
+    "5e4257f8aad28ac0411832a689893c65d8441fdf0314fa565f9f01b425bd07ae": "2026-12-04T11:09:30.893074+09:00"
   },
   "pending": {},
   "ai": {
@@ -1894,110 +1904,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212401": {
-      "title": "신용보증기금, iM금융· 산업단지 공단과 대구 · 경북 교육 협력",
-      "summary": "신용보증기금(이사장 강승준, 신보)은 지난 1일 대구 본점에서 iM금융그룹, 한국 산업단지 공단과 ' 대구 · 경북 지역 교육·홍보 업무 활성화를 위한 업무협약'을 체결했다고 2일 밝혔다. 이번 협약은 세 기관이 보유한 홍보...",
-      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212401",
-      "date": "Wed, 02 Dec 2026 10:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.cstimes.com/news/articleView.html?idxno=730317": {
-      "title": "[특징주] 엘앤에프 , 2000억 규모 전환사채 발행에 '급락'",
-      "summary": "컨슈머타임스=김지훈 기자 | 엘앤에프 가 2000억원 규모의 해외 전환사채(CB) 발행 소식에 주가가 급락했다. 2일 오전 10시 36분 기준 엘앤에프 는 전 거래일보다 6100원(8.16%) 내린 6만8700원에 거래 중이다. 주가...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=730317",
-      "date": "Wed, 02 Dec 2026 10:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.newspim.com/news/view/20261202000474": {
-      "title": "[특징주] 엘앤에프 , 2000억원대 해외 CB 발행에 7%대 하락",
-      "summary": "엘앤에프 가 약 2000억원 규모의 해외 전환사채(CB) 발행을 결정한 가운데 주가가 7% 넘게 하락하고 있다.... 2일 한국거래소에 따르면 이날 오전 10시 19분 기준 엘앤에프 는 전 거래일보다 5900원(7.89%) 내린 6만8900원에...",
-      "url": "https://www.newspim.com/news/view/20261202000474",
-      "date": "Wed, 02 Dec 2026 10:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.etoday.co.kr/news/view/2655688": {
-      "title": "[특징주] 엘앤에프 8% 급락⋯2000억 규모 전환사채 발행",
-      "summary": "엘앤에프 가 2000억원 규모의 해외 전환사채(CB) 발행 소식에 급락세를 보이고 있다. 향후 지분 희석 우려가 투자심리에 부담으로 작용한 것으로 풀이된다. 2일 한국거래소에 따르면 오전 10시 22분 기준 엘앤에프 는 전...",
-      "url": "https://www.etoday.co.kr/news/view/2655688",
-      "date": "Wed, 02 Dec 2026 10:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.widedaily.com/news/articleView.html?idxno=305291": {
-      "title": "워런 버핏 별세에 포스코 등 한국 기업과의 각별한 투자 인연 재조명",
-      "summary": "주목했던 포스코 를 비롯한 한국 주요 기업들과의 오랜 투자 인연이 다시금 조명을 받고 있다. 버크셔... 그중에서도 가장 대표적인 기업은 포스코 (현 포스코 홀딩스)다. 버핏은 2007년 5월 열린 버크셔 해서웨이...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=305291",
-      "date": "Wed, 02 Dec 2026 10:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsis.com/view/NISX20261202_0003891961": {
-      "title": "'투자의 귀재' 워런 버핏 별세… 포스코 와 오랜 인연 '재조명'",
-      "summary": "'투자의 귀재'로 불리는 워런 버핏 버크셔 해서웨이 명예회장이 향년 96세로 별세하면서 포스코 등 국내... 대표적인 기업이 포스코 (현 포스코 홀딩스)다. 버핏은 2007년 5월 버크셔 해서웨이 주주총회에서 포스코 를...",
-      "url": "https://www.newsis.com/view/NISX20261202_0003891961",
-      "date": "Wed, 02 Dec 2026 10:19:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.lawissue.co.kr/view.php?ud=20261202102823407567191f6c6e_12": {
-      "title": "현대제철, 한수원과 CCUS·청정수소 기술협력 MOU",
-      "summary": "현대제철이 한국수력원자력 과 탄소중립 실현을 위한 기술협력에 나선다. 현대제철은 지난 1일 정유동 연구개발본부장과 한수원 정병수 재생수력사업본부장 등이 참석한 가운데 당진제철소에서 ‘CCUS 및 저탄소 에너지...",
-      "url": "https://www.lawissue.co.kr/view.php?ud=20261202102823407567191f6c6e_12",
-      "date": "Wed, 02 Dec 2026 10:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.e-science.co.kr/news/articleView.html?idxno=141242": {
-      "title": "현대제철, 한수원과 CCUS·저탄소 에너지 사업모델 개발 MOU 체결",
-      "summary": "현대제철은 한국수력원자력 (한수원)과 'CCUS 및 저탄소 에너지 사업모델 개발을 위한 업무협약(MOU)'을 체결했다고 밝혔다. 협약식은 현대제철 당진제철소에서 열렸다. 현대제철 정유동 연구개발본부장과 한수원 정병수...",
-      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141242",
-      "date": "Wed, 02 Dec 2026 10:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.1conomynews.co.kr/news/articleView.html?idxno=51763": {
       "title": "오텍캐리어, 구미 AI 데이터센터서 1천억 수주…역대 최대 규모",
       "summary": "2일 오텍캐리어에 따르면 지난달 30일 경북 구미 에 조성되는 200메가와트(MW)급 AI 데이터센터에 공랭식... 업무협약( MOU )을 체결했다. 향후 장비 사양과 공급 물량, 생산 일정 등을 협의할 예정이다. AI 데이터센터는...",
@@ -5652,6 +5558,71 @@
       "category": "세무 조사·혐의 관련",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html": {
+      "title": "경북 국립의대 신설 확정···안동, 의료·바이오 거점 도약 시동",
+      "summary": "경북 도청 신도시 일원에 의과대학과 500병상 규모의 부속 교육병원을 건립 할 계획이며, 총사업비는 약 6300억 원이다. 안동시는 의과대학 예정 부지 매입비 약 93억5천만 원을 지원하고, 학생과 교수진, 보건의료 인력의...",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html",
+      "date": "Fri, 04 Dec 2026 10:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.tbc.co.kr/news/view?pno=20261204083643AE09599&id=214152": {
+      "title": "구미 지역주택조합 120억 원 배임·횡령 혐의 7명 기소",
+      "summary": "구미 의 한 지역주택조합에 120억 원 상당의 손해를 끼친 혐의 로 조합장과 업무대행사 대표 등 7명이 재판에 넘겨졌습니다. 대구공소청 김천지청에 따르면 이들은 조합이 매입할 수 있었던 토지 12필지를 업무대행사...",
+      "url": "https://www.tbc.co.kr/news/view?pno=20261204083643AE09599&id=214152",
+      "date": "Fri, 04 Dec 2026 11:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kukinews.com/article/view/kuk202612040055": {
+      "title": "대구 대공원 건설현장 찾은 이재용 사장…한파· 화재 동절기 안전점검",
+      "summary": "이번 점검은 최근 강원 강릉 산불 발생 등으로 겨울철 화재 에 대한 경각심이 높아진 가운데, 산림 인접 구간이 많은 대구 대공원 현장의 지형적 특성을 반영해 화재 ·산불 예방 실태와 한파 대응 관리 체계를 직접...",
+      "url": "https://www.kukinews.com/article/view/kuk202612040055",
+      "date": "Fri, 04 Dec 2026 10:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.ceoscoredaily.com/page/view/2026120410484972853": {
+      "title": "[그래픽] 에코프로 비엠 싱가포르 투자법인 주요 임원 구성",
+      "summary": "4일 업계에 따르면 에포프로비엠의 싱가포르 자회사 에코프로 글로벌인베스트먼트(ECOPRO GLOBAL INVESTMENT PTE. LTD.)의 임원은 총 5명으로 구성됐다. 이 중에서 한국 국적을 가진 임원은 대표이사인 이 부사장과 김 이사...",
+      "url": "https://www.ceoscoredaily.com/page/view/2026120410484972853",
+      "date": "Fri, 04 Dec 2026 10:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSmczTlo5WS0xNkd1UTBkQy0zcEtWOFhZNDBCUWNkTFE3Y2hFRk41SmhVNEthSzlkRDV4MjBnZ2tfS1pyTFNLdm5sTExMdTJZczBTRlNvT0VfSVIxdUFRWktPNFFhQQ?oc=5": {
+      "title": "상주시, 온라인 판매 경쟁력 강화 및 실질적인 매출 증대 지원 - 데일리대구경북뉴스",
+      "summary": "상주시, 온라인 판매 경쟁력 강화 및 실질적인 매출 증대 지원 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSmczTlo5WS0xNkd1UTBkQy0zcEtWOFhZNDBCUWNkTFE3Y2hFRk41SmhVNEthSzlkRDV4MjBnZ2tfS1pyTFNLdm5sTExMdTJZczBTRlNvT0VfSVIxdUFRWktPNFFhQQ?oc=5",
+      "date": "Fri, 04 Dec 2026 01:27:28 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5671,21 +5642,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-04",
   "sent_articles": [
-    {
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=305502",
-      "title": "\"판매가격 올렸지만 CCL 원가도 뛴다… 이수페타시스 , '폭발적 이익 개선...",
-      "date": "Fri, 20 Nov 2026 10:36:00 +0900"
-    },
-    {
-      "url": "https://www.fnnews.com/news/202611201047515871",
-      "title": "삼성SDI, 美 ESS 생산 확대에 실적 개선 기대…이수페타시스, 동종업체 ...",
-      "date": "Fri, 20 Nov 2026 11:00:00 +0900"
-    },
-    {
-      "url": "https://www.etoday.co.kr/news/view/2650852",
-      "title": "김천1산단ㆍ 자동차튜닝산단, 투자보조금 최고 50억원 지원",
-      "date": "Fri, 20 Nov 2026 10:42:00 +0900"
-    },
     {
       "url": "https://www.todayenergy.kr/news/articleView.html?idxno=305835",
       "title": "에스와이스틸텍, 포스코 ·동명스틸과 소재공급 MOU",
@@ -10360,6 +10316,31 @@
       "url": "https://www.imaeil.com/page/view/2026120316560467244",
       "title": "포항 시, 내년도 국가투자예산 1조5천637억원 확보",
       "date": "Fri, 04 Dec 2026 09:39:00 +0900"
+    },
+    {
+      "url": "https://www.kukinews.com/article/view/kuk202612040055",
+      "title": "대구 대공원 건설현장 찾은 이재용 사장…한파· 화재 동절기 안전점검",
+      "date": "Fri, 04 Dec 2026 10:56:00 +0900"
+    },
+    {
+      "url": "https://www.tbc.co.kr/news/view?pno=20261204083643AE09599&id=214152",
+      "title": "구미 지역주택조합 120억 원 배임·횡령 혐의 7명 기소",
+      "date": "Fri, 04 Dec 2026 11:00:00 +0900"
+    },
+    {
+      "url": "https://www.ceoscoredaily.com/page/view/2026120410484972853",
+      "title": "[그래픽] 에코프로 비엠 싱가포르 투자법인 주요 임원 구성",
+      "date": "Fri, 04 Dec 2026 10:50:00 +0900"
+    },
+    {
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html",
+      "title": "경북 국립의대 신설 확정···안동, 의료·바이오 거점 도약 시동",
+      "date": "Fri, 04 Dec 2026 10:40:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSmczTlo5WS0xNkd1UTBkQy0zcEtWOFhZNDBCUWNkTFE3Y2hFRk41SmhVNEthSzlkRDV4MjBnZ2tfS1pyTFNLdm5sTExMdTJZczBTRlNvT0VfSVIxdUFRWktPNFFhQQ?oc=5",
+      "title": "상주시, 온라인 판매 경쟁력 강화 및 실질적인 매출 증대 지원 - 데일리대구경북뉴스",
+      "date": "Fri, 04 Dec 2026 01:27:28 GMT"
     }
   ],
   "brief_articles": [
