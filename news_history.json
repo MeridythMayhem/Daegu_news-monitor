@@ -1878,58 +1878,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.bzeronews.com/news/articleView.html?idxno=826307": {
-      "title": "구미 해마루고 착공…학교용지 지정 24년 만에 첫 삽",
-      "summary": "구미시는 2일 (가칭)해마루고등학교 착공식을 열고 본격적인 건립 공사를 시작했다고 밝혔다. 학교 신설은... 경북 교육청이 추진하는 해마루고등학교는 1만9896㎡ 부지에 사업비 281억원을 투입해 조성된다. 2028년 개교가...",
-      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826307",
-      "date": "Thu, 03 Dec 2026 21:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mhns.co.kr/news/articleView.html?idxno=771586": {
-      "title": "대구 광역시, '2026년 투자 유치 우수 지자체' 선정… 광역시 최초 4회 수...",
-      "summary": "특히 이수페타시스는 지난 11월 2일 대구 국가산업단지 내 민선 9기 최대 투자 액인 5,000억 원 규모의 제7공장 신설 투자협약 을 체결하며 지역 경제에 활력을 불어넣고 있다. 이와 함께 '규제&기업애로 119 통합센터'를...",
-      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771586",
-      "date": "Thu, 03 Dec 2026 21:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567293": {
-      "title": "엘앤에프 , 해외 CB 통해 재무안정성 강화",
-      "summary": "이차전지 소재 전문기업 엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다. 사진은 엘앤에프 구지3공장 전경. 글로벌 이차전지 소재...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567293",
-      "date": "Thu, 03 Dec 2026 21:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5": {
-      "title": "문경시, ㈜머큐리광통신과 130억 투자유치 MOU 체결 - 웹이코노미",
-      "summary": "문경시, ㈜머큐리광통신과 130억 투자유치 MOU 체결 웹이코노미",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WVC14VTRKWHNFTnQxWEdMZ2I1b1J0ZEoxU3dyYzlCSWNWN0ZzS2xidnA3UXhyakltSWtNRU5JLUdBYzlzOUxObEl1dk5qUEhFcFBVOHFsa0FvcmI1bHh2eGU0Q0hoTGlvVjhMR2g3c0lMdw?oc=5",
-      "date": "Thu, 03 Dec 2026 12:18:33 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://biz.heraldcorp.com/article/10958717?ref=naver": {
       "title": "문경시, 민선 9기 첫 기업유치 성과…머큐리광통신 130억 투자",
       "summary": "경북 문경시는 지난 3일 시청 대회의실에서 ㈜머큐리광통신과 문경 생산거점 구축을 위한 투자유치 양해각서( MOU )를 체결했다. 이날 협약식에는 김학홍 문경시장과 이근종 ㈜머큐리광통신 대표이사 등 양 기관 주요...",
@@ -3159,11 +3107,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-05",
   "sent_articles": [
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6361737",
-      "title": "'노동자 58명' 임금·퇴직금 7억 체불한 포항 요양병원장 구속",
-      "date": "Sat, 21 Nov 2026 21:13:00 +0900"
-    },
     {
       "url": "http://sateconomy.co.kr/news/view/1065619859275096",
       "title": "현대제철· 포스코 , 美 제철소 항만 분쟁 넘자 환경허가 소송…수소·전...",
