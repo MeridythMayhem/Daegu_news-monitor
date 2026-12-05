@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://view.asiae.co.kr/article/2026112111551459803": "2026-11-21T15:03:31.341898+09:00",
     "https://www.newsis.com/view/NISX20261121_0003877773": "2026-11-21T18:08:52.571763+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506634": "2026-11-21T19:09:01.934728+09:00",
     "https://biz.heraldcorp.com/article/10944752?ref=naver": "2026-11-21T19:09:01.934728+09:00",
@@ -930,10 +929,11 @@
     "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": "2026-12-05T09:09:22.394548+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261205020034769": "2026-12-05T10:09:45.810590+09:00",
     "https://news.tf.co.kr/read/national/2397278.htm": "2026-12-05T11:06:25.974389+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2027428": "2026-12-05T11:06:25.974389+09:00"
+    "https://www.m-i.kr/news/articleView.html?idxno=2027428": "2026-12-05T11:06:25.974389+09:00",
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684": "2026-12-05T16:09:14.015385+09:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5": "2026-12-05T16:09:14.015385+09:00"
   },
   "titles": {
-    "ce4130d2c5adf54f465c6d99304d0b9e6406d93589e47642fa813c1b2b754b81": "2026-11-21T15:03:31.341898+09:00",
     "998a7e1a5c9bb234134687d00cbb91b9f975972abd810a0c96046e4b290e5c34": "2026-11-21T18:08:52.571763+09:00",
     "8726a173811dede5f4cafa8dee3be90a61cd4245e648688c1262df79302df1c6": "2026-11-21T19:09:01.934728+09:00",
     "3aede59cecdc254b36c5d8230d06338483fd47992abb5ab76d1faf07d47abddd": "2026-11-21T19:09:01.934728+09:00",
@@ -1863,7 +1863,9 @@
     "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00",
     "651d13d8769962124fa0e2f83b45843a2252ef73f094a7b475c1809456704a50": "2026-12-05T10:09:45.810590+09:00",
     "990655b85ba75418dbbc42761841fe1eb8f6cea2a65bb8f898ed64c7e592d8b3": "2026-12-05T11:06:25.974389+09:00",
-    "977f4f15cfd6ad68425c6b95cc3b8719fbf4f7f449c4ca37931015e056e84a7f": "2026-12-05T11:06:25.974389+09:00"
+    "977f4f15cfd6ad68425c6b95cc3b8719fbf4f7f449c4ca37931015e056e84a7f": "2026-12-05T11:06:25.974389+09:00",
+    "15eb0b26a2942b1a1a0af3103ff3105ed6f0fbc47a4095b138f3ef8af36d240b": "2026-12-05T16:09:14.015385+09:00",
+    "016db1d1b1a3db6e23e266181fe208f18c931152a662b7e950b5d1166fa467a4": "2026-12-05T16:09:14.015385+09:00"
   },
   "pending": {},
   "ai": {
@@ -1878,176 +1880,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091106": {
-      "title": "구미 해마루고 착공…학교용지 지정 24년 만에 결실",
-      "summary": "규모로 건립 된다. 총사업비 281억1800만원이 투입되며 일반학급 21개와 특수학급 1개 등 총 22학급, 학생 511명 규모로 오는 2028년 3월 개교할 예정이다. 그동안 산동·양포지역은 구미 4·5산업단지 조성과 인구 증가에도...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091106",
-      "date": "Thu, 03 Dec 2026 15:54:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.newsprime.co.kr/news/article.html?no=757713": {
-      "title": "포항 시, 내년 국비 1조5637억원 확보···지역경제 반등·산업구조 전환...",
-      "summary": "환동해 호국역사 문화관 건립 30억원, 흥해 오도 주상절리 탐방로 조성 74억원, 양 포항 정비사업 108억원, 포항 영일대지구 연안정비 91억원 등이 추진 대상에 포함되면서 해양관광 자원 개발과 연안 환경 개선에도 힘이...",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=757713",
-      "date": "Thu, 03 Dec 2026 15:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.imaeil.com/page/view/2026120309282904859": {
-      "title": "경북 도, 141억원 출자로 1조5천억원 투자 유치…내년 4대 파운드리 추진",
-      "summary": "내년에는 바이오·로봇·반도체·양자 등 첨단산업 위탁생산시설 조성과 특급호텔 건립 등으로 투자 영역을 확대한다. 경북 도는 지난 2일 서울 신라스테이 마포에서 양금희 경제부지사와 기업·금융기관 관계자 등...",
-      "url": "https://www.imaeil.com/page/view/2026120309282904859",
-      "date": "Thu, 03 Dec 2026 15:17:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etoday.co.kr/news/view/2656574": {
-      "title": "대구 시, 산업 통상부 ‘투자유치’ 우수",
-      "summary": "이투데이= 대구경북 취재본부 이종팔 기자 | 광역시 최초 4회 수상… 27년 국비보조율 5~10%p 상향 인센티브... 특히 이수페타시스는 지난 11월 2일 대구 국가 산업단지 내 민선 9기 최대 투자액인 5000억원 규모의 제7공장 신설...",
-      "url": "https://www.etoday.co.kr/news/view/2656574",
-      "date": "Thu, 03 Dec 2026 15:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news2day.co.kr/article/20261203500285": {
-      "title": "대구 시, 투자 유치 행정 전국 최고 수준 입증…광역시 최초 4회 우수 지자...",
-      "summary": "이수페타시스와 대동, 티에스이 등 4개 기업으로부터 약 1조 원 규모의 투자 를 유치했으며, 특히 지난 11월 2일 이수페타시스와 체결한 대구 국가산업단지 내 제7공장 신설 투자협약 은 5000억 원 규모로 민선 9기 최대...",
-      "url": "https://www.news2day.co.kr/article/20261203500285",
-      "date": "Thu, 03 Dec 2026 16:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kmib.co.kr/article/20261203501181": {
-      "title": "대구 시, 지방 투자 촉진보조사업 ‘우수’ 지자체 선정",
-      "summary": "특히 이수페타시스는 지난 11월 2일 대구 국가산업단지 내 민선9기 최대 투자 액인 5000억원 규모의 제7공장 신설 투자협약 을 체결했다. 시는 민선9기 들어 투자 유치에 영량을 집중하고 있다. 지역 경제 활성화를 위한...",
-      "url": "https://www.kmib.co.kr/article/20261203501181",
-      "date": "Thu, 03 Dec 2026 15:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.hidomin.com/news/articleView.html?idxno=732226": {
-      "title": "대구 시, 지방 투자 촉진보조사업 평가 '우수'…광역시 최초 4회 수상",
-      "summary": "이수페타시스는 지난달 2일 대구 국가산업단지에 5000억원 규모의 7공장을 신설하는 투자협약 을 맺어 민선9기 최대 투자 액을 기록했다. 다만 평가기간이 지난 9월 끝난 만큼 이 협약 은 이번 평가 실적(약 500억원)에는...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=732226",
-      "date": "Thu, 03 Dec 2026 15:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3771420": {
-      "title": "대구 광역시, 지방 투자 촉진보조사업 우수 지자체...광역시 최초 4회 수상",
-      "summary": "이 가운데 이수페타시스는 지난 11월 2일 대구 국가산업단지 내에서 5,000억 원 규모의 제7공장 신설 투자협약 을 체결했다. 아울러 '규제&기업애로 119 통합센터'를 통해 기업의 애로사항을 신속히 해결하고, 불필요한...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771420",
-      "date": "Thu, 03 Dec 2026 15:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.hankyung.com/article/202612037639h": {
-      "title": "대구 시, 2026년 투자 유치 우수 지자체 선정",
-      "summary": "특히 이수페타시스는 지난 11월 2일 대구 국가산업단지 내 민선9기 최대 투자 액인 5000억 원 규모의 제7공장 신설 투자협약 을 체결했다. 또한 ‘규제&기업애로 119 통합센터’는 기업 애로를 신속히 해결하고 기업 성장을...",
-      "url": "https://www.hankyung.com/article/202612037639h",
-      "date": "Thu, 03 Dec 2026 15:21:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085374": {
-      "title": "대구시 투자유치 우수 지자체 광역시 최초 4회 수상",
-      "summary": "이수페타시스와 대동 , 티에스이 등 4개 기업이 약 1조 원을 투자하기로 했습니다. 이수페타시스는 지난 11월 2일 대구국가산업단지에 민선9기 최대 규모인 5000억 원짜리 제7공장 신설 투자협약을 맺었습니다. 시가...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085374",
-      "date": "Thu, 03 Dec 2026 15:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.wikitree.co.kr/articles/1180130": {
-      "title": "대구시, 2026년 투자유치 우수 지자체 선정.....광역시 최초 4회 수상",
-      "summary": "한편 대구시는 민선9기 출범 이후 이수페타시스, 대동 , 티에스이, 신세계사이먼 등 4개 기업으로부터 약 1조 원 정도 투자 유치해 지역 산업의 새로운 성장동력을 확보하는 계기를 마련했다. 추경호 대구시장은 “이번...",
-      "url": "https://www.wikitree.co.kr/articles/1180130",
-      "date": "Thu, 03 Dec 2026 15:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbsm.net/news/view.php?idx=544542": {
-      "title": "대구시, 2026 투자유치 우수지자체 선정",
-      "summary": "시는 올해 500억여원의 신규 투자 성과를 냈고 엘앤에프 가 고용계획 대비 3배가 넘는 신규고용을 달성해 가점을 받았다.또 이수페타시스 등 보조금 수혜기업을 대상으로 한 만족도 조사에서 전국 최초의 원스톱...",
-      "url": "https://www.kbsm.net/news/view.php?idx=544542",
-      "date": "Thu, 03 Dec 2026 15:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ic0NXTE9NT081dkZCLWxCR0dlYS1KNktGTENSYjdIdXFWWmRKUktONjgwN1A3T2s2U21uZFluQVc0eWk4eGpIS0dfR2xNT1pOaGpzeVU2alFWUQ?oc=5": {
-      "title": "대구시, 투자유치 우수 지자체 선정…광역시 최초 4회 수상 - 경북매일",
-      "summary": "대구시, 투자유치 우수 지자체 선정…광역시 최초 4회 수상 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ic0NXTE9NT081dkZCLWxCR0dlYS1KNktGTENSYjdIdXFWWmRKUktONjgwN1A3T2s2U21uZFluQVc0eWk4eGpIS0dfR2xNT1pOaGpzeVU2alFWUQ?oc=5",
-      "date": "Thu, 03 Dec 2026 06:46:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.queen.co.kr/news/articleView.html?idxno=467358": {
       "title": "iM뱅크 , '사랑의 급식차' 첫 공개…결식위기 아동 도시락 지원도",
       "summary": "'사랑의 급식차' 제막식 iM뱅크 가 연말 본점을 밝히던 경관조명 예산을 사회공헌사업으로 전환해 결식위기 아동 지원과 취약계층 급식 지원에 나섰다. iM뱅크 는 3일 대구 수성동 본점에서 대한적십자사 대구광역시지사와...",
@@ -4011,6 +3843,32 @@
       "basis": "제목의 관내 지명/기관",
       "category": "산재·사업장 사고",
       "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684": {
+      "title": "경북 국립경국대 의대 신설 확정...2030년 개교로 지역의료·미래산업 새...",
+      "summary": "교육시설·대학병원 건립 을 단계적으로 추진하고 도·안동시·예천군이 부지 확보와 기반시설, 재정 지원에... 국립의대와 대학병원을 축으로 안동·김천· 포항 의료원과 도내 민간 의료기관, 시·군 보건소의 협력을 촘촘히...",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684",
+      "date": "Sat, 05 Dec 2026 15:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5": {
+      "title": "문경시, 민선 9기 첫 기업유치...머큐리광통신 130억 투자 - BBS(불교방송)",
+      "summary": "문경시, 민선 9기 첫 기업유치...머큐리광통신 130억 투자 BBS(불교방송)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5",
+      "date": "Sat, 05 Dec 2026 06:53:33 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
       "filter_version": 18
     }
   },
@@ -8680,6 +8538,16 @@
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2027428",
       "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
       "date": "Sat, 05 Dec 2026 10:54:00 +0900"
+    },
+    {
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684",
+      "title": "경북 국립경국대 의대 신설 확정...2030년 개교로 지역의료·미래산업 새...",
+      "date": "Sat, 05 Dec 2026 15:54:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5",
+      "title": "문경시, 민선 9기 첫 기업유치...머큐리광통신 130억 투자 - BBS(불교방송)",
+      "date": "Sat, 05 Dec 2026 06:53:33 GMT"
     }
   ],
   "brief_articles": [
