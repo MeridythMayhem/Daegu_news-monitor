@@ -931,7 +931,8 @@
     "https://news.tf.co.kr/read/national/2397278.htm": "2026-12-05T11:06:25.974389+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2027428": "2026-12-05T11:06:25.974389+09:00",
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684": "2026-12-05T16:09:14.015385+09:00",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5": "2026-12-05T16:09:14.015385+09:00"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5": "2026-12-05T16:09:14.015385+09:00",
+    "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185": "2026-12-05T17:09:02.085080+09:00"
   },
   "titles": {
     "998a7e1a5c9bb234134687d00cbb91b9f975972abd810a0c96046e4b290e5c34": "2026-11-21T18:08:52.571763+09:00",
@@ -1865,7 +1866,8 @@
     "990655b85ba75418dbbc42761841fe1eb8f6cea2a65bb8f898ed64c7e592d8b3": "2026-12-05T11:06:25.974389+09:00",
     "977f4f15cfd6ad68425c6b95cc3b8719fbf4f7f449c4ca37931015e056e84a7f": "2026-12-05T11:06:25.974389+09:00",
     "15eb0b26a2942b1a1a0af3103ff3105ed6f0fbc47a4095b138f3ef8af36d240b": "2026-12-05T16:09:14.015385+09:00",
-    "016db1d1b1a3db6e23e266181fe208f18c931152a662b7e950b5d1166fa467a4": "2026-12-05T16:09:14.015385+09:00"
+    "016db1d1b1a3db6e23e266181fe208f18c931152a662b7e950b5d1166fa467a4": "2026-12-05T16:09:14.015385+09:00",
+    "5951fac1a55b7d71125d245c86d62975e3e75906586f2c84df7dc26e7cf9cbc3": "2026-12-05T17:09:02.085080+09:00"
   },
   "pending": {},
   "ai": {
@@ -1880,201 +1882,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.queen.co.kr/news/articleView.html?idxno=467358": {
-      "title": "iM뱅크 , '사랑의 급식차' 첫 공개…결식위기 아동 도시락 지원도",
-      "summary": "'사랑의 급식차' 제막식 iM뱅크 가 연말 본점을 밝히던 경관조명 예산을 사회공헌사업으로 전환해 결식위기 아동 지원과 취약계층 급식 지원에 나섰다. iM뱅크 는 3일 대구 수성동 본점에서 대한적십자사 대구광역시지사와...",
-      "url": "http://www.queen.co.kr/news/articleView.html?idxno=467358",
-      "date": "Thu, 03 Dec 2026 16:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.dkilbo.com/news/articleView.html?idxno=563171": {
-      "title": "iM뱅크 , 결식위기 아동에 도시락 지원…'사랑의 급식차'도 선보여",
-      "summary": "보드판 왼쪽부터) 강정훈 iM뱅크 은행장, 강은희 대구광역시교육감, 배인호 대한적십자사 대구광역시지사 회장이 기념 촬영하는 모습. iM뱅크 제공 iM뱅크 가 연말 본점 경관조명 행사에 사용하던 비용을 지역사회 나눔...",
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563171",
-      "date": "Thu, 03 Dec 2026 16:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mhns.co.kr/news/articleView.html?idxno=771537": {
-      "title": "생명의 씨앗, 경북 의 미래를 열다....국립의대 신설 축하 도민 보고회 개...",
-      "summary": "국립의대 설립을 위해 함께 노력하고 응원해 주신 도민 여러분께 깊이 감사드린다\"고 말했다. 한편 보고회에서는 도와 국립경국대학교, 대구· 경북 지역 6개 대학병원이 국립의대 설립 공동협력 업무협약( MOU )을 맺었다.",
-      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771537",
-      "date": "Thu, 03 Dec 2026 16:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.nocutnews.co.kr/news/6616733": {
-      "title": "AI·빅데이터 활용 교통문제 진단·개선…경주시·철도연 MOU",
-      "summary": "경북 경주시가 한국철도기술연구원과 손잡고 인공지능(AI)과 빅데이터를 활용한 스마트 교통체계 구축에 나선다. 경주역과 주요 관광지를 연결하는 대중교통망을 개선하고 주말과 관광 성수기 교통혼잡을 줄이는 데...",
-      "url": "https://www.nocutnews.co.kr/news/6616733",
-      "date": "Thu, 03 Dec 2026 16:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3771576": {
-      "title": "포항 시, 2027년 국가투자예산 1조 5,637억 확보…정부안보다 383억 늘어",
-      "summary": "일반 분야에서는 환동해 호국역사 문화관 건립 30억 원, 흥해 오도 주상절리 탐방로 조성 74억 원, 양 포항 정비사업 108억 원, 포항 영일대지구 연안정비 91억 원 등 시민 안전과 생활환경 개선, 해양·문화관광 활성화...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771576",
-      "date": "Thu, 03 Dec 2026 16:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.seoul.co.kr/news/society/2026/12/03/20261203500243?wlog_tag3=naver": {
-      "title": "경북 도, 지역활성화투자펀드로 1.5조원대 사업 유치…내년 ‘4대 파운드...",
-      "summary": "경북 도는 지역활성화투자펀드를 활용해 총사업비 1조 5453억원 규모의 4개 사업을 유치했다고 3일 밝혔다.... 국가산업단지 근로자를 위한 주거시설(사업비 876억원, 459실 규모)을 건립 하는 ‘구미 청년 드림타워’는...",
-      "url": "https://www.seoul.co.kr/news/society/2026/12/03/20261203500243?wlog_tag3=naver",
-      "date": "Thu, 03 Dec 2026 16:47:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889440": {
-      "title": "포항 시, 2027년도 국가투자예산 1조 5637억 원 확보… 미래 성장동력 확...",
-      "summary": "▲환동해 호국역사 문화관 건립 30억 원 ▲흥해 오도 주상절리 탐방로 조성 74억 원 ▲양 포항 정비사업 108억 원 ▲ 포항 영일대지구 연안정비 91억 원 등이 반영되어 시민 안전 강화와 생활환경 개선, 해양·문화관광...",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889440",
-      "date": "Thu, 03 Dec 2026 16:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.yna.co.kr/view/AKR20261203156200053?input=1195m": {
-      "title": "세계로 뻗어가는 포항 딸기…이번 시즌 20t 수출 전망",
-      "summary": "경북 포항에서 생산된 딸기의 수출량이 매년 급증하고 있다. 3일 포항시에 따르면 포항에서 생산된 딸기... 지난해 12월 흥해농협에 수출 농산물 선별장을 건립 했고 다양한 국가로 판매처를 개척한 점도 수출...",
-      "url": "https://www.yna.co.kr/view/AKR20261203156200053?input=1195m",
-      "date": "Thu, 03 Dec 2026 16:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.chosun.com/topics/law_firm/2026/12/03/IOCG75AQBRDMJM2KRITGJJI6HE/": {
-      "title": "‘계엄 2년’ 尹·국무위원 등 56명 내란 기소… 재판 43건, 확정판결은...",
-      "summary": "조지호 전 경찰청 장과 김봉식 전 서울 경찰청 장도 각각 징역 12년과 10년을 선고받았다. 군 지휘부인 여인형... 추경호 대구 시장(당시 국민의힘 원내대표)은 계엄 해제 표결 방해 혐의에 대해 윤 전 대통령의 표결 저지...",
-      "url": "https://biz.chosun.com/topics/law_firm/2026/12/03/IOCG75AQBRDMJM2KRITGJJI6HE/",
-      "date": "Thu, 03 Dec 2026 16:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093014": {
-      "title": "대구 시, 지방 투자 촉진보조사업 평가 '우수'…광역시 최다 4회",
-      "summary": "대구 시는 민선9기 출범 이후 지난 11월 2일 대구 국가산업단지 내 이수페타시스를 유치해 최대 투자 액인 5000억 원 규모의 제7공장 신설 투자협약 을 체결했다. 추경호 대구 시장은 \" 투자 기업의 안정적인 사업 추진을...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093014",
-      "date": "Thu, 03 Dec 2026 16:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mk.co.kr/article/12225328": {
-      "title": "대구 시, 지방 투자 촉진보조사업 평가 ‘우수’…광역시 최초 4회 수상",
-      "summary": "특히 이수페타시스는 지난 11월 2일 대구 국가산업단지에 민선9기 최대 규모인 5000억원을 투자 해 제7공장을 신설하기로 하고 대구 시와 투자협약 을 체결했다. 기업의 투자 환경 개선을 위한 행정 지원도 강화하고 있다....",
-      "url": "https://www.mk.co.kr/article/12225328",
-      "date": "Thu, 03 Dec 2026 16:55:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.businesspost.co.kr/BP?command=article_view&num=453636": {
-      "title": "엘앤에프 유동성 부족에 국내외 4400억 CB 발행, 허제홍 내년 원통·LFP ...",
-      "summary": "허제홍 엘앤에프 대표이사가 내년 원통형 배터리 양극재와 LFP 양극재 판매 증가로 현금흐름을 개선하고, 안정적 재무구조를 갖출지 주목된다. 엘앤에프 가 최근 국내외에서 4382억 원...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453636",
-      "date": "Thu, 03 Dec 2026 16:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.hidomin.com/news/articleView.html?idxno=732256": {
-      "title": "보험료율 10배 적용하고 준공 서류 없이 지급… 포항 교육기관 회계 허점",
-      "summary": "유치원은 수의계약 배제 사유를 검토하지 않았고, 교육행정시스템에 해당 업체를 배제업체로 등록하지도 않았다. 교육지원청은 공사비 회수와 관련자 주의 조치를 요구했다. 한편, 포항 교육지원청은 과다 지급액은...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=732256",
-      "date": "Thu, 03 Dec 2026 16:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ndmF6b1dLdmFWOWFHallucXJwLTk2eklsT3czM080N0hMNk5zRFJsbEF3aTRKc2hUNDRZVjFfSDRrQ1A5RTRzUjc1YVg3dUJiLWxMaEt6aWp2X0FxV19YUE5neDhvMWJiSDBPVHZn?oc=5": {
-      "title": "iM뱅크, 연말 경관조명 비용으로 결식위기 아동 지원 나서 - 아시아투데이",
-      "summary": "iM뱅크, 연말 경관조명 비용으로 결식위기 아동 지원 나서 아시아투데이",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ndmF6b1dLdmFWOWFHallucXJwLTk2eklsT3czM080N0hMNk5zRFJsbEF3aTRKc2hUNDRZVjFfSDRrQ1A5RTRzUjc1YVg3dUJiLWxMaEt6aWp2X0FxV19YUE5neDhvMWJiSDBPVHZn?oc=5",
-      "date": "Thu, 03 Dec 2026 07:45:31 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BRWlSMWVGV0FhVjBmWjhzSHdRWnFBWWstcEJhYXhCdTZpa3N6eXpfUmtUbGJmcTd2MTVvTDdFc0ZGRkdSaVQydmY1V3NJdTFBbVBXVmxaeHFHd1I2ZzlYNnhtUGZ3Zk03?oc=5": {
-      "title": "iM뱅크, ‘사랑의 급식차’ 첫 공개…결식위기 아동 도시락 지원도 - Queen 이코노미퀸",
-      "summary": "iM뱅크, ‘사랑의 급식차’ 첫 공개…결식위기 아동 도시락 지원도 Queen 이코노미퀸",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BRWlSMWVGV0FhVjBmWjhzSHdRWnFBWWstcEJhYXhCdTZpa3N6eXpfUmtUbGJmcTd2MTVvTDdFc0ZGRkdSaVQydmY1V3NJdTFBbVBXVmxaeHFHd1I2ZzlYNnhtUGZ3Zk03?oc=5",
-      "date": "Thu, 03 Dec 2026 07:45:44 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.popcornnews.net/news/articleView.html?idxno=142719": {
       "title": "iM뱅크 , 연말 경관조명 비용으로 결식위기 아동 지원",
       "summary": "iM뱅크 가 매년 연말 진행해 온 본점 경관조명 행사 비용을 사회공헌사업 재원으로 전환해 지역사회 결식위기 아동의 식생활 지원에 나섰다. 3일 iM뱅크 에 따르면 은행은 이날 수성동 본점에서 대한적십자사...",
@@ -3868,6 +3675,19 @@
       ],
       "basis": "제목의 관내 지명/기관",
       "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185": {
+      "title": "대구·경북 수출의 탑 수상 기업 138곳",
+      "summary": "수상 기업 가운데 자동차 전장부품 중견기업 티에이치엔이 유일하게 8억불 수출의 탑을 받았고, 대구텍 과 화신이 5억불, 삼보모터스와 동원모빌리티, 일지테크 등이 2억불 수출의 탑을 받았습니다. 또 수출 확대에...",
+      "url": "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185",
+      "date": "Sat, 05 Dec 2026 16:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
     }
@@ -8548,6 +8368,11 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5",
       "title": "문경시, 민선 9기 첫 기업유치...머큐리광통신 130억 투자 - BBS(불교방송)",
       "date": "Sat, 05 Dec 2026 06:53:33 GMT"
+    },
+    {
+      "url": "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185",
+      "title": "대구·경북 수출의 탑 수상 기업 138곳",
+      "date": "Sat, 05 Dec 2026 16:32:00 +0900"
     }
   ],
   "brief_articles": [
