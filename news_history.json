@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6361737": "2026-11-21T22:03:05.015892+09:00",
     "http://sateconomy.co.kr/news/view/1065619859275096": "2026-11-21T23:09:23.499109+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qYnVyU2h0TWpLMUR1N251S3ktWW9rc1ZDQ1J0T3B6eUJ4OG9SOUNDZ25EeC0yazl3eEtJbnhJNlJZdzFmZFdRWnJ3X1FkQ0RhQ2ZDRmQtOWVhYUo4NEFSeS1NSFVMU0wtZVh6WDlR?oc=5": "2026-11-21T23:09:23.499109+09:00",
     "https://www.newspim.com/news/view/20261122000006": "2026-11-22T09:06:05.282844+09:00",
@@ -933,7 +932,6 @@
     "https://www.ajunews.com/view/20261205192108904": "2026-12-05T20:09:17.200962+09:00"
   },
   "titles": {
-    "63ae3ee35cc4c779d6747aaace21898c4d3a71f170f4cbb9e213a92eade70179": "2026-11-21T22:03:05.015892+09:00",
     "627f03b9801eedcd9dc308064ea94e14c35226ec61c460d7202141a060633d32": "2026-11-21T23:09:23.499109+09:00",
     "1f46a9e1f09e24a640cd012e9f554b7080ed95d36289d269653f67b528814087": "2026-11-21T23:09:23.499109+09:00",
     "003c0254766541ca41573cb5926cd75151e31186d3bc569d23dd8273434c20d7": "2026-11-22T09:06:05.282844+09:00",
@@ -3107,16 +3105,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-05",
   "sent_articles": [
-    {
-      "url": "http://sateconomy.co.kr/news/view/1065619859275096",
-      "title": "현대제철· 포스코 , 美 제철소 항만 분쟁 넘자 환경허가 소송…수소·전...",
-      "date": "Sat, 21 Nov 2026 22:52:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qYnVyU2h0TWpLMUR1N251S3ktWW9rc1ZDQ1J0T3B6eUJ4OG9SOUNDZ25EeC0yazl3eEtJbnhJNlJZdzFmZFdRWnJ3X1FkQ0RhQ2ZDRmQtOWVhYUo4NEFSeS1NSFVMU0wtZVh6WDlR?oc=5",
-      "title": "경북 콘텐츠 IP, 사업화 날개…투자·제작 협력 3건 성사 - 국제뉴스",
-      "date": "Sat, 21 Nov 2026 13:43:27 GMT"
-    },
     {
       "url": "https://www.newspim.com/news/view/20261122000006",
       "title": "칠곡 심청리 공장 서 화재 1시간여만에 진화...인명피해 없어",
