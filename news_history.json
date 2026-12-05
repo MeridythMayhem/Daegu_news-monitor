@@ -934,7 +934,8 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5": "2026-12-04T19:08:38.303498+09:00",
     "http://www.sisacast.kr/news/articleView.html?idxno=102743": "2026-12-04T20:09:29.731253+09:00",
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": "2026-12-04T20:09:29.731253+09:00",
-    "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00"
+    "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00",
+    "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": "2026-12-05T09:09:22.394548+09:00"
   },
   "titles": {
     "96da91ec99d1a08d5ce224da97ada5fd6d2fa6b8c1352ab71439f9b9ea3f26a2": "2026-11-21T09:07:05.524063+09:00",
@@ -1871,7 +1872,8 @@
     "2b5b6bfc3864f9425f4ab8dbf802bd9b1a97aedfd02a82d02aeb5b21fcbb0f0c": "2026-12-04T19:08:38.303498+09:00",
     "7b2d04c1acf3d7e8ee4d21a7552aa06dd6197abdb638d090947a27012561f347": "2026-12-04T20:09:29.731253+09:00",
     "d29f24b4327d7ab58fa49a46e6f372abec6176c7769a03457d8d1dab004066cb": "2026-12-04T20:09:29.731253+09:00",
-    "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00"
+    "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00",
+    "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00"
   },
   "pending": {},
   "ai": {
@@ -1885,97 +1887,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.metroseoul.co.kr/article/20261203500044": {
-      "title": "경북 교육청, 구미 해마루고(가칭) 건립 에 281억 원 투입…2028년 3월 개교...",
-      "summary": "해마루고는 구미시 옥계동 923번지 일원에 대지면적 19,896㎡, 연면적 8,792㎡, 지상 3층 규모로 건립 된다. 총 281억 원이 투입되는 이번 사업은 지난 10월 30일 공사에 착수했으며, 2028년 3월 개교를 목표로 한다. 경북 교육청은...",
-      "url": "http://www.metroseoul.co.kr/article/20261203500044",
-      "date": "Thu, 03 Dec 2026 08:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.epnc.co.kr/news/articleView.html?idxno=410651": {
-      "title": "엘앤에프 , 해외 CB 발행으로 기존 해외 EB 상환 재원 확보…중장기 재무...",
-      "summary": "엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다. 엘앤에프 는 지난 1일 이사회를 열고 이번 해외 CB 발행을 통해 기존 해외 EB 중 약...",
-      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410651",
-      "date": "Thu, 03 Dec 2026 09:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://zdnet.co.kr/view/?no=20261203083927": {
-      "title": "엘앤에프 , 해외 전환사채 발행 추진…교환사채 상환 재원 확보",
-      "summary": "엘앤에프 가 기존 해외 교환사채(EB) 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다. 엘앤에프 는 지난 1일 이사회를 열고 이번 해외 CB 발행으로 기존 해외 EB 중 약 2억...",
-      "url": "https://zdnet.co.kr/view/?no=20261203083927",
-      "date": "Thu, 03 Dec 2026 08:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941": {
-      "title": "포스코 노사, 5개월 교섭 끝 타결…철강위기 극복 위한 상생 협약",
-      "summary": "포스코 노사가 5개월여에 걸친 2026년 단체교섭을 마무리하고 철강산업 위기 극복을 위한 상생과 화합 의지를 재확인했다. 포스코 는 2일 이희근 대표이사와 김성호 노동조합 위원장 등 노사 교섭위원들이 참석한 가운데...",
-      "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941",
-      "date": "Thu, 03 Dec 2026 08:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://kpenews.com/View.aspx?No=4341033": {
-      "title": "\"상생과 화합으로 철강위기 돌파\" 포스코 노사, 2026년 단체교섭 조인식...",
-      "summary": "한국정경신문 최창윤 기­자 desk0223@nate.com [한국정경신문=최창윤 기자] 포스코 노사가 상생과 화합으로 철강위기 돌파에 나선다. 포스코 (대표이사 이희근) 노사가 ‘2026년 단체교섭 조인식’을 개최하고 5개월여 간...",
-      "url": "https://kpenews.com/View.aspx?No=4341033",
-      "date": "Thu, 03 Dec 2026 08:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqYnA3S202Rkd4Um4wOFIzTXhDNEdMTk82Rm1ZRy1kci1HTlBGcnpoSHExTV9zMTY5cHZDczJzdUhzM0pTdmhyb2gwdXpLNHBtMnNXRjBqWUNvYUktbjlJMWVzNUUyZw?oc=5": {
-      "title": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 - 데일리대구경북뉴스",
-      "summary": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqYnA3S202Rkd4Um4wOFIzTXhDNEdMTk82Rm1ZRy1kci1HTlBGcnpoSHExTV9zMTY5cHZDczJzdUhzM0pTdmhyb2gwdXpLNHBtMnNXRjBqWUNvYUktbjlJMWVzNUUyZw?oc=5",
-      "date": "Wed, 02 Dec 2026 23:45:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SSS1rWTJjQWROaktMeUl0ZkUwSS03Sk1Ba1BQdHROZUpyMW9rbjRLVWhFQ1V4UW1HLS1CcHdVTmlHd3p1RkZHaTVIdVRmTnk5Z2U4?oc=5": {
-      "title": "경상북도, 141억 원 출자로 1조 5,453억 원 지역 투자 이끌어 - CBN뉴스",
-      "summary": "경상북도, 141억 원 출자로 1조 5,453억 원 지역 투자 이끌어 CBN뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SSS1rWTJjQWROaktMeUl0ZkUwSS03Sk1Ba1BQdHROZUpyMW9rbjRLVWhFQ1V4UW1HLS1CcHdVTmlHd3p1RkZHaTVIdVRmTnk5Z2U4?oc=5",
-      "date": "Wed, 02 Dec 2026 23:45:51 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.goodkyung.com/news/articleView.html?idxno=294133": {
       "title": "엘앤에프 , 2000억원 규모 CB 발행 결정… 급증하는 연계 파생상품 부채...",
       "summary": "엘앤에프 가 대규모 CB 발행에 나선다. 싱가폴서 기발행한 EB 상환 목적으로 발행되는 가운데 일각서 EB 연계 파생상품 부채가 증가해 엘앤에프 의 중도상환청구권 행사 가능성을 제기하고 있다. 엘앤에프 는 2000억원...",
@@ -4785,6 +4696,19 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": {
+      "title": "한수원, 원전 주변 산불 대응체계 강화… 헬기 산불지연제 살포 첫 실증",
+      "summary": "한국수력원자력 (사장 김회천)이 산림청과 손잡고 원전 주변 산불 확산을 차단하기 위한 항공살포 대응체계 구축에 나섰다. 헬기를 활용한 산불지연제 살포를 실제 원전본부에서 처음으로 시범 적용하며 산불 대응 역량을...",
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205854",
+      "date": "Sat, 05 Dec 2026 08:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4804,11 +4728,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-05",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTVhhT00yel9aMUZabjhINXhqTkstMWVFRzNFMDBTNmtrMjdaVlVaamc2aVNhcGlWNktzVUdSMnE1eG5PQU0zX2V3cjFKb21NbU53MmgtcWk?oc=5",
-      "title": "경북도립미술관 건립 방향 구체화...'제8차 경북 문화관광 워킹그룹' 한자리 - 경북신문",
-      "date": "Fri, 20 Nov 2026 23:32:51 GMT"
-    },
     {
       "url": "https://www.gokorea.kr/news/articleView.html?idxno=886704",
       "title": "포스코 노사 협상 극적 타결, 2.6% 임금 인상과 파업 종결의 비밀",
@@ -9478,6 +9397,11 @@
       "url": "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7",
       "title": "영천시, 영천역 환승센터 설계비 국비 1억원 확보…2030년 준공 추진",
       "date": "Fri, 04 Dec 2026 20:20:00 +0900"
+    },
+    {
+      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205854",
+      "title": "한수원, 원전 주변 산불 대응체계 강화… 헬기 산불지연제 살포 첫 실증",
+      "date": "Sat, 05 Dec 2026 08:04:00 +0900"
     }
   ],
   "brief_articles": [
