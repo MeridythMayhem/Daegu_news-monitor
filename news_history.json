@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506634": "2026-11-21T19:09:01.934728+09:00",
-    "https://biz.heraldcorp.com/article/10944752?ref=naver": "2026-11-21T19:09:01.934728+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6361737": "2026-11-21T22:03:05.015892+09:00",
     "http://sateconomy.co.kr/news/view/1065619859275096": "2026-11-21T23:09:23.499109+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qYnVyU2h0TWpLMUR1N251S3ktWW9rc1ZDQ1J0T3B6eUJ4OG9SOUNDZ25EeC0yazl3eEtJbnhJNlJZdzFmZFdRWnJ3X1FkQ0RhQ2ZDRmQtOWVhYUo4NEFSeS1NSFVMU0wtZVh6WDlR?oc=5": "2026-11-21T23:09:23.499109+09:00",
@@ -931,11 +929,10 @@
     "https://www.m-i.kr/news/articleView.html?idxno=2027428": "2026-12-05T11:06:25.974389+09:00",
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684": "2026-12-05T16:09:14.015385+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5": "2026-12-05T16:09:14.015385+09:00",
-    "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185": "2026-12-05T17:09:02.085080+09:00"
+    "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185": "2026-12-05T17:09:02.085080+09:00",
+    "https://www.ajunews.com/view/20261205192108904": "2026-12-05T20:09:17.200962+09:00"
   },
   "titles": {
-    "8726a173811dede5f4cafa8dee3be90a61cd4245e648688c1262df79302df1c6": "2026-11-21T19:09:01.934728+09:00",
-    "3aede59cecdc254b36c5d8230d06338483fd47992abb5ab76d1faf07d47abddd": "2026-11-21T19:09:01.934728+09:00",
     "63ae3ee35cc4c779d6747aaace21898c4d3a71f170f4cbb9e213a92eade70179": "2026-11-21T22:03:05.015892+09:00",
     "627f03b9801eedcd9dc308064ea94e14c35226ec61c460d7202141a060633d32": "2026-11-21T23:09:23.499109+09:00",
     "1f46a9e1f09e24a640cd012e9f554b7080ed95d36289d269653f67b528814087": "2026-11-21T23:09:23.499109+09:00",
@@ -1865,7 +1862,8 @@
     "977f4f15cfd6ad68425c6b95cc3b8719fbf4f7f449c4ca37931015e056e84a7f": "2026-12-05T11:06:25.974389+09:00",
     "15eb0b26a2942b1a1a0af3103ff3105ed6f0fbc47a4095b138f3ef8af36d240b": "2026-12-05T16:09:14.015385+09:00",
     "016db1d1b1a3db6e23e266181fe208f18c931152a662b7e950b5d1166fa467a4": "2026-12-05T16:09:14.015385+09:00",
-    "5951fac1a55b7d71125d245c86d62975e3e75906586f2c84df7dc26e7cf9cbc3": "2026-12-05T17:09:02.085080+09:00"
+    "5951fac1a55b7d71125d245c86d62975e3e75906586f2c84df7dc26e7cf9cbc3": "2026-12-05T17:09:02.085080+09:00",
+    "04dd0dcc2c3c3a713be029787d38a04d3b44045cc6a678a87c5ed075df65398e": "2026-12-05T20:09:17.200962+09:00"
   },
   "pending": {},
   "ai": {
@@ -1880,71 +1878,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093118": {
-      "title": "iM뱅크 , 결식 위기 아동에 겨울방학 도시락 지원",
-      "summary": "'사랑의 급식차 및 결식위기 아동 도시락 지원사업 전달식'이 3일 대구 수성동 iM뱅크 본점에서 강정훈 은행장과 강은희 대구시교육감, 배인호 대한적십자사 대구시지사 회장 등이 참석한 가운데 열렸다. 이날 행사는...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093118",
-      "date": "Thu, 03 Dec 2026 19:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsis.com/view/NISX20261203_0003895117": {
-      "title": "구미 지역주택조합서 120억 배임 ·횡령 혐의…7명 기소",
-      "summary": "대구지방공소청 김천 지청 형사1부(부장검사 임지수)는 특정경제범죄 가중처벌법상 배임 ·횡령 등 혐의로 업무대행사 대표 A씨와 조합장 B씨 등 7명을 불구속 기소했다고 3일 밝혔다. A씨 등은 사업 경험이 없는 자사...",
-      "url": "https://www.newsis.com/view/NISX20261203_0003895117",
-      "date": "Thu, 03 Dec 2026 19:43:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/03/2026120350409.html": {
-      "title": "대구 시, 지방 투자 지원 평가 ‘우수’…광역시 최초 4회 수상",
-      "summary": "특히 이수페타시스는 지난 11월 2일 대구 국가산업단지에 5000억 원을 들여 제7공장을 신설하는 투자협약 을 체결했다. 민선9기 들어 대구 에서 이뤄진 최대 규모 투자 다. 기업 현장의 애로를 해결하기 위한 지원체계도...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/03/2026120350409.html",
-      "date": "Thu, 03 Dec 2026 19:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzUnduQnluaDVtSGpSRUJqcWkwRlVFaFVEQ2VkTThmeHpheVBFZFU1YkdWYUUwNWdQT0Z0cjg0Y1BrWEVMX1J1aWJWbjdGbkhNTE5WNkt0Z1FfS0ZGYUdtMg?oc=5": {
-      "title": "iM뱅크, 연말 경관조명 대신 결식위기 아동 지원…나눔 실천 - NSP통신",
-      "summary": "iM뱅크, 연말 경관조명 대신 결식위기 아동 지원…나눔 실천 NSP통신",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzUnduQnluaDVtSGpSRUJqcWkwRlVFaFVEQ2VkTThmeHpheVBFZFU1YkdWYUUwNWdQT0Z0cjg0Y1BrWEVMX1J1aWJWbjdGbkhNTE5WNkt0Z1FfS0ZGYUdtMg?oc=5",
-      "date": "Thu, 03 Dec 2026 10:30:59 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVSER0RnZBYzd5RUtwSzBsa1BNTE10TU5VcmdkdWVWc3c5S2FlQm01TlJ0ak1yU2hoaFhjeUIwaFdseXNCTUVRM1NQWDVuOW5XT09rakFpRzFyak95MTNMUw?oc=5": {
-      "title": "영천시, 영천역 환승센터 건립 국비 1억원 확보…2030년 준공 목표 - NSP통신",
-      "summary": "영천시, 영천역 환승센터 건립 국비 1억원 확보…2030년 준공 목표 NSP통신",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVSER0RnZBYzd5RUtwSzBsa1BNTE10TU5VcmdkdWVWc3c5S2FlQm01TlJ0ak1yU2hoaFhjeUIwaFdseXNCTUVRM1NQWDVuOW5XT09rakFpRzFyak95MTNMUw?oc=5",
-      "date": "Thu, 03 Dec 2026 10:30:43 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.gukjenews.com/news/articleView.html?idxno=3771805": {
       "title": "문경시, 머큐리광통신서 130억 투자 유치…광케이블 공장 이전",
       "summary": "경북 문경시에 ㈜머큐리광통신이 약 130억 원을 투입해 공평동 일원 약 9,000평(약 2만 9,750㎡) 부지에 새로운 생산거점을 조성한다. 문경시 민선9기 첫 기업유치로 (주)머큐리광통신과 MOU 체결 기존 인천광역시 공장을...",
@@ -3284,6 +3217,19 @@
       "basis": "제목의 관내 지명/기관",
       "category": "지역경제·기업동향",
       "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261205192108904": {
+      "title": "안산소방, 한국가스공사 경기지역본부 ESS 화재 안전관리 점검",
+      "summary": "com [사진=안산소방서] 경기 안산소방서가 4일 안산시 상록구 일동에 위치한 한국가스공사 경기지역본부를 찾아 에너지저장시설(ESS) 화재 예방을 위한 현장 안전지도를 실시했다. 이날 소방서에 따르면, 이번...",
+      "url": "https://www.ajunews.com/view/20261205192108904",
+      "date": "Sat, 05 Dec 2026 19:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
       "filter_version": 18
     }
   },
@@ -7953,6 +7899,11 @@
       "url": "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185",
       "title": "대구·경북 수출의 탑 수상 기업 138곳",
       "date": "Sat, 05 Dec 2026 16:32:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261205192108904",
+      "title": "안산소방, 한국가스공사 경기지역본부 ESS 화재 안전관리 점검",
+      "date": "Sat, 05 Dec 2026 19:26:00 +0900"
     }
   ],
   "brief_articles": [
