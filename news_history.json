@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.gokorea.kr/news/articleView.html?idxno=886704": "2026-11-21T10:09:07.939195+09:00",
-    "https://www.thepublic.kr/news/articleView.html?idxno=327832": "2026-11-21T10:09:07.939195+09:00",
     "https://www.kpinews.kr/newsView/1065577809294595": "2026-11-21T11:09:09.299557+09:00",
     "https://www.moneystorm.kr/news/articleView.html?idxno=8694": "2026-11-21T11:09:09.299557+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506569": "2026-11-21T11:09:09.299557+09:00",
@@ -935,11 +933,11 @@
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": "2026-12-04T20:09:29.731253+09:00",
     "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00",
     "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": "2026-12-05T09:09:22.394548+09:00",
-    "https://www.yeongnam.com/web/view.php?key=20261205020034769": "2026-12-05T10:09:45.810590+09:00"
+    "https://www.yeongnam.com/web/view.php?key=20261205020034769": "2026-12-05T10:09:45.810590+09:00",
+    "https://news.tf.co.kr/read/national/2397278.htm": "2026-12-05T11:06:25.974389+09:00",
+    "https://www.m-i.kr/news/articleView.html?idxno=2027428": "2026-12-05T11:06:25.974389+09:00"
   },
   "titles": {
-    "6c794735910d519b4d01877c759ce53ae1775c99b40a61771b9dabeea9c12fb7": "2026-11-21T10:09:07.939195+09:00",
-    "cd62edd0f0bb1b3f0518ca4e312f9690d2c88577512caf16409ed6b4b0c90693": "2026-11-21T10:09:07.939195+09:00",
     "e2b572faa40dd235023d6996987f4a68f1f76aecaeb100f0eb6ca312ea18b428": "2026-11-21T11:09:09.299557+09:00",
     "97c510ea98e1a8b36372787037ded4b6fe3057e34965b626c65bd6e7c22fc9af": "2026-11-21T11:09:09.299557+09:00",
     "2b2ac6cc4aca5e0fc9aef29adecf748cc3e39b21fc6260d22bc67de2276bc2b8": "2026-11-21T11:09:09.299557+09:00",
@@ -1873,7 +1871,9 @@
     "d29f24b4327d7ab58fa49a46e6f372abec6176c7769a03457d8d1dab004066cb": "2026-12-04T20:09:29.731253+09:00",
     "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00",
     "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00",
-    "651d13d8769962124fa0e2f83b45843a2252ef73f094a7b475c1809456704a50": "2026-12-05T10:09:45.810590+09:00"
+    "651d13d8769962124fa0e2f83b45843a2252ef73f094a7b475c1809456704a50": "2026-12-05T10:09:45.810590+09:00",
+    "990655b85ba75418dbbc42761841fe1eb8f6cea2a65bb8f898ed64c7e592d8b3": "2026-12-05T11:06:25.974389+09:00",
+    "977f4f15cfd6ad68425c6b95cc3b8719fbf4f7f449c4ca37931015e056e84a7f": "2026-12-05T11:06:25.974389+09:00"
   },
   "pending": {},
   "ai": {
@@ -1883,231 +1883,11 @@
     "2026-12-01": 15,
     "2026-12-02": 14,
     "2026-12-03": 7,
-    "2026-12-04": 8
+    "2026-12-04": 8,
+    "2026-12-05": 1
   },
   "cursor": 0,
   "archive": {
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001298": {
-      "title": "경북 의료 환경, 국립경국대 의대 신설 계기로 확 바뀐다",
-      "summary": "신설 대학병원을 거점으로 안동·김천· 포항 의료원 및 도내 민간 의료기관, 시군 보건소 간 협력망을 강화해... 업무협약( MOU )'이 체결됐다. 협약 기관들은 향후 의대 설립과 교육 과정 안착을 위해 전문적인 지원과 협력을...",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001298",
-      "date": "Thu, 03 Dec 2026 10:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/03/2026120350078.html": {
-      "title": "구미 시 민관협력 자연환경복원사업 MOU",
-      "summary": "뉴데일리 이현종 = 경북 구미 시가 2일 대구지방환경청, LG이노텍, 한국환경보전원과 ‘LG이노텍 민관협력... 이에 따라 구미 시 지산동 847-72번지 일원 지산샛강 일부 구간 1,500㎡를 2031년까지 복원한다. 이를 통해...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/03/2026120350078.html",
-      "date": "Thu, 03 Dec 2026 10:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.thebk.co.kr/news/articleView.html?idxno=313203": {
-      "title": "'쓰레기산' 흉물 걷어낸 자리에 푸른 숲… 의성군, 생태공원 'Mount208K' 개...",
-      "summary": "경북 의성군이 자연친화적, 환경친화적인 위민정책(爲民政策)을 펼쳐 주민들의 삶의 질을 높이는 한편 긍정적인 의 반응을 이끌어 내고 있다. 의성군은 지난달 30일 과거 불법 방치폐기물과 대형 화재 로 몸살을 앓았던...",
-      "url": "https://www.thebk.co.kr/news/articleView.html?idxno=313203",
-      "date": "Thu, 03 Dec 2026 10:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.newsprime.co.kr/news/article.html?no=757603": {
-      "title": "에코프로 , 시장 기대에 실적으로 답한다···2027년 흑자 경영 최우선",
-      "summary": "에코프로 그룹이 2027년을 수익 중심의 경영체계로 전환하는 해로 정하고, 생산 효율화와 신사업 확대, 인공지능(AI) 기술 도입을 통한 경쟁력 강화에 나선다. 이차전지 업황의 회복 여부에 의존하지 않고 자체적인 원가...",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=757603",
-      "date": "Thu, 03 Dec 2026 10:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.itbiznews.com/news/articleView.html?idxno=233544": {
-      "title": "엘앤에프 , 해외 CB 발행으로 기존 EB 상환…\"재무안정성 강화 일환\"",
-      "summary": "엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB)를 발행하기로 했다. 엘앤에프 는 1일 이사회를 열고 해외 CB 발행을 통해 기존 해외 EB 중 약...",
-      "url": "https://www.itbiznews.com/news/articleView.html?idxno=233544",
-      "date": "Thu, 03 Dec 2026 10:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.kbmaeil.com/article/20261203500134": {
-      "title": "대구 엘앤에프 , 2억달러 해외 CB로 교환사채 차환",
-      "summary": "엘앤에프 가 2억달러 규모의 해외 전환사채(CB)를 발행해 기존 해외 교환사채(EB) 일부를 만기 전에 사들인다. 해외 투자자 모집을 거쳐 발행액을 최초 공시한 1억5000만달러에서 2억달러로 확정했다. 엘앤에프 는...",
-      "url": "https://www.kbmaeil.com/article/20261203500134",
-      "date": "Thu, 03 Dec 2026 10:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.hankyung.com/article/202612024161r": {
-      "title": "변동성 장세 뚫은 엘앤에프 , 2667억 해외 CB로 차환 돌파구",
-      "summary": "국내 3대 2차전지 양극재기업 엘앤에프 가 2억달러(약 2667억원) 규모 해외 전환사채(CB)를 발행한다. 증시... 3일 금융감독원 전자공시시스템에 따르면 엘앤에프 는 이달 초 이사회를 열고 제13회 해외 CB 발행을...",
-      "url": "https://www.hankyung.com/article/202612024161r",
-      "date": "Thu, 03 Dec 2026 10:29:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/industry/general-industry/6374558": {
-      "title": "엘앤에프 , 2700억 규모 해외 전환사채 발행 추진…기존 교환사채 상환용",
-      "summary": "엘앤에프 (066970)는 2억 530만 달러(약 2700억 원) 규모의 해외 전환사채(CB) 발행을 추진한다고 3일 밝혔다.... 조치라고 엘앤에프 는 설명했다. 기존 해외 교환사채는 원재료 구매에 필요한 재원과 시설투자, 운전자금...",
-      "url": "https://www.news1.kr/industry/general-industry/6374558",
-      "date": "Thu, 03 Dec 2026 10:17:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.hankookilbo.com/news/article/A2026120309050003029?did=NA": {
-      "title": "엘앤에프 , 해외 CB 2667억 원 발행…재무 안정성 확보",
-      "summary": "대구지역 이차전지 소재기업 엘앤에프 가 2,667억 원 규모의 해외 전환사채(CB)를 발행해 기존 해외 교환사채(EB)의 상환 부담을 줄이고 중장기 재무 안정성 확보에 나선다. 엘앤에프 는 1일 이사회를 열고 해외...",
-      "url": "https://www.hankookilbo.com/news/article/A2026120309050003029?did=NA",
-      "date": "Thu, 03 Dec 2026 10:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.pressian.com/pages/articles/2026120309373270503": {
-      "title": "포스코 노사, 5개월여 단체교섭 마무리…철강위기 극복에 힘 모은다",
-      "summary": "추진 포스코 노사가 5개월여간 이어온 2026년 단체교섭을 마무리하고, 노사 화합을 바탕으로 철강산업 위기 극복에 힘을 모으기로 했다. 포스코 는 지난 2일 이희근 대표이사와 김성호 노동조합 위원장을 비롯한 노사...",
-      "url": "https://www.pressian.com/pages/articles/2026120309373270503",
-      "date": "Thu, 03 Dec 2026 10:57:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1733810": {
-      "title": "삼성· 포스코 상생 스마트공장 성과…中企 53% 매출 증가",
-      "summary": "삼성전자와 포스코 가 중소기업의 제조 경쟁력 강화를 위해 추진한 상생형 스마트공장 구축사업이 매출... 3일 중소기업중앙회에 따르면 지난해 삼성전자· 포스코 와 함께 추진한 '대·중소 상생형 스마트공장 구축...",
-      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733810",
-      "date": "Thu, 03 Dec 2026 10:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.joongangenews.com/news/articleView.html?idxno=568453": {
-      "title": "삼성전자· 포스코 기술 전수 통했다…스마트공장 도입 中企 절반 매출 ...",
-      "summary": "[사진=중소기업중앙회] 삼성전자와 포스코 의 제조 기술 및 노하우를 전수받아 스마트공장을 구축한... 3일 중소기업중앙회는 지난해 삼성전자· 포스코 와 공동으로 추진한 '대·중소 상생형 스마트공장 구축사업...",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=568453",
-      "date": "Thu, 03 Dec 2026 10:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news2day.co.kr/article/20261203500120": {
-      "title": "포스코 , 57년 무분규 기록은 깨졌지만…노조 집행부·이희근 대표의 마...",
-      "summary": "모아 포스코 노사는 지난 2일 이희근 대표이사와 김성호 노동조합 위원장, 노사 교섭위원들이 참석한... [사진= 포스코 ] [포항(경북)/뉴스투데이=박정한 기자] 포스코 노사가 5개월여에 걸친 임금 및 단체협약 교섭을...",
-      "url": "https://www.news2day.co.kr/article/20261203500120",
-      "date": "Thu, 03 Dec 2026 10:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.seoulfn.com/news/articleView.html?idxno=644741": {
-      "title": "\"창사 이래 첫 파업과 5개월 갈등의 끝\"··· 포스코 노사, 2026년 단체교...",
-      "summary": "포스코 노사가 5개월여에 걸친 단체교섭에 마침표를 찍고, 상생과 화합을 바탕으로 당면한 철강산업 위기 돌파에 힘을 모으기로 의견을 모았다. 포스코 는 2일 이희근 대표이사와 김성호 노동조합 위원장을 비롯한 노사...",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644741",
-      "date": "Thu, 03 Dec 2026 10:13:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.cnbnews.com/news/articleView.html?idxno=1026411": {
-      "title": "포스코 노사, 교섭 최종 타결···\"철강 위기 협력\"",
-      "summary": "포스코 노사가 '2026년 단체교섭 조인식'을 열고 5개월여간 이어온 교섭을 최종 마무리했다. 포스코 는 2일 이희근 대표이사와 김성호 노동조합 위원장 등 노사 교섭위원들이 참석한 가운데 단체교섭 조인식을 개최했다고...",
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026411",
-      "date": "Thu, 03 Dec 2026 10:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUQ5enNJVW96STNoM0Jub3pLdkNieUtTcWJfZUpIaUcwaFpwM0xfUHFvYnpnVGw3NFJYc0NyZTBKam92UXhQTm5KdjI4a1l4LVhBanhwRkttUTFERkhGWnpIY3hXeWhiRW1QX0NIVnlROExNYW95OEZSLTlLdzF4ODJaNjFXOVBqbXg1MzNTZDBYdmZLdHBqZVhHQjk4aFFjcGkw?oc=5": {
-      "title": "EcoPro Targets Sustained Profit in 2027 With Line Overhaul - Seoul Economic Daily",
-      "summary": "EcoPro Targets Sustained Profit in 2027 With Line Overhaul Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUQ5enNJVW96STNoM0Jub3pLdkNieUtTcWJfZUpIaUcwaFpwM0xfUHFvYnpnVGw3NFJYc0NyZTBKam92UXhQTm5KdjI4a1l4LVhBanhwRkttUTFERkhGWnpIY3hXeWhiRW1QX0NIVnlROExNYW95OEZSLTlLdzF4ODJaNjFXOVBqbXg1MzNTZDBYdmZLdHBqZVhHQjk4aFFjcGkw?oc=5",
-      "date": "Thu, 03 Dec 2026 01:05:50 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xTGkyTjhRSF9aNjBUVFNIY1JlbnpOWVBKNXh4V242cnpjV3FCZm91QW5QenFRT1JrUWFNX3NITzMwX0VMcVZuMW1rbFlTVEdqbkRwaXM4RHBuOFFKeVhydlBkSTdVcTQwOHc?oc=5": {
-      "title": "‘쓰레기산’ 흉물 걷어낸 자리에 푸른 숲… 의성군, 생태공원 ‘Mount208K’ 개방으로 주민 삶의 질 높인다 - 뷰티경제",
-      "summary": "‘쓰레기산’ 흉물 걷어낸 자리에 푸른 숲… 의성군, 생태공원 ‘Mount208K’ 개방으로 주민 삶의 질 높인다 뷰티경제",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xTGkyTjhRSF9aNjBUVFNIY1JlbnpOWVBKNXh4V242cnpjV3FCZm91QW5QenFRT1JrUWFNX3NITzMwX0VMcVZuMW1rbFlTVEdqbkRwaXM4RHBuOFFKeVhydlBkSTdVcTQwOHc?oc=5",
-      "date": "Thu, 03 Dec 2026 01:51:31 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.econovill.com/news/articleView.html?idxno=759407": {
       "title": "엘앤에프 , 2667억원 규모 해외 CB 발행…기존 채무 상환",
       "summary": "엘앤에프 가 해외 전환사채(CB) 발행을 통해 기존 해외 교환사채(EB) 상환 부담을 줄이고 중장기 재무 안정성 강화에 나선다. 엘앤에프 는 이달 1일 이사회를 열고, 기존 해외 교환사채의 만기 전 취득을 위한 해외...",
@@ -4540,6 +4320,33 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2027428": {
+      "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
+      "summary": "회사는 2023년 투자협약 이후 구미 를 중심으로 생산역량을 확대해 왔으며, 올해 매출액은 1160억원에 이를 것으로 예상하고 있다. 연간 흑자전환도 기대하고 있다. 향후 매출 목표는 2027년 1700억원, 2028년 2200억원으로...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2027428",
+      "date": "Sat, 05 Dec 2026 10:54:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 18
+    },
+    "https://news.tf.co.kr/read/national/2397278.htm": {
+      "title": "문경 고무제품 제조공장서 60대 작업자 기계 끼임 사고로 숨져",
+      "summary": "회전식 염색 기계에 상반신 끼여 경찰, 정확한 사고 경위 조사 경북 문경시 마성면의 한 고무제품... 5t 화물차에서 화재 가 발생했다. 소방당국은 소방차 등 장비 9대와 인력 22명을 투입해 약 30분 만인 오후 6시 50분쯤...",
+      "url": "https://news.tf.co.kr/read/national/2397278.htm",
+      "date": "Sat, 05 Dec 2026 10:23:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4559,31 +4366,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-05",
   "sent_articles": [
-    {
-      "url": "https://www.kpinews.kr/newsView/1065577809294595",
-      "title": "포스코 인터내셔널, 美마셀러스 가스 자산 5억5000만달러 인수 완료",
-      "date": "Sat, 21 Nov 2026 10:54:00 +0900"
-    },
-    {
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8694",
-      "title": "[재무이슈] 발행조건 유리하나 주가부담 상당한 엘앤에프 의 CB 1515억원....",
-      "date": "Sat, 21 Nov 2026 10:48:00 +0900"
-    },
-    {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506569",
-      "title": "이수페타시스 , 수주잔고 7849억원…고부가 PCB가 이익 키운다",
-      "date": "Sat, 21 Nov 2026 10:24:00 +0900"
-    },
-    {
-      "url": "https://www.kpinews.kr/newsView/1065574481467487",
-      "title": "현대차· 포스코 美합작 제철소, 환경단체 소송에 제동 걸리나",
-      "date": "Sat, 21 Nov 2026 10:20:00 +0900"
-    },
-    {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506567",
-      "title": "계열사 밖으로 넓히는 AI 사업… 포스코 DX 성장의 열쇠는 외부 수주",
-      "date": "Sat, 21 Nov 2026 10:18:00 +0900"
-    },
     {
       "url": "https://view.asiae.co.kr/article/2026112111551459803",
       "title": "문경시, 공공열분해시설 재검증…313억 투자 타당성 시험대",
@@ -9228,6 +9010,16 @@
       "url": "https://www.yeongnam.com/web/view.php?key=20261205020034769",
       "title": "티에이치엔 8억불· 대구텍 5억불…대구경북 138개사 ‘수출의 탑’ 쌓았...",
       "date": "Sat, 05 Dec 2026 09:44:00 +0900"
+    },
+    {
+      "url": "https://news.tf.co.kr/read/national/2397278.htm",
+      "title": "문경 고무제품 제조공장서 60대 작업자 기계 끼임 사고로 숨져",
+      "date": "Sat, 05 Dec 2026 10:23:00 +0900"
+    },
+    {
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2027428",
+      "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
+      "date": "Sat, 05 Dec 2026 10:54:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9264,7 +9056,8 @@
     "2026-12-01": 9,
     "2026-12-02": 10,
     "2026-12-03": 6,
-    "2026-12-04": 8
+    "2026-12-04": 8,
+    "2026-12-05": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
