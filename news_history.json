@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.kpinews.kr/newsView/1065577809294595": "2026-11-21T11:09:09.299557+09:00",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=8694": "2026-11-21T11:09:09.299557+09:00",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506569": "2026-11-21T11:09:09.299557+09:00",
-    "https://www.kpinews.kr/newsView/1065574481467487": "2026-11-21T11:09:09.299557+09:00",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506567": "2026-11-21T11:09:09.299557+09:00",
     "https://view.asiae.co.kr/article/2026112111551459803": "2026-11-21T15:03:31.341898+09:00",
     "https://www.newsis.com/view/NISX20261121_0003877773": "2026-11-21T18:08:52.571763+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506634": "2026-11-21T19:09:01.934728+09:00",
@@ -938,11 +933,6 @@
     "https://www.m-i.kr/news/articleView.html?idxno=2027428": "2026-12-05T11:06:25.974389+09:00"
   },
   "titles": {
-    "e2b572faa40dd235023d6996987f4a68f1f76aecaeb100f0eb6ca312ea18b428": "2026-11-21T11:09:09.299557+09:00",
-    "97c510ea98e1a8b36372787037ded4b6fe3057e34965b626c65bd6e7c22fc9af": "2026-11-21T11:09:09.299557+09:00",
-    "2b2ac6cc4aca5e0fc9aef29adecf748cc3e39b21fc6260d22bc67de2276bc2b8": "2026-11-21T11:09:09.299557+09:00",
-    "a846ffce07dcbcafef973cec9a7eba7eab7bf0636065d23fe8c1b9ca0400dd22": "2026-11-21T11:09:09.299557+09:00",
-    "95e8627c70ba74245287a04b9f2a3b6a7ad4f76efdc82904b5649d5d2e5c41f5": "2026-11-21T11:09:09.299557+09:00",
     "ce4130d2c5adf54f465c6d99304d0b9e6406d93589e47642fa813c1b2b754b81": "2026-11-21T15:03:31.341898+09:00",
     "998a7e1a5c9bb234134687d00cbb91b9f975972abd810a0c96046e4b290e5c34": "2026-11-21T18:08:52.571763+09:00",
     "8726a173811dede5f4cafa8dee3be90a61cd4245e648688c1262df79302df1c6": "2026-11-21T19:09:01.934728+09:00",
@@ -1888,97 +1878,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.econovill.com/news/articleView.html?idxno=759407": {
-      "title": "엘앤에프 , 2667억원 규모 해외 CB 발행…기존 채무 상환",
-      "summary": "엘앤에프 가 해외 전환사채(CB) 발행을 통해 기존 해외 교환사채(EB) 상환 부담을 줄이고 중장기 재무 안정성 강화에 나선다. 엘앤에프 는 이달 1일 이사회를 열고, 기존 해외 교환사채의 만기 전 취득을 위한 해외...",
-      "url": "https://www.econovill.com/news/articleView.html?idxno=759407",
-      "date": "Thu, 03 Dec 2026 11:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578943800576": {
-      "title": "엘앤에프 , 해외 전환사채 발행으로 재무체력 강화…NCM·LFP 배터리소재...",
-      "summary": "엘앤에프 가 해외 전환사채(CB) 발행을 통해 기존 채무의 상환 부담을 줄이고 중장기 재무안정성 강화에... ▲ 엘앤에프 , 구지3공장[사진= 엘앤에프 ] 이번 자금조달은 신규 사업 투자보다 기존 채무의 상환 부담을...",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578943800576",
-      "date": "Thu, 03 Dec 2026 11:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.ekn.kr/web/view.php?key=20261203023048241": {
-      "title": "포스코 1%나눔재단, AI·철강 기술로 산불 대응…‘ 포스코 쉴드’ 가동",
-      "summary": "포스코 1%나눔재단이 포스코 그룹의 인공지능(AI) 기술과 철강 소재, 건설 역량을 활용해 산불 취약지역의 재난 대응 인프라 구축에 나섰다. 포스코 1%나눔재단은 산불 취약지역의 초기 대응 체계를 구축하는 ' 포스코 쉴드...",
-      "url": "https://www.ekn.kr/web/view.php?key=20261203023048241",
-      "date": "Thu, 03 Dec 2026 11:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.ekn.kr/web/view.php?key=20261203027078233": {
-      "title": "포스코 노사, 2026년 단체교섭 조인식 개최…상생과 화합으로 철강위기...",
-      "summary": "포스코 (대표이사 이희근) 노사가 '2026년 단체교섭 조인식'을 개최하고 5개월여 간 이어온 단체교섭에 마침표를 찍었다. 포스코 노사는 2일 이희근 대표이사와 김성호 노동조합 위원장을 비롯한 노사 교섭위원들이...",
-      "url": "https://www.ekn.kr/web/view.php?key=20261203027078233",
-      "date": "Thu, 03 Dec 2026 11:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.g-enews.com/view.php?ud=202612031103533747fbbec65dfb_1": {
-      "title": "현대· 포스코 美 제철소, 4억 달러 항만채권 승인…‘비밀협약’ 논란은...",
-      "summary": "현대제철· 포스코 합작제철소를 지원하는 최대 4억 달러(5311억 6000만 원) 규모 수익채권 발행을 승인했다. 미국 현지 방송 WBRZ는 이날 보도에서 채권 상환 재원을 합작법인 현대- 포스코 루이지애나 스틸의 부두 임대료로...",
-      "url": "https://www.g-enews.com/view.php?ud=202612031103533747fbbec65dfb_1",
-      "date": "Thu, 03 Dec 2026 11:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=371166": {
-      "title": "한수원, 원전 운영 넘어 글로벌 에너지 기업으로…수출·신사업 영토 확...",
-      "summary": "한국수력원자력 이 원전 운영 중심의 사업구조에서 해외 원전 수출과 미래 에너지 사업을 아우르는 종합 에너지 기업으로의 변화를 추진하고 있다. 국내에서는 원전 이용률을 끌어올려 안정적인 전력 공급 기반을...",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371166",
-      "date": "Thu, 03 Dec 2026 11:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlNCZjJjaUNRQlJBQkU1Zy11XzB4T24wYkdnd1lWWXBqX0FXRDdyeTJiTmNYNFZNQmxEUEhOVlh4bW9HYzUyN1Fadm1DbC1RVFNZOUlLZ2syTWtfQmdUZXc1RXhXdXl2NG41bWRQTnFWYWI2b0VHYm9mS2NjNllGONIBlAFBVV95cUxPUGFFVVVrc0dCZ3VPN2hGTk81bUpVcHI0R2toX010TlVTU0dpdzRLNXRaUEM4Yzh6dHRqQ21DOGFMVXNhWWhuOGJ6SjJNeXhkY2E0bmZONGs5RjA1YjhIajBqanpBREs1N0lPdENhSlFlMW8wRTVqbjRPczRwQWdvUndiLXhBbE5KeGMyV1JrSExxT0tS?oc=5": {
-      "title": "Warren Buffett's TaeguTec investment builds lasting ties with Daegu - Chosunbiz",
-      "summary": "Warren Buffett's TaeguTec investment builds lasting ties with Daegu Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlNCZjJjaUNRQlJBQkU1Zy11XzB4T24wYkdnd1lWWXBqX0FXRDdyeTJiTmNYNFZNQmxEUEhOVlh4bW9HYzUyN1Fadm1DbC1RVFNZOUlLZ2syTWtfQmdUZXc1RXhXdXl2NG41bWRQTnFWYWI2b0VHYm9mS2NjNllGONIBlAFBVV95cUxPUGFFVVVrc0dCZ3VPN2hGTk81bUpVcHI0R2toX010TlVTU0dpdzRLNXRaUEM4Yzh6dHRqQ21DOGFMVXNhWWhuOGJ6SjJNeXhkY2E0bmZONGs5RjA1YjhIajBqanpBREs1N0lPdENhSlFlMW8wRTVqbjRPczRwQWdvUndiLXhBbE5KeGMyV1JrSExxT0tS?oc=5",
-      "date": "Thu, 03 Dec 2026 02:04:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 대구텍",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
     "https://www.100ssd.co.kr/news/articleView.html?idxno=215022": {
       "title": "대한노인회 경북 문경시지회, 갈평2리 갈산경로당 준공식 참석",
       "summary": "대한노인회 경북 문경시지회(지회장 박경규)는 12월 2일 문경읍 갈평2리 갈산경로당(회장 방언진) 준공식에... 새롭게 건립 된 갈산경로당은 총사업비 4억 원을 투입해 대지 면적 244㎡(약 74평), 건축면적 82㎡(약 25평) 규모로...",
