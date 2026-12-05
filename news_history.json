@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.newsis.com/view/NISX20261121_0003877773": "2026-11-21T18:08:52.571763+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506634": "2026-11-21T19:09:01.934728+09:00",
     "https://biz.heraldcorp.com/article/10944752?ref=naver": "2026-11-21T19:09:01.934728+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6361737": "2026-11-21T22:03:05.015892+09:00",
@@ -935,7 +934,6 @@
     "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185": "2026-12-05T17:09:02.085080+09:00"
   },
   "titles": {
-    "998a7e1a5c9bb234134687d00cbb91b9f975972abd810a0c96046e4b290e5c34": "2026-11-21T18:08:52.571763+09:00",
     "8726a173811dede5f4cafa8dee3be90a61cd4245e648688c1262df79302df1c6": "2026-11-21T19:09:01.934728+09:00",
     "3aede59cecdc254b36c5d8230d06338483fd47992abb5ab76d1faf07d47abddd": "2026-11-21T19:09:01.934728+09:00",
     "63ae3ee35cc4c779d6747aaace21898c4d3a71f170f4cbb9e213a92eade70179": "2026-11-21T22:03:05.015892+09:00",
@@ -1882,123 +1880,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.breaknews.com/1256571": {
-      "title": "문경시, 민선 9기 첫 기업유치…머큐리광통신 130억원 투자",
-      "summary": "양해각서( MOU )를 체결했다고 밝혔다. ㈜머큐리광통신은 정보통신장비 전문기업... fostering a business-friendly environment in the city.” 원본 기사 보기:브레이크뉴스 대구 경북",
-      "url": "http://www.breaknews.com/1256571",
-      "date": "Thu, 03 Dec 2026 18:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.breaknews.com/1256564": {
-      "title": "포항시, 2027년 국가투자예산 1조5,637억원 확보…정부안보다 383억원 증...",
-      "summary": "환동해 호국역사문화관 건립 30억원, 흥해 오도 주상절리 탐방로 조성 74억원... transportation networks, and revitalizing marine tourism. 원본 기사 보기:브레이크뉴스 대구 경북",
-      "url": "http://www.breaknews.com/1256564",
-      "date": "Thu, 03 Dec 2026 18:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.breaknews.com/1256557": {
-      "title": "안동시, 2027년 예산 1조7,900억원 편성…민생 안정·미래산업 투자 확대",
-      "summary": "전통시장 공영주차장 건립 58억원과 상권활성화 추진단 운영 4억원, 전통시장... tangible results that citizens can truly experience.\" 원본 기사 보기:브레이크뉴스 대구 경북",
-      "url": "http://www.breaknews.com/1256557",
-      "date": "Thu, 03 Dec 2026 18:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6375603": {
-      "title": "조합이 살 땅 먼저 사서 2배에 되팔아…120억 손해 혐의 8명 기소",
-      "summary": "대구지방공소청 김천 지청 형사1부는 특정경제범죄 가중처벌법상 배임 ·횡령 등 혐의로 업무대행사 대표 A 씨와 조합장 B 씨 등 7명을 지난달 30일 불구속 기소했다고 3일 밝혔다. 앞서 지난 8월 업무대행사 이사 C 씨와...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6375603",
-      "date": "Thu, 03 Dec 2026 18:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=97500": {
-      "title": "포항 시, 2027년 국가투자예산 1조5637억원 확보…철강 위기 극복·신산업...",
-      "summary": "일반 분야 157건 6422억원 확보 일반 분야는 △환동해 호국역사 문화관 건립 30억원 △흥해 오도 주상절리 탐방로 조성 74억원 △양 포항 정비사업 108억원 △ 포항 영일대지구 연안정비 91억원 등이다. 포항 시는...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=97500",
-      "date": "Thu, 03 Dec 2026 18:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50UkRDZ0Q0VDhpcHdzcXJlcFVJYlo0Vkc4RWVTeFdHREluWlI4VVpHUVZZVi1ycUVhV0lHTFlkY19DOEtQbENYM3YwdDNrc1R6bUE3Zzl4RlV4QVlUcmJOS1NzaDE3X3c?oc=5": {
-      "title": "EcoPro Makes Profitability Its Top Priority for 2027 - www.thelec.net",
-      "summary": "EcoPro Makes Profitability Its Top Priority for 2027 www.thelec.net",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50UkRDZ0Q0VDhpcHdzcXJlcFVJYlo0Vkc4RWVTeFdHREluWlI4VVpHUVZZVi1ycUVhV0lHTFlkY19DOEtQbENYM3YwdDNrc1R6bUE3Zzl4RlV4QVlUcmJOS1NzaDE3X3c?oc=5",
-      "date": "Thu, 03 Dec 2026 09:40:40 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01aGUweGJPcWowbkJBcW9NNURXUmZQMFNfSFBDaXFGWm5MQVdOdGo0QjI0SW1MUmJrREoxQmJERTloSFVFci1JUnA3c2hUMWR6RlJnTDdqVzRmbG1F?oc=5": {
-      "title": "iM뱅크, '사랑의 급식차 후원 및 결식위기 아동 도시락 지원' 행사 개최 - 아시아뉴스통신",
-      "summary": "iM뱅크, '사랑의 급식차 후원 및 결식위기 아동 도시락 지원' 행사 개최 아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01aGUweGJPcWowbkJBcW9NNURXUmZQMFNfSFBDaXFGWm5MQVdOdGo0QjI0SW1MUmJrREoxQmJERTloSFVFci1JUnA3c2hUMWR6RlJnTDdqVzRmbG1F?oc=5",
-      "date": "Thu, 03 Dec 2026 09:29:59 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CQ1U5M3JISkdvTlR4QW9JeklHQXVKcHNJX2kxQzd2My1zWDZld29NclJiUVVxbnl0bUxJWE1OSnhrbVpCOTUtOXo0dlhVWUwtXzFWa0dFZzMzdlEwc0U3WnM1MkNzQQ?oc=5": {
-      "title": "포항시, 2027년 국가투자예산 1조5637억원 확보…철강 위기 극복·신산업 육성 나선다 - 이로운넷",
-      "summary": "포항시, 2027년 국가투자예산 1조5637억원 확보…철강 위기 극복·신산업 육성 나선다 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CQ1U5M3JISkdvTlR4QW9JeklHQXVKcHNJX2kxQzd2My1zWDZld29NclJiUVVxbnl0bUxJWE1OSnhrbVpCOTUtOXo0dlhVWUwtXzFWa0dFZzMzdlEwc0U3WnM1MkNzQQ?oc=5",
-      "date": "Thu, 03 Dec 2026 09:06:18 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IYXVhbm5xWFNBb1c3Y3VZQ0s2Z0ZHUGlWMTMxQ2NMNWgtY3N4X0pfRVVHXzdLOERoOWlXQU1vMHptQjlUTjRvSm1WeEpOc0pXR0o3OHp2ZnpnVjR1NjZLbzJ5blVad2Z0WUpR?oc=5": {
-      "title": "영천시, 영천역 환승센터 건립 2030년 준공 추진…국비 1억 원 확보 - 한국사회복지저널",
-      "summary": "영천시, 영천역 환승센터 건립 2030년 준공 추진…국비 1억 원 확보 한국사회복지저널",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IYXVhbm5xWFNBb1c3Y3VZQ0s2Z0ZHUGlWMTMxQ2NMNWgtY3N4X0pfRVVHXzdLOERoOWlXQU1vMHptQjlUTjRvSm1WeEpOc0pXR0o3OHp2ZnpnVjR1NjZLbzJ5blVad2Z0WUpR?oc=5",
-      "date": "Thu, 03 Dec 2026 09:11:38 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093118": {
       "title": "iM뱅크 , 결식 위기 아동에 겨울방학 도시락 지원",
       "summary": "'사랑의 급식차 및 결식위기 아동 도시락 지원사업 전달식'이 3일 대구 수성동 iM뱅크 본점에서 강정훈 은행장과 강은희 대구시교육감, 배인호 대한적십자사 대구시지사 회장 등이 참석한 가운데 열렸다. 이날 행사는...",
@@ -3423,16 +3304,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-05",
   "sent_articles": [
-    {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=506634",
-      "title": "에스엘 , 영업이익 32.5% 감소에도…한화투자증권이 낙폭 과대 판단한 이...",
-      "date": "Sat, 21 Nov 2026 18:48:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10944752?ref=naver",
-      "title": "포항 환호공원에 4800억원 투자 …5성급 호텔·리조트 조성",
-      "date": "Sat, 21 Nov 2026 18:01:00 +0900"
-    },
     {
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6361737",
       "title": "'노동자 58명' 임금·퇴직금 7억 체불한 포항 요양병원장 구속",
