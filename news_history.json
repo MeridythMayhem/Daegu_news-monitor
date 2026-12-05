@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhTVhhT00yel9aMUZabjhINXhqTkstMWVFRzNFMDBTNmtrMjdaVlVaamc2aVNhcGlWNktzVUdSMnE1eG5PQU0zX2V3cjFKb21NbU53MmgtcWk?oc=5": "2026-11-21T09:07:05.524063+09:00",
     "https://www.gokorea.kr/news/articleView.html?idxno=886704": "2026-11-21T10:09:07.939195+09:00",
     "https://www.thepublic.kr/news/articleView.html?idxno=327832": "2026-11-21T10:09:07.939195+09:00",
     "https://www.kpinews.kr/newsView/1065577809294595": "2026-11-21T11:09:09.299557+09:00",
@@ -935,10 +934,10 @@
     "http://www.sisacast.kr/news/articleView.html?idxno=102743": "2026-12-04T20:09:29.731253+09:00",
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": "2026-12-04T20:09:29.731253+09:00",
     "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00",
-    "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": "2026-12-05T09:09:22.394548+09:00"
+    "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": "2026-12-05T09:09:22.394548+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261205020034769": "2026-12-05T10:09:45.810590+09:00"
   },
   "titles": {
-    "96da91ec99d1a08d5ce224da97ada5fd6d2fa6b8c1352ab71439f9b9ea3f26a2": "2026-11-21T09:07:05.524063+09:00",
     "6c794735910d519b4d01877c759ce53ae1775c99b40a61771b9dabeea9c12fb7": "2026-11-21T10:09:07.939195+09:00",
     "cd62edd0f0bb1b3f0518ca4e312f9690d2c88577512caf16409ed6b4b0c90693": "2026-11-21T10:09:07.939195+09:00",
     "e2b572faa40dd235023d6996987f4a68f1f76aecaeb100f0eb6ca312ea18b428": "2026-11-21T11:09:09.299557+09:00",
@@ -1873,7 +1872,8 @@
     "7b2d04c1acf3d7e8ee4d21a7552aa06dd6197abdb638d090947a27012561f347": "2026-12-04T20:09:29.731253+09:00",
     "d29f24b4327d7ab58fa49a46e6f372abec6176c7769a03457d8d1dab004066cb": "2026-12-04T20:09:29.731253+09:00",
     "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00",
-    "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00"
+    "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00",
+    "651d13d8769962124fa0e2f83b45843a2252ef73f094a7b475c1809456704a50": "2026-12-05T10:09:45.810590+09:00"
   },
   "pending": {},
   "ai": {
@@ -1887,188 +1887,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.goodkyung.com/news/articleView.html?idxno=294133": {
-      "title": "엘앤에프 , 2000억원 규모 CB 발행 결정… 급증하는 연계 파생상품 부채...",
-      "summary": "엘앤에프 가 대규모 CB 발행에 나선다. 싱가폴서 기발행한 EB 상환 목적으로 발행되는 가운데 일각서 EB 연계 파생상품 부채가 증가해 엘앤에프 의 중도상환청구권 행사 가능성을 제기하고 있다. 엘앤에프 는 2000억원...",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294133",
-      "date": "Thu, 03 Dec 2026 10:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://view.asiae.co.kr/article/2026120309512940305": {
-      "title": "엘앤에프 , 해외 CB 발행…기존 교환사채 상환 부담 줄인다",
-      "summary": "엘앤에프 가 기존 해외 교환사채(EB)의 상환 부담을 줄이기 위해 해외 전환사채(CB)를 발행한다. 양극재... 엘앤에프 는 지난 1일 이사회를 열고 해외 CB 발행을 통해 기존 해외 EB 중 약 2억530만달러의 상환 재원을...",
-      "url": "https://view.asiae.co.kr/article/2026120309512940305",
-      "date": "Thu, 03 Dec 2026 09:51:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.g-enews.com/view.php?ud=202612030942282484139bf6e4b2_1": {
-      "title": "엘앤에프 , 해외 전환사채 발행…기존 교환사채 상환 재원 확보",
-      "summary": "엘앤에프 가 해외 전환사채(CB)를 발행해 기존 해외 교환사채(EB)의 상환 재원을 마련한다. 엘앤에프 는 지난 1일 이사회를 열고 해외 CB 발행을 통해 기존 해외 EB 가운데 약 2억530만 달러(약 2717억 원)의 상환 재원을...",
-      "url": "https://www.g-enews.com/view.php?ud=202612030942282484139bf6e4b2_1",
-      "date": "Thu, 03 Dec 2026 09:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.dailian.co.kr/news/view/1722889/?sc=Naver": {
-      "title": "엘앤에프 , 해외 CB 발행 추진…기존 EB 상환 재원 확보",
-      "summary": "엘앤에프 가 기존 해외 교환사채(EB)의 상환 재원을 마련하기 위해 해외 전환사채(CB) 발행을 추진한다. 엘앤에프 는 지난 1일 이사회를 열고 해외 CB 발행을 통해 권면총액 약 2억530만달러의 기존 해외 EB 상환에 필요한...",
-      "url": "https://www.dailian.co.kr/news/view/1722889/?sc=Naver",
-      "date": "Thu, 03 Dec 2026 09:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.fnnews.com/news/202612030935543314": {
-      "title": "엘앤에프 , 해외 CB 발행해 재무 안정성 높인다…내년 NCM·LFP 쌍끌이 성...",
-      "summary": "엘앤에프 가 해외 전환사채(CB) 발행을 통해 기존 채무의 상환 부담을 줄이고 중장기 재무 안정성 강화에... 2일 엘앤에프 는, 기존 해외 교환사채(EB)의 상환 재원을 선제적으로 확보하기 위해 해외 CB 발행을...",
-      "url": "https://www.fnnews.com/news/202612030935543314",
-      "date": "Thu, 03 Dec 2026 09:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.yna.co.kr/view/AKR20261203048400003?input=1195m": {
-      "title": "엘앤에프 , 해외 전환사채 발행해 2천700억원 교환사채 상환",
-      "summary": "이차전지 소재 전문기업 엘앤에프 는 지난 1일 이사회를 열고 해외 전환사채(CB) 발행을 추진해 기존 해외... 엘앤에프 는 기존 해외 EB의 상환 부담을 해소하기 위한 리파이낸싱(차환용 채권발행) 성격의 전략적...",
-      "url": "https://www.yna.co.kr/view/AKR20261203048400003?input=1195m",
-      "date": "Thu, 03 Dec 2026 09:35:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=02118886645674912&mediaCodeNo=257": {
-      "title": "엘앤에프 , 해외 CB 발행…기존 EB 상환 재원 확보",
-      "summary": "엘앤에프 구지3공장 전경 (사진= 엘앤에프 ) 엘앤에프 가 해외 전환사채(CB) 발행을 통해 기존 채무의 상환 부담을 줄이고 중장기 재무 안정성 강화에 나선다. 엘앤에프 는 지난 1일 이사회를 열고 기존 해외 교환사채(EB)...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02118886645674912&mediaCodeNo=257",
-      "date": "Thu, 03 Dec 2026 09:27:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.newspost.kr/news/articleView.html?idxno=228048": {
-      "title": "엘앤에프 , 2억달러 해외 CB 발행…EB 상환 재원 확보",
-      "summary": "엘앤에프 가 2억달러(약 2667억원) 규모의 해외 전환사채(CB) 발행을 추진한다. 기존 해외 교환사채(EB)의... 3일 금융감독원 전자공시에 따르면 엘앤에프 는 지난 1일 이사회를 열고 해외 CB 발행을 결의했다. 이번 조달을...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=228048",
-      "date": "Thu, 03 Dec 2026 09:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.smarttoday.co.kr/ko-kr/articles/114280": {
-      "title": "'기본금 2.6% 인상' 포스코 노사 단체교섭 조인...파업 피했다",
-      "summary": "포스코 그룹은 서울 강남구 포스코 센터서 이희근 대표이사와 김성호 포스코 노동조합 위원장 등 노사 교섭위원들이 참석한 가운데 ‘2026년 단체교섭 조인식’을 열고 기본급 등 임금 관련 합의를 마무리했다고 3일...",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114280",
-      "date": "Thu, 03 Dec 2026 10:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newspost.kr/news/articleView.html?idxno=228047": {
-      "title": "포스코 노사, 2026년 단체교섭 마무리…철강위기 극복 뜻 모아",
-      "summary": "포스코 노사가 5개월여 간 이어진 올해 단체교섭을 마무리했다. 포스코 는 2일 이희근 대표이사와 김성호 노동조합 위원장등 노사 교헙위원들이 참석한 가운데 '2026년 단체교섭 조인식'을 개최했다고 밝혔다. 노사는...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=228047",
-      "date": "Thu, 03 Dec 2026 09:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VZzJuaU0zNEZTd2ZZZzJZQ0Q4azM5YzRMd2E2Z216RTRXeHNRaktIejRIQXlxd3ppa0Y0U25OQ2lIdGF3NXBsb0RiWXhEampKTnRMX08wR00tWTZkcmh0bzlkUjN1MG8xUTVQVExvTGw?oc=5": {
-      "title": "Ecopro sets 'profitable operations' as top priority for next year… \"We will become a company that generates profits\" - 머니투데이",
-      "summary": "Ecopro sets 'profitable operations' as top priority for next year… \"We will become a company that generates profits\" 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VZzJuaU0zNEZTd2ZZZzJZQ0Q4azM5YzRMd2E2Z216RTRXeHNRaktIejRIQXlxd3ppa0Y0U25OQ2lIdGF3NXBsb0RiWXhEampKTnRMX08wR00tWTZkcmh0bzlkUjN1MG8xUTVQVExvTGw?oc=5",
-      "date": "Thu, 03 Dec 2026 00:48:15 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0RHFGNGZJeDc2NEVKaE9zZk1wY1JtS0ZuU2dOY2V0WnBLcU1Kcm55YTFjeFZleFFUQUNFeGNQOEVIR1dFWmpZbDJSV0NfVjBtd29zMnlYemFOelpnN0p0dFhrOEQ?oc=5": {
-      "title": "EcoPro's Lee Dongchae: \"We'll Generate Profits in Any Environment\" - 아시아경제",
-      "summary": "EcoPro's Lee Dongchae: \"We'll Generate Profits in Any Environment\" 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0RHFGNGZJeDc2NEVKaE9zZk1wY1JtS0ZuU2dOY2V0WnBLcU1Kcm55YTFjeFZleFFUQUNFeGNQOEVIR1dFWmpZbDJSV0NfVjBtd29zMnlYemFOelpnN0p0dFhrOEQ?oc=5",
-      "date": "Thu, 03 Dec 2026 00:33:24 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ybUFRTEt1czlLLTNlSW9pemJkVnZoQWJwbUxTalBncUpSZnZMT0xPUnhfVTBQRjJTZjR0NGVTbjVPMVJTekxWdFlTamd3YW8wM3NfNERuS1ZWdThnT3Jxd1R3am9jd3B1cmc1ZlI2eVpFUlp1dnRMUDNEdHpHdw?oc=5": {
-      "title": "구미 강동지역의 숙원, (가칭)해마루고 신설 첫 삽 - 경북문화신문",
-      "summary": "구미 강동지역의 숙원, (가칭)해마루고 신설 첫 삽 경북문화신문",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ybUFRTEt1czlLLTNlSW9pemJkVnZoQWJwbUxTalBncUpSZnZMT0xPUnhfVTBQRjJTZjR0NGVTbjVPMVJTekxWdFlTamd3YW8wM3NfNERuS1ZWdThnT3Jxd1R3am9jd3B1cmc1ZlI2eVpFUlp1dnRMUDNEdHpHdw?oc=5",
-      "date": "Thu, 03 Dec 2026 00:58:47 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RX2E0NlhTQWFWRDZ2Z1NjMjJ1d3RQOE9oeFZsTXNRTDB0SkMySEtvY2RsLXhCUmtqUlpwQW14NkJZcUNEMGNiTFNmeFVzU1ZPbE04Um12WnR2M2RmR0d2bks4UktXWVBM?oc=5": {
-      "title": "보수 주도권 경쟁, 왜 영주에서 맞붙나 - 영주시민신문",
-      "summary": "보수 주도권 경쟁, 왜 영주에서 맞붙나 영주시민신문",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RX2E0NlhTQWFWRDZ2Z1NjMjJ1d3RQOE9oeFZsTXNRTDB0SkMySEtvY2RsLXhCUmtqUlpwQW14NkJZcUNEMGNiTFNmeFVzU1ZPbE04Um12WnR2M2RmR0d2bks4UktXWVBM?oc=5",
-      "date": "Thu, 03 Dec 2026 00:15:44 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001298": {
       "title": "경북 의료 환경, 국립경국대 의대 신설 계기로 확 바뀐다",
       "summary": "신설 대학병원을 거점으로 안동·김천· 포항 의료원 및 도내 민간 의료기관, 시군 보건소 간 협력망을 강화해... 업무협약( MOU )'이 체결됐다. 협약 기관들은 향후 의대 설립과 교육 과정 안착을 위해 전문적인 지원과 협력을...",
@@ -4709,6 +4527,19 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261205020034769": {
+      "title": "티에이치엔 8억불· 대구텍 5억불…대구경북 138개사 ‘수출의 탑’ 쌓았...",
+      "summary": "대구텍 이 5억불탑, 삼보모터스가 2억불탑을 각각 쌓았다. 리만코리아는 7천만불탑, 영풍과 모간은 각각 3천만불탑 수상 명단에 올랐다.경북에선 화신이 5억불탑을 수상한다. 동원모빌리티와 일지테크가 각각 2억불탑...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261205020034769",
+      "date": "Sat, 05 Dec 2026 09:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대구텍 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4728,16 +4559,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-05",
   "sent_articles": [
-    {
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=886704",
-      "title": "포스코 노사 협상 극적 타결, 2.6% 임금 인상과 파업 종결의 비밀",
-      "date": "Sat, 21 Nov 2026 09:26:00 +0900"
-    },
-    {
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=327832",
-      "title": "실적 회복에 정권 교체도 넘겼지만…장인화 포스코 회장, 연임 변수는",
-      "date": "Sat, 21 Nov 2026 09:10:00 +0900"
-    },
     {
       "url": "https://www.kpinews.kr/newsView/1065577809294595",
       "title": "포스코 인터내셔널, 美마셀러스 가스 자산 5억5000만달러 인수 완료",
@@ -9402,6 +9223,11 @@
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205854",
       "title": "한수원, 원전 주변 산불 대응체계 강화… 헬기 산불지연제 살포 첫 실증",
       "date": "Sat, 05 Dec 2026 08:04:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261205020034769",
+      "title": "티에이치엔 8억불· 대구텍 5억불…대구경북 138개사 ‘수출의 탑’ 쌓았...",
+      "date": "Sat, 05 Dec 2026 09:44:00 +0900"
     }
   ],
   "brief_articles": [
