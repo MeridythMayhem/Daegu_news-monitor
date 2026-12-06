@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.ksmnews.co.kr/news/view.php?idx=630568": "2026-11-22T21:09:06.612390+09:00",
-    "https://www.ksmnews.co.kr/news/view.php?idx=630605": "2026-11-22T21:09:06.612390+09:00",
-    "https://www.yeongnam.com/web/view.php?key=20261122029461565": "2026-11-22T21:09:06.612390+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=566091": "2026-11-22T22:08:54.755121+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=566117": "2026-11-22T22:08:54.755121+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261122022131343": "2026-11-22T22:08:54.755121+09:00",
@@ -929,12 +926,11 @@
     "https://www.hidomin.com/news/articleView.html?idxno=732493": "2026-12-06T16:08:39.709458+09:00",
     "http://www.jndn.com/article.php?aid=1796545815444437011": "2026-12-06T18:09:30.172127+09:00",
     "https://www.kbmaeil.com/article/20261206500300": "2026-12-06T19:02:06.998631+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": "2026-12-06T19:02:06.998631+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": "2026-12-06T19:02:06.998631+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567510": "2026-12-06T22:07:58.848836+09:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5": "2026-12-06T22:07:58.848836+09:00"
   },
   "titles": {
-    "bf1160ff35b0d8eacf9caa50aa6734303683d0bc1b3787f42f75c594cb8b8f1c": "2026-11-22T21:09:06.612390+09:00",
-    "051edaff99473895445c831513551a21db2b064bb25cb4b1b86c526b9bcafd41": "2026-11-22T21:09:06.612390+09:00",
-    "2bb3cd7450f301ddfa36e168e9cb7fe744d2c201898953b6a4d2e5451ed73935": "2026-11-22T21:09:06.612390+09:00",
     "c127f460150581c6ad804496eefd7302925a15d32e9a5f06d6a4a2f64eed85cf": "2026-11-22T22:08:54.755121+09:00",
     "e15aa8e696d14d3f8b559d4b161b807eb68a58efa8365fbef6a6507b7127c19c": "2026-11-22T22:08:54.755121+09:00",
     "370a4c2446f9a37e7a20c81a30c8601dd4a39db436d40d84974aab80ec569fda": "2026-11-22T22:08:54.755121+09:00",
@@ -1861,7 +1857,9 @@
     "9f0ca8b98fadbbddd0b9abf1c6dd861652e8f3b4573133ed63868ab654c9d4bf": "2026-12-06T16:08:39.709458+09:00",
     "d6f196ede51aac5109456ba4326f9e6a6aed6fcfa8687773b3ac500311fd0cb1": "2026-12-06T18:09:30.172127+09:00",
     "db98c1bfb687089d7aa680001fda3a0b2627a41ab969cd6b97cee509ce2ae76f": "2026-12-06T19:02:06.998631+09:00",
-    "f9a6b1af1099f9927ce14ea30d2900cef8cc22978100cd55aee5f2a41d8d7205": "2026-12-06T19:02:06.998631+09:00"
+    "f9a6b1af1099f9927ce14ea30d2900cef8cc22978100cd55aee5f2a41d8d7205": "2026-12-06T19:02:06.998631+09:00",
+    "0c14c5839183798f6a26ceb506a2e41981c5fbc06bc136e41324fe0bee7d6a18": "2026-12-06T22:07:58.848836+09:00",
+    "b69c381e266f2e21ea494f86d7c05c306b1fa91c46467fb319cd5be76c5dbb39": "2026-12-06T22:07:58.848836+09:00"
   },
   "pending": {},
   "ai": {
@@ -2383,6 +2381,32 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567510": {
+      "title": "수출 1조 달러 시대…대구·경북 138개사 '수출탑' 수상",
+      "summary": "대구에서는 주식회사 티에이치엔(대표 채승훈) 8억 달러, 대구텍 유한책임회사(대표 한현준) 5억 달러, 삼보모터스 주식회사(대표 이재하) 2억 달러, (주)리만코리아(대표 황영수) 7천만 달러, 농업회사법인(주)영풍(대표...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567510",
+      "date": "Sun, 06 Dec 2026 21:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5": {
+      "title": "iM뱅크(아이엠뱅크), \" 사랑의 급식차 후원 및 결식위기 아동 도시락 지원 \" 행사 개최 !! - 내외일보",
+      "summary": "iM뱅크(아이엠뱅크), \" 사랑의 급식차 후원 및 결식위기 아동 도시락 지원 \" 행사 개최 !! 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5",
+      "date": "Sun, 06 Dec 2026 12:19:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크, 아이엠뱅크",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2394,26 +2418,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-06",
   "sent_articles": [
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566091",
-      "title": "\"양극재 사업 확대\"… 엘앤에프 , 1515억 규모 전환사채 발행",
-      "date": "Sun, 22 Nov 2026 21:24:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566117",
-      "title": "대구 시의회 \"복합 돔구장 건립 최적지는 대구 \"",
-      "date": "Sun, 22 Nov 2026 21:34:00 +0900"
-    },
-    {
-      "url": "https://www.yeongnam.com/web/view.php?key=20261122022131343",
-      "title": "대구 차부품 ‘빅3’ 3분기 매출↑순익↓…환율·비용 여파",
-      "date": "Sun, 22 Nov 2026 21:22:00 +0900"
-    },
-    {
-      "url": "https://www.yeongnam.com/web/view.php?key=20261122022261472",
-      "title": "[대구 車부품 빅3 실적 분석] 환율·비용 폭탄에 3분기 ‘순손실’",
-      "date": "Sun, 22 Nov 2026 21:22:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obDIwTkZnTFYwS3M3NWVlR3RDaFQ5UHB5QXFValN1Z0tLaDNTdVFZQlNMYjlSVVNWdXVRNElGelBEcTdOZzlZLU16UjFkSkJxTmhOVUE3cklVanRqeWt5TXdfVWRQY0JTNDhXTTVB?oc=5",
       "title": "포항 환호지구에 '5성급 호텔·프리미엄 리조트' 들어선다… 4,800억 원 투자·2031년 완공 목표 - 폴리뉴스 Polinews",
@@ -7028,6 +7032,16 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287",
       "title": "대구·경북 기업 138곳 '수출의 탑'…지난해보다 16곳 늘어",
       "date": "Sun, 06 Dec 2026 18:12:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567510",
+      "title": "수출 1조 달러 시대…대구·경북 138개사 '수출탑' 수상",
+      "date": "Sun, 06 Dec 2026 21:44:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5",
+      "title": "iM뱅크(아이엠뱅크), \" 사랑의 급식차 후원 및 결식위기 아동 도시락 지원 \" 행사 개최 !! - 내외일보",
+      "date": "Sun, 06 Dec 2026 12:19:00 GMT"
     }
   ],
   "brief_articles": [
