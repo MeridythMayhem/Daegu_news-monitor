@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.kbmaeil.com/article/20261122500316": "2026-11-22T13:07:57.576889+09:00",
     "https://www.segye.com/newsView/20261122505512?OutUrl=naver": "2026-11-22T14:09:12.321658+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BM1BvNnItQ093V0ZhcjRYSEd3NWw0VHE3LXk3cXpOR3hSeDlSTjh5R0NiQjBKZ19kTFVRWFlDNG9jT2FLWnFQLUo0UGgyTnF6VlMyRFdLOUE?oc=5": "2026-11-22T15:08:55.935463+09:00",
     "https://www.chosun.com/national/national_general/2026/11/22/DRU3H4PTMFC2HAWRXQ3IOL7DZE/": "2026-11-22T16:09:13.629181+09:00",
@@ -927,10 +926,11 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaktmRm9mQ25pMmVYZF9sLVZ1QVFTa2lyVXN3ZWFMSklnaEJGeU1maHhlcEE1RzZXZkNKMkdPZWk1d29tUWdMbzlXSTZKWW5tX3pobGZjT2l3QkhSSjAtVzBWRF8wTzQz?oc=5": "2026-12-06T12:09:06.846954+09:00",
     "https://www.kbmaeil.com/article/20261206500150": "2026-12-06T13:09:34.840666+09:00",
     "https://www.imaeil.com/page/view/2026120610254250822": "2026-12-06T13:09:34.840666+09:00",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfUUxTdTQ1VF9BTVFLUG8yQWQxV1k4bnpEWm5PMDY2MUtHVTljOUd2Rjk3SXNxOUsyVWVPc2lKbXV2ZXQ2Y2JCT2t1Zjg0ZWlZRnEtQ0Z1em8wUzhtbUlPdDN3?oc=5": "2026-12-06T13:09:34.840666+09:00"
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfUUxTdTQ1VF9BTVFLUG8yQWQxV1k4bnpEWm5PMDY2MUtHVTljOUd2Rjk3SXNxOUsyVWVPc2lKbXV2ZXQ2Y2JCT2t1Zjg0ZWlZRnEtQ0Z1em8wUzhtbUlPdDN3?oc=5": "2026-12-06T13:09:34.840666+09:00",
+    "https://www.imaeil.com/page/view/2026120418215608028": "2026-12-06T14:09:16.691622+09:00",
+    "https://www.pressman.kr/news/articleView.html?idxno=104844": "2026-12-06T14:09:16.691622+09:00"
   },
   "titles": {
-    "d7b3276eb1227f41d53a1ca2d3854c1b2c4791cf3ab1699c3a392c9569829165": "2026-11-22T13:07:57.576889+09:00",
     "4fa84143d847436f5740e0deef4493f3f33c0a913a156951bdf32ae15e0167e7": "2026-11-22T14:09:12.321658+09:00",
     "7247cb1d4d8dbc10b988eaf3c9a3b4e6217b503972e796eb9a039fda8a6c9de7": "2026-11-22T15:08:55.935463+09:00",
     "da5ba7f037bb99da95fe7ece0e53559083cde5bfb840ab6fc14ade326191a6be": "2026-11-22T16:09:13.629181+09:00",
@@ -1857,7 +1857,9 @@
     "dae12b0300d9661986fd93b95bf4abd7cd1b57d55831675987e2985f3186dbaa": "2026-12-06T12:09:06.846954+09:00",
     "b7574343f9a1f5e2b63b54d332f6f6b6bedf824dd9c4b24a71d4d46b00954eb8": "2026-12-06T13:09:34.840666+09:00",
     "69bff17c085ab1b198a940ccabcda8472588d07d5e5b124caf8702ca815ab524": "2026-12-06T13:09:34.840666+09:00",
-    "27bedc8fba1b93b7079858f3ddcfaac3078f5df5ad6ce51199b9ae28cd7e0aed": "2026-12-06T13:09:34.840666+09:00"
+    "27bedc8fba1b93b7079858f3ddcfaac3078f5df5ad6ce51199b9ae28cd7e0aed": "2026-12-06T13:09:34.840666+09:00",
+    "2c29c27779c698ab0d42b7ab7bcf13d489bd1416fe7035898059b6015aa085e2": "2026-12-06T14:09:16.691622+09:00",
+    "8c9fb2a43874ebe213bcf702ec5ce9bd2a69a554f1b88d182218d90481a76646": "2026-12-06T14:09:16.691622+09:00"
   },
   "pending": {},
   "ai": {
@@ -1871,58 +1873,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.newsmin.co.kr/news/139606/": {
-      "title": "학생 떠난 학교, 홀로 남는 돌봄 노동자 ··· 대구 학비노조, 안전대책 촉...",
-      "summary": "최근 세종시 한 중학교에서 외부인 침입으로 교직원이 사망 하거나 중상을 입는 사건이 발생하면서 대구 지역 학교비정규직 노동자 들이 저녁돌봄 노동자 의 안전대책 마련을 촉구하고 나섰다. 학교장을 비롯한 대부분의...",
-      "url": "https://www.newsmin.co.kr/news/139606/",
-      "date": "Fri, 04 Dec 2026 13:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.inews24.com/view/2033872": {
-      "title": "대구 도시개발공사, 한파·산불 ‘선제 차단’…CEO가 직접 건설현장 챙...",
-      "summary": "특히 최근 강원 강릉 산불 등으로 화재 에 대한 경각심이 높아진 가운데 산림과 인접한 대구 대공원 건설현장의 지리적 특성을 고려해 화재 ·산불 예방과 한파 대응체계를 집중적으로 살폈다. 이재용 사장은 이날 현장에...",
-      "url": "http://www.inews24.com/view/2033872",
-      "date": "Fri, 04 Dec 2026 13:35:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.naeil.com/news/read/611172?ref=naver": {
-      "title": "[다산목민대상 본상(행안부장관상) | 대구 달성군] 교육·보육 투자, 아...",
-      "summary": "있지만 대구 달성군은 10년 연속 전국 군 단위 지방정부 가운데 출생아 수 1위를 기록하고 있다. 20~40대 인구가 전체 인구의 40%에 육박해 전국 82개 군 가운데 가장 젊다. 신도시와 산업단지 개발로 유입된 인구가 지역에...",
-      "url": "https://www.naeil.com/news/read/611172?ref=naver",
-      "date": "Fri, 04 Dec 2026 13:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/gwangju-jeonnam/6376379": {
-      "title": "대동 문화재단, '세계를 취재한 기자가 본 우리 문화유산' 송년 특강",
-      "summary": "대동 문화재단이 시민 인문학 강좌 '풍류사랑방' 송년특강을 전남광주 동구 복합문화공간에서 개최했다고... 대동 문화재단의 송년특강 '풍류사랑방'은 오는 12월 23일까지 릴레이 인문학 강좌로 진행된다. 오는 10일 (사)...",
-      "url": "https://www.news1.kr/local/gwangju-jeonnam/6376379",
-      "date": "Fri, 04 Dec 2026 13:55:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.eroun.net/news/articleView.html?idxno=97587": {
       "title": "경북 국립의대 설립 본격화…6300억원 투입·500병상 교육병원 건립 추진",
       "summary": "경북 도청 신도시 일원에 의과대학과 500병상 규모의 부속 교육병원을 건립 할 예정이며, 전체 사업비는 6300억원에 이른다. 안동시는 의과대학 예정부지 매입비 93억 5000만원을 지원하고 의대생과 교수진, 보건의료 인력의...",
@@ -2795,6 +2745,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.pressman.kr/news/articleView.html?idxno=104844": {
+      "title": "쿠팡 물류투자, 대구· 경북 생산유발 7763억원…지역경제 새 성장축으로",
+      "summary": "경북 물류시설의 월평균 직원 수는 약 5612명, 연간 직원 급여는 약 1613억원으로 집계됐다. 대구 풀필먼트센터가 자리한 달성군 구지면에서도 2022년부터 2023년까지 보관·창고업 종사자 수가 624명 증가했다. 시설 건립 에...",
+      "url": "https://www.pressman.kr/news/articleView.html?idxno=104844",
+      "date": "Sun, 06 Dec 2026 13:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026120418215608028": {
+      "title": "대구 동구체육회장 횡령 혐의 벌금 500만원 약식명령…7일 이내 정식재...",
+      "summary": "4일 대구 동구체육회 등에 따르면 대구 지방법원은 업무상횡령 혐의 로 약식기소된 송 회장에게 이날 벌금 500만원의 약식명령을 내렸다. 동구체육회가 지난 7월 송 회장을 공금 유용 등 횡령 혐의 로 경찰에 고발한 것에...",
+      "url": "https://www.imaeil.com/page/view/2026120418215608028",
+      "date": "Sun, 06 Dec 2026 13:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2806,11 +2782,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-06",
   "sent_articles": [
-    {
-      "url": "https://www.segye.com/newsView/20261122505512?OutUrl=naver",
-      "title": "포항 에 5성급 호텔·리조트 건립 청신호… 투자 업무 협약 체결",
-      "date": "Sun, 22 Nov 2026 13:03:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BM1BvNnItQ093V0ZhcjRYSEd3NWw0VHE3LXk3cXpOR3hSeDlSTjh5R0NiQjBKZ19kTFVRWFlDNG9jT2FLWnFQLUo0UGgyTnF6VlMyRFdLOUE?oc=5",
       "title": "포항 환호공원에 5성급 호텔·리조트 들어선다...4천800억 투자 - 경북신문",
@@ -7440,6 +7411,16 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfUUxTdTQ1VF9BTVFLUG8yQWQxV1k4bnpEWm5PMDY2MUtHVTljOUd2Rjk3SXNxOUsyVWVPc2lKbXV2ZXQ2Y2JCT2t1Zjg0ZWlZRnEtQ0Z1em8wUzhtbUlPdDN3?oc=5",
       "title": "경북 영천역 환승센터 건립사업 `청신호`…내년 국비 예산 확보 - 매일신문",
       "date": "Sun, 06 Dec 2026 03:39:58 GMT"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026120418215608028",
+      "title": "대구 동구체육회장 횡령 혐의 벌금 500만원 약식명령…7일 이내 정식재...",
+      "date": "Sun, 06 Dec 2026 13:52:00 +0900"
+    },
+    {
+      "url": "https://www.pressman.kr/news/articleView.html?idxno=104844",
+      "title": "쿠팡 물류투자, 대구· 경북 생산유발 7763억원…지역경제 새 성장축으로",
+      "date": "Sun, 06 Dec 2026 13:22:00 +0900"
     }
   ],
   "brief_articles": [
