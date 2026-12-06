@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566091": "2026-11-22T22:08:54.755121+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566117": "2026-11-22T22:08:54.755121+09:00",
-    "https://www.yeongnam.com/web/view.php?key=20261122022131343": "2026-11-22T22:08:54.755121+09:00",
-    "https://www.yeongnam.com/web/view.php?key=20261122022261472": "2026-11-22T22:08:54.755121+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obDIwTkZnTFYwS3M3NWVlR3RDaFQ5UHB5QXFValN1Z0tLaDNTdVFZQlNMYjlSVVNWdXVRNElGelBEcTdOZzlZLU16UjFkSkJxTmhOVUE3cklVanRqeWt5TXdfVWRQY0JTNDhXTTVB?oc=5": "2026-11-22T23:09:12.520976+09:00",
     "https://www.newsis.com/view/NISX20261123_0003878601": "2026-11-23T09:09:04.059342+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6362286": "2026-11-23T09:09:04.059342+09:00",
@@ -931,10 +927,6 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5": "2026-12-06T22:07:58.848836+09:00"
   },
   "titles": {
-    "c127f460150581c6ad804496eefd7302925a15d32e9a5f06d6a4a2f64eed85cf": "2026-11-22T22:08:54.755121+09:00",
-    "e15aa8e696d14d3f8b559d4b161b807eb68a58efa8365fbef6a6507b7127c19c": "2026-11-22T22:08:54.755121+09:00",
-    "370a4c2446f9a37e7a20c81a30c8601dd4a39db436d40d84974aab80ec569fda": "2026-11-22T22:08:54.755121+09:00",
-    "42e76bcd7575bc9b44cecdeebdb79e1661e268fd9e62168a0133357ccb1344ad": "2026-11-22T22:08:54.755121+09:00",
     "3d01d09e6d042c0e39b9fd9cc9260e56773a4ec4386aecd5524dada52ceae39d": "2026-11-22T23:09:12.520976+09:00",
     "aafe6fa454df2976b8976a0abc87baadb0a7504e38a63f94f4be6c518b0362c6": "2026-11-23T09:09:04.059342+09:00",
     "2df3d582d4422174fb3fb07b1b3956aef3ab1d58f371bf2d447047286ba09cf5": "2026-11-23T09:09:04.059342+09:00",
@@ -1873,19 +1865,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWDZReGZBU05qczR6MHVKeVAyME1wdGhTMmlyNTJNd29ZRHR6NGF6UXhmNWlyMW01NmctQjkwUXNSYm55TDJFSXd2SVctVi0wYVR3S0I4WndoTlc4UFE?oc=5": {
-      "title": "㈜보백씨엔에스, 연매출 1,000억 원 돌파 ··· 구미시와 투자협력 효과 가시화 - 구미일보",
-      "summary": "㈜보백씨엔에스, 연매출 1,000억 원 돌파 ··· 구미시와 투자협력 효과 가시화 구미일보",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EWDZReGZBU05qczR6MHVKeVAyME1wdGhTMmlyNTJNd29ZRHR6NGF6UXhmNWlyMW01NmctQjkwUXNSYm55TDJFSXd2SVctVi0wYVR3S0I4WndoTlc4UFE?oc=5",
-      "date": "Fri, 04 Dec 2026 13:43:13 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbEd5aGF3LUZWV1hiY3B4VVowc2NXdjB5VGNTRXpXTnU5MmVkaGNWbEpxRHBQOURQc1ByejlkZWZLdVJoYjlOLURVZHJDdjU5THFNSUVNbkFXM3d4TUd2YmNmMmhIVG1FRUE?oc=5": {
       "title": "문경시, ㈜머큐리광통신 MOU 체결...민선 9기 첫 성과 - 경북구미신문",
       "summary": "문경시, ㈜머큐리광통신 MOU 체결...민선 9기 첫 성과 경북구미신문",
@@ -2418,11 +2397,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-06",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obDIwTkZnTFYwS3M3NWVlR3RDaFQ5UHB5QXFValN1Z0tLaDNTdVFZQlNMYjlSVVNWdXVRNElGelBEcTdOZzlZLU16UjFkSkJxTmhOVUE3cklVanRqeWt5TXdfVWRQY0JTNDhXTTVB?oc=5",
-      "title": "포항 환호지구에 '5성급 호텔·프리미엄 리조트' 들어선다… 4,800억 원 투자·2031년 완공 목표 - 폴리뉴스 Polinews",
-      "date": "Sun, 22 Nov 2026 13:44:59 GMT"
-    },
     {
       "url": "https://www.newsis.com/view/NISX20261123_0003878601",
       "title": "율촌, 포스코 와 폴란드 자동차강판 공급 확대 MOU",
