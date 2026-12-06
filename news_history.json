@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.idomin.com/news/articleView.html?idxno=2020141": "2026-11-22T11:08:57.213094+09:00",
-    "https://www.nocutnews.co.kr/news/6610588": "2026-11-22T11:08:57.213094+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GQkNIaTBGdkQ2XzdFdWphWlhJWFljdVVLd1BMT05OSy1xQ0trcVJwbTlGT2dYNVNLaWtuTGtoempISjBoN2lEZlBkbWJFeDdhZWxBS0lpb243MGJ1Z0I5Y1lDNDFWR0s4Q3c?oc=5": "2026-11-22T12:09:20.095699+09:00",
     "https://www.khan.co.kr/article/202611221101001": "2026-11-22T12:09:20.095699+09:00",
     "https://www.kbmaeil.com/article/20261122500316": "2026-11-22T13:07:57.576889+09:00",
@@ -924,11 +922,13 @@
     "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185": "2026-12-05T17:09:02.085080+09:00",
     "https://www.ajunews.com/view/20261205192108904": "2026-12-05T20:09:17.200962+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6377322": "2026-12-06T09:02:14.045283+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257": "2026-12-06T11:09:17.190316+09:00"
+    "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257": "2026-12-06T11:09:17.190316+09:00",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fWU03Y3FMNllnd0l3ZF9WanNiNEZONWd1TWZXcllQMk9jV3hWMzFBdWJYSXpCNUh5bWdvcHJYQ2NqN2FNUW5mWkRIVFcyNUJ5aHZVRjNxSmktdlJTcnBXY0RR?oc=5": "2026-12-06T12:09:06.846954+09:00",
+    "https://www.imaeil.com/page/view/2026120413383480125": "2026-12-06T12:09:06.846954+09:00",
+    "https://www.idaegu.com/news/articleView.html?idxno=667522": "2026-12-06T12:09:06.846954+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaktmRm9mQ25pMmVYZF9sLVZ1QVFTa2lyVXN3ZWFMSklnaEJGeU1maHhlcEE1RzZXZkNKMkdPZWk1d29tUWdMbzlXSTZKWW5tX3pobGZjT2l3QkhSSjAtVzBWRF8wTzQz?oc=5": "2026-12-06T12:09:06.846954+09:00"
   },
   "titles": {
-    "eae9b31e9ced5f4433333b567683221f0c9e467319828ec089b2f8219309761f": "2026-11-22T11:08:57.213094+09:00",
-    "ce94b89eda9e997e579f8f13caa154af56fa9b54b432f9ab5e98508141a94217": "2026-11-22T11:08:57.213094+09:00",
     "3a1ac3f12eb516c6e592de2d6954dd37bb703ec698d79f844a646d164352a68c": "2026-11-22T12:09:20.095699+09:00",
     "105aed8c8c26d4fe3864af6875d1916bd3b349a9cd24eddd4e7e6ed118307d12": "2026-11-22T12:09:20.095699+09:00",
     "d7b3276eb1227f41d53a1ca2d3854c1b2c4791cf3ab1699c3a392c9569829165": "2026-11-22T13:07:57.576889+09:00",
@@ -1851,7 +1851,11 @@
     "5951fac1a55b7d71125d245c86d62975e3e75906586f2c84df7dc26e7cf9cbc3": "2026-12-05T17:09:02.085080+09:00",
     "04dd0dcc2c3c3a713be029787d38a04d3b44045cc6a678a87c5ed075df65398e": "2026-12-05T20:09:17.200962+09:00",
     "6ad4d9cac4a7907c5d87d84ab97cd030c256f072da06ff614f268c6de2c1096f": "2026-12-06T09:02:14.045283+09:00",
-    "08845a68363d7095768a57710162eb85bad170284fa6ec01d4c5fc93b41ad6fa": "2026-12-06T11:09:17.190316+09:00"
+    "08845a68363d7095768a57710162eb85bad170284fa6ec01d4c5fc93b41ad6fa": "2026-12-06T11:09:17.190316+09:00",
+    "6122402e5fdbab0d62acf9bedaf9201291b8d1ede0ae52d94d43ffee26f5d47a": "2026-12-06T12:09:06.846954+09:00",
+    "c8e195dae721d2a09f13bd0d527a28f5621a4d591ba4c49980551276a8c2c3cf": "2026-12-06T12:09:06.846954+09:00",
+    "c7035a40e979dfacfdfdc10d052988b4dc878114138a58f7f8ed4a6bab5ee87a": "2026-12-06T12:09:06.846954+09:00",
+    "dae12b0300d9661986fd93b95bf4abd7cd1b57d55831675987e2985f3186dbaa": "2026-12-06T12:09:06.846954+09:00"
   },
   "pending": {},
   "ai": {
@@ -1865,71 +1869,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://daily.hankooki.com/news/articleView.html?idxno=1432301": {
-      "title": "영천시, 영천역 환승센터 건립 국비 1억원 확보…2030년 완공 목표",
-      "summary": "사진=영천시 제공 경북 영천시가 '영천역 환승센터' 건립 을 위한 내년도 국비 실시설계 용역비 1억원을 확보해 설계 작업에 착수한다. 4일 시에 따르면 새 환승센터는 완산동 일원에 총 190억원을 들여 연면적 6260...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432301",
-      "date": "Fri, 04 Dec 2026 11:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mk.co.kr/article/12226068": {
-      "title": "경북 道, 지역활성화투자펀드 전국 최다 유치…1조 5000억 투자 물꼬",
-      "summary": "안동 문화관광단지에는 1000억 원 규모의 200~300실 규모 호텔 건립 을 추진한다. 포항 환호지구에도 4800억 원을 투입해 5성급 호텔과 프리미엄 리조트를 조성하는 사업을 진행 중이다. 경북 도는 지난달 20일 업무협약을...",
-      "url": "https://www.mk.co.kr/article/12226068",
-      "date": "Fri, 04 Dec 2026 11:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6376200": {
-      "title": "대구 학교비정규직 노조 \"학생 하교 후 돌봄 노동자 단독근무 없애야\"",
-      "summary": "세종시 중학교에서 발생한 흉기 난동으로 숨진 교직원의 발인식이 열린 4일 대구 지역 학교 비정규직... 당시 스토킹 혐의 로 수사를 받은 뒤 지난달 23일 파면된 전 세종교육청 교육행정직 공무원 A 씨(35)가 학교에 침입해...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6376200",
-      "date": "Fri, 04 Dec 2026 11:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=02666646645675240&mediaCodeNo=257": {
-      "title": "KTX 세종연결선 신설…전주~김천·원주~춘천 철도로 잇는다",
-      "summary": "충청내륙철도, 대구경북 순환철도 등이 신규 추진 과제에 포함됐다. 주요 도시와 산업 ·관광 거점 간 교류를... 국가 산업단지 와 주거·교통 거점을 연결해 산업 인력의 출퇴근 부담을 줄이고 기업 활동을 지원한다는...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02666646645675240&mediaCodeNo=257",
-      "date": "Fri, 04 Dec 2026 11:25:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.the-today.com/news/articleView.html?idxno=94544": {
-      "title": "[단독] 포스코 인터 인니 팜 자회사 \"수출 단일창구, 한 자릿수면 영향 ...",
-      "summary": "포스코 인터내셔널의 인도네시아 팜 농장 자회사 프라임아그리리소시스(PT Prime Agri Resources Tbk·종목코드... 그는 포스코 인터내셔널로의 최대주주 변경이 글로벌 공급망 통합과 해외 거래망 연계를 통해...",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=94544",
-      "date": "Fri, 04 Dec 2026 11:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.viva100.com/article/20261204500412": {
       "title": "[기자수첩] 경북 의료 혁신, 국립의대 신설로 시작",
       "summary": "함께 건립 될 예정이다. 그러나 의대 신설이 곧바로 지역 의료의 변화를 의미하지는 않는다. 지난 11월 4일 국립경국대학교 의과대학 신설이 최종 확정됐다. 경북 도민의 오랜 숙원이었던 만큼, 지난 3일 열린 도민...",
@@ -2775,6 +2714,59 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026120413383480125": {
+      "title": "﻿' 대구경북 지역경제의 도약과 광역 인프라 투자전략' 정책토론회 개최",
+      "summary": "물류 산업 을 꼽았다. 최근 5년간(2020~2024년) 대구경북 의 물류 업종의 종사자 수가 13.4% 증가한 점을 미루어... 소프트웨어 산업 에 새로운 수요시장을 제공할 수 있다\"고 말했다. 그러면서 대형 물류거점과 배후 산업단지 를...",
+      "url": "https://www.imaeil.com/page/view/2026120413383480125",
+      "date": "Sun, 06 Dec 2026 11:39:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.com/news/articleView.html?idxno=667522": {
+      "title": "[이 동네 이 사업] 의성 쓰레기산의 대변신 'Mount208K'",
+      "summary": "한때 대규모 화재 와 환경오염으로 국내외 언론의 주목을 받았던 경북 의성군 단밀면 생송리 일대 이른바 '의성 쓰레기산'이 주민과 방문객을 위한 자연생태·휴식 공간으로 새롭게 태어났다. 20만8천t에 달하는...",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667522",
+      "date": "Sun, 06 Dec 2026 11:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fWU03Y3FMNllnd0l3ZF9WanNiNEZONWd1TWZXcllQMk9jV3hWMzFBdWJYSXpCNUh5bWdvcHJYQ2NqN2FNUW5mWkRIVFcyNUJ5aHZVRjNxSmktdlJTcnBXY0RR?oc=5": {
+      "title": "`대구경북 지역경제의 도약과 광역 인프라 투자전략` 정책토론회 개최 - 매일신문",
+      "summary": "`대구경북 지역경제의 도약과 광역 인프라 투자전략` 정책토론회 개최 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fWU03Y3FMNllnd0l3ZF9WanNiNEZONWd1TWZXcllQMk9jV3hWMzFBdWJYSXpCNUh5bWdvcHJYQ2NqN2FNUW5mWkRIVFcyNUJ5aHZVRjNxSmktdlJTcnBXY0RR?oc=5",
+      "date": "Sun, 06 Dec 2026 02:39:04 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaktmRm9mQ25pMmVYZF9sLVZ1QVFTa2lyVXN3ZWFMSklnaEJGeU1maHhlcEE1RzZXZkNKMkdPZWk1d29tUWdMbzlXSTZKWW5tX3pobGZjT2l3QkhSSjAtVzBWRF8wTzQz?oc=5": {
+      "title": "[이 동네 이 사업] 의성 쓰레기산의 대변신 ‘Mount208K’ - 대구일보",
+      "summary": "[이 동네 이 사업] 의성 쓰레기산의 대변신 ‘Mount208K’ 대구일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaktmRm9mQ25pMmVYZF9sLVZ1QVFTa2lyVXN3ZWFMSklnaEJGeU1maHhlcEE1RzZXZkNKMkdPZWk1d29tUWdMbzlXSTZKWW5tX3pobGZjT2l3QkhSSjAtVzBWRF8wTzQz?oc=5",
+      "date": "Sun, 06 Dec 2026 02:34:34 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2786,16 +2778,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-06",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GQkNIaTBGdkQ2XzdFdWphWlhJWFljdVVLd1BMT05OSy1xQ0trcVJwbTlGT2dYNVNLaWtuTGtoempISjBoN2lEZlBkbWJFeDdhZWxBS0lpb243MGJ1Z0I5Y1lDNDFWR0s4Q3c?oc=5",
-      "title": "영천시, 일본 복합시설 벤치마킹…K-POP 돔 공연장 건립 모색 - www.hidomin.com",
-      "date": "Sun, 22 Nov 2026 02:21:51 GMT"
-    },
-    {
-      "url": "https://www.khan.co.kr/article/202611221101001",
-      "title": "경산에 ‘전기차 충돌안전부품 기술센터’ 준공···미래차 부품 충돌...",
-      "date": "Sun, 22 Nov 2026 11:01:00 +0900"
-    },
     {
       "url": "https://www.kbmaeil.com/article/20261122500316",
       "title": "경북 도 전기차 충돌 안전 부품 기술센터 준공...미래차 안전 기술 거점...",
@@ -7400,6 +7382,26 @@
       "url": "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257",
       "title": "대동 , 재고 879억 줄여 운전자금 부담 완화…매출처 다변화 속도",
       "date": "Sun, 06 Dec 2026 10:05:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fWU03Y3FMNllnd0l3ZF9WanNiNEZONWd1TWZXcllQMk9jV3hWMzFBdWJYSXpCNUh5bWdvcHJYQ2NqN2FNUW5mWkRIVFcyNUJ5aHZVRjNxSmktdlJTcnBXY0RR?oc=5",
+      "title": "`대구경북 지역경제의 도약과 광역 인프라 투자전략` 정책토론회 개최 - 매일신문",
+      "date": "Sun, 06 Dec 2026 02:39:04 GMT"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026120413383480125",
+      "title": "﻿' 대구경북 지역경제의 도약과 광역 인프라 투자전략' 정책토론회 개최",
+      "date": "Sun, 06 Dec 2026 11:39:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667522",
+      "title": "[이 동네 이 사업] 의성 쓰레기산의 대변신 'Mount208K'",
+      "date": "Sun, 06 Dec 2026 11:36:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaktmRm9mQ25pMmVYZF9sLVZ1QVFTa2lyVXN3ZWFMSklnaEJGeU1maHhlcEE1RzZXZkNKMkdPZWk1d29tUWdMbzlXSTZKWW5tX3pobGZjT2l3QkhSSjAtVzBWRF8wTzQz?oc=5",
+      "title": "[이 동네 이 사업] 의성 쓰레기산의 대변신 ‘Mount208K’ - 대구일보",
+      "date": "Sun, 06 Dec 2026 02:34:34 GMT"
     }
   ],
   "brief_articles": [
