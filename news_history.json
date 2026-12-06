@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WTd4RV9wZ1RoUXo2Z1M3d1hZMTlQS3VEbzJPTm5YYUJmZUIwMkVaNi1OekR0UXE5ZTViWTFfT0Y0T0dWYXIzQ0Qyd0VKc0c0Q2d0dXI2bFJKWE1ZOWtjbXpieUVGRjFJNlJ6Y3Fjalk?oc=5": "2026-11-22T10:09:01.021182+09:00",
-    "https://news.tf.co.kr/read/national/2391821.htm": "2026-11-22T10:09:01.021182+09:00",
     "https://www.idomin.com/news/articleView.html?idxno=2020141": "2026-11-22T11:08:57.213094+09:00",
     "https://www.nocutnews.co.kr/news/6610588": "2026-11-22T11:08:57.213094+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GQkNIaTBGdkQ2XzdFdWphWlhJWFljdVVLd1BMT05OSy1xQ0trcVJwbTlGT2dYNVNLaWtuTGtoempISjBoN2lEZlBkbWJFeDdhZWxBS0lpb243MGJ1Z0I5Y1lDNDFWR0s4Q3c?oc=5": "2026-11-22T12:09:20.095699+09:00",
@@ -925,11 +923,10 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hMTQ0MW1Da0NMeVg1MW1Qdl9jODFrUDhnbHlDUG1VeGhFTUVrMGZsLU0zdndrNzYyVS1Zc3BZSHp1MmJMMmE1ZThhN1BnWl9nMEJaN2hNcmZ1YXlkaG16WUJObHBObEdpdER3?oc=5": "2026-12-05T16:09:14.015385+09:00",
     "https://www.tbc.co.kr/news/view?pno=20261204163409AE09639&id=214185": "2026-12-05T17:09:02.085080+09:00",
     "https://www.ajunews.com/view/20261205192108904": "2026-12-05T20:09:17.200962+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6377322": "2026-12-06T09:02:14.045283+09:00"
+    "https://www.news1.kr/local/daegu-gyeongbuk/6377322": "2026-12-06T09:02:14.045283+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257": "2026-12-06T11:09:17.190316+09:00"
   },
   "titles": {
-    "43cf6b8be715809f71b0713224838e1716b8b01aa72ddb1b13fbd2f7508a7203": "2026-11-22T10:09:01.021182+09:00",
-    "4c1faa95be9e58a57b39a78cddf3c198622625003b34e26fb184add7b094fa92": "2026-11-22T10:09:01.021182+09:00",
     "eae9b31e9ced5f4433333b567683221f0c9e467319828ec089b2f8219309761f": "2026-11-22T11:08:57.213094+09:00",
     "ce94b89eda9e997e579f8f13caa154af56fa9b54b432f9ab5e98508141a94217": "2026-11-22T11:08:57.213094+09:00",
     "3a1ac3f12eb516c6e592de2d6954dd37bb703ec698d79f844a646d164352a68c": "2026-11-22T12:09:20.095699+09:00",
@@ -1853,7 +1850,8 @@
     "016db1d1b1a3db6e23e266181fe208f18c931152a662b7e950b5d1166fa467a4": "2026-12-05T16:09:14.015385+09:00",
     "5951fac1a55b7d71125d245c86d62975e3e75906586f2c84df7dc26e7cf9cbc3": "2026-12-05T17:09:02.085080+09:00",
     "04dd0dcc2c3c3a713be029787d38a04d3b44045cc6a678a87c5ed075df65398e": "2026-12-05T20:09:17.200962+09:00",
-    "6ad4d9cac4a7907c5d87d84ab97cd030c256f072da06ff614f268c6de2c1096f": "2026-12-06T09:02:14.045283+09:00"
+    "6ad4d9cac4a7907c5d87d84ab97cd030c256f072da06ff614f268c6de2c1096f": "2026-12-06T09:02:14.045283+09:00",
+    "08845a68363d7095768a57710162eb85bad170284fa6ec01d4c5fc93b41ad6fa": "2026-12-06T11:09:17.190316+09:00"
   },
   "pending": {},
   "ai": {
@@ -1867,84 +1865,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.hankookilbo.com/news/article/A2026120409050003095?did=NA": {
-      "title": "문경시 민선9기 첫 기업유치…머큐리광통신 130억 투자",
-      "summary": "경북 문경시가 민선 9기 김학홍 시장 출범 이후 첫 기업 유치에 성공했다. 4일 문경시에 따르면 전날... 양해각서( MOU )를 체결했다. 머큐리광통신은 정보통신장비 전문기업 ㈜머큐리의 100% 자회사로 광섬유와 광케이블을...",
-      "url": "https://www.hankookilbo.com/news/article/A2026120409050003095?did=NA",
-      "date": "Fri, 04 Dec 2026 10:01:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html": {
-      "title": "경북 국립의대 신설 확정···안동, 의료·바이오 거점 도약 시동",
-      "summary": "경북 도청 신도시 일원에 의과대학과 500병상 규모의 부속 교육병원을 건립 할 계획이며, 총사업비는 약 6300억 원이다. 안동시는 의과대학 예정 부지 매입비 약 93억5천만 원을 지원하고, 학생과 교수진, 보건의료 인력의...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html",
-      "date": "Fri, 04 Dec 2026 10:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.tbc.co.kr/news/view?pno=20261204083643AE09599&id=214152": {
-      "title": "구미 지역주택조합 120억 원 배임·횡령 혐의 7명 기소",
-      "summary": "구미 의 한 지역주택조합에 120억 원 상당의 손해를 끼친 혐의 로 조합장과 업무대행사 대표 등 7명이 재판에 넘겨졌습니다. 대구공소청 김천지청에 따르면 이들은 조합이 매입할 수 있었던 토지 12필지를 업무대행사...",
-      "url": "https://www.tbc.co.kr/news/view?pno=20261204083643AE09599&id=214152",
-      "date": "Fri, 04 Dec 2026 11:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kukinews.com/article/view/kuk202612040055": {
-      "title": "대구 대공원 건설현장 찾은 이재용 사장…한파· 화재 동절기 안전점검",
-      "summary": "이번 점검은 최근 강원 강릉 산불 발생 등으로 겨울철 화재 에 대한 경각심이 높아진 가운데, 산림 인접 구간이 많은 대구 대공원 현장의 지형적 특성을 반영해 화재 ·산불 예방 실태와 한파 대응 관리 체계를 직접...",
-      "url": "https://www.kukinews.com/article/view/kuk202612040055",
-      "date": "Fri, 04 Dec 2026 10:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.ceoscoredaily.com/page/view/2026120410484972853": {
-      "title": "[그래픽] 에코프로 비엠 싱가포르 투자법인 주요 임원 구성",
-      "summary": "4일 업계에 따르면 에포프로비엠의 싱가포르 자회사 에코프로 글로벌인베스트먼트(ECOPRO GLOBAL INVESTMENT PTE. LTD.)의 임원은 총 5명으로 구성됐다. 이 중에서 한국 국적을 가진 임원은 대표이사인 이 부사장과 김 이사...",
-      "url": "https://www.ceoscoredaily.com/page/view/2026120410484972853",
-      "date": "Fri, 04 Dec 2026 10:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSmczTlo5WS0xNkd1UTBkQy0zcEtWOFhZNDBCUWNkTFE3Y2hFRk41SmhVNEthSzlkRDV4MjBnZ2tfS1pyTFNLdm5sTExMdTJZczBTRlNvT0VfSVIxdUFRWktPNFFhQQ?oc=5": {
-      "title": "상주시, 온라인 판매 경쟁력 강화 및 실질적인 매출 증대 지원 - 데일리대구경북뉴스",
-      "summary": "상주시, 온라인 판매 경쟁력 강화 및 실질적인 매출 증대 지원 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSmczTlo5WS0xNkd1UTBkQy0zcEtWOFhZNDBCUWNkTFE3Y2hFRk41SmhVNEthSzlkRDV4MjBnZ2tfS1pyTFNLdm5sTExMdTJZczBTRlNvT0VfSVIxdUFRWktPNFFhQQ?oc=5",
-      "date": "Fri, 04 Dec 2026 01:27:28 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://daily.hankooki.com/news/articleView.html?idxno=1432301": {
       "title": "영천시, 영천역 환승센터 건립 국비 1억원 확보…2030년 완공 목표",
       "summary": "사진=영천시 제공 경북 영천시가 '영천역 환승센터' 건립 을 위한 내년도 국비 실시설계 용역비 1억원을 확보해 설계 작업에 착수한다. 4일 시에 따르면 새 환승센터는 완산동 일원에 총 190억원을 들여 연면적 6260...",
@@ -2842,6 +2762,19 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257": {
+      "title": "대동 , 재고 879억 줄여 운전자금 부담 완화…매출처 다변화 속도",
+      "summary": "국내 1위 농기계 업체 대동 이 글로벌 농기계 시장 침체와 미국 관세 등 대외 불확실성이 지속되는 가운데... 대동 트랙터. (사진= 대동 ) 6일 금융감독원 전자공시시스템에 따르면 대동 의 올해 3분기 말 연결 기준...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257",
+      "date": "Sun, 06 Dec 2026 10:05:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2853,16 +2786,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-06",
   "sent_articles": [
-    {
-      "url": "https://www.idomin.com/news/articleView.html?idxno=2020141",
-      "title": "양산소방서, 화재 없는 대동 황토방아파트 조성",
-      "date": "Sun, 22 Nov 2026 10:56:00 +0900"
-    },
-    {
-      "url": "https://www.nocutnews.co.kr/news/6610588",
-      "title": "포항 요양병원 대표 구속…노동자 58명 임금·퇴직금 7억원 체불",
-      "date": "Sun, 22 Nov 2026 10:18:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GQkNIaTBGdkQ2XzdFdWphWlhJWFljdVVLd1BMT05OSy1xQ0trcVJwbTlGT2dYNVNLaWtuTGtoempISjBoN2lEZlBkbWJFeDdhZWxBS0lpb243MGJ1Z0I5Y1lDNDFWR0s4Q3c?oc=5",
       "title": "영천시, 일본 복합시설 벤치마킹…K-POP 돔 공연장 건립 모색 - www.hidomin.com",
@@ -7472,6 +7395,11 @@
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6377322",
       "title": "주말 경북 곳곳서 화재 …성주 공장 ·청도·영천 축사 소실",
       "date": "Sun, 06 Dec 2026 08:04:00 +0900"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257",
+      "title": "대동 , 재고 879억 줄여 운전자금 부담 완화…매출처 다변화 속도",
+      "date": "Sun, 06 Dec 2026 10:05:00 +0900"
     }
   ],
   "brief_articles": [
