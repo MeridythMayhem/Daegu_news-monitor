@@ -929,7 +929,9 @@
     "https://www.dkilbo.com/news/articleView.html?idxno=563300": "2026-12-06T16:08:39.709458+09:00",
     "https://www.newsis.com/view/NISX20261206_0003897603": "2026-12-06T16:08:39.709458+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=732493": "2026-12-06T16:08:39.709458+09:00",
-    "http://www.jndn.com/article.php?aid=1796545815444437011": "2026-12-06T18:09:30.172127+09:00"
+    "http://www.jndn.com/article.php?aid=1796545815444437011": "2026-12-06T18:09:30.172127+09:00",
+    "https://www.kbmaeil.com/article/20261206500300": "2026-12-06T19:02:06.998631+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": "2026-12-06T19:02:06.998631+09:00"
   },
   "titles": {
     "209e132cecd2332dd5310628aa8e9fe6cc1f12aadb461100479433032ead61ae": "2026-11-22T19:07:16.292517+09:00",
@@ -1861,7 +1863,9 @@
     "c13a368dfeb8e851f6884aa7ef0c4b59ca4d07bc5753f7ac9571d283296f3f5e": "2026-12-06T16:08:39.709458+09:00",
     "00646c321030578a6fac63730978765915ec35258db8c1e40b639084829eb6e3": "2026-12-06T16:08:39.709458+09:00",
     "9f0ca8b98fadbbddd0b9abf1c6dd861652e8f3b4573133ed63868ab654c9d4bf": "2026-12-06T16:08:39.709458+09:00",
-    "d6f196ede51aac5109456ba4326f9e6a6aed6fcfa8687773b3ac500311fd0cb1": "2026-12-06T18:09:30.172127+09:00"
+    "d6f196ede51aac5109456ba4326f9e6a6aed6fcfa8687773b3ac500311fd0cb1": "2026-12-06T18:09:30.172127+09:00",
+    "db98c1bfb687089d7aa680001fda3a0b2627a41ab969cd6b97cee509ce2ae76f": "2026-12-06T19:02:06.998631+09:00",
+    "f9a6b1af1099f9927ce14ea30d2900cef8cc22978100cd55aee5f2a41d8d7205": "2026-12-06T19:02:06.998631+09:00"
   },
   "pending": {},
   "ai": {
@@ -1875,45 +1879,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085650": {
-      "title": "대구 도시공사 한파 화재 위험 겨울철 건설현장 안전관리 강화",
-      "summary": "대구 도시개발공사,한파,결빙 대구 도시개발공사는 지난 2일 대구 대공원 조성공사 현장을 방문해 겨울철... 지속적으로 실시해 위험요인을 선제적으로 제거하고 중대재해 없는 안전한 건설현장을 만들어 나가겠다\"고 밝혔다.",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085650",
-      "date": "Fri, 04 Dec 2026 18:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.ajunews.com/view/20261204182305406": {
-      "title": "건설현장 화재 ·한파 원천 차단… 대구 도시개발공사, ' 대구 대공원 동절기...",
-      "summary": "이번 점검은 최근 강원 강릉 산불 등으로 화재 경각심이 높아진 가운데 산림과 맞닿은 대구 대공원 현장의 입지 특성을 고려해 마련됐다. 현장 내 화재 ·산불 예방 태세와 한파 대비 안전관리 실태를 직접 확인하는 데...",
-      "url": "https://www.ajunews.com/view/20261204182305406",
-      "date": "Fri, 04 Dec 2026 18:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5": {
-      "title": "“경북의 오랜 숙원 ‘국립의대’, 생명의 씨앗으로 피어났다”… 경북도·안동·예천·국립경국대, 신설 축하 도민 보고회 - 이뉴스투데이",
-      "summary": "“경북의 오랜 숙원 ‘국립의대’, 생명의 씨앗으로 피어났다”… 경북도·안동·예천·국립경국대, 신설 축하 도민 보고회 이뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5",
-      "date": "Fri, 04 Dec 2026 09:30:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.sisacast.kr/news/articleView.html?idxno=102743": {
       "title": "iM뱅크 , 사랑의 급식차 제막식 개최...결식위기 아동 도시락 후원",
       "summary": "사진= iM뱅크 지역사회와 상생을 실천하기 위해 다양한 사회공헌 활동을 전개하고 있는 iM뱅크 (은행장 강정훈)는 3일 수성동 본점에서 대한적십자사 대구광역시지사(회장 배인호)와 함께 '사랑의 급식차 및 결식위기 아동...",
@@ -2435,6 +2400,32 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261206500300": {
+      "title": "대구 경북 국비 23조시대 미래 위한 투자로",
+      "summary": "또 포항과 구미의 첨단산업과 국립경국대 의대 건립 , 울릉공항 건설 등 경북 의 미래를 바꿀 수 있는 사업들이 내년에도 계속된다. 적절한 예산 배정을 통해 높은 성과가 나올 수 있도록 하여야 할 것이다. 특히 대구와...",
+      "url": "https://www.kbmaeil.com/article/20261206500300",
+      "date": "Sun, 06 Dec 2026 18:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": {
+      "title": "대구·경북 기업 138곳 '수출의 탑'…지난해보다 16곳 늘어",
+      "summary": "대구텍 도 화신과 같은 5억 달러탑을 받는다. 2억 달러탑에는 대구 삼보모터스와 경북 동원모빌리티·일지테크 등 세 곳이 이름을 올렸다. 경북 원익큐엔씨는 1억 달러탑을 받는다. 7천만 달러탑은 대구 리만코리아와 경북...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287",
+      "date": "Sun, 06 Dec 2026 18:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2446,16 +2437,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-06",
   "sent_articles": [
-    {
-      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4120103",
-      "title": "대구 시, '2026년 대구 중소기업인대회' 개최… 지역경제 주역 25개사 시...",
-      "date": "Sun, 22 Nov 2026 18:52:00 +0900"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01889286645648344&mediaCodeNo=257",
-      "title": "“공연 매출 82.7% 수도권 집중”… 대구 시의회, 두류공원 돔구장 선정 촉...",
-      "date": "Sun, 22 Nov 2026 18:46:00 +0900"
-    },
     {
       "url": "https://www.ksmnews.co.kr/news/view.php?idx=630568",
       "title": "대구시, 기계산업대전 1468억 상담 실적 ‘쾌거’",
@@ -7095,6 +7076,16 @@
       "url": "http://www.jndn.com/article.php?aid=1796545815444437011",
       "title": "대동 문화재단 풍류사랑방 송년 특강 개최",
       "date": "Sun, 06 Dec 2026 17:34:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261206500300",
+      "title": "대구 경북 국비 23조시대 미래 위한 투자로",
+      "date": "Sun, 06 Dec 2026 18:52:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287",
+      "title": "대구·경북 기업 138곳 '수출의 탑'…지난해보다 16곳 늘어",
+      "date": "Sun, 06 Dec 2026 18:12:00 +0900"
     }
   ],
   "brief_articles": [
