@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.bbsi.co.kr/news/articleView.html?idxno=4120103": "2026-11-22T19:07:16.292517+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=01889286645648344&mediaCodeNo=257": "2026-11-22T19:07:16.292517+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=630568": "2026-11-22T21:09:06.612390+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=630605": "2026-11-22T21:09:06.612390+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261122029461565": "2026-11-22T21:09:06.612390+09:00",
@@ -934,8 +932,6 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": "2026-12-06T19:02:06.998631+09:00"
   },
   "titles": {
-    "209e132cecd2332dd5310628aa8e9fe6cc1f12aadb461100479433032ead61ae": "2026-11-22T19:07:16.292517+09:00",
-    "c3a525034bfc6f2ffe1e7358a911a6767d0d66dd121afbff508b786cd84bab4d": "2026-11-22T19:07:16.292517+09:00",
     "bf1160ff35b0d8eacf9caa50aa6734303683d0bc1b3787f42f75c594cb8b8f1c": "2026-11-22T21:09:06.612390+09:00",
     "051edaff99473895445c831513551a21db2b064bb25cb4b1b86c526b9bcafd41": "2026-11-22T21:09:06.612390+09:00",
     "2bb3cd7450f301ddfa36e168e9cb7fe744d2c201898953b6a4d2e5451ed73935": "2026-11-22T21:09:06.612390+09:00",
@@ -1879,32 +1875,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.sisacast.kr/news/articleView.html?idxno=102743": {
-      "title": "iM뱅크 , 사랑의 급식차 제막식 개최...결식위기 아동 도시락 후원",
-      "summary": "사진= iM뱅크 지역사회와 상생을 실천하기 위해 다양한 사회공헌 활동을 전개하고 있는 iM뱅크 (은행장 강정훈)는 3일 수성동 본점에서 대한적십자사 대구광역시지사(회장 배인호)와 함께 '사랑의 급식차 및 결식위기 아동...",
-      "url": "http://www.sisacast.kr/news/articleView.html?idxno=102743",
-      "date": "Fri, 04 Dec 2026 19:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": {
-      "title": "[더벨][News Briefing] \"PRS는 대출\"…25조 자금조달 시장 막히나",
-      "summary": "포스코 , 단체교섭 마무리... 기본임금 2.6% 올린다 [주요언론] 포스코 노사가 창사 이후 첫 부분파업과 1차 잠정합의안 부결을 거쳐 5개월여간 이어온 올해 단체교섭을 공식 마무리함. 노사는 기본임금을 2.6% 인상하고...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063",
-      "date": "Fri, 04 Dec 2026 19:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": {
       "title": "영천시, 영천역 환승센터 설계비 국비 1억원 확보…2030년 준공 추진",
       "summary": "경북 영천시가 영천역 환승센터 건립 을 위한 2027년도 국비 1억원을 확보하면서 사업 추진에 필요한 설계... 중앙선 복선전철화 등으로 영천역의 철도 이용 여건이 개선되고 있고, 대구 권 광역교통망 확충도 진행되고 있어...",
