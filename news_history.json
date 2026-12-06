@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.newspim.com/news/view/20261122000006": "2026-11-22T09:06:05.282844+09:00",
-    "https://biz.heraldcorp.com/article/10944869?ref=naver": "2026-11-22T09:06:05.282844+09:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XVkR4Qm5kWGRjOHJZQlYtMkIwNWNiWnJzckw0R2lvLU9zV3ZaVVp1X1JwcjNENEpaOVM3V2RZVnhuNUd5amtqUnNsOENWNG9udV9B?oc=5": "2026-11-22T09:06:05.282844+09:00",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WTd4RV9wZ1RoUXo2Z1M3d1hZMTlQS3VEbzJPTm5YYUJmZUIwMkVaNi1OekR0UXE5ZTViWTFfT0Y0T0dWYXIzQ0Qyd0VKc0c0Q2d0dXI2bFJKWE1ZOWtjbXpieUVGRjFJNlJ6Y3Fjalk?oc=5": "2026-11-22T10:09:01.021182+09:00",
     "https://news.tf.co.kr/read/national/2391821.htm": "2026-11-22T10:09:01.021182+09:00",
     "https://www.idomin.com/news/articleView.html?idxno=2020141": "2026-11-22T11:08:57.213094+09:00",
@@ -931,9 +928,6 @@
     "https://www.news1.kr/local/daegu-gyeongbuk/6377322": "2026-12-06T09:02:14.045283+09:00"
   },
   "titles": {
-    "003c0254766541ca41573cb5926cd75151e31186d3bc569d23dd8273434c20d7": "2026-11-22T09:06:05.282844+09:00",
-    "26fe78b5508b043d0397ebdcb5b106c84c5af4eb8eb3e600f1631cd8f3f2b89b": "2026-11-22T09:06:05.282844+09:00",
-    "eb047edcb42da68a423adf8e6552ca1522b1b533120263dd148fb67072dded61": "2026-11-22T09:06:05.282844+09:00",
     "43cf6b8be715809f71b0713224838e1716b8b01aa72ddb1b13fbd2f7508a7203": "2026-11-22T10:09:01.021182+09:00",
     "4c1faa95be9e58a57b39a78cddf3c198622625003b34e26fb184add7b094fa92": "2026-11-22T10:09:01.021182+09:00",
     "eae9b31e9ced5f4433333b567683221f0c9e467319828ec089b2f8219309761f": "2026-11-22T11:08:57.213094+09:00",
@@ -1884,97 +1878,6 @@
       "basis": "제목의 관내 지명/기관",
       "category": "경제·투자",
       "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.imaeil.com/page/view/2026120316560467244": {
-      "title": "포항 시, 내년도 국가투자예산 1조5천637억원 확보",
-      "summary": "일반 분야는 157건·6천422억원으로 ▷양 포항 정비(108억원) ▷영일대지구 연안정비(91억원) ▷흥해 오도 주상절리 탐방로 조성(74억원) ▷환동해 호국역사 문화관 건립 (30억원) 등이다. 박용선 시장은 \"확보한 국비가...",
-      "url": "https://www.imaeil.com/page/view/2026120316560467244",
-      "date": "Fri, 04 Dec 2026 09:39:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.khan.co.kr/article/202612040929001": {
-      "title": "구미 지역주택조합 자금 120억원 빼돌린 혐의 ···업무대행사 대표 등 ...",
-      "summary": "대구 지방공소청 김천지청 형사1부는 특정경제범죄가중처벌법상 배임 등 혐의 로 업무대행사 대표 A씨와 조합장 B씨 등 7명을 불구속기소했다고 4일 밝혔다. A씨 등은 2018~2022년 구미의 지역주택조합 개발사업 과정에서...",
-      "url": "https://www.khan.co.kr/article/202612040929001",
-      "date": "Fri, 04 Dec 2026 09:29:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.nocutnews.co.kr/news/6617021": {
-      "title": "허위계약·부정환급으로 '120억' 횡령한 조합장 등 7명 기소",
-      "summary": "120억 원의 조합자금을 빼돌린 구미 지역주택조합 조합장과 업무대행사 대표 등 7명이 재판에 넘겨졌다. 4일... 이후 압수수색 15곳과 자금 추적, 디지털 포렌식, 130여 명에 대한 진술 청취 등 직접 수사를 통해 조합을...",
-      "url": "https://www.nocutnews.co.kr/news/6617021",
-      "date": "Fri, 04 Dec 2026 09:57:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291088&CMPT_CD=P0010": {
-      "title": "TK 시민단체 대표 \"정권교체 2년? 일상적 민주주의 회복 안돼\"",
-      "summary": "특히 추경호 대구 시장의 내란 관련 혐의 에 대한 1심 무죄 판결에 대해서는 \"기획재정부 장관 겸 부총리까지 했고 집권 여당 원내대표였던 사람이 헌정수호 의지가 없다면 도대체 누가 헌정수호 의무를 지는 것인가\"라고...",
-      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291088&CMPT_CD=P0010",
-      "date": "Fri, 04 Dec 2026 09:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.hankyung.com/article/202612025356i": {
-      "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 ...",
-      "summary": "포스코 노사가 2일 단체교섭 조인식을 열고 올해 임금교섭을 공식 마무리했다. 포스코 는 이날 서울 대치동 포스코 센터에서 이희근 대표이사와 김성호 노동조합 위원장 등 노사 교섭위원이 참석한 가운데 '2026년...",
-      "url": "https://www.hankyung.com/article/202612025356i",
-      "date": "Fri, 04 Dec 2026 09:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYnJqTlBtaUNHUDRueUV0WU0tU2hLUncxM21PVEl6RXhRcjVtUWU5OFR3SVRsTXpfNmJZUFdkOGZOVnJqVjhhOWQ0cHphQWhLOU1WdElleXJEN1RpTm9UWnVFOA?oc=5": {
-      "title": "영천시, 영천역 환승센터 건립 본격화 - 인터넷조은뉴스",
-      "summary": "영천시, 영천역 환승센터 건립 본격화 인터넷조은뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYnJqTlBtaUNHUDRueUV0WU0tU2hLUncxM21PVEl6RXhRcjVtUWU5OFR3SVRsTXpfNmJZUFdkOGZOVnJqVjhhOWQ0cHphQWhLOU1WdElleXJEN1RpTm9UWnVFOA?oc=5",
-      "date": "Fri, 04 Dec 2026 00:53:42 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85bG5DRXl4VG1iOVZLdFRxbTZJRDBkNS1uaGZDdnJpUmJ5cFpsejRMVm5xMEE0cHNmRHlIdGxiXzdJeHVVWTM4WE5WZi1JMHdfTkU3U3N0SmQ3QdIBX0FVX3lxTE1NOU1OUnBrV2V0MlNUazRPZ2xIUC1uYWQ2RmpFVW1INHBzOUE4NzhfaHB0UnR1aTh4OENDMjc0X0RWZ0RfRHpRUFozVUhMc3hNVHF1NFFnQ3RjVUw5X19n?oc=5": {
-      "title": "구미 지역주택조합 자금 120억원 빼돌린 혐의···업무대행사 대표 등 7명 기소 - 경향신문",
-      "summary": "구미 지역주택조합 자금 120억원 빼돌린 혐의···업무대행사 대표 등 7명 기소 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85bG5DRXl4VG1iOVZLdFRxbTZJRDBkNS1uaGZDdnJpUmJ5cFpsejRMVm5xMEE0cHNmRHlIdGxiXzdJeHVVWTM4WE5WZi1JMHdfTkU3U3N0SmQ3QdIBX0FVX3lxTE1NOU1OUnBrV2V0MlNUazRPZ2xIUC1uYWQ2RmpFVW1INHBzOUE4NzhfaHB0UnR1aTh4OENDMjc0X0RWZ0RfRHpRUFozVUhMc3hNVHF1NFFnQ3RjVUw5X19n?oc=5",
-      "date": "Fri, 04 Dec 2026 00:29:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
       "filter_version": 18
     },
     "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html": {
@@ -2950,16 +2853,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-06",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WTd4RV9wZ1RoUXo2Z1M3d1hZMTlQS3VEbzJPTm5YYUJmZUIwMkVaNi1OekR0UXE5ZTViWTFfT0Y0T0dWYXIzQ0Qyd0VKc0c0Q2d0dXI2bFJKWE1ZOWtjbXpieUVGRjFJNlJ6Y3Fjalk?oc=5",
-      "title": "경주·김제서 작업 중 잇단 추락사고…근로자 2명 사망 - 비즈중앙",
-      "date": "Sun, 22 Nov 2026 00:04:03 GMT"
-    },
-    {
-      "url": "https://news.tf.co.kr/read/national/2391821.htm",
-      "title": "경북 곳곳서 화재 ·축사 안전사고·교통사고 잇따라…3명 사상",
-      "date": "Sun, 22 Nov 2026 09:23:00 +0900"
-    },
     {
       "url": "https://www.idomin.com/news/articleView.html?idxno=2020141",
       "title": "양산소방서, 화재 없는 대동 황토방아파트 조성",
