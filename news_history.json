@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.kbmaeil.com/article/20261122500521": "2026-11-22T17:08:51.717209+09:00",
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4120103": "2026-11-22T19:07:16.292517+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=01889286645648344&mediaCodeNo=257": "2026-11-22T19:07:16.292517+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=630568": "2026-11-22T21:09:06.612390+09:00",
@@ -929,10 +928,10 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sS3hYVFh3NFl4b29xN2FzTEtud1VEMDZkc251Mi1FLTB1SDlXeTdZYTRGY0hidFUtR3ZDbFl0Y0UzbmR6MGxuZFRZOUh4RnF2blY3ZElqZy1ucnk3eGFkTg?oc=5": "2026-12-06T16:08:39.709458+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=563300": "2026-12-06T16:08:39.709458+09:00",
     "https://www.newsis.com/view/NISX20261206_0003897603": "2026-12-06T16:08:39.709458+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=732493": "2026-12-06T16:08:39.709458+09:00"
+    "https://www.hidomin.com/news/articleView.html?idxno=732493": "2026-12-06T16:08:39.709458+09:00",
+    "http://www.jndn.com/article.php?aid=1796545815444437011": "2026-12-06T18:09:30.172127+09:00"
   },
   "titles": {
-    "cec646b4fdc215d6ab8998730922cf6ad6c018b729bd841de173e29be3c89e29": "2026-11-22T17:08:51.717209+09:00",
     "209e132cecd2332dd5310628aa8e9fe6cc1f12aadb461100479433032ead61ae": "2026-11-22T19:07:16.292517+09:00",
     "c3a525034bfc6f2ffe1e7358a911a6767d0d66dd121afbff508b786cd84bab4d": "2026-11-22T19:07:16.292517+09:00",
     "bf1160ff35b0d8eacf9caa50aa6734303683d0bc1b3787f42f75c594cb8b8f1c": "2026-11-22T21:09:06.612390+09:00",
@@ -1861,7 +1860,8 @@
     "6eb4c0770a1997a602b7ea3c0024d20014ec74d4cd0f1c70af2feaf76f23ab70": "2026-12-06T16:08:39.709458+09:00",
     "c13a368dfeb8e851f6884aa7ef0c4b59ca4d07bc5753f7ac9571d283296f3f5e": "2026-12-06T16:08:39.709458+09:00",
     "00646c321030578a6fac63730978765915ec35258db8c1e40b639084829eb6e3": "2026-12-06T16:08:39.709458+09:00",
-    "9f0ca8b98fadbbddd0b9abf1c6dd861652e8f3b4573133ed63868ab654c9d4bf": "2026-12-06T16:08:39.709458+09:00"
+    "9f0ca8b98fadbbddd0b9abf1c6dd861652e8f3b4573133ed63868ab654c9d4bf": "2026-12-06T16:08:39.709458+09:00",
+    "d6f196ede51aac5109456ba4326f9e6a6aed6fcfa8687773b3ac500311fd0cb1": "2026-12-06T18:09:30.172127+09:00"
   },
   "pending": {},
   "ai": {
@@ -1875,110 +1875,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.pressian.com/pages/articles/2026120416261588566": {
-      "title": "구미 서 창업한 보백씨엔에스, 14년 만에 매출 1160억...글로벌 이차전지...",
-      "summary": "구미 시는 2023년 경북도와 함께 보백씨엔에스와 이차전지 절연재 제품 개발 및 양산을 위한 1000억 원 규모의 투자양해각서( MOU )를 체결했으며, 이후 회사는 구미 를 생산거점으로 삼아 생산시설을 확충하고 사업영역을...",
-      "url": "https://www.pressian.com/pages/articles/2026120416261588566",
-      "date": "Fri, 04 Dec 2026 17:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.g-enews.com/view.php?ud=202612041712141256de70f162d1_1": {
-      "title": "울릉경찰서, 신청사 건립 본격화…2030년 말 완공 목표",
-      "summary": "경북 울릉경찰서가 신청사 건립 부지를 최종 확보하고 동절기 군민 안전 확보와 지역 맞춤형 치안체계 구축에 나선다. 울릉경찰서(서장 정용우)는 지난 3일 경찰발전협의회 회원과 경찰 지휘부 등 34명이 참석한 가운데...",
-      "url": "https://www.g-enews.com/view.php?ud=202612041712141256de70f162d1_1",
-      "date": "Fri, 04 Dec 2026 17:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.imaeil.com/page/view/2026120417283360552": {
-      "title": "대구경북 138개 기업 '수출의 탑'…티에이치엔 8억달러 달성",
-      "summary": "대구텍 과 삼보모터스가 각각 5억달러탑, 2억달러탑을 수상한다. 리만코리아는 7천만달러탑을, 영풍과 모간, 한국클래드텍, 퍼시픽엑스코리아는 각각 3천만달러탑을 받는다. 경북에서는 화신이 5억달러탑을 수상한다....",
-      "url": "https://www.imaeil.com/page/view/2026120417283360552",
-      "date": "Fri, 04 Dec 2026 17:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ceoscoredaily.com/page/view/2026120416150480072": {
-      "title": "엘앤에프 , 해외 CB 발행 2억불로 확대…‘주주가치 희석’ 반발 넘어설...",
-      "summary": "엘앤에프 가 해외 전환사채(CB) 발행 규모를 당초 계획보다 확대했다. 해외 조달 자금으로 재무 건전성은... 4일 업계에 따르면 엘앤에프 가 제13회 해외 CB 발행 규모를 기존 1억5000만 달러에서 2억 달러로 정정하면서...",
-      "url": "https://www.ceoscoredaily.com/page/view/2026120416150480072",
-      "date": "Fri, 04 Dec 2026 17:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.newscj.com/news/articleView.html?idxno=3454789": {
-      "title": "한수원, 원전 방호에 헬기 투입...산불 확산 전 선제 차단",
-      "summary": "한국수력원자력 (사장 김회천)은 4일 고리원자력본부에서 산림청과 합동으로 산불지연제 항공살포 훈련을 실시했다고 밝혔다. 올해 1월 산림청 산림항공본부와 맺은 업무협약의 후속 조치로 산불이 발전소 주요시설로...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3454789",
-      "date": "Fri, 04 Dec 2026 17:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fMFVrSWVJOEN5bEhveXZyUERGS1Z2WFJpbUdxdUxZVlg2R2tfMkVGNU50TXduV1hXWWlMZjRrb3AyMDV1dDFCWldkMmo?oc=5": {
-      "title": "진천군, 테크노폴리스 준공 전 분양…산단 조성 박차 - 아이뉴스24",
-      "summary": "진천군, 테크노폴리스 준공 전 분양…산단 조성 박차 아이뉴스24",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fMFVrSWVJOEN5bEhveXZyUERGS1Z2WFJpbUdxdUxZVlg2R2tfMkVGNU50TXduV1hXWWlMZjRrb3AyMDV1dDFCWldkMmo?oc=5",
-      "date": "Fri, 04 Dec 2026 08:49:04 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55YWllX0h5eDl2NmJCdE8yWWdtLUpXRUFGcm1TRUFqanRrcWVpUkJKY19SSVdVbDVYMTVUMjRKNWlhdDJiVWp6aGRTZFYzTWsxYXAtMENtanFsOGg2ZUFab0JvQTIybFU3?oc=5": {
-      "title": "엘앤에프, 해외 CB 발행 2억불로 확대…‘주주가치 희석’ 반발 넘어설까 - CEO스코어데일리",
-      "summary": "엘앤에프, 해외 CB 발행 2억불로 확대…‘주주가치 희석’ 반발 넘어설까 CEO스코어데일리",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55YWllX0h5eDl2NmJCdE8yWWdtLUpXRUFGcm1TRUFqanRrcWVpUkJKY19SSVdVbDVYMTVUMjRKNWlhdDJiVWp6aGRTZFYzTWsxYXAtMENtanFsOGg2ZUFab0JvQTIybFU3?oc=5",
-      "date": "Fri, 04 Dec 2026 08:22:14 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zY0QwbWxHXzdCaVZTRnBiaWt2cUpScW5mZml1TmdLdVNNazVpV2ptM21BMkljZ3N6aWl3R1EwVnFlcGRlZFNrLWh2cHRJTlVvbXBpUGZlVVVqQXhRbWZ6TE5R?oc=5": {
-      "title": "대구경북 138개 기업 `수출의 탑`…티에이치엔 8억달러 달성 - 매일신문",
-      "summary": "대구경북 138개 기업 `수출의 탑`…티에이치엔 8억달러 달성 매일신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zY0QwbWxHXzdCaVZTRnBiaWt2cUpScW5mZml1TmdLdVNNazVpV2ptM21BMkljZ3N6aWl3R1EwVnFlcGRlZFNrLWh2cHRJTlVvbXBpUGZlVVVqQXhRbWZ6TE5R?oc=5",
-      "date": "Fri, 04 Dec 2026 08:29:05 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085650": {
       "title": "대구 도시공사 한파 화재 위험 겨울철 건설현장 안전관리 강화",
       "summary": "대구 도시개발공사,한파,결빙 대구 도시개발공사는 지난 2일 대구 대공원 조성공사 현장을 방문해 겨울철... 지속적으로 실시해 위험요인을 선제적으로 제거하고 중대재해 없는 안전한 건설현장을 만들어 나가겠다\"고 밝혔다.",
@@ -2523,6 +2419,19 @@
         "domestic"
       ],
       "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.jndn.com/article.php?aid=1796545815444437011": {
+      "title": "대동 문화재단 풍류사랑방 송년 특강 개최",
+      "summary": "㈔ 대동 문화재단 주관 시민 인문학 강좌 ‘풍류사랑방’의 첫 송년특강이 지난 3일 충장22에서 열렸다.... 한편, 대동 문화재단은 우리 전통문화와 역사, 인문학적 가치를 시민들과 함께 나누기 위해 오는 23일까지...",
+      "url": "http://www.jndn.com/article.php?aid=1796545815444437011",
+      "date": "Sun, 06 Dec 2026 17:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
@@ -7181,6 +7090,11 @@
       "url": "https://www.hidomin.com/news/articleView.html?idxno=732493",
       "title": "경북 국립의대 신설 본격화…6개 의대와 협력",
       "date": "Sun, 06 Dec 2026 15:16:00 +0900"
+    },
+    {
+      "url": "http://www.jndn.com/article.php?aid=1796545815444437011",
+      "title": "대동 문화재단 풍류사랑방 송년 특강 개최",
+      "date": "Sun, 06 Dec 2026 17:34:00 +0900"
     }
   ],
   "brief_articles": [
