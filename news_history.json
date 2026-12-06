@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obDIwTkZnTFYwS3M3NWVlR3RDaFQ5UHB5QXFValN1Z0tLaDNTdVFZQlNMYjlSVVNWdXVRNElGelBEcTdOZzlZLU16UjFkSkJxTmhOVUE3cklVanRqeWt5TXdfVWRQY0JTNDhXTTVB?oc=5": "2026-11-22T23:09:12.520976+09:00",
     "https://www.newsis.com/view/NISX20261123_0003878601": "2026-11-23T09:09:04.059342+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6362286": "2026-11-23T09:09:04.059342+09:00",
     "https://www.news1.kr/photos/8227333": "2026-11-23T09:09:04.059342+09:00",
@@ -927,7 +926,6 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5": "2026-12-06T22:07:58.848836+09:00"
   },
   "titles": {
-    "3d01d09e6d042c0e39b9fd9cc9260e56773a4ec4386aecd5524dada52ceae39d": "2026-11-22T23:09:12.520976+09:00",
     "aafe6fa454df2976b8976a0abc87baadb0a7504e38a63f94f4be6c518b0362c6": "2026-11-23T09:09:04.059342+09:00",
     "2df3d582d4422174fb3fb07b1b3956aef3ab1d58f371bf2d447047286ba09cf5": "2026-11-23T09:09:04.059342+09:00",
     "a69005d9e1921303065f282515e2b56bfda2e231f57fb23ae053fdddeb851a98": "2026-11-23T09:09:04.059342+09:00",
@@ -1855,7 +1853,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-11-29": 7,
     "2026-11-30": 13,
     "2026-12-01": 15,
     "2026-12-02": 14,
@@ -1865,71 +1862,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbEd5aGF3LUZWV1hiY3B4VVowc2NXdjB5VGNTRXpXTnU5MmVkaGNWbEpxRHBQOURQc1ByejlkZWZLdVJoYjlOLURVZHJDdjU5THFNSUVNbkFXM3d4TUd2YmNmMmhIVG1FRUE?oc=5": {
-      "title": "문경시, ㈜머큐리광통신 MOU 체결...민선 9기 첫 성과 - 경북구미신문",
-      "summary": "문경시, ㈜머큐리광통신 MOU 체결...민선 9기 첫 성과 경북구미신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrbEd5aGF3LUZWV1hiY3B4VVowc2NXdjB5VGNTRXpXTnU5MmVkaGNWbEpxRHBQOURQc1ByejlkZWZLdVJoYjlOLURVZHJDdjU5THFNSUVNbkFXM3d4TUd2YmNmMmhIVG1FRUE?oc=5",
-      "date": "Fri, 04 Dec 2026 16:03:24 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42TUg3NVJ0dXVYaHBVLVNlV04yM2ZiQVJ6X1ZNNFJkcmF6X2p2cUFFNllQY2M0Mk1BNGQ1LVFYUkprQ01uRWxhZk9JSmx1TUhQX1BSY2htR3ZvamtMc2pCeGRRdlAtQQ?oc=5": {
-      "title": "구미에 투자한 보백씨엔에스, 매출 1,000억 원 돌파…지역 일자리도 2배로 - 포커스데일리",
-      "summary": "구미에 투자한 보백씨엔에스, 매출 1,000억 원 돌파…지역 일자리도 2배로 포커스데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42TUg3NVJ0dXVYaHBVLVNlV04yM2ZiQVJ6X1ZNNFJkcmF6X2p2cUFFNllQY2M0Mk1BNGQ1LVFYUkprQ01uRWxhZk9JSmx1TUhQX1BSY2htR3ZvamtMc2pCeGRRdlAtQQ?oc=5",
-      "date": "Fri, 04 Dec 2026 22:09:16 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE80d25FY1ZwUjRLZGRvdTY3X3BwVDhrdWlmSnpJS0MtU3VreWdPRWlLT2pnRGlrZmJreVg5ekJmelRQN2I5dU9xaHltNDBIX1FyRmgxREs1d0h6cUM4OGRkR0V5dDZ3SHVNQ1BzVmxRUQ?oc=5": {
-      "title": "대구시, 2026년 투자유치 우수 지자체 선정돼 광역시 최초 4회 수상 !! - 내외일보",
-      "summary": "대구시, 2026년 투자유치 우수 지자체 선정돼 광역시 최초 4회 수상 !! 내외일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80d25FY1ZwUjRLZGRvdTY3X3BwVDhrdWlmSnpJS0MtU3VreWdPRWlLT2pnRGlrZmJreVg5ekJmelRQN2I5dU9xaHltNDBIX1FyRmgxREs1d0h6cUM4OGRkR0V5dDZ3SHVNQ1BzVmxRUQ?oc=5",
-      "date": "Fri, 04 Dec 2026 14:14:41 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE54ay1DVG5IYkpHaDZDMjZjS2xRZEN6dWl6bnVRdkxwSGQ2OVhncVdHblJCeWtxTjBLNk45UFB5SHFPWlV1QTRQbDBSSzdpV2dOUTJzMXh3MUY0LWdERW9ZYVpDdGVwYjM2azhaU01Kaw?oc=5": {
-      "title": "포항시, 내년도 국가투자예산 1조 5,637억 원 확보…민생회복·미래 성장 발판 마련 !! - 내외일보",
-      "summary": "포항시, 내년도 국가투자예산 1조 5,637억 원 확보…민생회복·미래 성장 발판 마련 !! 내외일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54ay1DVG5IYkpHaDZDMjZjS2xRZEN6dWl6bnVRdkxwSGQ2OVhncVdHblJCeWtxTjBLNk45UFB5SHFPWlV1QTRQbDBSSzdpV2dOUTJzMXh3MUY0LWdERW9ZYVpDdGVwYjM2azhaU01Kaw?oc=5",
-      "date": "Fri, 04 Dec 2026 14:06:52 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZ3ZLS2tDWEZLbC1SS2xkWTdVQXRYQ2doVDJrUVNXRjJ1T1RlLXNtcG1ZcUI3SUp5ekJKTFRjMlBVQlVmb19mSllScUliYms1Y2NyUVd4NExHQ3JxOFd1eTdIemlVMzNtRC05MGIxaHB3b1p40gF0QVVfeXFMUExndktLa0NYRktsLVJLbGRZN1VBdFhDZ2hUMmtRU1dGMnVPVGUtc21wbVlxQjdJSnl6QkpMVGMyUFVCVWZvX2ZKWVJxSWJiazVjY3JRV3g0TEdDcnE4V3V5N0h6aVUzM21ELTkwYjFocHdvWng?oc=5": {
-      "title": "포스코 김창수 상무, 무역의 날 철탑산업훈장 - 스틸데일리",
-      "summary": "포스코 김창수 상무, 무역의 날 철탑산업훈장 스틸데일리",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMZ3ZLS2tDWEZLbC1SS2xkWTdVQXRYQ2doVDJrUVNXRjJ1T1RlLXNtcG1ZcUI3SUp5ekJKTFRjMlBVQlVmb19mSllScUliYms1Y2NyUVd4NExHQ3JxOFd1eTdIemlVMzNtRC05MGIxaHB3b1p40gF0QVVfeXFMUExndktLa0NYRktsLVJLbGRZN1VBdFhDZ2hUMmtRU1dGMnVPVGUtc21wbVlxQjdJSnl6QkpMVGMyUFVCVWZvX2ZKWVJxSWJiazVjY3JRV3g0TEdDcnE4V3V5N0h6aVUzM21ELTkwYjFocHdvWng?oc=5",
-      "date": "Fri, 04 Dec 2026 14:34:22 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": {
       "title": "한수원, 원전 주변 산불 대응체계 강화… 헬기 산불지연제 살포 첫 실증",
       "summary": "한국수력원자력 (사장 김회천)이 산림청과 손잡고 원전 주변 산불 확산을 차단하기 위한 항공살포 대응체계 구축에 나섰다. 헬기를 활용한 산불지연제 살포를 실제 원전본부에서 처음으로 시범 적용하며 산불 대응 역량을...",
@@ -2386,16 +2318,89 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2404150": {
+      "title": "[ iM뱅크 ] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제...",
+      "summary": "iM뱅크 가 연말 본점 경관조명 행사 비용을 사회공헌사업으로 전환해 결식위기 아동과 지역사회 취약계층 지원에 나섰다. 6일 은행권에 따르면 iM뱅크 는 금융권 공동 AI 에이전트 결제 실증사업에 참여하는 한편...",
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2404150",
+      "date": "Mon, 07 Dec 2026 00:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=769781": {
+      "title": "두산건설 도시정비 수주 2.4배 껑충, 6조 클럽 눈앞... 포스코 이앤씨·대...",
+      "summary": "시공능력평가 26위인 두산건설의 도시정비사업 수주액은 포스코 이앤씨(5조5795억 원), 대우건설(5조3423억 원), IPARK현대산업개발(5조2237억 원) 등보다 많다. 지난달 27일까지 4조9032억 원을 수주한 두산건설은 29일 부산...",
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769781",
+      "date": "Mon, 07 Dec 2026 06:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436381": {
+      "title": "한국가스공사 , '신인 이주영 데뷔전 18점 폭발' 앞세워 선두 삼성 격파...",
+      "summary": "프로농구 대구 한국가스공사 페가수스가 프로 데뷔전을 치른 '특급 신인' 이주영의 맹활약과 외국인 듀오의 골밑 장악력을 앞세워 단독 선두 서울 삼성을 격파하고 2연승을 내달렸다. 부산 KCC 이지스는 수원 kt...",
+      "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436381",
+      "date": "Sun, 06 Dec 2026 23:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.cstimes.com/news/articleView.html?idxno=730819": {
+      "title": "한수원, 내년 봄철 산불 대비 전 사업장 항공살포 확대…고리원전서 첫...",
+      "summary": "한국수력원자력 (한수원)이 원전본부 최초로 산불지연제 항공살포 시범 적용을 마치고 그 결과를 토대로 전 사업장 확대 도입을 추진하기로 했기 때문이다. 최근 빈번해지는 산불 위협에 선제적으로 대응하기 위한 이번...",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730819",
+      "date": "Sun, 06 Dec 2026 23:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBITFViZi1MdWtINXF6cERYRmwtLTcxMEloT3lTRzNtWkdVVzV6NTdRcUp0cFU0QkNBaFVoSkFydFdReGt3Nnhrb0VEUUFhUGx0VklVZjV2OWhtU0hoR0c1Wlh5SnhPVkNnUUFqSzVsSllhdw?oc=5": {
+      "title": "[iM뱅크] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제 공동실증 참여·음성송금 서비스 출시 - 웹이코노미",
+      "summary": "[iM뱅크] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제 공동실증 참여·음성송금 서비스 출시 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITFViZi1MdWtINXF6cERYRmwtLTcxMEloT3lTRzNtWkdVVzV6NTdRcUp0cFU0QkNBaFVoSkFydFdReGt3Nnhrb0VEUUFhUGx0VklVZjV2OWhtU0hoR0c1Wlh5SnhPVkNnUUFqSzVsSllhdw?oc=5",
+      "date": "Sun, 06 Dec 2026 15:28:05 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2027474": "2026-12-06T08:03:23.674876+09:00"
+    "https://www.cstimes.com/news/articleView.html?idxno=730819": "2026-12-07T08:11:16.581973+09:00",
+    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436381": "2026-12-07T08:11:16.581973+09:00",
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=769781": "2026-12-07T08:11:16.581973+09:00",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBITFViZi1MdWtINXF6cERYRmwtLTcxMEloT3lTRzNtWkdVVzV6NTdRcUp0cFU0QkNBaFVoSkFydFdReGt3Nnhrb0VEUUFhUGx0VklVZjV2OWhtU0hoR0c1Wlh5SnhPVkNnUUFqSzVsSllhdw?oc=5": "2026-12-07T08:11:16.581973+09:00",
+    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2404150": "2026-12-07T08:11:16.581973+09:00"
   },
   "brief_titles": {
-    "03a1c839a8d05abd5d979b4836901b3c9d44048c33f6c4c68d7e1268a7d0fce7": "2026-12-06T08:03:23.674876+09:00"
+    "0ba2ab3d031c3cc33371b40ef236db450b91677b7d8c7357829a97c1feeeef2c": "2026-12-07T08:11:16.581973+09:00",
+    "1b49f72eed589e0a66c254046d5f2e3b995589d3363b713082a7dc3942616b93": "2026-12-07T08:11:16.581973+09:00",
+    "914832c6bd5ad5c482fad46b6c013c48a3e2e5161ddb8af78e2bedc5ecefdd04": "2026-12-07T08:11:16.581973+09:00",
+    "fb2d48e525d8c87c1e1b1cb7b5b0bd61edb9e25cecf700a0ef478c6c227465aa": "2026-12-07T08:11:16.581973+09:00",
+    "c7c308493740dd63cab48017658ba648a19849970f9a3989596a5d5fe10bda9a": "2026-12-07T08:11:16.581973+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-06",
+  "brief_date": "2026-12-07",
   "sent_articles": [
     {
       "url": "https://www.newsis.com/view/NISX20261123_0003878601",
@@ -7020,13 +7025,32 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2027474",
-      "title": "칠곡군, 취·창업 유관기관 일자리 성과보고회서 실적 공유",
-      "date": "Sun, 06 Dec 2026 01:58:00 +0900"
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730819",
+      "title": "한수원, 내년 봄철 산불 대비 전 사업장 항공살포 확대…고리원전서 첫...",
+      "date": "Sun, 06 Dec 2026 23:12:00 +0900"
+    },
+    {
+      "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436381",
+      "title": "한국가스공사 , '신인 이주영 데뷔전 18점 폭발' 앞세워 선두 삼성 격파...",
+      "date": "Sun, 06 Dec 2026 23:02:00 +0900"
+    },
+    {
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769781",
+      "title": "두산건설 도시정비 수주 2.4배 껑충, 6조 클럽 눈앞... 포스코 이앤씨·대...",
+      "date": "Mon, 07 Dec 2026 06:10:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITFViZi1MdWtINXF6cERYRmwtLTcxMEloT3lTRzNtWkdVVzV6NTdRcUp0cFU0QkNBaFVoSkFydFdReGt3Nnhrb0VEUUFhUGx0VklVZjV2OWhtU0hoR0c1Wlh5SnhPVkNnUUFqSzVsSllhdw?oc=5",
+      "title": "[iM뱅크] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제 공동실증 참여·음성송금 서비스 출시 - 웹이코노미",
+      "date": "Sun, 06 Dec 2026 15:28:05 GMT"
+    },
+    {
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2404150",
+      "title": "[ iM뱅크 ] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제...",
+      "date": "Mon, 07 Dec 2026 00:28:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-11-29": 7,
     "2026-11-30": 10,
     "2026-12-01": 9,
     "2026-12-02": 10,
