@@ -1,12 +1,5 @@
 {
   "sent": {
-    "https://www.junggi.co.kr/news/articleView.html?idxno=38607": "2026-11-23T18:10:03.245127+09:00",
-    "https://www.tbc.co.kr/news/view?pno=20261123141143AE08996&id=213675": "2026-11-23T18:10:03.245127+09:00",
-    "http://www.ikld.kr/news/articleView.html?idxno=344691": "2026-11-23T18:10:03.245127+09:00",
-    "https://biz.chosun.com/industry/company/2026/11/23/ZGWCRMXO5ZFLHBAYMJRKLCXZKY/": "2026-11-23T18:10:03.245127+09:00",
-    "https://www.kukinews.com/article/view/kuk202611230171": "2026-11-23T18:10:03.245127+09:00",
-    "https://www.g-enews.com/view.php?ud=202611231529445389f7ba87f45b_1": "2026-11-23T18:10:03.245127+09:00",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdGI0eDNQREM3Y1ZxajRFOXA1aE9Hckc4MUNneTNxaEh6c1Z1YW9WbExreml6Z1ZNMmppLUt2Mm9CUlVXSllXWjRMb2oyTkgzSkV2ZzAzZDkxU0N0VXV0V0lFalJmem5oc2tJbW9SVlphYnJZX0tMcHRWMTBHRE80ZGpvcnRhM0MwYWww?oc=5": "2026-11-23T18:10:03.245127+09:00",
     "https://www.kbmaeil.com/article/20261123500107": "2026-11-23T19:09:56.604850+09:00",
     "http://www.breaknews.com/1253280": "2026-11-23T20:09:02.529023+09:00",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaV2ZuVl9UMHlVOW9TQ2Z1bExTblpsX1pfQURrNFFMS2JvOEtMQl9IblZNcUV5V0YzVDN0T0xMTTc4azZTREFYbldlUHBjNlo5ZVJlLWlLck1FU3JSMHhoSFdCdkVwOFE?oc=5": "2026-11-23T20:09:02.529023+09:00",
@@ -920,16 +913,12 @@
     "https://www.m-i.kr/news/articleView.html?idxno=2028056": "2026-12-07T18:08:38.896346+09:00",
     "https://www.ppss.kr/news/articleView.html?idxno=325198": "2026-12-07T18:08:38.896346+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093377": "2026-12-07T18:08:38.896346+09:00",
-    "https://www.fnnews.com/news/202612071657528813": "2026-12-07T18:08:38.896346+09:00"
+    "https://www.fnnews.com/news/202612071657528813": "2026-12-07T18:08:38.896346+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429": "2026-12-07T19:09:09.219923+09:00",
+    "https://www.fnnews.com/news/202612071826305141": "2026-12-07T19:09:09.219923+09:00",
+    "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00"
   },
   "titles": {
-    "1d61cfcc1cd853b8a7539bb9f32ccb889bbd5279c792b842276a065ba664f090": "2026-11-23T18:10:03.245127+09:00",
-    "a8259ceb2ce000a952c2c1afa82198f5661bcbd32ca6f0f29c0712c5d602d199": "2026-11-23T18:10:03.245127+09:00",
-    "6d624e5da9cc966502d334b6db36079ce88e3d2ea305438b70593c12ccf03f11": "2026-11-23T18:10:03.245127+09:00",
-    "450ca894908c673e6c714aa8a1804f424527870984fde245b19b108e6ee699c3": "2026-11-23T18:10:03.245127+09:00",
-    "20112f2273ed4723ea356a71cfe3f5e43aed5b803f2f119eab380a5ee06c040c": "2026-11-23T18:10:03.245127+09:00",
-    "61cb2b7f824c48d2e4938264e723908a1294cd9c1ec75fcb74e10e8f2c6322c2": "2026-11-23T18:10:03.245127+09:00",
-    "32e2bca4ed1cc0329e5c4451ec2e37969e870e635cc79d5a282371f852a4dcb7": "2026-11-23T18:10:03.245127+09:00",
     "aff95c7d77ed9f75f613915b0e76c1755b759bb1345d4b65bebb056f1885dd97": "2026-11-23T19:09:56.604850+09:00",
     "73feda951927119804631cd041e0f57af36b37dc7fadddc6337fcd7159c8c8c6": "2026-11-23T20:09:02.529023+09:00",
     "70437eefd036340c838cd08b7feb466016e454262dba6c8ab3f60f80c340067c": "2026-11-23T20:09:02.529023+09:00",
@@ -1843,7 +1832,10 @@
     "2bdf2fc40e21e503f72e48c53c945ef8527820b3f83c588e1cdedb26c55106ce": "2026-12-07T18:08:38.896346+09:00",
     "9e6c94629a8fd09516b765b972cc6d929e85c000b07a770d750d68e21c6fd250": "2026-12-07T18:08:38.896346+09:00",
     "b32ea7496fcd00e930d1b28fff1b4924a13492865d842d4f702d3937121991a2": "2026-12-07T18:08:38.896346+09:00",
-    "c10b31f91b260bfcb916526ca67ed40bed527125a6fca5e69095e6f708436a4c": "2026-12-07T18:08:38.896346+09:00"
+    "c10b31f91b260bfcb916526ca67ed40bed527125a6fca5e69095e6f708436a4c": "2026-12-07T18:08:38.896346+09:00",
+    "50a650b5d76675803582aea93b22448f366c25856d8bb37c9451e59da917c446": "2026-12-07T19:09:09.219923+09:00",
+    "d1d327f0f7c898a815b4f014e6c1ba548555f7358e849b5b90f4f4d1779565a6": "2026-12-07T19:09:09.219923+09:00",
+    "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00"
   },
   "pending": {},
   "ai": {
@@ -1853,7 +1845,7 @@
     "2026-12-03": 7,
     "2026-12-04": 8,
     "2026-12-05": 1,
-    "2026-12-07": 3
+    "2026-12-07": 4
   },
   "cursor": 0,
   "archive": {
@@ -2989,6 +2981,45 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429": {
+      "title": "경북 스타트업 10곳, 미국·싱가포르·일본서 투자·판로 모색",
+      "summary": "경북 센터도 일본무역진흥기구(JETRO) 등 현지 기관을 방문하고 일본 인수합병( M&A ) 플랫폼 기업과 협력 방안을 논의하는 등 글로벌 네트워크 확대에 힘을 쏟았다. 센터는 이번 프로그램이 단순한 해외 행사 참가에 그치지...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429",
+      "date": "Mon, 07 Dec 2026 18:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.hankyung.com/article/2026120750221": {
+      "title": "[인사] 이수 그룹 ; 오리온 ; NICE그룹 등",
+      "summary": "◈이수그룹◎선임 ▷이수스페셜티케미컬 대표 주봉진▷이수AMC 대표 최재훈 ◎승진 ▷이수화학 석유화학부문 사업기획본부장 겸 연구소장 김영진▷ 이수페타시스 생산본부장 윤경용▷ 이수페타시스 ...",
+      "url": "https://www.hankyung.com/article/2026120750221",
+      "date": "Mon, 07 Dec 2026 18:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.fnnews.com/news/202612071826305141": {
+      "title": "실적 반등·사업재편 가속… 장인화 포스코 회장 연임 주목",
+      "summary": "포스코 그룹이 이달 중 차기 회장 선임 절차에 착수할 예정인 가운데 내년 3월 임기가 만료되는 장인화... 올해 포스코 홀딩스의 연결 영업이익이 3조원대를 회복할 것으로 예상되면서 장 회장의 경영 성과와 중장기...",
+      "url": "https://www.fnnews.com/news/202612071826305141",
+      "date": "Mon, 07 Dec 2026 18:27:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3008,11 +3039,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-07",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261123500107",
-      "title": "본궤도 오른 포항 특급호텔 건립, 기대된다",
-      "date": "Mon, 23 Nov 2026 18:40:00 +0900"
-    },
     {
       "url": "http://www.breaknews.com/1253280",
       "title": "포항시, 2027년 예산 3조2,825억 원 편성…민생·미래 산업 투자 확대",
@@ -7577,6 +7603,21 @@
       "url": "https://www.fnnews.com/news/202612071657528813",
       "title": "임웅순 아들은 이중국적·딸은 美 영주 권…6개월 군복무·부동산 논란도...",
       "date": "Mon, 07 Dec 2026 17:04:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429",
+      "title": "경북 스타트업 10곳, 미국·싱가포르·일본서 투자·판로 모색",
+      "date": "Mon, 07 Dec 2026 18:28:00 +0900"
+    },
+    {
+      "url": "https://www.fnnews.com/news/202612071826305141",
+      "title": "실적 반등·사업재편 가속… 장인화 포스코 회장 연임 주목",
+      "date": "Mon, 07 Dec 2026 18:27:00 +0900"
+    },
+    {
+      "url": "https://www.hankyung.com/article/2026120750221",
+      "title": "[인사] 이수 그룹 ; 오리온 ; NICE그룹 등",
+      "date": "Mon, 07 Dec 2026 18:24:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7613,7 +7654,7 @@
     "2026-12-03": 6,
     "2026-12-04": 8,
     "2026-12-05": 1,
-    "2026-12-07": 3
+    "2026-12-07": 4
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
