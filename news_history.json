@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6362446": "2026-11-23T10:07:01.006406+09:00",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1427653": "2026-11-23T10:07:01.006406+09:00",
-    "https://www.yna.co.kr/view/AKR20261123037700053?input=1195m": "2026-11-23T10:07:01.006406+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=01551446645648672&mediaCodeNo=257": "2026-11-23T10:07:01.006406+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QWlY3N0I3azkzMjBHdzFSQjBHTU5xVlpxSVB0QTdqT011eUF3d0o5cW5NN3M3M0U3RlBXd0RWN253ZE15RlloRjlvWko3RmhMVjYxTXdGSG1ueFAzNWFtUXVaOXFCZw?oc=5": "2026-11-23T10:07:01.006406+09:00",
     "https://www.insight.co.kr/news/583126": "2026-11-23T11:09:49.048379+09:00",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577662338672": "2026-11-23T11:09:49.048379+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1427810": "2026-11-23T11:09:49.048379+09:00",
@@ -931,14 +926,15 @@
     "https://www.taxtimes.co.kr/news/article.html?no=278050": "2026-12-07T10:09:39.569879+09:00",
     "https://www.g-enews.com/view.php?ud=20261207095301589224debea800_1": "2026-12-07T10:09:39.569879+09:00",
     "https://www.datanet.co.kr/news/articleView.html?idxno=300932": "2026-12-07T10:09:39.569879+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5": "2026-12-07T10:09:39.569879+09:00"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5": "2026-12-07T10:09:39.569879+09:00",
+    "https://www.seongjuro.co.kr/news/view.php?idx=61554": "2026-12-07T11:09:45.615496+09:00",
+    "https://www.news2day.co.kr/article/20261207500088": "2026-12-07T11:09:45.615496+09:00",
+    "http://www.newslock.co.kr/news/articleView.html?idxno=141887": "2026-12-07T11:09:45.615496+09:00",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070720496110153": "2026-12-07T11:09:45.615496+09:00",
+    "https://www.joongang.co.kr/article/25485194": "2026-12-07T11:09:45.615496+09:00",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091993": "2026-12-07T11:09:45.615496+09:00"
   },
   "titles": {
-    "35e12856957f9a68b33e0fffc057e32f5896e44428fb820d957b2d5a16a9eb8c": "2026-11-23T10:07:01.006406+09:00",
-    "58b5a16f793ce66e0a766c60c74afc0277c3d8bf3636a6222d77748e155e5826": "2026-11-23T10:07:01.006406+09:00",
-    "93501e4908d2a037a55d9c20637edce76cb53db7dec1b1de4a655d302225bae4": "2026-11-23T10:07:01.006406+09:00",
-    "14893a996a07cc7227f21c36b8113030529076c25eab3c52659a3acb5187404b": "2026-11-23T10:07:01.006406+09:00",
-    "86d0b5b559847891200754210e8a52cce8ec00b0d5b92a30fc8598f60335131a": "2026-11-23T10:07:01.006406+09:00",
     "dd5a37bc7fbead75e62403538cda5af48e46a586939d8404e942f5daca6d7188": "2026-11-23T11:09:49.048379+09:00",
     "2610a46b93b4c2813016449fb42e218e55ee2adf3d5d299c21b0c1ba11b06b6f": "2026-11-23T11:09:49.048379+09:00",
     "4ca846e069c80b186e08235e51914ce66f7b9413a31152632eaa98612374c48b": "2026-11-23T11:09:49.048379+09:00",
@@ -1865,7 +1861,13 @@
     "ca74e4602c3766e41cbd88020a0771a52ab65a78ce41a74de86a996a3617bd4c": "2026-12-07T10:09:39.569879+09:00",
     "ccb59c014333fed9ea177d07fb8c2daddd240715570a0ee92df9818561eb3aba": "2026-12-07T10:09:39.569879+09:00",
     "3ec1e668522bc3c500576c6f82c2c12d68e74347d6f93a5842b81dacb27c3379": "2026-12-07T10:09:39.569879+09:00",
-    "3ef62b2300ffba1610fdaf014a7d48876219f1164562b21a0932da82bd27c04e": "2026-12-07T10:09:39.569879+09:00"
+    "3ef62b2300ffba1610fdaf014a7d48876219f1164562b21a0932da82bd27c04e": "2026-12-07T10:09:39.569879+09:00",
+    "eaa998122406ad5a593971721c8d0c4358fa76a0f8278174ef1d10da4813b6a4": "2026-12-07T11:09:45.615496+09:00",
+    "536261cc68c83d4282c899c2e58d99c259fa6b36850aa0a96597ee8bdae2495a": "2026-12-07T11:09:45.615496+09:00",
+    "5ae856888089d1f47aba433e0387869c21ba8e1e53814dee102c025aaa59e0ce": "2026-12-07T11:09:45.615496+09:00",
+    "9c777590eefc7ad3bdf78d7b00785a2f33f52ebc26e532a874788224fb2d20ac": "2026-12-07T11:09:45.615496+09:00",
+    "e58fc407f69af1425b0ca39644cf5c75d71ada6a9e35653e463fc82463ffb5aa": "2026-12-07T11:09:45.615496+09:00",
+    "4943c243ddbd8a5f764913b301908ca28b39f51226fc92a062c481aee4532a83": "2026-12-07T11:09:45.615496+09:00"
   },
   "pending": {},
   "ai": {
@@ -1878,33 +1880,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2027428": {
-      "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
-      "summary": "회사는 2023년 투자협약 이후 구미 를 중심으로 생산역량을 확대해 왔으며, 올해 매출액은 1160억원에 이를 것으로 예상하고 있다. 연간 흑자전환도 기대하고 있다. 향후 매출 목표는 2027년 1700억원, 2028년 2200억원으로...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2027428",
-      "date": "Sat, 05 Dec 2026 10:54:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 18
-    },
-    "https://news.tf.co.kr/read/national/2397278.htm": {
-      "title": "문경 고무제품 제조공장서 60대 작업자 기계 끼임 사고로 숨져",
-      "summary": "회전식 염색 기계에 상반신 끼여 경찰, 정확한 사고 경위 조사 경북 문경시 마성면의 한 고무제품... 5t 화물차에서 화재 가 발생했다. 소방당국은 소방차 등 장비 9대와 인력 22명을 투입해 약 30분 만인 오후 6시 50분쯤...",
-      "url": "https://news.tf.co.kr/read/national/2397278.htm",
-      "date": "Sat, 05 Dec 2026 10:23:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684": {
       "title": "경북 국립경국대 의대 신설 확정...2030년 개교로 지역의료·미래산업 새...",
       "summary": "교육시설·대학병원 건립 을 단계적으로 추진하고 도·안동시·예천군이 부지 확보와 기반시설, 재정 지원에... 국립의대와 대학병원을 축으로 안동·김천· 포항 의료원과 도내 민간 의료기관, 시·군 보건소의 협력을 촘촘히...",
@@ -2516,6 +2491,85 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.news2day.co.kr/article/20261207500088": {
+      "title": "[N2 심층①] 에코프로의 성장 이면에 드러난 환경·안전 논란...포항시 ...",
+      "summary": "[포항( 경북 )/뉴스투데이=박정한 기자] 글로벌 이차전지 소재기업으로 성장한 에코프로가 경북 포항의... 염폐수 방류 과정에서의 생태독성 기준 초과와 행정처분 유예, 제조공장 없이 건립 된 대규모 위험물 저장시설의...",
+      "url": "https://www.news2day.co.kr/article/20261207500088",
+      "date": "Mon, 07 Dec 2026 10:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070720496110153": {
+      "title": "[경북 브리핑 모음(12월 7일)] 경북도, 농산물 가공경영체 육성 논의…현...",
+      "summary": "안동·경주· 포항 을 잇는 수요응답형 교통 및 통합예약 플랫폼도 구축할 예정이다. 문화예술 분야에서는 청년창작자 107명을 지원하고 도립예술단 공연을 100여 차례 진행했다. 경북도립미술관 건립 사업은 지난 10월...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070720496110153",
+      "date": "Mon, 07 Dec 2026 10:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.seongjuro.co.kr/news/view.php?idx=61554": {
+      "title": "성주군 선남면 플라스틱 공장 화재 … 6천870여만원 피해",
+      "summary": "지난 5일 오후 7시 24분경 경북 성주군 선남면 선원리 소재 플라스틱 재생 공장 에서 원인을 알 수 없는... 이날 화재 로 394.95㎡(약 120평) 규모의 일반철골조 건물 1개동과 지게차 2대가 전소되는 등 소방서 추산...",
+      "url": "https://www.seongjuro.co.kr/news/view.php?idx=61554",
+      "date": "Mon, 07 Dec 2026 10:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091993": {
+      "title": "구미 보백씨엔에스, 창업 14년 만에 연매출 1000억 원 돌파 전망",
+      "summary": "경북 도는 지난 2023년 보백씨엔에스와 이차전지 절연재 개발 및 양산을 위한 1000억 원 규모의 투자 양해각서... 지역경제 활성화의 주역이 될 수 있도록 행정적·정책적 지원을 아끼지 않고 있다\"고 강조했다. [신아 일보 ]",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091993",
+      "date": "Mon, 07 Dec 2026 10:46:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 18
+    },
+    "http://www.newslock.co.kr/news/articleView.html?idxno=141887": {
+      "title": "이수 그룹, 2027년 정기 임원인사...계열사 대표 2명 선임",
+      "summary": "◇ 대표 선임(2명) ▲ 이수스페셜티케미컬 주봉진 ▲ 이수AMC 최재훈 ◇ E2(부사장) 승진(3명) ▲ 이수화학 석유화학부문 사업기획본부장 겸 연구소장 김영진 ▲ 이수페타시스 생산본부장 윤경용 ▲ 이수페타시스 ...",
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141887",
+      "date": "Mon, 07 Dec 2026 10:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.joongang.co.kr/article/25485194": {
+      "title": "이수 그룹, 주요계열사 대표이사 선임…정기 임원인사 단행",
+      "summary": "이 밖에 김영진 이수화학 석유화학부문 사업기획본부장 겸 연구소장, 윤경용 이수페타시스 생산본부장, 전범석 이수페타시스 영업본부장 등 3명이 부사장(E2)으로 승진했다. 이영주 ㈜이수 오픈이노베이션팀장 등 6명은...",
+      "url": "https://www.joongang.co.kr/article/25485194",
+      "date": "Mon, 07 Dec 2026 10:13:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2535,46 +2589,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-07",
   "sent_articles": [
-    {
-      "url": "https://www.insight.co.kr/news/583126",
-      "title": "'8861억 증자' 보탰는데 주주 몫 또 깎이나... 에코프로 비엠 CB 재발행 추...",
-      "date": "Mon, 23 Nov 2026 10:06:00 +0900"
-    },
-    {
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577662338672",
-      "title": "한수원·팀코리아 \"체코 원전 차질 없이 추진…적기 준공 총력\"",
-      "date": "Mon, 23 Nov 2026 11:00:00 +0900"
-    },
-    {
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1427810",
-      "title": "영주시, 내년 예산 1조1330억원 편성…지역경제·민생 지원 확대",
-      "date": "Mon, 23 Nov 2026 10:50:00 +0900"
-    },
-    {
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=731857",
-      "title": "대기업 연말인사 '칼바람' 대신 '안정·실리'… 주요 CEO 유임",
-      "date": "Mon, 23 Nov 2026 10:50:00 +0900"
-    },
-    {
-      "url": "https://www.etoday.co.kr/news/view/2651596",
-      "title": "영주시, 투자유치·상권회복에 예산 집중…내년 본예산 1조1330억 편성",
-      "date": "Mon, 23 Nov 2026 10:48:00 +0900"
-    },
-    {
-      "url": "https://www.arunews.com/news/articleView.html?idxno=69844",
-      "title": "포스코 이앤씨, 두산건설과 손잡고 상계3구역 수주",
-      "date": "Mon, 23 Nov 2026 10:44:00 +0900"
-    },
-    {
-      "url": "http://www.newsdream.kr/news/articleView.html?idxno=122758",
-      "title": "수도권 브랜드 주거복합단지 동반 강세…오피스텔까지 실거래가 '껑충'",
-      "date": "Mon, 23 Nov 2026 10:32:00 +0900"
-    },
-    {
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452605",
-      "title": "유진투자 \" 포스코 홀딩스 내년 수익성 개선, 리튬 사업 흑자전환은 지연...",
-      "date": "Mon, 23 Nov 2026 10:26:00 +0900"
-    },
     {
       "url": "https://www.kbsm.net/news/view.php?idx=542859",
       "title": "직원 58명 임금·퇴직금 7억 체불한 포항 한 요양병원 대표 구속",
@@ -7169,6 +7183,36 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5",
       "title": "안동시, 하천사업 추진실적 평가 우수 기관 선정 - 데일리대구경북뉴스",
       "date": "Mon, 07 Dec 2026 00:16:19 GMT"
+    },
+    {
+      "url": "https://www.seongjuro.co.kr/news/view.php?idx=61554",
+      "title": "성주군 선남면 플라스틱 공장 화재 … 6천870여만원 피해",
+      "date": "Mon, 07 Dec 2026 10:04:00 +0900"
+    },
+    {
+      "url": "https://www.news2day.co.kr/article/20261207500088",
+      "title": "[N2 심층①] 에코프로의 성장 이면에 드러난 환경·안전 논란...포항시 ...",
+      "date": "Mon, 07 Dec 2026 10:26:00 +0900"
+    },
+    {
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141887",
+      "title": "이수 그룹, 2027년 정기 임원인사...계열사 대표 2명 선임",
+      "date": "Mon, 07 Dec 2026 10:26:00 +0900"
+    },
+    {
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070720496110153",
+      "title": "[경북 브리핑 모음(12월 7일)] 경북도, 농산물 가공경영체 육성 논의…현...",
+      "date": "Mon, 07 Dec 2026 10:22:00 +0900"
+    },
+    {
+      "url": "https://www.joongang.co.kr/article/25485194",
+      "title": "이수 그룹, 주요계열사 대표이사 선임…정기 임원인사 단행",
+      "date": "Mon, 07 Dec 2026 10:13:00 +0900"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091993",
+      "title": "구미 보백씨엔에스, 창업 14년 만에 연매출 1000억 원 돌파 전망",
+      "date": "Mon, 07 Dec 2026 10:46:00 +0900"
     }
   ],
   "brief_articles": [
