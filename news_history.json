@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.kbmaeil.com/article/20261123500107": "2026-11-23T19:09:56.604850+09:00",
     "http://www.breaknews.com/1253280": "2026-11-23T20:09:02.529023+09:00",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaV2ZuVl9UMHlVOW9TQ2Z1bExTblpsX1pfQURrNFFMS2JvOEtMQl9IblZNcUV5V0YzVDN0T0xMTTc4azZTREFYbldlUHBjNlo5ZVJlLWlLck1FU3JSMHhoSFdCdkVwOFE?oc=5": "2026-11-23T20:09:02.529023+09:00",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2496033": "2026-11-23T20:09:02.529023+09:00",
@@ -916,10 +915,10 @@
     "https://www.fnnews.com/news/202612071657528813": "2026-12-07T18:08:38.896346+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429": "2026-12-07T19:09:09.219923+09:00",
     "https://www.fnnews.com/news/202612071826305141": "2026-12-07T19:09:09.219923+09:00",
-    "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00"
+    "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00",
+    "https://www.kbmaeil.com/article/20261207500267": "2026-12-07T20:09:21.369433+09:00"
   },
   "titles": {
-    "aff95c7d77ed9f75f613915b0e76c1755b759bb1345d4b65bebb056f1885dd97": "2026-11-23T19:09:56.604850+09:00",
     "73feda951927119804631cd041e0f57af36b37dc7fadddc6337fcd7159c8c8c6": "2026-11-23T20:09:02.529023+09:00",
     "70437eefd036340c838cd08b7feb466016e454262dba6c8ab3f60f80c340067c": "2026-11-23T20:09:02.529023+09:00",
     "0454cdb17e3748f475905e69c39f8887f26fe552a0f872f8879076b5f19ee36a": "2026-11-23T20:09:02.529023+09:00",
@@ -1835,7 +1834,8 @@
     "c10b31f91b260bfcb916526ca67ed40bed527125a6fca5e69095e6f708436a4c": "2026-12-07T18:08:38.896346+09:00",
     "50a650b5d76675803582aea93b22448f366c25856d8bb37c9451e59da917c446": "2026-12-07T19:09:09.219923+09:00",
     "d1d327f0f7c898a815b4f014e6c1ba548555f7358e849b5b90f4f4d1779565a6": "2026-12-07T19:09:09.219923+09:00",
-    "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00"
+    "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00",
+    "b4878d39965695891e65ddf24a799f544c317814641c5fbdc4f05e72fd177a2c": "2026-12-07T20:09:21.369433+09:00"
   },
   "pending": {},
   "ai": {
@@ -1845,23 +1845,10 @@
     "2026-12-03": 7,
     "2026-12-04": 8,
     "2026-12-05": 1,
-    "2026-12-07": 4
+    "2026-12-07": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.ajunews.com/view/20261205192108904": {
-      "title": "안산소방, 한국가스공사 경기지역본부 ESS 화재 안전관리 점검",
-      "summary": "com [사진=안산소방서] 경기 안산소방서가 4일 안산시 상록구 일동에 위치한 한국가스공사 경기지역본부를 찾아 에너지저장시설(ESS) 화재 예방을 위한 현장 안전지도를 실시했다. 이날 소방서에 따르면, 이번...",
-      "url": "https://www.ajunews.com/view/20261205192108904",
-      "date": "Sat, 05 Dec 2026 19:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.m-i.kr/news/articleView.html?idxno=2027474": {
       "title": "칠곡군, 취·창업 유관기관 일자리 성과보고회서 실적 공유",
       "summary": "매일 일보 = 이정수 기자 | 칠곡군은 지난 1일 칠곡 상공회의소 대강당에서 '2026년 취·창업 유관기관 일자리... 김 군수는 \"쉽지 않은 고용 여건 속에서도 경북 최고에 이어 전국에서도 칠곡의 일자리 정책을 인정받은 것은...",
@@ -3020,6 +3007,45 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.getnews.co.kr/news/articleView.html?idxno=889845": {
+      "title": "포항 구룡포 해녀복지비즈니스타운 '해녀마당' 준공… 해녀문화 거점 조...",
+      "summary": "경북 포항 의 대표적 어업 전진기지인 구룡포에 오랜 세월 거친 바다를 삶의 터전으로 지켜온 해녀들의... 투입해 건립 을 추진했다. 건물은 연면적 767.57㎡, 지하 1층·지상 4층 규모로 지난해 10월 첫 삽을 뜬 뒤 약 1년여...",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889845",
+      "date": "Mon, 07 Dec 2026 19:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261207500267": {
+      "title": "대구경북 수출 쾌거, 기업 체질이 바뀌고 있다",
+      "summary": "대구텍 이 5억달러 탑, 삼보모터스는 2억달러 탑을 수상했다. 경북에서는 화신이 5억달러 탑, 도원모빌리티와 일지테크가 각각 2억달러 탑, 원익큐엔씨가 1억달러 탑을 수상했다고 한다. 특히 중소규모 수출기업들의...",
+      "url": "https://www.kbmaeil.com/article/20261207500267",
+      "date": "Mon, 07 Dec 2026 19:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tTkFjMFVrR19QdUh5ekhJSENNejZfbDNKcVlkdjhuc19RVG40WXJ2M0FxRU9tRmxLbTY5THcxdzlxNHp5VHl2aDZXdWwtaUVDUS02V1pjM3AxY29J?oc=5": {
+      "title": "포항 구룡포에 해녀 전용 복지공간 문 열다…'해녀마당' 준공 - 뉴스핌",
+      "summary": "포항 구룡포에 해녀 전용 복지공간 문 열다…'해녀마당' 준공 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tTkFjMFVrR19QdUh5ekhJSENNejZfbDNKcVlkdjhuc19RVG40WXJ2M0FxRU9tRmxLbTY5THcxdzlxNHp5VHl2aDZXdWwtaUVDUS02V1pjM3AxY29J?oc=5",
+      "date": "Mon, 07 Dec 2026 10:18:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3039,21 +3065,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-07",
   "sent_articles": [
-    {
-      "url": "http://www.breaknews.com/1253280",
-      "title": "포항시, 2027년 예산 3조2,825억 원 편성…민생·미래 산업 투자 확대",
-      "date": "Mon, 23 Nov 2026 19:52:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaV2ZuVl9UMHlVOW9TQ2Z1bExTblpsX1pfQURrNFFMS2JvOEtMQl9IblZNcUV5V0YzVDN0T0xMTTc4azZTREFYbldlUHBjNlo5ZVJlLWlLck1FU3JSMHhoSFdCdkVwOFE?oc=5",
-      "title": "도내 의대 신설로 경북 의료지형 변화… 경주 동국대학교의 선택은? - 경상투데이",
-      "date": "Mon, 23 Nov 2026 10:37:24 GMT"
-    },
-    {
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2496033",
-      "title": "한수원 \"체코 원전 차질 없이 추진···적기 준공 약속 지킬 것\"",
-      "date": "Mon, 23 Nov 2026 19:10:00 +0900"
-    },
     {
       "url": "https://www.ksmnews.co.kr/news/view.php?idx=630748",
       "title": "영주 상망지구 도시개발사업 준공…7만2553㎡ 규모 주거단지 조성",
@@ -7618,6 +7629,11 @@
       "url": "https://www.hankyung.com/article/2026120750221",
       "title": "[인사] 이수 그룹 ; 오리온 ; NICE그룹 등",
       "date": "Mon, 07 Dec 2026 18:24:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261207500267",
+      "title": "대구경북 수출 쾌거, 기업 체질이 바뀌고 있다",
+      "date": "Mon, 07 Dec 2026 19:20:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7654,7 +7670,7 @@
     "2026-12-03": 6,
     "2026-12-04": 8,
     "2026-12-05": 1,
-    "2026-12-07": 4
+    "2026-12-07": 5
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
