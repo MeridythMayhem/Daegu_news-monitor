@@ -1,8 +1,5 @@
 {
   "sent": {
-    "http://www.breaknews.com/1253280": "2026-11-23T20:09:02.529023+09:00",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaV2ZuVl9UMHlVOW9TQ2Z1bExTblpsX1pfQURrNFFMS2JvOEtMQl9IblZNcUV5V0YzVDN0T0xMTTc4azZTREFYbldlUHBjNlo5ZVJlLWlLck1FU3JSMHhoSFdCdkVwOFE?oc=5": "2026-11-23T20:09:02.529023+09:00",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2496033": "2026-11-23T20:09:02.529023+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=630748": "2026-11-23T21:02:31.335388+09:00",
     "https://biz.heraldcorp.com/article/10946648?ref=naver": "2026-11-23T21:02:31.335388+09:00",
     "https://dgmbc.com/NewsArticle/874839": "2026-11-23T21:02:31.335388+09:00",
@@ -916,12 +913,10 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429": "2026-12-07T19:09:09.219923+09:00",
     "https://www.fnnews.com/news/202612071826305141": "2026-12-07T19:09:09.219923+09:00",
     "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00",
-    "https://www.kbmaeil.com/article/20261207500267": "2026-12-07T20:09:21.369433+09:00"
+    "https://www.kbmaeil.com/article/20261207500267": "2026-12-07T20:09:21.369433+09:00",
+    "https://www.dkilbo.com/news/articleView.html?idxno=563619": "2026-12-07T21:03:37.436465+09:00"
   },
   "titles": {
-    "73feda951927119804631cd041e0f57af36b37dc7fadddc6337fcd7159c8c8c6": "2026-11-23T20:09:02.529023+09:00",
-    "70437eefd036340c838cd08b7feb466016e454262dba6c8ab3f60f80c340067c": "2026-11-23T20:09:02.529023+09:00",
-    "0454cdb17e3748f475905e69c39f8887f26fe552a0f872f8879076b5f19ee36a": "2026-11-23T20:09:02.529023+09:00",
     "d9cfe3542bb41e4bed23a2cadb868ff5bb1de986e7b1c172e5438d2193475adf": "2026-11-23T21:02:31.335388+09:00",
     "4f3128415915bbea4bdd99ef43e1354512277a89a6e4cdaaf002584b4c962069": "2026-11-23T21:02:31.335388+09:00",
     "752ee2fa409cc02fe1e37d3f99ba7bf7a6e1728d49939d6d1ca69e5a2b8add8e": "2026-11-23T21:02:31.335388+09:00",
@@ -1835,7 +1830,8 @@
     "50a650b5d76675803582aea93b22448f366c25856d8bb37c9451e59da917c446": "2026-12-07T19:09:09.219923+09:00",
     "d1d327f0f7c898a815b4f014e6c1ba548555f7358e849b5b90f4f4d1779565a6": "2026-12-07T19:09:09.219923+09:00",
     "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00",
-    "b4878d39965695891e65ddf24a799f544c317814641c5fbdc4f05e72fd177a2c": "2026-12-07T20:09:21.369433+09:00"
+    "b4878d39965695891e65ddf24a799f544c317814641c5fbdc4f05e72fd177a2c": "2026-12-07T20:09:21.369433+09:00",
+    "954678ced3f401bb75c59c39d7de1d6bd8b01fc9133f4c6cedd748898b0cbb09": "2026-12-07T21:03:37.436465+09:00"
   },
   "pending": {},
   "ai": {
@@ -3046,6 +3042,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.dkilbo.com/news/articleView.html?idxno=563619": {
+      "title": "포스코 그룹 '인사의 계절'…안정이냐 쇄신이냐",
+      "summary": "차기 회장 선임을 앞둔 2023년에는 정기 임원인사를 우선 실시하고, 주요 계열사 사장단과 포스코홀딩스 임원인사는 이듬해로 미뤘다. 이후 2024년 2월 8일 장인화 회장이 차기 회장 최종 후보로 확정되자 같은 달 21일 주요...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563619",
+      "date": "Mon, 07 Dec 2026 20:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3065,31 +3074,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-07",
   "sent_articles": [
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=630748",
-      "title": "영주 상망지구 도시개발사업 준공…7만2553㎡ 규모 주거단지 조성",
-      "date": "Mon, 23 Nov 2026 20:52:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10946648?ref=naver",
-      "title": "성주군, 2027년 본예산 6900억원 편성…민생안정·지역경제 회복 중점",
-      "date": "Mon, 23 Nov 2026 20:49:00 +0900"
-    },
-    {
-      "url": "https://dgmbc.com/NewsArticle/874839",
-      "title": "대구 가톨릭대병원 조정 결렬···노조 11월 25일 파업 예고",
-      "date": "Mon, 23 Nov 2026 20:47:00 +0900"
-    },
-    {
-      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205573&mode=view",
-      "title": "포항 시, 내년도 예산 3조 2,825억 원…민생·지역 경제 중점",
-      "date": "Mon, 23 Nov 2026 20:42:00 +0900"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=561854",
-      "title": "포항 시, 내년도 예산 3조2825억 원 편성…민생 회복·지역경제 활력 중점",
-      "date": "Mon, 23 Nov 2026 20:36:00 +0900"
-    },
     {
       "url": "https://www.sidae.com/article/2026112408293785399",
       "title": "포스코 인터, 7400억원 미 셰일가스전 지분 인수",
@@ -7634,6 +7618,11 @@
       "url": "https://www.kbmaeil.com/article/20261207500267",
       "title": "대구경북 수출 쾌거, 기업 체질이 바뀌고 있다",
       "date": "Mon, 07 Dec 2026 19:20:00 +0900"
+    },
+    {
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563619",
+      "title": "포스코 그룹 '인사의 계절'…안정이냐 쇄신이냐",
+      "date": "Mon, 07 Dec 2026 20:06:00 +0900"
     }
   ],
   "brief_articles": [
