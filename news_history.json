@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.newsis.com/view/NISX20261123_0003878601": "2026-11-23T09:09:04.059342+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6362286": "2026-11-23T09:09:04.059342+09:00",
-    "https://www.news1.kr/photos/8227333": "2026-11-23T09:09:04.059342+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6362446": "2026-11-23T10:07:01.006406+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1427653": "2026-11-23T10:07:01.006406+09:00",
     "https://www.yna.co.kr/view/AKR20261123037700053?input=1195m": "2026-11-23T10:07:01.006406+09:00",
@@ -930,12 +927,13 @@
     "https://zdnet.co.kr/view/?no=20261207083618": "2026-12-07T09:09:03.983773+09:00",
     "https://www.mt.co.kr/stock/2026/12/07/2026120708313499618": "2026-12-07T09:09:03.983773+09:00",
     "https://www.etoday.co.kr/news/view/2657435": "2026-12-07T09:09:03.983773+09:00",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511485": "2026-12-07T09:09:03.983773+09:00"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511485": "2026-12-07T09:09:03.983773+09:00",
+    "https://www.taxtimes.co.kr/news/article.html?no=278050": "2026-12-07T10:09:39.569879+09:00",
+    "https://www.g-enews.com/view.php?ud=20261207095301589224debea800_1": "2026-12-07T10:09:39.569879+09:00",
+    "https://www.datanet.co.kr/news/articleView.html?idxno=300932": "2026-12-07T10:09:39.569879+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5": "2026-12-07T10:09:39.569879+09:00"
   },
   "titles": {
-    "aafe6fa454df2976b8976a0abc87baadb0a7504e38a63f94f4be6c518b0362c6": "2026-11-23T09:09:04.059342+09:00",
-    "2df3d582d4422174fb3fb07b1b3956aef3ab1d58f371bf2d447047286ba09cf5": "2026-11-23T09:09:04.059342+09:00",
-    "a69005d9e1921303065f282515e2b56bfda2e231f57fb23ae053fdddeb851a98": "2026-11-23T09:09:04.059342+09:00",
     "35e12856957f9a68b33e0fffc057e32f5896e44428fb820d957b2d5a16a9eb8c": "2026-11-23T10:07:01.006406+09:00",
     "58b5a16f793ce66e0a766c60c74afc0277c3d8bf3636a6222d77748e155e5826": "2026-11-23T10:07:01.006406+09:00",
     "93501e4908d2a037a55d9c20637edce76cb53db7dec1b1de4a655d302225bae4": "2026-11-23T10:07:01.006406+09:00",
@@ -1863,7 +1861,11 @@
     "99507f9d736cb70773c4c9e7bce3c7253877bd52607aef73d88187054eaaa0a5": "2026-12-07T09:09:03.983773+09:00",
     "7667d079d38ec666af0b5b6b576a26ff7fd4f9e3051dad9140c39e7f03c22508": "2026-12-07T09:09:03.983773+09:00",
     "ab70e583bb54c89a336908571903da4312647ef5a79821b6a1bfcf0b877b0e73": "2026-12-07T09:09:03.983773+09:00",
-    "e40b2a1c14b0566a3587a187029ce2c2aebe6d34353036354bbb1d71cdb6bf87": "2026-12-07T09:09:03.983773+09:00"
+    "e40b2a1c14b0566a3587a187029ce2c2aebe6d34353036354bbb1d71cdb6bf87": "2026-12-07T09:09:03.983773+09:00",
+    "ca74e4602c3766e41cbd88020a0771a52ab65a78ce41a74de86a996a3617bd4c": "2026-12-07T10:09:39.569879+09:00",
+    "ccb59c014333fed9ea177d07fb8c2daddd240715570a0ee92df9818561eb3aba": "2026-12-07T10:09:39.569879+09:00",
+    "3ec1e668522bc3c500576c6f82c2c12d68e74347d6f93a5842b81dacb27c3379": "2026-12-07T10:09:39.569879+09:00",
+    "3ef62b2300ffba1610fdaf014a7d48876219f1164562b21a0932da82bd27c04e": "2026-12-07T10:09:39.569879+09:00"
   },
   "pending": {},
   "ai": {
@@ -1876,19 +1878,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.yeongnam.com/web/view.php?key=20261205020034769": {
-      "title": "티에이치엔 8억불· 대구텍 5억불…대구경북 138개사 ‘수출의 탑’ 쌓았...",
-      "summary": "대구텍 이 5억불탑, 삼보모터스가 2억불탑을 각각 쌓았다. 리만코리아는 7천만불탑, 영풍과 모간은 각각 3천만불탑 수상 명단에 올랐다.경북에선 화신이 5억불탑을 수상한다. 동원모빌리티와 일지테크가 각각 2억불탑...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261205020034769",
-      "date": "Sat, 05 Dec 2026 09:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대구텍 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.m-i.kr/news/articleView.html?idxno=2027428": {
       "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
       "summary": "회사는 2023년 투자협약 이후 구미 를 중심으로 생산역량을 확대해 왔으며, 올해 매출액은 1160억원에 이를 것으로 예상하고 있다. 연간 흑자전환도 기대하고 있다. 향후 매출 목표는 2027년 1700억원, 2028년 2200억원으로...",
@@ -2475,6 +2464,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.taxtimes.co.kr/news/article.html?no=278050": {
+      "title": "28대 안덕수 청장 취임…역대 국세청 장 출신지역은?",
+      "summary": "지명과 인사 청문회를 거쳐 두 기수 아래인 안덕수(행시 40회) 국세청 장이 탄생했다. 20여 년 동안 국세청 장의 행시 기수를 보면, 정권이 바뀌는 시기, 전임 국세청 장의 재직기간이 길거나, 행시 동기 인력풀이 빈약하는...",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278050",
+      "date": "Mon, 07 Dec 2026 09:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.g-enews.com/view.php?ud=20261207095301589224debea800_1": {
+      "title": "이수 그룹, 2027년 임원인사…주봉진·최재훈 대표이사 선임",
+      "summary": "부사장 승진자는 △김영진 이수화학 석유화학부문 사업기획본부장 겸 연구소장 △윤경용 이수페타시스 생산본부장 △전범석 이수페타시스 영업본부장 등 3명이다. 이수그룹은 주요 사업에서 성과를 입증한 인재를...",
+      "url": "https://www.g-enews.com/view.php?ud=20261207095301589224debea800_1",
+      "date": "Mon, 07 Dec 2026 10:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.datanet.co.kr/news/articleView.html?idxno=300932": {
+      "title": "이수 그룹, 2027년 정기 임원인사 단행",
+      "summary": "[ 임원인사 ] ■ 대표이사 선임 ▲ 주봉진 이수스페셜티케미컬 대표 ▲ 최재훈 이수AMC 대표 ■ 부사장 승진 ▲ 김영진 이수화학 석유화학부문 사업기획본부장 겸 연구소장 ▲ 윤경용 이수페타시스 생산본부장 ▲ 전범석...",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300932",
+      "date": "Mon, 07 Dec 2026 09:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5": {
+      "title": "안동시, 하천사업 추진실적 평가 우수 기관 선정 - 데일리대구경북뉴스",
+      "summary": "안동시, 하천사업 추진실적 평가 우수 기관 선정 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5",
+      "date": "Mon, 07 Dec 2026 00:16:19 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2494,31 +2535,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-07",
   "sent_articles": [
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6362446",
-      "title": "포항시, 환호지구에 385실 특급호텔·콘도 건립 추진",
-      "date": "Mon, 23 Nov 2026 09:48:00 +0900"
-    },
-    {
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1427653",
-      "title": "영천시, K-POP 돔 건립 구상…日 '에스콘필드' 벤치마킹",
-      "date": "Mon, 23 Nov 2026 09:32:00 +0900"
-    },
-    {
-      "url": "https://www.yna.co.kr/view/AKR20261123037700053?input=1195m",
-      "title": "직원 58명 임금·퇴직금 7억 체불…요양병원 대표 구속",
-      "date": "Mon, 23 Nov 2026 09:25:00 +0900"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01551446645648672&mediaCodeNo=257",
-      "title": "율촌, 포스코 와 폴란드 사업협력 MOU…유럽 車 시장 공략",
-      "date": "Mon, 23 Nov 2026 09:10:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QWlY3N0I3azkzMjBHdzFSQjBHTU5xVlpxSVB0QTdqT011eUF3d0o5cW5NN3M3M0U3RlBXd0RWN253ZE15RlloRjlvWko3RmhMVjYxTXdGSG1ueFAzNWFtUXVaOXFCZw?oc=5",
-      "title": "경주시, 첨성대 인근에 신라 최초 선덕여왕 회전 동상 건립 - 열린뉴스통신",
-      "date": "Mon, 23 Nov 2026 00:09:25 GMT"
-    },
     {
       "url": "https://www.insight.co.kr/news/583126",
       "title": "'8861억 증자' 보탰는데 주주 몫 또 깎이나... 에코프로 비엠 CB 재발행 추...",
@@ -7133,6 +7149,26 @@
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511485",
       "title": "신한투자증권 \"중국 경기부양 기대에 철강값 반등\"...POSCO 홀딩스 ·현대...",
       "date": "Mon, 07 Dec 2026 08:12:00 +0900"
+    },
+    {
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278050",
+      "title": "28대 안덕수 청장 취임…역대 국세청 장 출신지역은?",
+      "date": "Mon, 07 Dec 2026 09:54:00 +0900"
+    },
+    {
+      "url": "https://www.g-enews.com/view.php?ud=20261207095301589224debea800_1",
+      "title": "이수 그룹, 2027년 임원인사…주봉진·최재훈 대표이사 선임",
+      "date": "Mon, 07 Dec 2026 10:00:00 +0900"
+    },
+    {
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300932",
+      "title": "이수 그룹, 2027년 정기 임원인사 단행",
+      "date": "Mon, 07 Dec 2026 09:30:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5",
+      "title": "안동시, 하천사업 추진실적 평가 우수 기관 선정 - 데일리대구경북뉴스",
+      "date": "Mon, 07 Dec 2026 00:16:19 GMT"
     }
   ],
   "brief_articles": [
