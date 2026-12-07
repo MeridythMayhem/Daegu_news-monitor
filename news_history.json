@@ -1,6 +1,5 @@
 {
   "sent": {
-    "http://fpn119.co.kr/259853": "2026-11-23T14:09:19.495994+09:00",
     "https://www.imaeil.com/page/view/2026112313563176624": "2026-11-23T15:09:09.693200+09:00",
     "https://www.job-post.co.kr/news/articleView.html?idxno=240287": "2026-11-23T15:09:09.693200+09:00",
     "https://www.job-post.co.kr/news/articleView.html?idxno=240284": "2026-11-23T15:09:09.693200+09:00",
@@ -920,10 +919,15 @@
     "https://www.taxtimes.co.kr/news/article.html?no=278132": "2026-12-07T14:06:29.097697+09:00",
     "https://www.imaeil.com/page/view/2026120712504270064": "2026-12-07T14:06:29.097697+09:00",
     "https://www.ajunews.com/view/20261207130324412": "2026-12-07T14:06:29.097697+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=667557": "2026-12-07T14:06:29.097697+09:00"
+    "https://www.idaegu.com/news/articleView.html?idxno=667557": "2026-12-07T14:06:29.097697+09:00",
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61466": "2026-12-07T15:08:34.979159+09:00",
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4123188": "2026-12-07T15:08:34.979159+09:00",
+    "https://www.vegannews.co.kr/news/article.html?no=417897": "2026-12-07T15:08:34.979159+09:00",
+    "http://www.breaknews.com/1257347": "2026-12-07T15:08:34.979159+09:00",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=243517": "2026-12-07T15:08:34.979159+09:00",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092182": "2026-12-07T15:08:34.979159+09:00"
   },
   "titles": {
-    "6f573d198a70ba501dfc2a9ca3ca3a7f4547d9963b0edba6ff530d82b08d107e": "2026-11-23T14:09:19.495994+09:00",
     "0e689c5ab7e2b542c0e658f5558ad61eb62c00ced6e8dcd2213cad2f5d9fa4ca": "2026-11-23T15:09:09.693200+09:00",
     "7f2de4b3eced689e7a68d0da66b5d0ac09d6f2cb90fee10b6ad278b3af45cde8": "2026-11-23T15:09:09.693200+09:00",
     "3b32c04ee1639575c534ebe3a7c9506c5766ded6eb939c2dd48b58c497634099": "2026-11-23T15:09:09.693200+09:00",
@@ -1843,7 +1847,13 @@
     "ecadf553373cc303c2b2bea89a73f22f091ac56a2c81eb92a9f005061221f5ad": "2026-12-07T14:06:29.097697+09:00",
     "f3cd296113496c7925fd5049a5cc81ed3ea73206f05c6f9a03854d374c742f2c": "2026-12-07T14:06:29.097697+09:00",
     "5d186493e27e1ee0f2b9eee064c61ac476949e12e2aad6f51ccc8b342ea1bdd3": "2026-12-07T14:06:29.097697+09:00",
-    "3fae124b066ac99e04c128aca8639abce5302b5f1ea7a1d5e86611b3df139223": "2026-12-07T14:06:29.097697+09:00"
+    "3fae124b066ac99e04c128aca8639abce5302b5f1ea7a1d5e86611b3df139223": "2026-12-07T14:06:29.097697+09:00",
+    "824471b7400b637871c92860af1184833bb2bb8a5f83295404163501803ff18f": "2026-12-07T15:08:34.979159+09:00",
+    "c52b61f96323fbf97da52cdefc500b4779022a30e19838a283706b70c8977bb4": "2026-12-07T15:08:34.979159+09:00",
+    "01d49a386aeb7542f1f56500e629d294a0c1e42bc67163932bf8811b9a673e15": "2026-12-07T15:08:34.979159+09:00",
+    "37df9bd3bb5c9abab8f3fbb34abb9eca8a0953e26eddbff1c374cae3f28f494c": "2026-12-07T15:08:34.979159+09:00",
+    "8d0c66105b20a948d83ff25c40aeb89245478f1c864617a43062b3fd036d855f": "2026-12-07T15:08:34.979159+09:00",
+    "15c46241fa0836c2f11dfb3870552c53d70149da55e077c6a279c936bf229915": "2026-12-07T15:08:34.979159+09:00"
   },
   "pending": {},
   "ai": {
@@ -1852,7 +1862,8 @@
     "2026-12-02": 14,
     "2026-12-03": 7,
     "2026-12-04": 8,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-07": 1
   },
   "cursor": 0,
   "archive": {
@@ -2663,6 +2674,97 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "http://www.breaknews.com/1257347": {
+      "title": "iM뱅크 , 에너지 절감 실적 따라 최고 연 8% 금리 제공하는 ‘e에너지 적...",
+      "summary": "iM뱅크 가 가정 내 전기 에너지 사용량을 줄인 고객에게 우대금리를 제공하는 친환경 금융상품을 선보인다. iM뱅크 (은행장 강정훈)는 일상 속 에너지 절약 실천을...",
+      "url": "http://www.breaknews.com/1257347",
+      "date": "Mon, 07 Dec 2026 14:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092182": {
+      "title": "상주시, 출향·지역 기업 인 교류 확대…지역경제 활성화 모색",
+      "summary": "경북 상주시가 출향 기업 인과 지역 기업 인 간 인적 네트워크를 구축하고 기업 간 협력을 통한 지역경제 발전... 지역사회가 함께 성장할 수 있도록 지속적인 소통과 교류의 장을 마련하겠다\"고 밝혔다. [신아 일보 ] 상주",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092182",
+      "date": "Mon, 07 Dec 2026 15:00:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 18
+    },
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61466": {
+      "title": "국세청 , `26년 하반기 서기관 승진 인사 …40명 내외 선발한다",
+      "summary": "올해 하반기 국세청 서기관 승진 인사 인원이 40명 내외로 정해졌다. 7일 국세청 에 따르면 내달 중 단행할 서기관 승진 인사 인원을 이같이 정했다. 국세청 은 원칙과 기준에 따른 인사 운용으로 기회의 공정성과 결과에 대한...",
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61466",
+      "date": "Mon, 07 Dec 2026 14:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4123188": {
+      "title": "대구·경북 138개사 '수출의 탑' 수상…지난해보다 16개사 늘어",
+      "summary": "대구에서는 티에이치엔 8억불탑, 대구텍 5억불탑, 삼보모터스 2억불탑, 리만코리아 7천만불탑, 영풍·모간 각 3천만불탑 등 모두 57개사가 수출의 탑을 수상합니다. 경북에서는 화신 5억불탑, 동원모빌리티·일지테크 각...",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123188",
+      "date": "Mon, 07 Dec 2026 14:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.vegannews.co.kr/news/article.html?no=417897": {
+      "title": "NH투자증권, 에코프로 비엠 목표가 12만5000원으로 하향",
+      "summary": "NH투자증권이 에코프로 비엠(247540)의 목표주가를 기존 24만원에서 12만5000원으로 낮췄다. 주민우 연구원은 투자의견 ‘매수’를 유지했다. 7일 발표된 분석에서 NH투자증권은 기업가치 산정 방식을 기존...",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=417897",
+      "date": "Mon, 07 Dec 2026 14:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.job-post.co.kr/news/articleView.html?idxno=243517": {
+      "title": "포스코퓨처엠 17만3700원으로 내려…3분기 영업이익은 821억원",
+      "summary": "유가증권시장에서 포스코퓨처엠 은 7일 오후 2시26분 173,700원을 나타냈다. 전 거래일보다 4,800원 낮은 가격으로 등락률은 -2.69%다. 누적 거래대금은 371억 1,100만원이었다. 이날 오후 2시26분까지 거래된 물량은 211...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243517",
+      "date": "Mon, 07 Dec 2026 14:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코퓨처엠 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wTDlXbnZOckstTlJneUNPdVhKZUZsRGk4RllTTFJUa1dDc1BIcGJVaUVYMmZnNEVHR3puRkRCV3paUQ?oc=5": {
+      "title": "iM뱅크, 에너지 절감 실적 따라 최고 연 8% 금리 제공하는 ‘e에너지 적금’ 출시 - 브레이크뉴스",
+      "summary": "iM뱅크, 에너지 절감 실적 따라 최고 연 8% 금리 제공하는 ‘e에너지 적금’ 출시 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wTDlXbnZOckstTlJneUNPdVhKZUZsRGk4RllTTFJUa1dDc1BIcGJVaUVYMmZnNEVHR3puRkRCV3paUQ?oc=5",
+      "date": "Mon, 07 Dec 2026 05:11:20 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2682,31 +2784,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-07",
   "sent_articles": [
-    {
-      "url": "https://www.imaeil.com/page/view/2026112313563176624",
-      "title": "경북 영천시 추진 K-팝 돔 공연장, 민간투자 유치가 성패 가른다",
-      "date": "Mon, 23 Nov 2026 14:47:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=240287",
-      "title": "엘앤에프 2.04% 하락…3분기 매출 8744억원·적자 지속",
-      "date": "Mon, 23 Nov 2026 14:38:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=240284",
-      "title": "포스코 퓨처엠 3.57% 하락…3분기 영업이익 821억원",
-      "date": "Mon, 23 Nov 2026 14:36:00 +0900"
-    },
-    {
-      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003287085&CMPT_CD=P0010",
-      "title": "추락, 낙오, 퇴행, 도주... 청년 눈에 비친 우리 현실",
-      "date": "Mon, 23 Nov 2026 14:31:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6362926",
-      "title": "iM금융>엘앤에프>트리니티항공>이수페타시스…매출액 증가 '상위'",
-      "date": "Mon, 23 Nov 2026 14:28:00 +0900"
-    },
     {
       "url": "https://www.newsis.com/view/NISX20261123_0003878639",
       "title": "김포· 포항 에 취약 노동자 '무료 건강상담센터' 신설",
@@ -7281,6 +7358,36 @@
       "url": "https://www.idaegu.com/news/articleView.html?idxno=667557",
       "title": "[ 대구 일보 인터뷰] 남한수 김천버스 노조위원장 \"단돈 800원에도 해고당...",
       "date": "Mon, 07 Dec 2026 13:10:00 +0900"
+    },
+    {
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61466",
+      "title": "국세청 , `26년 하반기 서기관 승진 인사 …40명 내외 선발한다",
+      "date": "Mon, 07 Dec 2026 14:34:00 +0900"
+    },
+    {
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123188",
+      "title": "대구·경북 138개사 '수출의 탑' 수상…지난해보다 16개사 늘어",
+      "date": "Mon, 07 Dec 2026 14:54:00 +0900"
+    },
+    {
+      "url": "https://www.vegannews.co.kr/news/article.html?no=417897",
+      "title": "NH투자증권, 에코프로 비엠 목표가 12만5000원으로 하향",
+      "date": "Mon, 07 Dec 2026 14:46:00 +0900"
+    },
+    {
+      "url": "http://www.breaknews.com/1257347",
+      "title": "iM뱅크 , 에너지 절감 실적 따라 최고 연 8% 금리 제공하는 ‘e에너지 적...",
+      "date": "Mon, 07 Dec 2026 14:44:00 +0900"
+    },
+    {
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243517",
+      "title": "포스코퓨처엠 17만3700원으로 내려…3분기 영업이익은 821억원",
+      "date": "Mon, 07 Dec 2026 14:40:00 +0900"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092182",
+      "title": "상주시, 출향·지역 기업 인 교류 확대…지역경제 활성화 모색",
+      "date": "Mon, 07 Dec 2026 15:00:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7316,7 +7423,8 @@
     "2026-12-02": 10,
     "2026-12-03": 6,
     "2026-12-04": 8,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-07": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
