@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.etoday.co.kr/news/view/2651670": "2026-11-23T13:02:12.852862+09:00",
-    "https://www.tbc.co.kr/news/view?pno=20261123090017AE08980&id=213663": "2026-11-23T13:02:12.852862+09:00",
-    "https://news.bbsi.co.kr/news/articleView.html?idxno=4120181": "2026-11-23T13:02:12.852862+09:00",
-    "https://www.kizmom.com/news/articleView.html?idxno=114150": "2026-11-23T13:02:12.852862+09:00",
-    "https://www.joongdo.co.kr/web/view.php?key=20261123010007583": "2026-11-23T13:02:12.852862+09:00",
-    "https://www.tournews21.com/news/articleView.html?idxno=149106": "2026-11-23T13:02:12.852862+09:00",
     "http://fpn119.co.kr/259853": "2026-11-23T14:09:19.495994+09:00",
     "https://www.imaeil.com/page/view/2026112313563176624": "2026-11-23T15:09:09.693200+09:00",
     "https://www.job-post.co.kr/news/articleView.html?idxno=240287": "2026-11-23T15:09:09.693200+09:00",
@@ -922,15 +916,13 @@
     "http://www.ktnews.com/news/articleView.html?idxno=150717": "2026-12-07T12:09:24.284217+09:00",
     "https://www.fntimes.com/html/view.php?ud=202612071212492867492587736_18": "2026-12-07T13:06:09.747490+09:00",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVV21ISUxHRVdZaDN5cFRDckhFT212ejd5VE43d3hqQ3NXUUE0TDAwNzR4Tk5vVHFHWFhmSFJKUGhMdThjTmpWNEdJSjliWV9XajYyWFBTV1FaV0RxWEJyeTl5RUtoZFdYbzlweWRrQWU5N2g3cmc?oc=5": "2026-12-07T13:06:09.747490+09:00",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=305373": "2026-12-07T13:06:09.747490+09:00"
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305373": "2026-12-07T13:06:09.747490+09:00",
+    "https://www.taxtimes.co.kr/news/article.html?no=278132": "2026-12-07T14:06:29.097697+09:00",
+    "https://www.imaeil.com/page/view/2026120712504270064": "2026-12-07T14:06:29.097697+09:00",
+    "https://www.ajunews.com/view/20261207130324412": "2026-12-07T14:06:29.097697+09:00",
+    "https://www.idaegu.com/news/articleView.html?idxno=667557": "2026-12-07T14:06:29.097697+09:00"
   },
   "titles": {
-    "6f28efd3b461edeb884f44c266c7603f1033765d96fc1a9f884a4aa219dc6f71": "2026-11-23T13:02:12.852862+09:00",
-    "75f09beaf1d4911b9828a1652e96426ef311bb00631f6317f1df1c2f510326c8": "2026-11-23T13:02:12.852862+09:00",
-    "a7686730def55e66884274505fab75945cc3559e7a2cdd0ba6f999c69be2840f": "2026-11-23T13:02:12.852862+09:00",
-    "2b39b355d808c443103e08ed5b3b82a3f54c66d51fa04059b0296b3167247379": "2026-11-23T13:02:12.852862+09:00",
-    "7dcae78097476e2cbedd2e6aaac1d6420e598ae586935bf6bb4479a3a524dc40": "2026-11-23T13:02:12.852862+09:00",
-    "93f358adc69e712b8fde1e4b41a6a2f2a3957664d869a16a535eda2d3de00d03": "2026-11-23T13:02:12.852862+09:00",
     "6f573d198a70ba501dfc2a9ca3ca3a7f4547d9963b0edba6ff530d82b08d107e": "2026-11-23T14:09:19.495994+09:00",
     "0e689c5ab7e2b542c0e658f5558ad61eb62c00ced6e8dcd2213cad2f5d9fa4ca": "2026-11-23T15:09:09.693200+09:00",
     "7f2de4b3eced689e7a68d0da66b5d0ac09d6f2cb90fee10b6ad278b3af45cde8": "2026-11-23T15:09:09.693200+09:00",
@@ -1847,7 +1839,11 @@
     "683e49418dc778d28374647f4cc08e81f9408f5066c8bfa09a4dd38fd219d4d2": "2026-12-07T12:09:24.284217+09:00",
     "49b1959f53e2624db181e9ff9cd18fbd6048f9d41c241164577fde140efb4f9d": "2026-12-07T13:06:09.747490+09:00",
     "092388b08ce328c589a17e68bd341549a8bff30539b5646c6aa6a4c1140ba0eb": "2026-12-07T13:06:09.747490+09:00",
-    "e1e5d4d20de3db9f87770a8edfb52b237596ccc376d7c8ca832851b71217174a": "2026-12-07T13:06:09.747490+09:00"
+    "e1e5d4d20de3db9f87770a8edfb52b237596ccc376d7c8ca832851b71217174a": "2026-12-07T13:06:09.747490+09:00",
+    "ecadf553373cc303c2b2bea89a73f22f091ac56a2c81eb92a9f005061221f5ad": "2026-12-07T14:06:29.097697+09:00",
+    "f3cd296113496c7925fd5049a5cc81ed3ea73206f05c6f9a03854d374c742f2c": "2026-12-07T14:06:29.097697+09:00",
+    "5d186493e27e1ee0f2b9eee064c61ac476949e12e2aad6f51ccc8b342ea1bdd3": "2026-12-07T14:06:29.097697+09:00",
+    "3fae124b066ac99e04c128aca8639abce5302b5f1ea7a1d5e86611b3df139223": "2026-12-07T14:06:29.097697+09:00"
   },
   "pending": {},
   "ai": {
@@ -2615,6 +2611,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026120712504270064": {
+      "title": "경북 영천시-코레일 영천역, 철도·대중교통 연계 및 교통편의 제고 MOU",
+      "summary": "경북 영천시와 한국철도공사(코레일) 영천역은 4일 철도와 지역 대중교통의 연계 체계 강화와 이용객들의 교통편의 제고를 위한 업무협약( MOU )을 체결했다. 두 기관은 MOU 를 통해 ▷영천역 환승센터 구축사업 추진 협조...",
+      "url": "https://www.imaeil.com/page/view/2026120712504270064",
+      "date": "Mon, 07 Dec 2026 13:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261207130324412": {
+      "title": "울릉군, 민선 9기 행정조직 대수술 추진…공항도시과·통합민원실 신설",
+      "summary": "[사진=울릉군] 경북 울릉군이 울릉공항 개항과 100만 관광 시대에 대비하고 군민 중심의 행정서비스를... 재난안전과 중대재해 예방 기능을 통합하고 비시설 부서가 추진하던 10억원 이상 대규모 건립 ·조성사업의 시공과...",
+      "url": "https://www.ajunews.com/view/20261207130324412",
+      "date": "Mon, 07 Dec 2026 13:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.taxtimes.co.kr/news/article.html?no=278132": {
+      "title": "국세청 , 내년 6급 이하 정기전보 1월15일 단행",
+      "summary": "관서·부서 배치 1월5일·8일 각각 발표 본청 전입 국세경력 3년→2년 완화 등 유입 경로 확대 격무·성과·돌봄 공무원 우대 강화…조사국 승진자·재산분야 경력자 배치 조정 내년도 국세청 6급 이하 정기전보 인사 가...",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278132",
+      "date": "Mon, 07 Dec 2026 13:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.idaegu.com/news/articleView.html?idxno=667557": {
+      "title": "[ 대구 일보 인터뷰] 남한수 김천버스 노조위원장 \"단돈 800원에도 해고당...",
+      "summary": "특히 그는 사측이 내놓은 해명 에 대해 강한 불신을 드러냈다. 김천버스 측이 시중가보다 ℓ당 최고 200원... 이를 막기 위해 남 위원장은 김천시와 시의회, 그리고 수사기관을 향한 명확한 요구 사항을 제시했다. 그는 \"경찰과...",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667557",
+      "date": "Mon, 07 Dec 2026 13:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2634,11 +2682,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-07",
   "sent_articles": [
-    {
-      "url": "http://fpn119.co.kr/259853",
-      "title": "경북 칠곡군 공장 화재 … 재산피해 5천만원",
-      "date": "Mon, 23 Nov 2026 13:02:00 +0900"
-    },
     {
       "url": "https://www.imaeil.com/page/view/2026112313563176624",
       "title": "경북 영천시 추진 K-팝 돔 공연장, 민간투자 유치가 성패 가른다",
@@ -7218,6 +7261,26 @@
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305373",
       "title": "[인사] 이수 그룹, '성과 입증·성장 잠재력' 방점…주봉진·최재훈 대표...",
       "date": "Mon, 07 Dec 2026 12:16:00 +0900"
+    },
+    {
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278132",
+      "title": "국세청 , 내년 6급 이하 정기전보 1월15일 단행",
+      "date": "Mon, 07 Dec 2026 13:28:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026120712504270064",
+      "title": "경북 영천시-코레일 영천역, 철도·대중교통 연계 및 교통편의 제고 MOU",
+      "date": "Mon, 07 Dec 2026 13:56:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261207130324412",
+      "title": "울릉군, 민선 9기 행정조직 대수술 추진…공항도시과·통합민원실 신설",
+      "date": "Mon, 07 Dec 2026 13:12:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667557",
+      "title": "[ 대구 일보 인터뷰] 남한수 김천버스 노조위원장 \"단돈 800원에도 해고당...",
+      "date": "Mon, 07 Dec 2026 13:10:00 +0900"
     }
   ],
   "brief_articles": [
