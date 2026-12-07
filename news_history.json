@@ -1825,7 +1825,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-11-30": 13,
     "2026-12-01": 15,
     "2026-12-02": 14,
     "2026-12-03": 7,
@@ -1835,19 +1834,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2027474": {
-      "title": "칠곡군, 취·창업 유관기관 일자리 성과보고회서 실적 공유",
-      "summary": "매일 일보 = 이정수 기자 | 칠곡군은 지난 1일 칠곡 상공회의소 대강당에서 '2026년 취·창업 유관기관 일자리... 김 군수는 \"쉽지 않은 고용 여건 속에서도 경북 최고에 이어 전국에서도 칠곡의 일자리 정책을 인정받은 것은...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2027474",
-      "date": "Sun, 06 Dec 2026 01:58:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 18
-    },
     "https://www.news1.kr/local/daegu-gyeongbuk/6377322": {
       "title": "주말 경북 곳곳서 화재 …성주 공장 ·청도·영천 축사 소실",
       "summary": "주말인 5일 오후부터 6일 새벽 사이 경북 성주군과 청도군, 영천시에서 공장 ·축사 화재 가 잇따랐다. 다행히 인명피해는 발생하지 않았다. 6일 경북 소방본부 등에 따르면 전날 오후 7시 24분쯤 성주군 선남면 선원리의...",
@@ -3045,24 +3031,44 @@
       "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.g-enews.com/view.php?ud=202612071943095985fbbec65dfb_1": {
+      "title": "세계 HBI 시장 5~10% 쥔 신설 합작사… 포스코 , 지분 2%로 중동·일 전기로...",
+      "summary": "포스코 가 전 세계 열간성형환원철(HBI) 시장의 5~10%를 차지할 신설 합작법인에 지분 2%를 투자하며 중동... JFE스틸, 포스코 가 HBI 생산·공급 합작투자 계약을 추진한다고 보도했다. 거래가 성사되면 엠스틸이 지분 70...",
+      "url": "https://www.g-enews.com/view.php?ud=202612071943095985fbbec65dfb_1",
+      "date": "Tue, 08 Dec 2026 03:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.vegannews.co.kr/news/article.html?no=418264": {
+      "title": "포스코 홀딩스, 자산 재배치로 2028년 ROIC 5.8% 이상 목표",
+      "summary": "저수익 자산 매각분은 핵심·성장 사업에 재투자 포스코 홀딩스(005490)가 2028년 연결 기준 투하자본이익률(ROIC)을 5.8% 이상으로 높이겠다는 목표를 재확인했다. 포스코 그룹 뉴스룸이 7일 공개한 인터뷰에서 한영아...",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=418264",
+      "date": "Tue, 08 Dec 2026 03:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://www.cstimes.com/news/articleView.html?idxno=730819": "2026-12-07T08:11:16.581973+09:00",
-    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436381": "2026-12-07T08:11:16.581973+09:00",
-    "http://www.consumernews.co.kr/news/articleView.html?idxno=769781": "2026-12-07T08:11:16.581973+09:00",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBITFViZi1MdWtINXF6cERYRmwtLTcxMEloT3lTRzNtWkdVVzV6NTdRcUp0cFU0QkNBaFVoSkFydFdReGt3Nnhrb0VEUUFhUGx0VklVZjV2OWhtU0hoR0c1Wlh5SnhPVkNnUUFqSzVsSllhdw?oc=5": "2026-12-07T08:11:16.581973+09:00",
-    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2404150": "2026-12-07T08:11:16.581973+09:00"
+    "https://www.vegannews.co.kr/news/article.html?no=418264": "2026-12-08T08:09:27.829147+09:00",
+    "https://www.g-enews.com/view.php?ud=202612071943095985fbbec65dfb_1": "2026-12-08T08:09:27.829147+09:00"
   },
   "brief_titles": {
-    "0ba2ab3d031c3cc33371b40ef236db450b91677b7d8c7357829a97c1feeeef2c": "2026-12-07T08:11:16.581973+09:00",
-    "1b49f72eed589e0a66c254046d5f2e3b995589d3363b713082a7dc3942616b93": "2026-12-07T08:11:16.581973+09:00",
-    "914832c6bd5ad5c482fad46b6c013c48a3e2e5161ddb8af78e2bedc5ecefdd04": "2026-12-07T08:11:16.581973+09:00",
-    "fb2d48e525d8c87c1e1b1cb7b5b0bd61edb9e25cecf700a0ef478c6c227465aa": "2026-12-07T08:11:16.581973+09:00",
-    "c7c308493740dd63cab48017658ba648a19849970f9a3989596a5d5fe10bda9a": "2026-12-07T08:11:16.581973+09:00"
+    "fd83309f1bfcfe0bcae1a0679540256686b0f4ec6f8afa81a871587dcaddb00d": "2026-12-08T08:09:27.829147+09:00",
+    "97ba050199f8a00a00efdc2a434485139b3878421f6b02692c0b791117bad0b2": "2026-12-08T08:09:27.829147+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-07",
+  "brief_date": "2026-12-08",
   "sent_articles": [
     {
       "url": "https://www.sidae.com/article/2026112408293785399",
@@ -7617,33 +7623,17 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=730819",
-      "title": "한수원, 내년 봄철 산불 대비 전 사업장 항공살포 확대…고리원전서 첫...",
-      "date": "Sun, 06 Dec 2026 23:12:00 +0900"
+      "url": "https://www.vegannews.co.kr/news/article.html?no=418264",
+      "title": "포스코 홀딩스, 자산 재배치로 2028년 ROIC 5.8% 이상 목표",
+      "date": "Tue, 08 Dec 2026 03:20:00 +0900"
     },
     {
-      "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436381",
-      "title": "한국가스공사 , '신인 이주영 데뷔전 18점 폭발' 앞세워 선두 삼성 격파...",
-      "date": "Sun, 06 Dec 2026 23:02:00 +0900"
-    },
-    {
-      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769781",
-      "title": "두산건설 도시정비 수주 2.4배 껑충, 6조 클럽 눈앞... 포스코 이앤씨·대...",
-      "date": "Mon, 07 Dec 2026 06:10:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITFViZi1MdWtINXF6cERYRmwtLTcxMEloT3lTRzNtWkdVVzV6NTdRcUp0cFU0QkNBaFVoSkFydFdReGt3Nnhrb0VEUUFhUGx0VklVZjV2OWhtU0hoR0c1Wlh5SnhPVkNnUUFqSzVsSllhdw?oc=5",
-      "title": "[iM뱅크] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제 공동실증 참여·음성송금 서비스 출시 - 웹이코노미",
-      "date": "Sun, 06 Dec 2026 15:28:05 GMT"
-    },
-    {
-      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2404150",
-      "title": "[ iM뱅크 ] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제...",
-      "date": "Mon, 07 Dec 2026 00:28:00 +0900"
+      "url": "https://www.g-enews.com/view.php?ud=202612071943095985fbbec65dfb_1",
+      "title": "세계 HBI 시장 5~10% 쥔 신설 합작사… 포스코 , 지분 2%로 중동·일 전기로...",
+      "date": "Tue, 08 Dec 2026 03:26:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-11-30": 10,
     "2026-12-01": 9,
     "2026-12-02": 10,
     "2026-12-03": 6,
