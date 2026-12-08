@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzV2bkRxalJlNnlDNjNUQnFKbXBpcm4wWk90MFM1OEIyVWR5X1FUTVcwMVZVdGRsSGdGanJfcXl2bTNnOVR0OFdBRGN6aTZYWmswZlJqaFNQN0RERGN6VzRpSF9fdU5wbmVTTmQ3SFBuUTB2dEhoYjdiQmx1ZFRvNkV4U0p6T1NnSVh6Wlk3XzdCaUhxdUZtRGdxOA?oc=5": "2026-11-24T21:08:21.123982+09:00",
     "https://www.vegannews.co.kr/news/article.html?no=410598": "2026-11-24T22:09:46.781450+09:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZThEZ3psdjl1MUhrRTNST1cxbUlsd1lJQ2IyendNeXhhMGx1TkNTZUs1dVliVWlwaWlpYVZXN2s3cnp6b1lDR2dCa1Rla0NDNENjbHk3Z3RuRnhpRUpRcFZkQkxXQQ?oc=5": "2026-11-25T09:07:57.595460+09:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RSXZwQVBQeFc2aGotbHpBUnJBV3hfYnJ4YjZKT2duVExhV2lNQzdYTU5UWkRZNy02eTVqNlgwNDdTMy1TMlVMT0daUFluaTREZng0?oc=5": "2026-11-25T09:07:57.595460+09:00",
@@ -880,10 +879,11 @@
     "https://www.yeongnam.com/web/view.php?key=20261208029515520": "2026-12-08T20:10:04.187264+09:00",
     "https://biz.heraldcorp.com/article/10963092?ref=naver": "2026-12-08T20:10:04.187264+09:00",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5": "2026-12-08T20:10:04.187264+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563": "2026-12-08T21:09:56.719652+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563": "2026-12-08T21:09:56.719652+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567695": "2026-12-08T22:09:15.752703+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567734": "2026-12-08T22:09:15.752703+09:00"
   },
   "titles": {
-    "09e5eb4e9b14587ec1d673ca313d8a3d4b54788bad105ff0a9698e22bd0f9117": "2026-11-24T21:08:21.123982+09:00",
     "b49e8211dc19db66aa0d99b7b09ac2d6c96cf1e1c560cfd4ff3c4a8145cfb23d": "2026-11-24T22:09:46.781450+09:00",
     "99f1aca19b05c695eb8ca54480306d807b58c39753a0f967fac0cd17c3c1b9cd": "2026-11-25T09:07:57.595460+09:00",
     "bebed84661e919023c422ccb14980456823042958e4fb183b0de2df465a2e8f2": "2026-11-25T09:07:57.595460+09:00",
@@ -1763,7 +1763,9 @@
     "d0c72a14ec255b7bbbed8daf956c3f1639a53c76290a8b158585074e1d200414": "2026-12-08T20:10:04.187264+09:00",
     "c06975c35c0fe761120af832c89e0227e5ae310bb40712863b91e07a866e7fbd": "2026-12-08T20:10:04.187264+09:00",
     "167f4900e98707d54648e72997ee72469bc0c67ee154e7c9b587cd0a73a9b8cd": "2026-12-08T20:10:04.187264+09:00",
-    "f530b8ba36ff730521b760a6c91c876f75e0d7feadd87488a24e514ff9311e97": "2026-12-08T21:09:56.719652+09:00"
+    "f530b8ba36ff730521b760a6c91c876f75e0d7feadd87488a24e514ff9311e97": "2026-12-08T21:09:56.719652+09:00",
+    "6bb5b9ef67d41cda81fd676aedd80f7d741e1eeca667edbf9f0f81b561a0f43d": "2026-12-08T22:09:15.752703+09:00",
+    "156ec14ab761aec06a50c38771454e23296d4b2f343ea3c3361ab3f9bdc30a1e": "2026-12-08T22:09:15.752703+09:00"
   },
   "pending": {},
   "ai": {
@@ -1777,32 +1779,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567510": {
-      "title": "수출 1조 달러 시대…대구·경북 138개사 '수출탑' 수상",
-      "summary": "대구에서는 주식회사 티에이치엔(대표 채승훈) 8억 달러, 대구텍 유한책임회사(대표 한현준) 5억 달러, 삼보모터스 주식회사(대표 이재하) 2억 달러, (주)리만코리아(대표 황영수) 7천만 달러, 농업회사법인(주)영풍(대표...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567510",
-      "date": "Sun, 06 Dec 2026 21:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5": {
-      "title": "iM뱅크(아이엠뱅크), \" 사랑의 급식차 후원 및 결식위기 아동 도시락 지원 \" 행사 개최 !! - 내외일보",
-      "summary": "iM뱅크(아이엠뱅크), \" 사랑의 급식차 후원 및 결식위기 아동 도시락 지원 \" 행사 개최 !! 내외일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5",
-      "date": "Sun, 06 Dec 2026 12:19:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크, 아이엠뱅크",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2404150": {
       "title": "[ iM뱅크 ] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제...",
       "summary": "iM뱅크 가 연말 본점 경관조명 행사 비용을 사회공헌사업으로 전환해 결식위기 아동과 지역사회 취약계층 지원에 나섰다. 6일 은행권에 따르면 iM뱅크 는 금융권 공동 AI 에이전트 결제 실증사업에 참여하는 한편...",
@@ -3402,6 +3378,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567695": {
+      "title": "포항 구룡포 '해녀마당' 준공...해녀의 삶에 복지·관광 더한다",
+      "summary": "포항 시 남구 구룡포 해녀들이 '해녀복지비즈니스타운' 시설을 관람하고 있다. 평생 바다를 삶의 터전으로... 지난 2023년부터 총사업비 55억원을 투입해 연면적 767.57㎡, 지하 1층·지상 4층 규모로 건립 됐다. 지하 1층에는...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567695",
+      "date": "Tue, 08 Dec 2026 21:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567734": {
+      "title": "구미 보백씨엔에스, 창사 14년 만에 연매출 1천억 돌파 전망",
+      "summary": "8일 구미시에 따르면 ㈜보백씨엔에스는 2023년 구미시· 경북 도와 1천억원 규모의 투자협약 을 체결한 이후 생산시설 확충과 사업영역 확대를 추진해 올해 매출 1천160억원을 달성할 것으로 전망된다. 창사 14년 만에...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567734",
+      "date": "Tue, 08 Dec 2026 21:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3415,11 +3417,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-08",
   "sent_articles": [
-    {
-      "url": "https://www.vegannews.co.kr/news/article.html?no=410598",
-      "title": "에코프로 비엠, 인도네시아 제련소 투자 싱가포르 법인으로 변경",
-      "date": "Tue, 24 Nov 2026 21:28:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZThEZ3psdjl1MUhrRTNST1cxbUlsd1lJQ2IyendNeXhhMGx1TkNTZUs1dVliVWlwaWlpYVZXN2s3cnp6b1lDR2dCa1Rla0NDNENjbHk3Z3RuRnhpRUpRcFZkQkxXQQ?oc=5",
       "title": "구미시‧구미전자정보기술원, 구미국가산업단지 8개사에 스마트 안전솔루션 보급 - 데일리대구경북뉴스",
@@ -7814,6 +7811,16 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563",
       "title": "\"AI 시티 대변신 대구 에 투자 확대해달라\"",
       "date": "Tue, 08 Dec 2026 20:26:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567695",
+      "title": "포항 구룡포 '해녀마당' 준공...해녀의 삶에 복지·관광 더한다",
+      "date": "Tue, 08 Dec 2026 21:34:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567734",
+      "title": "구미 보백씨엔에스, 창사 14년 만에 연매출 1천억 돌파 전망",
+      "date": "Tue, 08 Dec 2026 21:34:00 +0900"
     }
   ],
   "brief_articles": [
