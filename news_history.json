@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rM3hEOWNDS05tQm1DaHFRWk9DTzRzNUkyWVlKVFoycnIyV1o3MEd1d0xvblhjUEZ5cFdzdHFLalhfUFRaamVpcmJqdHNCUkxIc2I3dF9yeFk?oc=5": "2026-11-24T13:09:24.541156+09:00",
-    "https://news.tf.co.kr/read/national/2392659.htm": "2026-11-24T13:09:24.541156+09:00",
-    "https://www.apnews.kr/news/articleView.html?idxno=3053473": "2026-11-24T13:09:24.541156+09:00",
-    "https://www.updownnews.co.kr/news/articleView.html?idxno=319723": "2026-11-24T13:09:24.541156+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=561893": "2026-11-24T14:08:57.317830+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2022591": "2026-11-24T14:08:57.317830+09:00",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065586284860742": "2026-11-24T14:08:57.317830+09:00",
@@ -891,13 +887,11 @@
     "https://www.joongang.co.kr/article/25485587": "2026-12-08T12:09:30.946387+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512037": "2026-12-08T13:09:06.204969+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6379644": "2026-12-08T13:09:06.204969+09:00",
-    "https://www.etoday.co.kr/news/view/2658208": "2026-12-08T13:09:06.204969+09:00"
+    "https://www.etoday.co.kr/news/view/2658208": "2026-12-08T13:09:06.204969+09:00",
+    "https://www.theguru.co.kr/news/article.html?no=110742": "2026-12-08T14:02:06.892847+09:00",
+    "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/": "2026-12-08T14:02:06.892847+09:00"
   },
   "titles": {
-    "7a36e85d9d8ff60c16d02841cd76e40ec1ea081df92522c55c837bff0f99930f": "2026-11-24T13:09:24.541156+09:00",
-    "382d6e1e964b77545480af007778489d684e87a85dbbaba62a3a7992efc5c514": "2026-11-24T13:09:24.541156+09:00",
-    "89a1b3b77312263918ac1f2bc24c0c5ee7f7467fc5694d4ad45c96b1204a40c5": "2026-11-24T13:09:24.541156+09:00",
-    "45a463cceac7006805f26caddb7405e0fa3cd4603eda3826c290d6a78bd31ecd": "2026-11-24T13:09:24.541156+09:00",
     "b5362b26e06c6ef65ee3ade7f86f946c2d8294f1b7ec40eaed14cf35a9de9dee": "2026-11-24T14:08:57.317830+09:00",
     "cdd060ea665266a26d9b69f8cbb24a566bda78cdc719b45652df9dd26f09ac7d": "2026-11-24T14:08:57.317830+09:00",
     "bc2dfc6d859e2f68fe51c99583c1c2318ac140aed4411650b37483fff17d4858": "2026-11-24T14:08:57.317830+09:00",
@@ -1785,7 +1779,9 @@
     "80fdd57b3f5a8f0ff451f7633c4b245d87d07081ace9f1d1cfc14acbf2d64f18": "2026-12-08T12:09:30.946387+09:00",
     "5dbf7d4de270cd2b95559b9d14074e639c3eeea7977a3f329b3ab98e7cf2a0ac": "2026-12-08T13:09:06.204969+09:00",
     "4bb6d8f6c581b7020053ee24451b2e50d4fa43c5a782deb6199b73e87f1b4ec2": "2026-12-08T13:09:06.204969+09:00",
-    "40d8ead1d691e7955110de4c925454f59f20bdce0b55f20b15eba196ebe26794": "2026-12-08T13:09:06.204969+09:00"
+    "40d8ead1d691e7955110de4c925454f59f20bdce0b55f20b15eba196ebe26794": "2026-12-08T13:09:06.204969+09:00",
+    "490c27ed2cf52b7b6dba3588e38690255b93e869b4d95bec5c38cdb8d92a9291": "2026-12-08T14:02:06.892847+09:00",
+    "8b09e83d65792fbd53e05ec20a084985c64264a34677f171034252c61b82bdc5": "2026-12-08T14:02:06.892847+09:00"
   },
   "pending": {},
   "ai": {
@@ -1795,36 +1791,10 @@
     "2026-12-04": 8,
     "2026-12-05": 1,
     "2026-12-07": 5,
-    "2026-12-08": 2
+    "2026-12-08": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.pressman.kr/news/articleView.html?idxno=104844": {
-      "title": "쿠팡 물류투자, 대구· 경북 생산유발 7763억원…지역경제 새 성장축으로",
-      "summary": "경북 물류시설의 월평균 직원 수는 약 5612명, 연간 직원 급여는 약 1613억원으로 집계됐다. 대구 풀필먼트센터가 자리한 달성군 구지면에서도 2022년부터 2023년까지 보관·창고업 종사자 수가 624명 증가했다. 시설 건립 에...",
-      "url": "https://www.pressman.kr/news/articleView.html?idxno=104844",
-      "date": "Sun, 06 Dec 2026 13:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.imaeil.com/page/view/2026120418215608028": {
-      "title": "대구 동구체육회장 횡령 혐의 벌금 500만원 약식명령…7일 이내 정식재...",
-      "summary": "4일 대구 동구체육회 등에 따르면 대구 지방법원은 업무상횡령 혐의 로 약식기소된 송 회장에게 이날 벌금 500만원의 약식명령을 내렸다. 동구체육회가 지난 7월 송 회장을 공금 유용 등 횡령 혐의 로 경찰에 고발한 것에...",
-      "url": "https://www.imaeil.com/page/view/2026120418215608028",
-      "date": "Sun, 06 Dec 2026 13:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091856": {
       "title": "영천시, 영천역 환승센터 설계비 국비 1억원 확보…2030년 준공 목표",
       "summary": "경북 영천시가 철도와 버스, 택시 등 다양한 교통수단을 연계하는 영천역 환승센터 건립 사업에 본격 착수한다. 영천시는 2027년도 정부예산에 영천역 환승센터 건립 을 위한 실시설계 용역비 1억원이 최종 반영됐다고 6일...",
@@ -3099,6 +3069,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/": {
+      "title": "추경호 대구 시장, SK에 투자 요청…최태원 회장과 경제 간담회",
+      "summary": "최 회장이 지난 2024년 대구 를 찾았을 때 당시 홍준표 대구 시장은 SK그룹에 데이터센터 건립 등을 포함한 투자 건의서를 전달하며 지역 투자를 요청했다. 다만 사업 추진 과정에서 토지 계약 등이 지연되며 구체적 투자로...",
+      "url": "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/",
+      "date": "Tue, 08 Dec 2026 13:21:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.theguru.co.kr/news/article.html?no=110742": {
+      "title": "판가 오르고 시너지↑… 포스코 인터 인니 팜유 법인 SGRO '실적 훈풍'",
+      "summary": "1~3분기 매출·순이익 8%대 성장 비료 공동구매·정제공장 가동률 확대 추진 포스코 인터내셔널이... 팜유 원유(CPO) 평균판매가격 상승과 생산 효율 개선이 실적을 뒷받침한 가운데 포스코 인터내셔널과의 법인...",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110742",
+      "date": "Tue, 08 Dec 2026 13:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3112,56 +3108,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-08",
   "sent_articles": [
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=561893",
-      "title": "대구동구문화재단· 삼보모터스 , 문화예술 교류 업무협약",
-      "date": "Tue, 24 Nov 2026 13:50:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2022591",
-      "title": "경주시, 근로자·주민 위한 외동 산업단지 복합문화센터 준공",
-      "date": "Tue, 24 Nov 2026 13:56:00 +0900"
-    },
-    {
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065586284860742",
-      "title": "포스코 이앤씨, 도시정비 2년 연속 5조원대 수주…'리모델링 1위' 저력 발...",
-      "date": "Tue, 24 Nov 2026 13:56:00 +0900"
-    },
-    {
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=281034",
-      "title": "포스코 노사 재교섭 20분 만에 결렬... 노조 17일 서울 상경투쟁 예고",
-      "date": "Tue, 24 Nov 2026 13:54:00 +0900"
-    },
-    {
-      "url": "https://www.kbmaeil.com/article/20261124500130",
-      "title": "에스 포항 병원, 라오스 미타팝 병원과 업무협약( MOU ) 체결",
-      "date": "Tue, 24 Nov 2026 13:54:00 +0900"
-    },
-    {
-      "url": "https://news.tf.co.kr/read/economy/2392716.htm",
-      "title": "한수원 사내 AI '하이누리' 활용 강화…네이버클라와 MOU",
-      "date": "Tue, 24 Nov 2026 13:54:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=240555",
-      "title": "에코프로 비엠 10.45% 상승해 8만7700원…실적과 사업 변수 점검",
-      "date": "Tue, 24 Nov 2026 13:52:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5087121",
-      "title": "경산시, 내년도 예산 1조5277억원 편성…민생·안전·미래 산업 중점 투자",
-      "date": "Tue, 24 Nov 2026 13:30:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RUm5lU1Rpc21RNEpIQmZOZ3dOMXNmbzJNZE5wLVBKa2hjdzNsYTM2QUl5d2pPOVRLWDFZbG95WV91cFNKbHJNczRqNmM1M2U1MFFGbEhib0pGY3I4bUI2XzAwQmxDUQ?oc=5",
-      "title": "영주 풍기인삼, 홍삼 8톤 홍콩 수출…해외시장 공략 박차 - 데일리대구경북뉴스",
-      "date": "Tue, 24 Nov 2026 04:27:36 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuczFEWnU2NERSRUs1eDgxOW1BaVhXUlljM21FbDVIQlczdnB0SldITFhkeEFZUzBNb21HU09BYkFTR1BWdWdVcnBIeWN4RmtEWmJSUTJiSkw?oc=5",
-      "title": "상주시, '통합청사 건립 제3차 시민토론회' 개최 - 경북신문",
-      "date": "Tue, 24 Nov 2026 04:07:28 GMT"
-    },
     {
       "url": "https://www.wikitree.co.kr/articles/1177244",
       "title": "[경북시군소식]'경주 외동산단 복합문화센터 준공' 등",
@@ -7551,6 +7497,16 @@
       "url": "https://www.etoday.co.kr/news/view/2658208",
       "title": "포항시 영일만4산단 광업권 소송 최종 승소…40억 예산 절감",
       "date": "Tue, 08 Dec 2026 12:04:00 +0900"
+    },
+    {
+      "url": "https://www.theguru.co.kr/news/article.html?no=110742",
+      "title": "판가 오르고 시너지↑… 포스코 인터 인니 팜유 법인 SGRO '실적 훈풍'",
+      "date": "Tue, 08 Dec 2026 13:22:00 +0900"
+    },
+    {
+      "url": "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/",
+      "title": "추경호 대구 시장, SK에 투자 요청…최태원 회장과 경제 간담회",
+      "date": "Tue, 08 Dec 2026 13:21:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7572,7 +7528,7 @@
     "2026-12-04": 8,
     "2026-12-05": 1,
     "2026-12-07": 5,
-    "2026-12-08": 2
+    "2026-12-08": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
