@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.ziksir.com/news/articleView.html?idxno=154547": "2026-11-24T18:09:49.828617+09:00",
-    "https://www.sisajournal.com/news/articleView.html?idxno=395124": "2026-11-24T18:09:49.828617+09:00",
-    "https://gj.newdaily.co.kr/site/data/html/2026/11/24/2026112450349.html": "2026-11-24T18:09:49.828617+09:00",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=630296": "2026-11-24T18:09:49.828617+09:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1X2NfNTQ4NmF4SkFFMFpKb0RoN3dWZ3Q5aDlLMDBRd3pKQnQ5QW1fdUk5bFpVb0MtV210Q0tYZ3pKUjZ0Y2V1dDhpMVpxdmszbTBF?oc=5": "2026-11-24T18:09:49.828617+09:00",
     "https://www.impacton.net/news/articleView.html?idxno=30811": "2026-11-24T19:09:20.122992+09:00",
     "http://www.breaknews.com/1253570": "2026-11-24T19:09:20.122992+09:00",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241322054820370": "2026-11-24T19:09:20.122992+09:00",
@@ -882,14 +877,11 @@
     "https://www.etnews.com/20261208000462": "2026-12-08T18:02:02.692971+09:00",
     "https://www.kbmaeil.com/article/20261208500602": "2026-12-08T18:02:02.692971+09:00",
     "https://www.sedaily.com/article/20124216?ref=naver": "2026-12-08T18:02:02.692971+09:00",
-    "https://www.yna.co.kr/view/AKR20261208156100053?input=1195m": "2026-12-08T18:02:02.692971+09:00"
+    "https://www.yna.co.kr/view/AKR20261208156100053?input=1195m": "2026-12-08T18:02:02.692971+09:00",
+    "https://www.mhns.co.kr/news/articleView.html?idxno=772076": "2026-12-08T19:04:12.420973+09:00",
+    "https://www.eroun.net/news/articleView.html?idxno=98161": "2026-12-08T19:04:12.420973+09:00"
   },
   "titles": {
-    "641d64a4f93762147eed65912d6577324dad80212e8ecd9eda195061403555d4": "2026-11-24T18:09:49.828617+09:00",
-    "2dbd7512de02a63b7e06a38846062f7eff26a334dd97729ef04c412358c7fc96": "2026-11-24T18:09:49.828617+09:00",
-    "2296004d5db265daf4aed32a72b7ef94b7b64c82ce73954c5c39b9d1ca445164": "2026-11-24T18:09:49.828617+09:00",
-    "fdb9369a57e70d67af70d9ccc2f4b4e20af3ba890b802fa2481d502704d07a19": "2026-11-24T18:09:49.828617+09:00",
-    "c44efd95979d5b506b4452b0504d1a4a0a4d48e7a227103e4643ac575ec5e5db": "2026-11-24T18:09:49.828617+09:00",
     "ea7487fec04ddae459b6106d0893071565f88ea038de8dc462f8e395918eedaa": "2026-11-24T19:09:20.122992+09:00",
     "5f120428a0852ec68a5d929c65d8104d656dfef317b24af03f71b44f7ea36eb2": "2026-11-24T19:09:20.122992+09:00",
     "5a858694fb3a24f9c058ffcee6f76beec3eae521c8ce89f54520622f54719d96": "2026-11-24T19:09:20.122992+09:00",
@@ -1767,7 +1759,9 @@
     "70720e6d75530c7d15b029636ca3b5dbe9526fecb20dd8ea9c8872e8b87c2615": "2026-12-08T18:02:02.692971+09:00",
     "95394cf599f34ba7db0ddd10e434c0524ab7d0b41e59a4b51899642b14fef6fe": "2026-12-08T18:02:02.692971+09:00",
     "f82d1e657b96710c3cb6011e57e8144715076d6bf891c65faa8be5e654bd0207": "2026-12-08T18:02:02.692971+09:00",
-    "c24d47bcfb9b379dc98bff28a2434d33d2e767d2f65fb596d8c217a5f2973579": "2026-12-08T18:02:02.692971+09:00"
+    "c24d47bcfb9b379dc98bff28a2434d33d2e767d2f65fb596d8c217a5f2973579": "2026-12-08T18:02:02.692971+09:00",
+    "ba4f2311290862e909e196f20c8b92b7273b7d5d8ee0ea692c1797c5a54db496": "2026-12-08T19:04:12.420973+09:00",
+    "d53928ee61110643cf2ff3feb552fe999981809d1eff9b0183b9de3354f67fc4": "2026-12-08T19:04:12.420973+09:00"
   },
   "pending": {},
   "ai": {
@@ -1781,32 +1775,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261206500300": {
-      "title": "대구 경북 국비 23조시대 미래 위한 투자로",
-      "summary": "또 포항과 구미의 첨단산업과 국립경국대 의대 건립 , 울릉공항 건설 등 경북 의 미래를 바꿀 수 있는 사업들이 내년에도 계속된다. 적절한 예산 배정을 통해 높은 성과가 나올 수 있도록 하여야 할 것이다. 특히 대구와...",
-      "url": "https://www.kbmaeil.com/article/20261206500300",
-      "date": "Sun, 06 Dec 2026 18:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": {
-      "title": "대구·경북 기업 138곳 '수출의 탑'…지난해보다 16곳 늘어",
-      "summary": "대구텍 도 화신과 같은 5억 달러탑을 받는다. 2억 달러탑에는 대구 삼보모터스와 경북 동원모빌리티·일지테크 등 세 곳이 이름을 올렸다. 경북 원익큐엔씨는 1억 달러탑을 받는다. 7천만 달러탑은 대구 리만코리아와 경북...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287",
-      "date": "Sun, 06 Dec 2026 18:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567510": {
       "title": "수출 1조 달러 시대…대구·경북 138개사 '수출탑' 수상",
       "summary": "대구에서는 주식회사 티에이치엔(대표 채승훈) 8억 달러, 대구텍 유한책임회사(대표 한현준) 5억 달러, 삼보모터스 주식회사(대표 이재하) 2억 달러, (주)리만코리아(대표 황영수) 7천만 달러, 농업회사법인(주)영풍(대표...",
@@ -3302,6 +3270,32 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.mhns.co.kr/news/articleView.html?idxno=772076": {
+      "title": "대구 광역시, 최태원 회장 만나 'AI 중심 산업 대전환' 투자 유치 승부수",
+      "summary": "풍부한 산업 용지를 확보하고 있을 뿐만 아니라, 우수한 인적 자원과 사통팔달의 교통망, 수준 높은 교육·의료 등 정주 여건에서도 탁월한 투자 경쟁력을 갖추고 있다고 소개했다. 특히 대구 · 경북 권 대학에서 매년 2만 3...",
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772076",
+      "date": "Tue, 08 Dec 2026 18:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=98161": {
+      "title": "포항상공회의소, AI 활용해 지역 수출기업 해외 판로 개척 지원 나선다",
+      "summary": "무역·통관 데이터 분석 통한 유망 바이어 발굴 교육 수입기업 검증부터 구매 담당자 접촉까지 실무 중심 이로운넷 = 황지혜 기자 포항상공회의소(회장 나주영) 경북동부FTA통상진흥센터는 8일 포스코 국제관에서...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=98161",
+      "date": "Tue, 08 Dec 2026 18:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3315,26 +3309,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-08",
   "sent_articles": [
-    {
-      "url": "https://www.impacton.net/news/articleView.html?idxno=30811",
-      "title": "【리스크 모니터링】포스코·현대제철 美 제철소 허가 취소 소송, 현대...",
-      "date": "Tue, 24 Nov 2026 18:54:00 +0900"
-    },
-    {
-      "url": "http://www.breaknews.com/1253570",
-      "title": "상주시, 통합청사 건립 제3차 시민토론회 성료",
-      "date": "Tue, 24 Nov 2026 18:36:00 +0900"
-    },
-    {
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241322054820370",
-      "title": "성주군, 호주 무역사절단 파견 성과… MOU 195만 달러 체결",
-      "date": "Tue, 24 Nov 2026 18:22:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmlIMENhLVJ1T1VFUnc0M3Rua29ic3N0QTJYejB6QmFuX2tWckdkNGtIY3J5enZsVi1xVC00UE10T04zV2RjUW5wcExYbk5BT3BTTGxsMG9xOGN3WWJMcDFzeW45T28tUGE0Rk1tSV9uT3NXZVRYQkY4d01CRG14NVN3bUhHWWhtSVcwUll1blFCTDM5X3J2QldPZ3FpRUZ6YUdaWVNwMmpHS3d0cDZNMWV2Qmc?oc=5",
-      "title": "Posco completes $550 million acquisition of U.S. shale gas field - Korea JoongAng Daily",
-      "date": "Tue, 24 Nov 2026 09:44:22 GMT"
-    },
     {
       "url": "https://www.inthenews.co.kr/news/article.html?no=94959",
       "title": "iM뱅크 ‘텐텐통장’ 판매호조…“입출금거래에 국내외 우량주 투자도”",
@@ -7704,6 +7678,16 @@
       "url": "https://www.yna.co.kr/view/AKR20261208156100053?input=1195m",
       "title": "대구 시, 두류공원에 최대 3만명 수용 돔구장 건립 제안서 제출",
       "date": "Tue, 08 Dec 2026 17:01:00 +0900"
+    },
+    {
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772076",
+      "title": "대구 광역시, 최태원 회장 만나 'AI 중심 산업 대전환' 투자 유치 승부수",
+      "date": "Tue, 08 Dec 2026 18:48:00 +0900"
+    },
+    {
+      "url": "https://www.eroun.net/news/articleView.html?idxno=98161",
+      "title": "포항상공회의소, AI 활용해 지역 수출기업 해외 판로 개척 지원 나선다",
+      "date": "Tue, 08 Dec 2026 18:16:00 +0900"
     }
   ],
   "brief_articles": [
