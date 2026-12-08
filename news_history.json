@@ -1,14 +1,5 @@
 {
   "sent": {
-    "https://www.sidae.com/article/2026112408293785399": "2026-11-24T09:08:36.797314+09:00",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507318": "2026-11-24T09:08:36.797314+09:00",
-    "https://www.kukinews.com/article/view/kuk202611240014": "2026-11-24T09:08:36.797314+09:00",
-    "https://biz.heraldcorp.com/article/10946911?ref=naver": "2026-11-24T09:08:36.797314+09:00",
-    "http://www.datanews.co.kr/news/article.html?no=147757": "2026-11-24T09:08:36.797314+09:00",
-    "http://www.press9.kr/news/articleView.html?idxno=86881": "2026-11-24T09:08:36.797314+09:00",
-    "https://thetracker.co.kr/View.aspx?No=4326139": "2026-11-24T09:08:36.797314+09:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GRXRzYVp0amFHdUNJTjFTYlRfTUZQUVVNQVF0eUFQZ2NPaThjN1F3YmQyYzNwT0Jxb2hLYTdPbF9YVFhBUGFUVEM3Xzdfc2EyOEtr?oc=5": "2026-11-24T09:08:36.797314+09:00",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zZXNLenQwQkJsUVItRWpHVkdiLTJPQi1zX215MzhtdzF1UXZwczFibTlxa19VMGVnRXFzNDFFbjA3aDZ1c0pTQ2Y3ckN1UFRGRS1SbHFqTF92dEw5QXR2cUxvQi1NTlpyQmhsQm9QMlM?oc=5": "2026-11-24T09:08:36.797314+09:00",
     "https://www.news1.kr/industry/general-industry/6363687": "2026-11-24T10:03:08.981024+09:00",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4446169": "2026-11-24T10:03:08.981024+09:00",
     "http://amenews.kr/news/view.php?idx=68818": "2026-11-24T10:03:08.981024+09:00",
@@ -910,18 +901,13 @@
     "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00",
     "https://www.kbmaeil.com/article/20261207500267": "2026-12-07T20:09:21.369433+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=563619": "2026-12-07T21:03:37.436465+09:00",
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000794": "2026-12-08T09:08:47.929494+09:00"
+    "https://www.intn.co.kr/news/articleView.html?idxno=3000794": "2026-12-08T09:08:47.929494+09:00",
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html": "2026-12-08T10:02:11.931135+09:00",
+    "https://www.thebigdata.co.kr/view.php?ud=202612080929367567570d99e4c8_23": "2026-12-08T10:02:11.931135+09:00",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511952": "2026-12-08T10:02:11.931135+09:00",
+    "https://www.newspim.com/news/view/20261208000186": "2026-12-08T10:02:11.931135+09:00"
   },
   "titles": {
-    "2abea3c3efabc3befa344fef1b91af0108da3958873f30a8cc1ac5b2a4e825ac": "2026-11-24T09:08:36.797314+09:00",
-    "ad823d1a93175a2ba2ab21051850b5b83e051ddc2fbdb861baeeddea3d5c69d4": "2026-11-24T09:08:36.797314+09:00",
-    "3286d673b4c24ccfae22331a7d4686c387312f66079d9729ce9bc7e327f193d6": "2026-11-24T09:08:36.797314+09:00",
-    "68215ea98c0d5b1e93cda2b399facb8b2aa3393221c704499ca62f96a215b60b": "2026-11-24T09:08:36.797314+09:00",
-    "dfc0a37ac632004e182df0f6ff8966a85ed328905f144c9464b8cb4b970b62fa": "2026-11-24T09:08:36.797314+09:00",
-    "d22f6d3ab6fe08877c978f9794f39a161e9d56e388aeab89b6aa38ec7cdbe747": "2026-11-24T09:08:36.797314+09:00",
-    "3c230e40ad68862de62c854367a82242b93bbe23eafa5c5931cf221059c6ca0c": "2026-11-24T09:08:36.797314+09:00",
-    "13c81625ade5e673648acd5192c09219736954f04d3e1061fc47a69ca63fb665": "2026-11-24T09:08:36.797314+09:00",
-    "06e907790db48f44c9f4bef8fac31f6d90cca5e2d2e31066a7fae6e99ea78fbf": "2026-11-24T09:08:36.797314+09:00",
     "d3ed35e690b33e507c9afe9878a20fa6b47443f92ed2cdf40c1d7c603b9f3177": "2026-11-24T10:03:08.981024+09:00",
     "cf8226ce53103dc40ce11726d9831f98fbcb7f2adb4d09ce225a1757c1729827": "2026-11-24T10:03:08.981024+09:00",
     "056c4caef306864f5385a0a6c6a7c8076195dace642c0e45f50edd79b9bf02cc": "2026-11-24T10:03:08.981024+09:00",
@@ -1823,7 +1809,11 @@
     "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00",
     "b4878d39965695891e65ddf24a799f544c317814641c5fbdc4f05e72fd177a2c": "2026-12-07T20:09:21.369433+09:00",
     "954678ced3f401bb75c59c39d7de1d6bd8b01fc9133f4c6cedd748898b0cbb09": "2026-12-07T21:03:37.436465+09:00",
-    "da0e4ca88821fc0fab6c0152996166b2a07d9fa4e892387d79d14367ed1daba7": "2026-12-08T09:08:47.929494+09:00"
+    "da0e4ca88821fc0fab6c0152996166b2a07d9fa4e892387d79d14367ed1daba7": "2026-12-08T09:08:47.929494+09:00",
+    "5ad1ca674f155f12ba491e3b0d847b5aa3dd71ead8c773ba332d231766527286": "2026-12-08T10:02:11.931135+09:00",
+    "4622d8fd2782406f78065cc964531dcc6d82cc01c310ee1e4a7309fca5e20c91": "2026-12-08T10:02:11.931135+09:00",
+    "3adacefb343dd881642f45cdb30f02926f1e0e791f6568890bc9044405efe624": "2026-12-08T10:02:11.931135+09:00",
+    "db63408b1d028d869beedef2685524a2af8ccf7cf2053cece9dbd75880a126dd": "2026-12-08T10:02:11.931135+09:00"
   },
   "pending": {},
   "ai": {
@@ -1832,7 +1822,8 @@
     "2026-12-03": 7,
     "2026-12-04": 8,
     "2026-12-05": 1,
-    "2026-12-07": 5
+    "2026-12-07": 5,
+    "2026-12-08": 1
   },
   "cursor": 0,
   "archive": {
@@ -3059,6 +3050,58 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html": {
+      "title": "구미 시, 국가산단에 건립 한 이차전지 소재공정지원센터 개소식",
+      "summary": "뉴데일리 이현종 기자 = 경북 구미 시가 8일 전자정보기술원 주관으로 김장호시장과 지역 국회의원을... 이 센터는 산업통상부와 경상북도, 구미 시가 추진하고 GERI가 주관하는 ‘이차전지 육성 거점센터 구축...",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html",
+      "date": "Tue, 08 Dec 2026 09:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newspim.com/news/view/20261208000186": {
+      "title": "드림 씨아이에스 , 글로벌 투자·라이선싱 포럼 성과…\"큐어버스 42억원 규...",
+      "summary": "신약개발 전주기 플랫폼 기업 드림 씨아이에스 가 한국신약개발연구조합(KDRA)과 공동 주관한 글로벌 투자·라이선싱 포럼에서 국내 바이오벤처의 해외 투자 유치 성과를 거뒀다. 8일 드림 씨아이에스 는 지난 7월 3일...",
+      "url": "https://www.newspim.com/news/view/20261208000186",
+      "date": "Tue, 08 Dec 2026 09:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 씨아이에스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.thebigdata.co.kr/view.php?ud=202612080929367567570d99e4c8_23": {
+      "title": "[ 포스코 트리플코어-8] 국내 최대 규모 ‘광양 전기로’ 준공",
+      "summary": "포스코 는 국내외 저탄소 철강 제품 수요에 대응하기 위해 2024년 2월 광양제철소 전기로 신설에 착수해... 포스코 기준으로 전기로 생산은 2017~2019년 평균 고로 생산 대비 조강 1t당 Scope 1·2 배출량을 최대 약 75% 줄일...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612080929367567570d99e4c8_23",
+      "date": "Tue, 08 Dec 2026 09:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511952": {
+      "title": "POSCO 홀딩스 ·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나",
+      "summary": "업종 시가총액 1위인 POSCO 홀딩스 도 3.00% 오른 27만5000원에 거래되고 있다. 외국인과 기관의 대형주 중심 수급... 반면 한국철강과 포스코 스틸리온은 약세를 보이며 업종 내 차별화가 나타난다. 한국철강은 철근 등 전기로...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511952",
+      "date": "Tue, 08 Dec 2026 09:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3072,21 +3115,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-08",
   "sent_articles": [
-    {
-      "url": "https://www.news1.kr/industry/general-industry/6363687",
-      "title": "포스코 그룹, 美 에너지사 셰일가스전 지분 5.5억 달러에 전량 인수",
-      "date": "Tue, 24 Nov 2026 09:23:00 +0900"
-    },
-    {
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446169",
-      "title": "포스코 그룹, 美 애팔래치안 셰일가스전 인수 완료…에너지 투자 결실",
-      "date": "Tue, 24 Nov 2026 09:20:00 +0900"
-    },
-    {
-      "url": "http://amenews.kr/news/view.php?idx=68818",
-      "title": "포스코 그룹, 5.5억불 투자 美 애팔래치안 셰일가스전 인수 완료",
-      "date": "Tue, 24 Nov 2026 09:20:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BLXhuSWtDbW5oSDhHX3l5Y2RmNkltLTVZQm9qVUtWUm4xaEFzaXQ2Rm5mZFZWNl83WEk5N3hBVm1zRTFaSzA5bENaVUZoTVZmUWc4Q0ZHX3VPQ2tp?oc=5",
       "title": "구미 야산서 재선충 방제작업 50대 작업자 쓰러져…심정지 이송 - 뉴스핌",
@@ -7581,6 +7609,26 @@
       "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000794",
       "title": "국세청 , \"2026 하반기 서기관 승진자 40명\"",
       "date": "Tue, 08 Dec 2026 08:44:00 +0900"
+    },
+    {
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html",
+      "title": "구미 시, 국가산단에 건립 한 이차전지 소재공정지원센터 개소식",
+      "date": "Tue, 08 Dec 2026 09:56:00 +0900"
+    },
+    {
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612080929367567570d99e4c8_23",
+      "title": "[ 포스코 트리플코어-8] 국내 최대 규모 ‘광양 전기로’ 준공",
+      "date": "Tue, 08 Dec 2026 09:46:00 +0900"
+    },
+    {
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511952",
+      "title": "POSCO 홀딩스 ·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나",
+      "date": "Tue, 08 Dec 2026 09:16:00 +0900"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261208000186",
+      "title": "드림 씨아이에스 , 글로벌 투자·라이선싱 포럼 성과…\"큐어버스 42억원 규...",
+      "date": "Tue, 08 Dec 2026 09:08:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7601,7 +7649,8 @@
     "2026-12-03": 6,
     "2026-12-04": 8,
     "2026-12-05": 1,
-    "2026-12-07": 5
+    "2026-12-07": 5,
+    "2026-12-08": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
