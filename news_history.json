@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.vegannews.co.kr/news/article.html?no=410598": "2026-11-24T22:09:46.781450+09:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZThEZ3psdjl1MUhrRTNST1cxbUlsd1lJQ2IyendNeXhhMGx1TkNTZUs1dVliVWlwaWlpYVZXN2s3cnp6b1lDR2dCa1Rla0NDNENjbHk3Z3RuRnhpRUpRcFZkQkxXQQ?oc=5": "2026-11-25T09:07:57.595460+09:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RSXZwQVBQeFc2aGotbHpBUnJBV3hfYnJ4YjZKT2duVExhV2lNQzdYTU5UWkRZNy02eTVqNlgwNDdTMy1TMlVMT0daUFluaTREZng0?oc=5": "2026-11-25T09:07:57.595460+09:00",
     "https://www.hankyung.com/article/202611258486h": "2026-11-25T10:09:07.210640+09:00",
@@ -881,10 +880,12 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5": "2026-12-08T20:10:04.187264+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563": "2026-12-08T21:09:56.719652+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567695": "2026-12-08T22:09:15.752703+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567734": "2026-12-08T22:09:15.752703+09:00"
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567734": "2026-12-08T22:09:15.752703+09:00",
+    "https://www.sentv.co.kr/article/view/sentv202612080271": "2026-12-08T23:09:24.977778+09:00",
+    "https://www.livebiz.today/news/articleView.html?idxno=207390": "2026-12-08T23:09:24.977778+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A": "2026-12-08T23:09:24.977778+09:00"
   },
   "titles": {
-    "b49e8211dc19db66aa0d99b7b09ac2d6c96cf1e1c560cfd4ff3c4a8145cfb23d": "2026-11-24T22:09:46.781450+09:00",
     "99f1aca19b05c695eb8ca54480306d807b58c39753a0f967fac0cd17c3c1b9cd": "2026-11-25T09:07:57.595460+09:00",
     "bebed84661e919023c422ccb14980456823042958e4fb183b0de2df465a2e8f2": "2026-11-25T09:07:57.595460+09:00",
     "d01b33793c80022d0ccc6011d0c0ac0caa8f2b62e28a6c16d3c87ce5fbba85fe": "2026-11-25T10:09:07.210640+09:00",
@@ -1765,7 +1766,10 @@
     "167f4900e98707d54648e72997ee72469bc0c67ee154e7c9b587cd0a73a9b8cd": "2026-12-08T20:10:04.187264+09:00",
     "f530b8ba36ff730521b760a6c91c876f75e0d7feadd87488a24e514ff9311e97": "2026-12-08T21:09:56.719652+09:00",
     "6bb5b9ef67d41cda81fd676aedd80f7d741e1eeca667edbf9f0f81b561a0f43d": "2026-12-08T22:09:15.752703+09:00",
-    "156ec14ab761aec06a50c38771454e23296d4b2f343ea3c3361ab3f9bdc30a1e": "2026-12-08T22:09:15.752703+09:00"
+    "156ec14ab761aec06a50c38771454e23296d4b2f343ea3c3361ab3f9bdc30a1e": "2026-12-08T22:09:15.752703+09:00",
+    "40183a1a049d8beae1ef79f2f332cd73b9815d06b19d6a4b028a1972a0a99a9c": "2026-12-08T23:09:24.977778+09:00",
+    "8a020484bf5c9ea27369d624c63e99d2d5bf15ddb7d83d7c3b399baf9f02aa18": "2026-12-08T23:09:24.977778+09:00",
+    "2d9c6622dc3124424f02ace131e8d89545a338abbe62a9f2b89dabfc00bcbd4b": "2026-12-08T23:09:24.977778+09:00"
   },
   "pending": {},
   "ai": {
@@ -3403,6 +3407,45 @@
       "basis": "제목의 관내 지명/기관",
       "category": "지역경제·기업동향",
       "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A": {
+      "title": "대구 상인동 옛 월곡초에 특수학교 건립 추진",
+      "summary": "대구 시교육청이 학령인구 감소로 문을 닫은 상인동 옛 월곡초등학교 부지에 특수학교 건립 을 추진합니다. 신설 특수학교는 사업비 206억 원을 들여 유치원과 초·중학교 과정 28학급 규모로 조성될 예정입니다.",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A",
+      "date": "Tue, 08 Dec 2026 22:03:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.livebiz.today/news/articleView.html?idxno=207390": {
+      "title": "신사업 투자 부메랑에 정통으로 맞은 대동 ..M&A 시장에 매물로...1조 빚...",
+      "summary": "최근 수년간 공격적으로 진행한 신사업 투자 여파로 자금난에 몰린 대동 이 M&A 시장에도 매물로 나왔다. 관련업계에는 대동 의 본업인 농기계 사업이 주춤한 사이 외부에서 끌어온 차입금이 1조원을 넘어서자 결국...",
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=207390",
+      "date": "Tue, 08 Dec 2026 22:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.sentv.co.kr/article/view/sentv202612080271": {
+      "title": "대동 , 비상경영 체제 돌입…희망퇴직·자산 매각 추진",
+      "summary": "국내 농기계 기업 대동 이 수익성 악화와 재무 부담에 고강도 구조조정에 나섰다. 임원 보수 삭감과 희망퇴직, 계열사 매각 등을 추진하는 가운데 경영권 매각설까지 불거졌다. 8일 업계에 따르면, 김준식 대동 회장은...",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612080271",
+      "date": "Tue, 08 Dec 2026 22:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "자본이동",
+      "priority": 80,
       "filter_version": 18
     }
   },
@@ -7821,6 +7864,21 @@
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567734",
       "title": "구미 보백씨엔에스, 창사 14년 만에 연매출 1천억 돌파 전망",
       "date": "Tue, 08 Dec 2026 21:34:00 +0900"
+    },
+    {
+      "url": "https://www.sentv.co.kr/article/view/sentv202612080271",
+      "title": "대동 , 비상경영 체제 돌입…희망퇴직·자산 매각 추진",
+      "date": "Tue, 08 Dec 2026 22:50:00 +0900"
+    },
+    {
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=207390",
+      "title": "신사업 투자 부메랑에 정통으로 맞은 대동 ..M&A 시장에 매물로...1조 빚...",
+      "date": "Tue, 08 Dec 2026 22:50:00 +0900"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A",
+      "title": "대구 상인동 옛 월곡초에 특수학교 건립 추진",
+      "date": "Tue, 08 Dec 2026 22:03:00 +0900"
     }
   ],
   "brief_articles": [
