@@ -909,7 +909,8 @@
     "https://www.fnnews.com/news/202612071826305141": "2026-12-07T19:09:09.219923+09:00",
     "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00",
     "https://www.kbmaeil.com/article/20261207500267": "2026-12-07T20:09:21.369433+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=563619": "2026-12-07T21:03:37.436465+09:00"
+    "https://www.dkilbo.com/news/articleView.html?idxno=563619": "2026-12-07T21:03:37.436465+09:00",
+    "https://www.intn.co.kr/news/articleView.html?idxno=3000794": "2026-12-08T09:08:47.929494+09:00"
   },
   "titles": {
     "2abea3c3efabc3befa344fef1b91af0108da3958873f30a8cc1ac5b2a4e825ac": "2026-11-24T09:08:36.797314+09:00",
@@ -1821,7 +1822,8 @@
     "d1d327f0f7c898a815b4f014e6c1ba548555f7358e849b5b90f4f4d1779565a6": "2026-12-07T19:09:09.219923+09:00",
     "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00",
     "b4878d39965695891e65ddf24a799f544c317814641c5fbdc4f05e72fd177a2c": "2026-12-07T20:09:21.369433+09:00",
-    "954678ced3f401bb75c59c39d7de1d6bd8b01fc9133f4c6cedd748898b0cbb09": "2026-12-07T21:03:37.436465+09:00"
+    "954678ced3f401bb75c59c39d7de1d6bd8b01fc9133f4c6cedd748898b0cbb09": "2026-12-07T21:03:37.436465+09:00",
+    "da0e4ca88821fc0fab6c0152996166b2a07d9fa4e892387d79d14367ed1daba7": "2026-12-08T09:08:47.929494+09:00"
   },
   "pending": {},
   "ai": {
@@ -1834,19 +1836,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6377322": {
-      "title": "주말 경북 곳곳서 화재 …성주 공장 ·청도·영천 축사 소실",
-      "summary": "주말인 5일 오후부터 6일 새벽 사이 경북 성주군과 청도군, 영천시에서 공장 ·축사 화재 가 잇따랐다. 다행히 인명피해는 발생하지 않았다. 6일 경북 소방본부 등에 따르면 전날 오후 7시 24분쯤 성주군 선남면 선원리의...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6377322",
-      "date": "Sun, 06 Dec 2026 08:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257": {
       "title": "대동 , 재고 879억 줄여 운전자금 부담 완화…매출처 다변화 속도",
       "summary": "국내 1위 농기계 업체 대동 이 글로벌 농기계 시장 침체와 미국 관세 등 대외 불확실성이 지속되는 가운데... 대동 트랙터. (사진= 대동 ) 6일 금융감독원 전자공시시스템에 따르면 대동 의 올해 3분기 말 연결 기준...",
@@ -3057,6 +3046,19 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.intn.co.kr/news/articleView.html?idxno=3000794": {
+      "title": "국세청 , \"2026 하반기 서기관 승진자 40명\"",
+      "summary": "본청이 20명으로 최다이고, 서울지방 국세청 3명, 중부지방 국세청 2명, 부산지방 국세청 2명, 광주지방 국세청 과 대구 지방 국세청 , 국세상담센터가 각 1명 순이다. 임용구분별로는 세무대 출신이 12명으로 가장 많고...",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000794",
+      "date": "Tue, 08 Dec 2026 08:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3070,51 +3072,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-08",
   "sent_articles": [
-    {
-      "url": "https://www.sidae.com/article/2026112408293785399",
-      "title": "포스코 인터, 7400억원 미 셰일가스전 지분 인수",
-      "date": "Tue, 24 Nov 2026 08:39:00 +0900"
-    },
-    {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507318",
-      "title": "유진투자증권 \"국제유가 반등해도 정유사 실적은 뒷걸음질? GS· 포스코 인...",
-      "date": "Tue, 24 Nov 2026 08:58:00 +0900"
-    },
-    {
-      "url": "https://www.kukinews.com/article/view/kuk202611240014",
-      "title": "포스코 그룹 ‘트리플 코어’ 첫 에너지자원 투자 결실…美 애팔래치안...",
-      "date": "Tue, 24 Nov 2026 08:56:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10946911?ref=naver",
-      "title": "포스코 인터, ‘7400억원 투자’ 美 애팔래치안 셰일가스전 인수 완료",
-      "date": "Tue, 24 Nov 2026 08:55:00 +0900"
-    },
-    {
-      "url": "http://www.datanews.co.kr/news/article.html?no=147757",
-      "title": "에코프로 비엠, 헝가리·BNSI 가동…실적 회복 속도낸다",
-      "date": "Tue, 24 Nov 2026 08:48:00 +0900"
-    },
-    {
-      "url": "http://www.press9.kr/news/articleView.html?idxno=86881",
-      "title": "포스코 홀딩스, 리튬 子 적자 ↓...내년 실적 기대-iM證",
-      "date": "Tue, 24 Nov 2026 08:40:00 +0900"
-    },
-    {
-      "url": "https://thetracker.co.kr/View.aspx?No=4326139",
-      "title": "포스코 인터, 美 셰일가스전 인수 마무리...5억5000만달러 투자",
-      "date": "Tue, 24 Nov 2026 08:24:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GRXRzYVp0amFHdUNJTjFTYlRfTUZQUVVNQVF0eUFQZ2NPaThjN1F3YmQyYzNwT0Jxb2hLYTdPbF9YVFhBUGFUVEM3Xzdfc2EyOEtr?oc=5",
-      "title": "경상북도, 식품한류산업국 출범 100일 `연구에서 수출까지 K-푸드 전주기 체계 닻 올려` - CBN뉴스",
-      "date": "Mon, 23 Nov 2026 23:15:09 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zZXNLenQwQkJsUVItRWpHVkdiLTJPQi1zX215MzhtdzF1UXZwczFibTlxa19VMGVnRXFzNDFFbjA3aDZ1c0pTQ2Y3ckN1UFRGRS1SbHFqTF92dEw5QXR2cUxvQi1NTlpyQmhsQm9QMlM?oc=5",
-      "title": "POSCO International Completes Acquisition of U.S. Shale Gas Field, Securing Third Global Production Hub - 머니투데이",
-      "date": "Mon, 23 Nov 2026 23:46:53 GMT"
-    },
     {
       "url": "https://www.news1.kr/industry/general-industry/6363687",
       "title": "포스코 그룹, 美 에너지사 셰일가스전 지분 5.5억 달러에 전량 인수",
@@ -7619,6 +7576,11 @@
       "url": "https://www.dkilbo.com/news/articleView.html?idxno=563619",
       "title": "포스코 그룹 '인사의 계절'…안정이냐 쇄신이냐",
       "date": "Mon, 07 Dec 2026 20:06:00 +0900"
+    },
+    {
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000794",
+      "title": "국세청 , \"2026 하반기 서기관 승진자 40명\"",
+      "date": "Tue, 08 Dec 2026 08:44:00 +0900"
     }
   ],
   "brief_articles": [
