@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.impacton.net/news/articleView.html?idxno=30811": "2026-11-24T19:09:20.122992+09:00",
-    "http://www.breaknews.com/1253570": "2026-11-24T19:09:20.122992+09:00",
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241322054820370": "2026-11-24T19:09:20.122992+09:00",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmlIMENhLVJ1T1VFUnc0M3Rua29ic3N0QTJYejB6QmFuX2tWckdkNGtIY3J5enZsVi1xVC00UE10T04zV2RjUW5wcExYbk5BT3BTTGxsMG9xOGN3WWJMcDFzeW45T28tUGE0Rk1tSV9uT3NXZVRYQkY4d01CRG14NVN3bUhHWWhtSVcwUll1blFCTDM5X3J2QldPZ3FpRUZ6YUdaWVNwMmpHS3d0cDZNMWV2Qmc?oc=5": "2026-11-24T19:09:20.122992+09:00",
     "https://www.inthenews.co.kr/news/article.html?no=94959": "2026-11-24T20:09:07.033068+09:00",
     "http://www.dtnews24.com/news/articleView.html?idxno=817598": "2026-11-24T20:09:07.033068+09:00",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUs4dkdac0J5NjJHcWoyZjlReE8wV3J2cHhpSDlkNUNIOTFVSXFmZnF3bzAtVlFncFRTNkZBa2Q2VzVCX3Z6RkpXQThkSENKTkNRVTFqbF80SDR0cVIzRU5HSEJjZlZwSEl5X0I5V1RCTUNoZ1NYNzNPMmtMRWdoV05pbmJxWldBLWpoUVBSM1Q?oc=5": "2026-11-24T20:09:07.033068+09:00",
@@ -879,13 +875,16 @@
     "https://www.sedaily.com/article/20124216?ref=naver": "2026-12-08T18:02:02.692971+09:00",
     "https://www.yna.co.kr/view/AKR20261208156100053?input=1195m": "2026-12-08T18:02:02.692971+09:00",
     "https://www.mhns.co.kr/news/articleView.html?idxno=772076": "2026-12-08T19:04:12.420973+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=98161": "2026-12-08T19:04:12.420973+09:00"
+    "https://www.eroun.net/news/articleView.html?idxno=98161": "2026-12-08T19:04:12.420973+09:00",
+    "https://www.khan.co.kr/article/202612081942001": "2026-12-08T20:10:04.187264+09:00",
+    "https://www.mt.co.kr/living/2026/12/08/2026120818442021484": "2026-12-08T20:10:04.187264+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571": "2026-12-08T20:10:04.187264+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093560": "2026-12-08T20:10:04.187264+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261208029515520": "2026-12-08T20:10:04.187264+09:00",
+    "https://biz.heraldcorp.com/article/10963092?ref=naver": "2026-12-08T20:10:04.187264+09:00",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5": "2026-12-08T20:10:04.187264+09:00"
   },
   "titles": {
-    "ea7487fec04ddae459b6106d0893071565f88ea038de8dc462f8e395918eedaa": "2026-11-24T19:09:20.122992+09:00",
-    "5f120428a0852ec68a5d929c65d8104d656dfef317b24af03f71b44f7ea36eb2": "2026-11-24T19:09:20.122992+09:00",
-    "5a858694fb3a24f9c058ffcee6f76beec3eae521c8ce89f54520622f54719d96": "2026-11-24T19:09:20.122992+09:00",
-    "902c653be8db63023d2ee8d57931bc9afd40e78efb1f3fe81c616649d78daaf6": "2026-11-24T19:09:20.122992+09:00",
     "466b1a2789f0b6eace577fffe69e46bb8199bccf58da006dd4b2757e5c379dd6": "2026-11-24T20:09:07.033068+09:00",
     "0fbbd19e62d2b2df39c802a1ce257236fb928b520b781065090cfb4cbf8ae438": "2026-11-24T20:09:07.033068+09:00",
     "120717d23476afc2d4025567c0a74592769f9a33d00bba4be3171f73810aa21a": "2026-11-24T20:09:07.033068+09:00",
@@ -1761,7 +1760,14 @@
     "f82d1e657b96710c3cb6011e57e8144715076d6bf891c65faa8be5e654bd0207": "2026-12-08T18:02:02.692971+09:00",
     "c24d47bcfb9b379dc98bff28a2434d33d2e767d2f65fb596d8c217a5f2973579": "2026-12-08T18:02:02.692971+09:00",
     "ba4f2311290862e909e196f20c8b92b7273b7d5d8ee0ea692c1797c5a54db496": "2026-12-08T19:04:12.420973+09:00",
-    "d53928ee61110643cf2ff3feb552fe999981809d1eff9b0183b9de3354f67fc4": "2026-12-08T19:04:12.420973+09:00"
+    "d53928ee61110643cf2ff3feb552fe999981809d1eff9b0183b9de3354f67fc4": "2026-12-08T19:04:12.420973+09:00",
+    "763f1b85d39000d5707dcba628dbc52e6bd7fc004ba83339f083daf11ea93a5f": "2026-12-08T20:10:04.187264+09:00",
+    "beb3d2159e921cd0e02a2d667264df231d5d103bee3868eedfb85ebca75ca973": "2026-12-08T20:10:04.187264+09:00",
+    "42eac0af20b61d0a36cdaadaf61042f2ea88787e57d66f1d68fbffbf2140b194": "2026-12-08T20:10:04.187264+09:00",
+    "52944a4de6188de96b913e2de975ca10a7175d57c74b70afe7517dcca772ee7d": "2026-12-08T20:10:04.187264+09:00",
+    "d0c72a14ec255b7bbbed8daf956c3f1639a53c76290a8b158585074e1d200414": "2026-12-08T20:10:04.187264+09:00",
+    "c06975c35c0fe761120af832c89e0227e5ae310bb40712863b91e07a866e7fbd": "2026-12-08T20:10:04.187264+09:00",
+    "167f4900e98707d54648e72997ee72469bc0c67ee154e7c9b587cd0a73a9b8cd": "2026-12-08T20:10:04.187264+09:00"
   },
   "pending": {},
   "ai": {
@@ -3296,6 +3302,97 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.khan.co.kr/article/202612081942001": {
+      "title": "조직폭력계 인사 조창조씨 대구 서 사망···경찰, 빈소에 형사 투입",
+      "summary": "1970년대부터 국내 조직폭력계에서 영향력을 행사했던 조창조씨(88)가 8일 대구 에서 지병으로 숨졌다. 경찰... 살해한 혐의 로 수감됐다. 조직폭력계에서 물러난 뒤에도 팔순 잔치에 조직폭력배 등 1000여명이 참석하는 등...",
+      "url": "https://www.khan.co.kr/article/202612081942001",
+      "date": "Tue, 08 Dec 2026 19:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571": {
+      "title": "대구 사이버대, 반려동물산업학과 신설 앞두고 동물보건사협회와 협약",
+      "summary": "대구 사이버대는 지난 7일 서울ON캠퍼스에서 한국동물보건사협회(회장 김수연)와 학술 교류 및 산학협력 활성화를 위한 상호 교류 협약( MOU )을 체결했다고 밝혔다. 이번 협약은 양 기관이 축적한 교육 역량과 현장 노하우...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571",
+      "date": "Tue, 08 Dec 2026 19:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093560": {
+      "title": "대구 시, 두류공원 복합 돔구장 건립 제안…최대 3만 명 수용",
+      "summary": "수도권에 편중된 대형 문화·스포츠 인프라의 불균형 해소 차원으로 추진되고 있는 '스포츠·공연 복합형 돔구장 건립 ' 공모사업 참여를 선언한 대구 시가 '대형투어 맞춤형 공연시설(Plug & Play)' 등 3대 특성화 방안을...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093560",
+      "date": "Tue, 08 Dec 2026 19:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261208029515520": {
+      "title": "‘AI시티 대구 ’ 띄운 추경호·최태원…영남권 AI인재 육성센터 건립 시...",
+      "summary": "대구시와 SK는 인공지능(AI) 기반 산업 대전환을 이끌 '영남권 제조벨트 AI인재육성센터' 대구 건립 을 위한 협력 방안을 모색한다. SK그룹의 AI·반도체 인재양성 프로그램을 내년부터 대구에서 가동하는 방안도...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261208029515520",
+      "date": "Tue, 08 Dec 2026 19:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://biz.heraldcorp.com/article/10963092?ref=naver": {
+      "title": "추경호 대구 시장, 최태원 SK 회장과 지역경제 활성화 방안 논의",
+      "summary": "추 시장은 대구 가 전력·용수· 산업 용지 등 대규모 투자 기반을 갖추고 있을 뿐 아니라 교통·교육·의료 등 정주여건도 우수하다고 설명했다. 특히 대구경북 권에서 매년 2만3,000명의 이공계 인재가 배출되는 점을...",
+      "url": "https://biz.heraldcorp.com/article/10963092?ref=naver",
+      "date": "Tue, 08 Dec 2026 19:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.mt.co.kr/living/2026/12/08/2026120818442021484": {
+      "title": "'농슬라' 대동 , 구조조정 돌입…회장 지분 등 경영권 매각 가능성",
+      "summary": "국내 농기계 1위 기업 대동 이 임원 보수를 최대 50% 삭감하고 희망퇴직 신청을 받는 등 비상경영에... 8일 업계에 따르면 김준식 대동 회장은 전날 임직원에게 보낸 메시지에서 \"최근 실적 부진과 재무 부담에 대해...",
+      "url": "https://www.mt.co.kr/living/2026/12/08/2026120818442021484",
+      "date": "Tue, 08 Dec 2026 19:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5": {
+      "title": "대구시, 두류공원에 최대 3만명 수용 '복합형 돔구장' 건립 제안서 제출 - 아시아뉴스통신",
+      "summary": "대구시, 두류공원에 최대 3만명 수용 '복합형 돔구장' 건립 제안서 제출 아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5",
+      "date": "Tue, 08 Dec 2026 10:04:47 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3309,21 +3406,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-08",
   "sent_articles": [
-    {
-      "url": "https://www.inthenews.co.kr/news/article.html?no=94959",
-      "title": "iM뱅크 ‘텐텐통장’ 판매호조…“입출금거래에 국내외 우량주 투자도”",
-      "date": "Tue, 24 Nov 2026 19:44:00 +0900"
-    },
-    {
-      "url": "http://www.dtnews24.com/news/articleView.html?idxno=817598",
-      "title": "경산시, 내년 예산 1조5277억원 편성···민생·안전 우선 투자",
-      "date": "Tue, 24 Nov 2026 19:36:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUs4dkdac0J5NjJHcWoyZjlReE8wV3J2cHhpSDlkNUNIOTFVSXFmZnF3bzAtVlFncFRTNkZBa2Q2VzVCX3Z6RkpXQThkSENKTkNRVTFqbF80SDR0cVIzRU5HSEJjZlZwSEl5X0I5V1RCTUNoZ1NYNzNPMmtMRWdoV05pbmJxWldBLWpoUVBSM1Q?oc=5",
-      "title": "Posco wraps up acquisition of US shale gas assets - LNG Prime",
-      "date": "Tue, 24 Nov 2026 11:00:07 GMT"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzV2bkRxalJlNnlDNjNUQnFKbXBpcm4wWk90MFM1OEIyVWR5X1FUTVcwMVZVdGRsSGdGanJfcXl2bTNnOVR0OFdBRGN6aTZYWmswZlJqaFNQN0RERGN6VzRpSF9fdU5wbmVTTmQ3SFBuUTB2dEhoYjdiQmx1ZFRvNkV4U0p6T1NnSVh6Wlk3XzdCaUhxdUZtRGdxOA?oc=5",
       "title": "Posco completes $550 million US shale gas acquisition - Quantum Commodity Intelligence",
@@ -7688,6 +7770,41 @@
       "url": "https://www.eroun.net/news/articleView.html?idxno=98161",
       "title": "포항상공회의소, AI 활용해 지역 수출기업 해외 판로 개척 지원 나선다",
       "date": "Tue, 08 Dec 2026 18:16:00 +0900"
+    },
+    {
+      "url": "https://www.khan.co.kr/article/202612081942001",
+      "title": "조직폭력계 인사 조창조씨 대구 서 사망···경찰, 빈소에 형사 투입",
+      "date": "Tue, 08 Dec 2026 19:42:00 +0900"
+    },
+    {
+      "url": "https://www.mt.co.kr/living/2026/12/08/2026120818442021484",
+      "title": "'농슬라' 대동 , 구조조정 돌입…회장 지분 등 경영권 매각 가능성",
+      "date": "Tue, 08 Dec 2026 19:28:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571",
+      "title": "대구 사이버대, 반려동물산업학과 신설 앞두고 동물보건사협회와 협약",
+      "date": "Tue, 08 Dec 2026 19:52:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093560",
+      "title": "대구 시, 두류공원 복합 돔구장 건립 제안…최대 3만 명 수용",
+      "date": "Tue, 08 Dec 2026 19:32:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261208029515520",
+      "title": "‘AI시티 대구 ’ 띄운 추경호·최태원…영남권 AI인재 육성센터 건립 시...",
+      "date": "Tue, 08 Dec 2026 19:20:00 +0900"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10963092?ref=naver",
+      "title": "추경호 대구 시장, 최태원 SK 회장과 지역경제 활성화 방안 논의",
+      "date": "Tue, 08 Dec 2026 19:08:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5",
+      "title": "대구시, 두류공원에 최대 3만명 수용 '복합형 돔구장' 건립 제안서 제출 - 아시아뉴스통신",
+      "date": "Tue, 08 Dec 2026 10:04:47 GMT"
     }
   ],
   "brief_articles": [
