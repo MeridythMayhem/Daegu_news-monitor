@@ -883,7 +883,10 @@
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567734": "2026-12-08T22:09:15.752703+09:00",
     "https://www.sentv.co.kr/article/view/sentv202612080271": "2026-12-08T23:09:24.977778+09:00",
     "https://www.livebiz.today/news/articleView.html?idxno=207390": "2026-12-08T23:09:24.977778+09:00",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A": "2026-12-08T23:09:24.977778+09:00"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A": "2026-12-08T23:09:24.977778+09:00",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=317248": "2026-12-09T09:09:09.929082+09:00",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMmwxckVDTVJ2VzJJMmx6ZVY4aGd3TjNMWnVxOXRnZGp4RUdSOUFZYklmNkllWktVZV94dEhkZ1NQTERWUG9yNV9VM0NHRGs?oc=5": "2026-12-09T09:09:09.929082+09:00",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU015R2lQbjNGbkdVLXZFc0J6SEJld3F4Z1FtbHFnVU5hU0ZmY2c4RDV3X0lRZHdrOS1zX0tnN2xocVRDaERSUW9OSlE5S1BGLTNGOGhsemZsaFdCZmFKMDRuQmpTY1hlZG1wb19PTlVNZ0Z6UER6QUd3NW1Bc3Q5dkgwajJPY0NWM3dnaVBnbHRnMUxxYTBWTGRvVTBYOFZzY2RFSWtIQlE2cnNIZVhxR0p4SzNYS2JTa3JwUw?oc=5": "2026-12-09T09:09:09.929082+09:00"
   },
   "titles": {
     "99f1aca19b05c695eb8ca54480306d807b58c39753a0f967fac0cd17c3c1b9cd": "2026-11-25T09:07:57.595460+09:00",
@@ -1769,7 +1772,10 @@
     "156ec14ab761aec06a50c38771454e23296d4b2f343ea3c3361ab3f9bdc30a1e": "2026-12-08T22:09:15.752703+09:00",
     "40183a1a049d8beae1ef79f2f332cd73b9815d06b19d6a4b028a1972a0a99a9c": "2026-12-08T23:09:24.977778+09:00",
     "8a020484bf5c9ea27369d624c63e99d2d5bf15ddb7d83d7c3b399baf9f02aa18": "2026-12-08T23:09:24.977778+09:00",
-    "2d9c6622dc3124424f02ace131e8d89545a338abbe62a9f2b89dabfc00bcbd4b": "2026-12-08T23:09:24.977778+09:00"
+    "2d9c6622dc3124424f02ace131e8d89545a338abbe62a9f2b89dabfc00bcbd4b": "2026-12-08T23:09:24.977778+09:00",
+    "b37da5e7725ce04105b8718ca4e0e7086f942738c4499ab773c57593a3ffb2eb": "2026-12-09T09:09:09.929082+09:00",
+    "9a8b36a0133ffd63fb71341d7877b410abc6083cc645d293cbebc1637be91c0e": "2026-12-09T09:09:09.929082+09:00",
+    "5caeb71a28818cce474a6ecb9dbe99554ffcb1863177387091e9c00a470de5ac": "2026-12-09T09:09:09.929082+09:00"
   },
   "pending": {},
   "ai": {
@@ -1782,97 +1788,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.g-enews.com/view.php?ud=20261207084417364444093b5d4e_1": {
-      "title": "NH투자증권 \" 에코프로 비엠, 니켈 제련이 새 성장동력\"",
-      "summary": "NH투자증권은 7일 에코프로 비엠에 대해 삼원계 양극재의 중장기 수요 불확실성과 이익 구조 변화를 반영해 목표주가를 기존 24만원에서 12만5000원으로 47.9% 하향 조정했다. 다만 니켈 제련 사업이 본격화되는...",
-      "url": "https://www.g-enews.com/view.php?ud=20261207084417364444093b5d4e_1",
-      "date": "Mon, 07 Dec 2026 08:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mt.co.kr/stock/2026/12/07/2026120708313499618": {
-      "title": "에코프로 비엠, 평가 방식 바꿔 목표가 하향…2028년 실적 급증 전망-NH투...",
-      "summary": "NH투자증권이 에코프로 비엠에 대해 가치평가(밸류에이션) 방식을 바꾸고 유상증자에 따른 지분 희석을 반영했다며 목표주가를 12만5000원으로 47.9%(11만5000원) 하향했다. 투자의견은 '매수'를 유지했다. 7일 주민우...",
-      "url": "https://www.mt.co.kr/stock/2026/12/07/2026120708313499618",
-      "date": "Mon, 07 Dec 2026 08:33:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etoday.co.kr/news/view/2657435": {
-      "title": "NH투자證 \" 에코프로 비엠, 유증 지분 희석…목표가 12만5000원↓\"",
-      "summary": "이투데이=서청석 기자 | NH투자증권은 에코프로 비엠에 대해 유상증자에 따른 지분 희석과 밸류에이션 방식 변경을 반영해 목표주가를 기존 24만원에서 12만5000원으로 하향 조정했으나, 니켈 제련 신사업 가세로...",
-      "url": "https://www.etoday.co.kr/news/view/2657435",
-      "date": "Mon, 07 Dec 2026 08:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.seoulfn.com/news/articleView.html?idxno=645057": {
-      "title": "[인사] 이수 그룹",
-      "summary": "대표이사 선임 ◇ 대표이사 ▲주봉진 [이수AMC] ◇ 대표이사 ▲최재훈 승진 [이수화학] ◇ 부사장 ▲석유화학부문 사업기획본부장 겸 연구소장 김영진 ◇ 상무 ▲이수 Open Innovation팀장 이영주 [ 이수페타시스 ]...",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645057",
-      "date": "Mon, 07 Dec 2026 08:59:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://zdnet.co.kr/view/?no=20261207084623": {
-      "title": "이수 스페셜티케미컬 대표에 주봉진… 이수 그룹 정기 임원인사",
-      "summary": "부사장 승진자는 김영진 이수화학 석유화학부문 사업기획본부장 겸 연구소장, 윤경용 이수페타시스 생산본부장, 전범석 이수페타시스 영업본부장이다. 그룹은 주요 사업에서 거둔 성과를 이번 승진에 반영했다고...",
-      "url": "https://zdnet.co.kr/view/?no=20261207084623",
-      "date": "Mon, 07 Dec 2026 08:47:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://zdnet.co.kr/view/?no=20261207083618": {
-      "title": "이수 그룹 2027년 정기 임원인사 명단",
-      "summary": "◇ 대표이사 선임 ▲이수스페셜티케미컬 주봉진 ▲이수AMC 최재훈 ◇ 부사장(E2) 승진 ▲이수화학 석유화학부문 사업기획본부장 겸 연구소장 김영진 ▲ 이수페타시스 생산본부장 윤경용 ▲ 이수페타시스 영업본부장...",
-      "url": "https://zdnet.co.kr/view/?no=20261207083618",
-      "date": "Mon, 07 Dec 2026 08:37:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511485": {
-      "title": "신한투자증권 \"중국 경기부양 기대에 철강값 반등\"...POSCO 홀딩스 ·현대...",
-      "summary": "가장 먼저 거론되는 기업은 POSCO 홀딩스 다. 포스코 를 중심으로 열연강판과 냉연강판, 후판 등 다양한 철강 제품을 생산하고 있어 중국 철강 가격이 상승하면 제품 가격과 수익성 개선 기대가 커질 수 있다. 다만 중국산 저가...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511485",
-      "date": "Mon, 07 Dec 2026 08:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.taxtimes.co.kr/news/article.html?no=278050": {
       "title": "28대 안덕수 청장 취임…역대 국세청 장 출신지역은?",
       "summary": "지명과 인사 청문회를 거쳐 두 기수 아래인 안덕수(행시 40회) 국세청 장이 탄생했다. 20여 년 동안 국세청 장의 행시 기수를 보면, 정권이 바뀌는 시기, 전임 국세청 장의 재직기간이 길거나, 행시 동기 인력풀이 빈약하는...",
@@ -3446,6 +3361,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=317248": {
+      "title": "경북 도, 미래 산업 발판 마련한 투자유치 전략 심층 분석",
+      "summary": "[사진= 경북 도] ◼ 산업단지 확충과 산업 용지 공급 강화 기업투자 확대에 발맞춰 경북 도는 산업단지 와... 거점으로서의 입지 확장은 곧 경북 의 지속 가능한 발전을 담보하는 열쇠가 될 것이다. [스트레이트뉴스 대구 · 경북 =]",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317248",
+      "date": "Wed, 09 Dec 2026 08:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU015R2lQbjNGbkdVLXZFc0J6SEJld3F4Z1FtbHFnVU5hU0ZmY2c4RDV3X0lRZHdrOS1zX0tnN2xocVRDaERSUW9OSlE5S1BGLTNGOGhsemZsaFdCZmFKMDRuQmpTY1hlZG1wb19PTlVNZ0Z6UER6QUd3NW1Bc3Q5dkgwajJPY0NWM3dnaVBnbHRnMUxxYTBWTGRvVTBYOFZzY2RFSWtIQlE2cnNIZVhxR0p4SzNYS2JTa3JwUw?oc=5": {
+      "title": "Isu Petasys stock: Daegu plant investment remains under review - ad-hoc-news.de",
+      "summary": "Isu Petasys stock: Daegu plant investment remains under review ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU015R2lQbjNGbkdVLXZFc0J6SEJld3F4Z1FtbHFnVU5hU0ZmY2c4RDV3X0lRZHdrOS1zX0tnN2xocVRDaERSUW9OSlE5S1BGLTNGOGhsemZsaFdCZmFKMDRuQmpTY1hlZG1wb19PTlVNZ0Z6UER6QUd3NW1Bc3Q5dkgwajJPY0NWM3dnaVBnbHRnMUxxYTBWTGRvVTBYOFZzY2RFSWtIQlE2cnNIZVhxR0p4SzNYS2JTa3JwUw?oc=5",
+      "date": "Tue, 08 Dec 2026 23:20:29 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMmwxckVDTVJ2VzJJMmx6ZVY4aGd3TjNMWnVxOXRnZGp4RUdSOUFZYklmNkllWktVZV94dEhkZ1NQTERWUG9yNV9VM0NHRGs?oc=5": {
+      "title": "\"기업은 경북으로, 경북은 내일로\"… 경북도, 투자유치·산업거점 조성으로 미래 성장 기반 다져 - CCBS뉴스",
+      "summary": "\"기업은 경북으로, 경북은 내일로\"… 경북도, 투자유치·산업거점 조성으로 미래 성장 기반 다져 CCBS뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMmwxckVDTVJ2VzJJMmx6ZVY4aGd3TjNMWnVxOXRnZGp4RUdSOUFZYklmNkllWktVZV94dEhkZ1NQTERWUG9yNV9VM0NHRGs?oc=5",
+      "date": "Tue, 08 Dec 2026 23:45:39 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3465,16 +3419,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-09",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZThEZ3psdjl1MUhrRTNST1cxbUlsd1lJQ2IyendNeXhhMGx1TkNTZUs1dVliVWlwaWlpYVZXN2s3cnp6b1lDR2dCa1Rla0NDNENjbHk3Z3RuRnhpRUpRcFZkQkxXQQ?oc=5",
-      "title": "구미시‧구미전자정보기술원, 구미국가산업단지 8개사에 스마트 안전솔루션 보급 - 데일리대구경북뉴스",
-      "date": "Wed, 25 Nov 2026 00:00:13 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RSXZwQVBQeFc2aGotbHpBUnJBV3hfYnJ4YjZKT2duVExhV2lNQzdYTU5UWkRZNy02eTVqNlgwNDdTMy1TMlVMT0daUFluaTREZng0?oc=5",
-      "title": "경상북도, K-푸드. 뷰티 `베트남 달랏서 수출상담 224만 달러 계약` - CBN뉴스",
-      "date": "Tue, 24 Nov 2026 23:28:36 GMT"
-    },
     {
       "url": "https://www.hankyung.com/article/202611258486h",
       "title": "손정의 소프트뱅크그룹 회장, 지난달 극비리에 대구 방문...대구 투자 로...",
@@ -7884,6 +7828,21 @@
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A",
       "title": "대구 상인동 옛 월곡초에 특수학교 건립 추진",
       "date": "Tue, 08 Dec 2026 22:03:00 +0900"
+    },
+    {
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317248",
+      "title": "경북 도, 미래 산업 발판 마련한 투자유치 전략 심층 분석",
+      "date": "Wed, 09 Dec 2026 08:52:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMmwxckVDTVJ2VzJJMmx6ZVY4aGd3TjNMWnVxOXRnZGp4RUdSOUFZYklmNkllWktVZV94dEhkZ1NQTERWUG9yNV9VM0NHRGs?oc=5",
+      "title": "\"기업은 경북으로, 경북은 내일로\"… 경북도, 투자유치·산업거점 조성으로 미래 성장 기반 다져 - CCBS뉴스",
+      "date": "Tue, 08 Dec 2026 23:45:39 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU015R2lQbjNGbkdVLXZFc0J6SEJld3F4Z1FtbHFnVU5hU0ZmY2c4RDV3X0lRZHdrOS1zX0tnN2xocVRDaERSUW9OSlE5S1BGLTNGOGhsemZsaFdCZmFKMDRuQmpTY1hlZG1wb19PTlVNZ0Z6UER6QUd3NW1Bc3Q5dkgwajJPY0NWM3dnaVBnbHRnMUxxYTBWTGRvVTBYOFZzY2RFSWtIQlE2cnNIZVhxR0p4SzNYS2JTa3JwUw?oc=5",
+      "title": "Isu Petasys stock: Daegu plant investment remains under review - ad-hoc-news.de",
+      "date": "Tue, 08 Dec 2026 23:20:29 GMT"
     }
   ],
   "brief_articles": [
