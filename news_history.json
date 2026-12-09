@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.thebigdata.co.kr/view.php?ud=202611251826396141570d99e4c8_23": "2026-11-25T19:09:13.329051+09:00",
-    "https://www.fnnews.com/news/202611251808215970": "2026-11-25T19:09:13.329051+09:00",
     "https://sateconomy.co.kr/news/view/1065600172599678": "2026-11-25T20:08:25.232926+09:00",
     "https://www.yna.co.kr/view/AKR20261125170200053?input=1195m": "2026-11-25T20:08:25.232926+09:00",
     "https://www.chosun.com/national/regional/2026/11/25/4JLTFMGIPRHUBJ4OWJOEJMZ6TQ/": "2026-11-25T21:09:57.861626+09:00",
@@ -888,11 +886,13 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093745": "2026-12-09T19:09:19.295072+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093743": "2026-12-09T19:09:19.295072+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=98155": "2026-12-09T19:09:19.295072+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=98398": "2026-12-09T19:09:19.295072+09:00"
+    "https://www.eroun.net/news/articleView.html?idxno=98398": "2026-12-09T19:09:19.295072+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734365&ref=A": "2026-12-09T20:03:34.115604+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567833": "2026-12-09T20:03:34.115604+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261209026305740": "2026-12-09T20:03:34.115604+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261209025585732": "2026-12-09T20:03:34.115604+09:00"
   },
   "titles": {
-    "2fd25cd45d497c1e092c48b48e100ce74a5429dec7d3c20dd1dc59d5481fed00": "2026-11-25T19:09:13.329051+09:00",
-    "f4b2e2b7ef7331a914e2394ee544a016701be105ec1e586b685f978a17b87410": "2026-11-25T19:09:13.329051+09:00",
     "a7f32c0822039a66245c6b8f8fa9d85b32ad5b2a34cc4ff0d2ebb040fcdb1917": "2026-11-25T20:08:25.232926+09:00",
     "e3e1344fd5abf47e5153edf354f2e7b0ded228f4d0080ef27348c90190f49ac0": "2026-11-25T20:08:25.232926+09:00",
     "b46545d4a87c60c3c100871af0f88d9703404f72ec3704e9c69b537ff6cc68c2": "2026-11-25T21:09:57.861626+09:00",
@@ -1779,7 +1779,11 @@
     "fc128b6dcc716f1a35da713242f667cf2f16ffce109dfcbc2c66551c7878f98e": "2026-12-09T19:09:19.295072+09:00",
     "8415e41df30d45244fca957af9284d16bb091dbb36f49ac03b8cd15e26cdca1f": "2026-12-09T19:09:19.295072+09:00",
     "920cb5f73ab0386acb08ea1cf07a16619a964ed8d4cc36a14cdf34db1374d61b": "2026-12-09T19:09:19.295072+09:00",
-    "384aafe1227e23fcc5f2e631b3ee86b5b3a8f50661ec576a4eb8b44d431d9f57": "2026-12-09T19:09:19.295072+09:00"
+    "384aafe1227e23fcc5f2e631b3ee86b5b3a8f50661ec576a4eb8b44d431d9f57": "2026-12-09T19:09:19.295072+09:00",
+    "aa714bad9b4c5e98367d13636b8d06df40d56d04d9ffd71860b2aacd630bb11e": "2026-12-09T20:03:34.115604+09:00",
+    "11957eecf72015ba7419919e95475f08ee02e973ed0d1cd2ad78277d9ab5b14f": "2026-12-09T20:03:34.115604+09:00",
+    "5ed9930b4e9e352e0822e4edbbc4b2143518e351b0e6c232ecea9f44e96667a8": "2026-12-09T20:03:34.115604+09:00",
+    "07e8bb75f782de8f357672e515427bab9df0c5494e5809a096fbdf0298000447": "2026-12-09T20:03:34.115604+09:00"
   },
   "pending": {},
   "ai": {
@@ -1793,45 +1797,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889845": {
-      "title": "포항 구룡포 해녀복지비즈니스타운 '해녀마당' 준공… 해녀문화 거점 조...",
-      "summary": "경북 포항 의 대표적 어업 전진기지인 구룡포에 오랜 세월 거친 바다를 삶의 터전으로 지켜온 해녀들의... 투입해 건립 을 추진했다. 건물은 연면적 767.57㎡, 지하 1층·지상 4층 규모로 지난해 10월 첫 삽을 뜬 뒤 약 1년여...",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889845",
-      "date": "Mon, 07 Dec 2026 19:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbmaeil.com/article/20261207500267": {
-      "title": "대구경북 수출 쾌거, 기업 체질이 바뀌고 있다",
-      "summary": "대구텍 이 5억달러 탑, 삼보모터스는 2억달러 탑을 수상했다. 경북에서는 화신이 5억달러 탑, 도원모빌리티와 일지테크가 각각 2억달러 탑, 원익큐엔씨가 1억달러 탑을 수상했다고 한다. 특히 중소규모 수출기업들의...",
-      "url": "https://www.kbmaeil.com/article/20261207500267",
-      "date": "Mon, 07 Dec 2026 19:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tTkFjMFVrR19QdUh5ekhJSENNejZfbDNKcVlkdjhuc19RVG40WXJ2M0FxRU9tRmxLbTY5THcxdzlxNHp5VHl2aDZXdWwtaUVDUS02V1pjM3AxY29J?oc=5": {
-      "title": "포항 구룡포에 해녀 전용 복지공간 문 열다…'해녀마당' 준공 - 뉴스핌",
-      "summary": "포항 구룡포에 해녀 전용 복지공간 문 열다…'해녀마당' 준공 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tTkFjMFVrR19QdUh5ekhJSENNejZfbDNKcVlkdjhuc19RVG40WXJ2M0FxRU9tRmxLbTY5THcxdzlxNHp5VHl2aDZXdWwtaUVDUS02V1pjM3AxY29J?oc=5",
-      "date": "Mon, 07 Dec 2026 10:18:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.dkilbo.com/news/articleView.html?idxno=563619": {
       "title": "포스코 그룹 '인사의 계절'…안정이냐 쇄신이냐",
       "summary": "차기 회장 선임을 앞둔 2023년에는 정기 임원인사를 우선 실시하고, 주요 계열사 사장단과 포스코홀딩스 임원인사는 이듬해로 미뤘다. 이후 2024년 2월 8일 장인화 회장이 차기 회장 최종 후보로 확정되자 같은 달 21일 주요...",
@@ -3860,6 +3825,60 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567833": {
+      "title": "경북 방산 소부장 기업 2곳 정부 투자지원 사업에 선정···국비 53억 확...",
+      "summary": "경북 지역 방위산업 소재·부품·장비(소부장) 기업 2곳이 정부의 투자지원 사업에 선정돼 생산기반 확충에... 시설 건립 , 생산설비 도입을 추진한다. 투자가 완료되면 방산용 고강도 광폭 알루미늄 합금 판재를 생산할 수...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567833",
+      "date": "Wed, 09 Dec 2026 19:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261209026305740": {
+      "title": "[위기의 대동] 대동만의 일 아니다…환율·비용 폭탄에 흔들리는 대구·...",
+      "summary": "원·달러 환율이 지난 6월 말 1천549.4원에서 9월 말 1천352.8원으로 196.6원(-12.69%) 급락하자 외화 자산 평가손실이 대거 발생하면서 대구 차부품 상장 빅3(에스엘· 삼보모터스 ·피에이치에이)가 일제히 3분기...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261209026305740",
+      "date": "Wed, 09 Dec 2026 19:24:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734365&ref=A": {
+      "title": "유류비 수사 ‘김천버스’…이번엔 타이어값 부풀리기 의혹",
+      "summary": "부풀리기 의혹 이 불거졌습니다. 값싼 중국산 타이어를 국산보다 비싸게 사들이면서 시 보조금 이 과다하게... 거래 명세표를 보면 경산 의 한 업체에서 개당 38만 원에 구매했습니다. 다른 업체 판매가인 26만 원은 물론 또...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734365&ref=A",
+      "date": "Wed, 09 Dec 2026 19:07:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261209025585732": {
+      "title": "[위기의 대동] ‘농슬라’ 신화에서 1조 빚…농기계 1위 기업 어쩌다 이...",
+      "summary": "영남 일보 DB 한때 '농슬라(농기계+테슬라)'로 불리며 주식시장을 달궜던 대구 대표이자 국내 1위 농기계 기업 대동이 비상경영체제에 돌입하며 지역 경제 계에 충격을 주고 있다. 국내 농기계 시장을 호령하던 전통...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261209025585732",
+      "date": "Wed, 09 Dec 2026 19:22:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3879,16 +3898,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-09",
   "sent_articles": [
-    {
-      "url": "https://sateconomy.co.kr/news/view/1065600172599678",
-      "title": "현대엔지니어링,용인·호남 발전소 잇단 수주... 총사업비 2조2840억 규모",
-      "date": "Wed, 25 Nov 2026 19:56:00 +0900"
-    },
-    {
-      "url": "https://www.yna.co.kr/view/AKR20261125170200053?input=1195m",
-      "title": "타이어 수리 작업하던 2명, 화물차·레커 사이에 끼여 사망",
-      "date": "Wed, 25 Nov 2026 19:47:00 +0900"
-    },
     {
       "url": "https://www.chosun.com/national/regional/2026/11/25/4JLTFMGIPRHUBJ4OWJOEJMZ6TQ/",
       "title": "경북 봉화서 타이어 수리하던 50대 작업자 2명 사망",
@@ -8313,6 +8322,26 @@
       "url": "https://www.eroun.net/news/articleView.html?idxno=98398",
       "title": "대구시, 첨단 시기능 보조기기 산업 육성 성과…매출 22억원·신규 고용...",
       "date": "Wed, 09 Dec 2026 18:04:00 +0900"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734365&ref=A",
+      "title": "유류비 수사 ‘김천버스’…이번엔 타이어값 부풀리기 의혹",
+      "date": "Wed, 09 Dec 2026 19:07:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567833",
+      "title": "경북 방산 소부장 기업 2곳 정부 투자지원 사업에 선정···국비 53억 확...",
+      "date": "Wed, 09 Dec 2026 19:24:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261209026305740",
+      "title": "[위기의 대동] 대동만의 일 아니다…환율·비용 폭탄에 흔들리는 대구·...",
+      "date": "Wed, 09 Dec 2026 19:24:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261209025585732",
+      "title": "[위기의 대동] ‘농슬라’ 신화에서 1조 빚…농기계 1위 기업 어쩌다 이...",
+      "date": "Wed, 09 Dec 2026 19:22:00 +0900"
     }
   ],
   "brief_articles": [
