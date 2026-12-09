@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE41MW1jYlpKMktEaUhwMnNlUV9XS05qa19FQ0pMRFJhTkdHM0lKRmc1NFctZFdyU2FxT014Q01PS29TMWVTTDNtdzMtZ3NhSVRPYURLWDdEVHFqcnZaTHptQnhoc1Q1SVlIaWpz?oc=5": "2026-11-25T23:12:18.622235+09:00",
     "http://www.press9.kr/news/articleView.html?idxno=87047": "2026-11-26T09:09:30.139876+09:00",
     "https://view.asiae.co.kr/article/2026112608582507531": "2026-11-26T09:09:30.139876+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1429173": "2026-11-26T09:09:30.139876+09:00",
@@ -889,7 +888,6 @@
     "https://www.newscj.com/news/articleView.html?idxno=3456156": "2026-12-09T23:09:30.887458+09:00"
   },
   "titles": {
-    "608ff337152d31282d87af1ccbd127d6e5d81900874d572aaad5552257c02d40": "2026-11-25T23:12:18.622235+09:00",
     "980369dca7b0efca506b6d2249fb9a3d5628bb8b6c08558a54a0219922bdcd26": "2026-11-26T09:09:30.139876+09:00",
     "dadc9ba5b49f99995440d6396defd6bf0e05457a1753ddf198350fc4f0e3339f": "2026-11-26T09:09:30.139876+09:00",
     "267fabec9a1161a60f30fdadaeb1aa89952510ad58ffe980f717cf1a42bedcc3": "2026-11-26T09:09:30.139876+09:00",
@@ -1779,7 +1777,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-02": 14,
     "2026-12-03": 7,
     "2026-12-04": 8,
     "2026-12-05": 1,
@@ -1789,32 +1786,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.g-enews.com/view.php?ud=202612071943095985fbbec65dfb_1": {
-      "title": "세계 HBI 시장 5~10% 쥔 신설 합작사… 포스코 , 지분 2%로 중동·일 전기로...",
-      "summary": "포스코 가 전 세계 열간성형환원철(HBI) 시장의 5~10%를 차지할 신설 합작법인에 지분 2%를 투자하며 중동... JFE스틸, 포스코 가 HBI 생산·공급 합작투자 계약을 추진한다고 보도했다. 거래가 성사되면 엠스틸이 지분 70...",
-      "url": "https://www.g-enews.com/view.php?ud=202612071943095985fbbec65dfb_1",
-      "date": "Tue, 08 Dec 2026 03:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.vegannews.co.kr/news/article.html?no=418264": {
-      "title": "포스코 홀딩스, 자산 재배치로 2028년 ROIC 5.8% 이상 목표",
-      "summary": "저수익 자산 매각분은 핵심·성장 사업에 재투자 포스코 홀딩스(005490)가 2028년 연결 기준 투하자본이익률(ROIC)을 5.8% 이상으로 높이겠다는 목표를 재확인했다. 포스코 그룹 뉴스룸이 7일 공개한 인터뷰에서 한영아...",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=418264",
-      "date": "Tue, 08 Dec 2026 03:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.intn.co.kr/news/articleView.html?idxno=3000794": {
       "title": "국세청 , \"2026 하반기 서기관 승진자 40명\"",
       "summary": "본청이 20명으로 최다이고, 서울지방 국세청 3명, 중부지방 국세청 2명, 부산지방 국세청 2명, 광주지방 국세청 과 대구 지방 국세청 , 국세상담센터가 각 1명 순이다. 임용구분별로는 세무대 출신이 12명으로 가장 많고...",
@@ -3949,24 +3920,104 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3776519": {
+      "title": "\"반도체·수소·푸드테크까지 다 잡았다\"… 경북 도, 투자 유치 결실",
+      "summary": "생산시설 투자협약 을 체결했다. (제공= 경북 도) 오그래, 씨위드 투자협약 식 김천에서는 제이앤티씨의 차세대 반도체 유리기판 생산시설 투자 를 유치했으며, 월덱스·아바텍·자화전자·LIG D&A 등 반도체 소재와 전자부품...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776519",
+      "date": "Thu, 10 Dec 2026 00:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120902621.html": {
+      "title": "'1군 브랜드' 현산 vs '용적률 특혜 ' HS화성… 대구 의 강남 재건축 수주전",
+      "summary": "성당우방아파트 재건축 조합은 지난달 28일 기존 시공사인 한화 건설부문과 계약 을 해지하고 지역 건설사인 서한으로 시공사를 변경하는 안을 의결했다. 업계에서는 궁전맨션 수주전이 대구 시의 지역 건설사 우대...",
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120902621.html",
+      "date": "Thu, 10 Dec 2026 06:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.segye.com/newsView/20261209518212?OutUrl=naver": {
+      "title": "개발지역 1500억대 탈세 혐의…국세청, 84명 세무조사 [한강로 경제브리...",
+      "summary": "금융위원회 산하 증권선물위원회(증선위)는 9일 정례회의에서 휴민로보틱스, 세인홈시스, 아진산업 , 시스네오텍, 포스크리에이티브파티에 대해 감사인 지정과 수사기관 고발·통보 등의 조치를 의결했다. 휴민로보틱스는...",
+      "url": "https://www.segye.com/newsView/20261209518212?OutUrl=naver",
+      "date": "Thu, 10 Dec 2026 07:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512770": {
+      "title": "AI 데이터센터 투자 확대에 광통신·PCB 뜬다… 이수페타시스 주목을",
+      "summary": "PCB 분야에서는 이수페타시스 , 대덕전자, 심텍이 관련 수혜주로 거론된다. 이수페타시스 는 고다층 인쇄회로기판(MLB)을 생산하며 AI 가속기와 네트워크 장비 시장 확대와 연결된다. 대덕전자는 반도체 패키지 기판과...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512770",
+      "date": "Thu, 10 Dec 2026 07:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.mtn.co.kr/article/2026120919425359748": {
+      "title": "뉴로메카, 포항 로봇 파운드리 내년 3월 착공…피지컬 AI 실증 거점 조성",
+      "summary": "목표\"라며 \" 포스코 ·포스텍 등과 연계해 실제 산업 현장에서 필요한 기술을 실증할 수 있는 환경을... 포스코 ·포스텍 등과 연계한 실증 환경 조성과 산업 데이터의 공동 활용 방안도 검토하고 있다.박 대표는 \"실패해도...",
+      "url": "https://news.mtn.co.kr/article/2026120919425359748",
+      "date": "Thu, 10 Dec 2026 07:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261210013753414": {
+      "title": "포스코 노사, 포항사랑상품권 45억원 구매…지역경제에 온기",
+      "summary": "직원 1인 당 50만원 지급…임단협 타결 성과 지역 소비로 연결 포항시· 포스코 ·노조 9일 구매 약정…소상공인 매출 증대 기대 아주경제=최주호 기자 cjh@ajunews.com 포항시는 포스코 노동조합, 포스코 와 9일 시청...",
+      "url": "https://www.ajunews.com/view/20261210013753414",
+      "date": "Thu, 10 Dec 2026 05:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://daily.hankooki.com/news/articleView.html?idxno=1433504": "2026-12-09T08:09:49.301478+09:00",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1433446": "2026-12-09T08:09:49.301478+09:00",
-    "https://www.safetimes.co.kr/news/articleView.html?idxno=248234": "2026-12-09T08:09:49.301478+09:00",
-    "https://www.sentv.co.kr/article/view/sentv202612090007": "2026-12-09T08:09:49.301478+09:00",
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850383.html": "2026-12-09T08:09:49.301478+09:00"
+    "https://www.segye.com/newsView/20261209518212?OutUrl=naver": "2026-12-10T08:10:48.937099+09:00",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512770": "2026-12-10T08:10:48.937099+09:00",
+    "https://news.mtn.co.kr/article/2026120919425359748": "2026-12-10T08:10:48.937099+09:00",
+    "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120902621.html": "2026-12-10T08:10:48.937099+09:00",
+    "https://www.ajunews.com/view/20261210013753414": "2026-12-10T08:10:48.937099+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3776519": "2026-12-10T08:10:48.937099+09:00"
   },
   "brief_titles": {
-    "70cddb9cabca03c5042535efccde296f3baca8c21fc2eb79fb498ce56370a46d": "2026-12-09T08:09:49.301478+09:00",
-    "dbabf01ea2738b5d453e2dbbc53e2925897d788b0e5383b8600eef9d6d37d23c": "2026-12-09T08:09:49.301478+09:00",
-    "7d7714a9b42c117e59a718d9b3d65388a748673330bf4159617c298632a29f84": "2026-12-09T08:09:49.301478+09:00",
-    "bcd5ab9477c6759b0556fe4207161e9db3105b7ba9b9cf5b46a3841a544f6dfb": "2026-12-09T08:09:49.301478+09:00",
-    "f25dda1f10e409c0c4b3515bc3e70e655ac9a40c5fbc3c3b1d4bb7d709885dda": "2026-12-09T08:09:49.301478+09:00"
+    "3aee7e640847fabfbee2f0138d40a2d35facf06ba7226d7a06bfc41ea1e0a525": "2026-12-10T08:10:48.937099+09:00",
+    "952caabd353e2925682af9388f0f513f0591949268e9e90bd08d6d3082197f10": "2026-12-10T08:10:48.937099+09:00",
+    "ff7559497e653c331f6e370f4fd36425fbf49eda6ce28de6d058db6078b09f43": "2026-12-10T08:10:48.937099+09:00",
+    "ef2ce7b7ffea4e21880521d40ad7a0044e569f47991044c45a85d6e4f23d2664": "2026-12-10T08:10:48.937099+09:00",
+    "e7b0813bbdd53929c71138802bc9eb657e5c1110d5aa71b5d2746ae76d8dad08": "2026-12-10T08:10:48.937099+09:00",
+    "81d3690f0c4516190c9f219ca3b34c41e3a473e67a33e7a603a4a85e487725f8": "2026-12-10T08:10:48.937099+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-09",
+  "brief_date": "2026-12-10",
   "sent_articles": [
     {
       "url": "http://www.press9.kr/news/articleView.html?idxno=87047",
@@ -8401,33 +8452,37 @@
   ],
   "brief_articles": [
     {
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433504",
-      "title": "대구 시, 문체부에 두류공원 돔구장 건립 제안서 제출",
-      "date": "Wed, 09 Dec 2026 07:10:00 +0900"
+      "url": "https://www.segye.com/newsView/20261209518212?OutUrl=naver",
+      "title": "개발지역 1500억대 탈세 혐의…국세청, 84명 세무조사 [한강로 경제브리...",
+      "date": "Thu, 10 Dec 2026 07:02:00 +0900"
     },
     {
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433446",
-      "title": "최태원 만난 추경호 \"대구는 투자하기에 매력적인 곳\"",
-      "date": "Wed, 09 Dec 2026 07:06:00 +0900"
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512770",
+      "title": "AI 데이터센터 투자 확대에 광통신·PCB 뜬다… 이수페타시스 주목을",
+      "date": "Thu, 10 Dec 2026 07:56:00 +0900"
     },
     {
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248234",
-      "title": "[안전상황실·9일] 천안-논산고속도서 차량 연쇄 충돌로 2명 '사망'",
-      "date": "Wed, 09 Dec 2026 06:52:00 +0900"
+      "url": "https://news.mtn.co.kr/article/2026120919425359748",
+      "title": "뉴로메카, 포항 로봇 파운드리 내년 3월 착공…피지컬 AI 실증 거점 조성",
+      "date": "Thu, 10 Dec 2026 07:32:00 +0900"
     },
     {
-      "url": "https://www.sentv.co.kr/article/view/sentv202612090007",
-      "title": "추경호 시장, 최태원 회장에 대구 투자 요청…영남권 AX 인재 허브 논의",
-      "date": "Wed, 09 Dec 2026 02:50:00 +0900"
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120902621.html",
+      "title": "'1군 브랜드' 현산 vs '용적률 특혜 ' HS화성… 대구 의 강남 재건축 수주전",
+      "date": "Thu, 10 Dec 2026 06:04:00 +0900"
     },
     {
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850383.html",
-      "title": "추경호 대구 시장, 최태원 회장과 회동…‘AI 산업 대전환·기업 투자’...",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0900"
+      "url": "https://www.ajunews.com/view/20261210013753414",
+      "title": "포스코 노사, 포항사랑상품권 45억원 구매…지역경제에 온기",
+      "date": "Thu, 10 Dec 2026 05:02:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776519",
+      "title": "\"반도체·수소·푸드테크까지 다 잡았다\"… 경북 도, 투자 유치 결실",
+      "date": "Thu, 10 Dec 2026 00:10:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-12-02": 10,
     "2026-12-03": 6,
     "2026-12-04": 8,
     "2026-12-05": 1,
