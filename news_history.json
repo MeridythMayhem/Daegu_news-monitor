@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.chosun.com/national/regional/2026/11/25/4JLTFMGIPRHUBJ4OWJOEJMZ6TQ/": "2026-11-25T21:09:57.861626+09:00",
-    "http://www.cctimes.kr/news/articleView.html?idxno=939195": "2026-11-25T21:09:57.861626+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5va3BtSFl2UnZpdGV4Umgyek5pRnVnaGFUMnFTRF9qNlg4Qml3SWZoTmNoU1dIOUcxM1dEajJ0LXdpSnRPVHNNeGFRSVRlOTZ3N0hKeHRfUndRVlVIbHB3eGpkTEFELU9CUmc?oc=5": "2026-11-25T21:09:57.861626+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=566451": "2026-11-25T22:02:44.588982+09:00",
     "http://www.joseilbo.com/news/news_read.php?uid=580447&class=33&grp=": "2026-11-25T22:02:44.588982+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=566512": "2026-11-25T22:02:44.588982+09:00",
@@ -892,12 +889,10 @@
     "https://dgmbc.com/NewsArticle/877910": "2026-12-09T21:09:15.546265+09:00",
     "https://www.news2day.co.kr/article/20261209500416": "2026-12-09T21:09:15.546265+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=632995": "2026-12-09T21:09:15.546265+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788": "2026-12-09T21:09:15.546265+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788": "2026-12-09T21:09:15.546265+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567868": "2026-12-09T22:08:36.459758+09:00"
   },
   "titles": {
-    "b46545d4a87c60c3c100871af0f88d9703404f72ec3704e9c69b537ff6cc68c2": "2026-11-25T21:09:57.861626+09:00",
-    "ef65ffa457ee4867b92235a850e1e4c55b0b20069a3638d2ce860e90fc96a2d0": "2026-11-25T21:09:57.861626+09:00",
-    "83268ccfc78c0099b9b68b65efe45e8776b46d2e5ca42e2d3fe79993f7e34b31": "2026-11-25T21:09:57.861626+09:00",
     "2dacc8f62ecea41af7a12ecdd00fc61a15144ed52c1e2f47bacdcf9ff76f19be": "2026-11-25T22:02:44.588982+09:00",
     "e42b2ebdc9a2246350e6f27a0183f4d5011d677b75f930bf04ea4e15117d4931": "2026-11-25T22:02:44.588982+09:00",
     "587e792889f66e374b606fd552dfc24da4039b05a4fda097a4358a76c5bcfd6b": "2026-11-25T22:02:44.588982+09:00",
@@ -1787,7 +1782,8 @@
     "aa8e7fbb650b7f42b41bb765607bc6d80bb021a3d6625f51a1c4932631dd837e": "2026-12-09T21:09:15.546265+09:00",
     "31baf030594432a4208489f572fca8795b6949eccb5ec3fa5f53b979603e99ed": "2026-12-09T21:09:15.546265+09:00",
     "9f78bd0dc9a34ab1e125543bd66bb7a53c224d56744327ddeae9de3af9847060": "2026-12-09T21:09:15.546265+09:00",
-    "382bfa9c61fee02334f8cd32cdf357b1fb0073c9dbbc912dc80572f76c87086e": "2026-12-09T21:09:15.546265+09:00"
+    "382bfa9c61fee02334f8cd32cdf357b1fb0073c9dbbc912dc80572f76c87086e": "2026-12-09T21:09:15.546265+09:00",
+    "f88ffc37925a84e67a4ebab43f342f361543f1b3acbf01684fff1c1dccd75398": "2026-12-09T22:08:36.459758+09:00"
   },
   "pending": {},
   "ai": {
@@ -3922,6 +3918,19 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=567868": {
+      "title": "11월 대구·경북 투자자 거래 12.6% 급감",
+      "summary": "포스코홀딩스(-1조1천94억원), 한전기술(-6천727억원), 이수페타시스 (-6천387억원) 등의 시가총액 감소가 영향을 미쳤다. 반면 코스닥시장 상장사 81곳의 시가총액은 11조4천986억원으로 1.6%(1천801억원) 증가했다....",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567868",
+      "date": "Wed, 09 Dec 2026 21:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3941,36 +3950,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-09",
   "sent_articles": [
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566451",
-      "title": "동구문화재단- 삼보모터스 , 문화예술 확산 협약",
-      "date": "Wed, 25 Nov 2026 21:24:00 +0900"
-    },
-    {
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=580447&class=33&grp=",
-      "title": "봉화서 타이어 수리하던 2명, 화물차·견인차 사이 끼여 숨져",
-      "date": "Wed, 25 Nov 2026 21:45:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566512",
-      "title": "대구 의료 다시 뛴다…中 시안·베이징서 MOU 6건 체결",
-      "date": "Wed, 25 Nov 2026 21:44:00 +0900"
-    },
-    {
-      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72201",
-      "title": "대동 , 환경·사회·지배구조 평가 2년 연속 통합 에이(A)등급",
-      "date": "Wed, 25 Nov 2026 21:44:00 +0900"
-    },
-    {
-      "url": "https://www.kbsm.net/news/view.php?idx=543373",
-      "title": "한국부동산원, 아이엠뱅크 와 3년간 주거래은행 협력",
-      "date": "Wed, 25 Nov 2026 21:36:00 +0900"
-    },
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=631084",
-      "title": "포항 영일만3산단 바이오매스 발전소 건립 추진…관리기본계획 변경",
-      "date": "Wed, 25 Nov 2026 21:12:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41MW1jYlpKMktEaUhwMnNlUV9XS05qa19FQ0pMRFJhTkdHM0lKRmc1NFctZFdyU2FxT014Q01PS29TMWVTTDNtdzMtZ3NhSVRPYURLWDdEVHFqcnZaTHptQnhoc1Q1SVlIaWpz?oc=5",
       "title": "iM뱅크-한국부동산원 '주거래은행 업무협약' 체결 - 마일드경제",
@@ -8390,6 +8369,11 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788",
       "title": "\"'대체불가' 대구· 경북 , 정부 투자 당위성 키운다\"",
       "date": "Wed, 09 Dec 2026 20:18:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567868",
+      "title": "11월 대구·경북 투자자 거래 12.6% 급감",
+      "date": "Wed, 09 Dec 2026 21:24:00 +0900"
     }
   ],
   "brief_articles": [
