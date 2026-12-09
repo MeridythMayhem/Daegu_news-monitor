@@ -1,10 +1,5 @@
 {
   "sent": {
-    "http://www.newswatch.kr/news/articleView.html?idxno=82067": "2026-11-25T15:09:05.217749+09:00",
-    "https://www.mediapen.com/news/view/1139932": "2026-11-25T15:09:05.217749+09:00",
-    "https://www.kbsm.net/news/view.php?idx=543244": "2026-11-25T15:09:05.217749+09:00",
-    "http://www.areyou.co.kr/news/articleView.html?idxno=96465": "2026-11-25T15:09:05.217749+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=562068": "2026-11-25T15:09:05.217749+09:00",
     "https://www.kado.net/news/articleView.html?idxno=2087246": "2026-11-25T16:03:09.276673+09:00",
     "https://www.jbnews.com/news/articleView.html?idxno=1516882": "2026-11-25T16:03:09.276673+09:00",
     "https://www.newsis.com/view/NISX20261125_0003882954": "2026-11-25T16:03:09.276673+09:00",
@@ -879,14 +874,19 @@
     "https://www.job-post.co.kr/news/articleView.html?idxno=244163": "2026-12-09T15:03:30.864210+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6381223": "2026-12-09T15:03:30.864210+09:00",
     "https://www.job-post.co.kr/news/articleView.html?idxno=244119": "2026-12-09T15:03:30.864210+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093171": "2026-12-09T15:03:30.864210+09:00"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093171": "2026-12-09T15:03:30.864210+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE12WGtrLXJEVFlnZjBubVJTMG5QUTlEUHBqVDVTSlp3SHpHOVRhbmVIZ1E2aVBNdUdhM3V3TTU2QTNfX3BEempuOXltTUU4UlJDWExyekJDUmVVeDdYdFY3Q01tUTZBM0U4Y2c?oc=5": "2026-12-09T16:09:05.661909+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3776978": "2026-12-09T16:09:05.661909+09:00",
+    "https://www.imaeil.com/page/view/2026120915505193713": "2026-12-09T16:09:05.661909+09:00",
+    "https://sports.donga.com/region/article/all/20261209/135168796/1": "2026-12-09T16:09:05.661909+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=03752326645676880&mediaCodeNo=257": "2026-12-09T16:09:05.661909+09:00",
+    "https://www.newsmin.co.kr/news/139719/": "2026-12-09T16:09:05.661909+09:00",
+    "https://www.kbmaeil.com/article/20261209500429": "2026-12-09T16:09:05.661909+09:00",
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4123681": "2026-12-09T16:09:05.661909+09:00",
+    "https://www.imaeil.com/page/view/2026120915012343484": "2026-12-09T16:09:05.661909+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3776961": "2026-12-09T16:09:05.661909+09:00"
   },
   "titles": {
-    "5b6379c417a68d906c34fb5d30d799b310aaa5ed6e18accda75af0a541d56c2f": "2026-11-25T15:09:05.217749+09:00",
-    "9eaf8d74c1e6dffa02da5aa007fc2a0cd892243e230d1f83dcea2c4bab145062": "2026-11-25T15:09:05.217749+09:00",
-    "0eaa51744d4141e7d77dc59c875faa4720f5225416777bd3bdbe23ec2ff53ad9": "2026-11-25T15:09:05.217749+09:00",
-    "4b3715af95fa195ba7ccccfe4b35cf5a823416e940972708de6a4a10c2afe6ff": "2026-11-25T15:09:05.217749+09:00",
-    "b438497f449bd1dff8f163788e7b2c06eea47378f7ba74cc0c53d65398eda6cb": "2026-11-25T15:09:05.217749+09:00",
     "30162c488254195202724c9bf6dbfe7131e66dd8cebd3f95aa40db089e1dda39": "2026-11-25T16:03:09.276673+09:00",
     "826492e0fe4f0b434e275ca8e881d09a0c05ea20da7c6c2cca5620a7b22971df": "2026-11-25T16:03:09.276673+09:00",
     "43cb172ed98a99a5e15197a66bdea93dcd1497e7db1da2371c4fb46d06df049e": "2026-11-25T16:03:09.276673+09:00",
@@ -1761,9 +1761,59 @@
     "e5171a2c976478e9cc0c200e51f128354559fec9004581ea03b8a305970d5db4": "2026-12-09T15:03:30.864210+09:00",
     "c0a5494013ea4a9f74f2ba40e72def93d74dc79e4c338a175be3624bf8ac7530": "2026-12-09T15:03:30.864210+09:00",
     "3e3c2f56a506b428b386a0c4dcab02615feccd613188c709436f98de21418be4": "2026-12-09T15:03:30.864210+09:00",
-    "185e1da45aba66c850026e66ec6cd437c937a57b3741a0c08b6b22aea2a97640": "2026-12-09T15:03:30.864210+09:00"
+    "185e1da45aba66c850026e66ec6cd437c937a57b3741a0c08b6b22aea2a97640": "2026-12-09T15:03:30.864210+09:00",
+    "e9672558785d25a6a44b07b2fb41c4b4764b2c96c62ce7eb240861628b7c9f07": "2026-12-09T16:09:05.661909+09:00",
+    "9afc0f1b80e6a6e9619a01c9571d7afb260e70b35ec983c2b0db947855b6b913": "2026-12-09T16:09:05.661909+09:00",
+    "420e326c3b7e14d04b3f5b8f123542e43846408094481a217b78c23557d612c5": "2026-12-09T16:09:05.661909+09:00",
+    "57a80521a59c9c03b32121938a51979e668022c7bc906a292ccb682b5dc2337b": "2026-12-09T16:09:05.661909+09:00",
+    "5095104cbebd84dd353d064ec529898b1180375b9ac6facfabb97127754fecb7": "2026-12-09T16:09:05.661909+09:00",
+    "87634da4cd87a77134fe018073ff28270e5a8926f0bd505731137f78b60f7cf8": "2026-12-09T16:09:05.661909+09:00",
+    "c99923e89b32316ea171d5ad207f15d2f284df1709a38ccb44f7e79682082a46": "2026-12-09T16:09:05.661909+09:00",
+    "29aba3496b2e8143c6667d9c7a4be87c5c8e2fd3f1b9b3b13f6962b64e52c5dc": "2026-12-09T16:09:05.661909+09:00",
+    "5bc3636a0686be05795b0cf19c4821718657241a1f87fabbcb9a9f0c62467421": "2026-12-09T16:09:05.661909+09:00",
+    "643a1840d9ca5a0c89c9cbc1f115835a96f51ba4583495bdec213798c392b3bd": "2026-12-09T16:09:05.661909+09:00"
   },
-  "pending": {},
+  "pending": {
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4123769": {
+      "title": "대구시, 잠재투자기업 초청 현장 투자설명회…첨단산업 유치 총력",
+      "summary": "대구 테크노 파크, 대구 경북 경제자유구역청 등 유관 기관이 참석한 가운데 '2026년 잠재투자기업 초청 현장... 금호워터 폴리스 를 차례로 둘러보며 각 단지의 입지 특성과 기반시설을 직접 점검했습니다. 대구시는 앞으로도...",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123769",
+      "date": "Wed, 09 Dec 2026 15:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kmib.co.kr/article/20261209501092": {
+      "title": "대구 도시개발공사 등 4개 공공기관 양극화 해소 MOU",
+      "summary": "업무협약( MOU )’을 체결했다고 9일 밝혔다. 이 협약은 기존 3개 기관 중심의 공동대응 협의체에 대구 농수산물유통관리공사가 신규 합류함에 따라 이뤄졌다. 4개 기관 협력체계로 확대·개편 돼 더 다양한 사업을 추진할 수...",
+      "url": "https://www.kmib.co.kr/article/20261209501092",
+      "date": "Wed, 09 Dec 2026 15:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.com/news/articleView.html?idxno=667613": {
+      "title": "대구 수성못 연립주택 건축불허가 소송서 건축주 패소…난개발 방지 손...",
+      "summary": "대구 수성못 일대에 연립주택 건립 을 추진하던 건축주들이 수성구청의 건축 불허가 처분에 불복해 제기한 행정소송에서 패소했다. 지난달 수성못 주변 토지에 대한 개발행위허가 제한지역 지정 처분이 위법하다는 법원...",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667613",
+      "date": "Wed, 09 Dec 2026 15:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    }
+  },
   "ai": {
     "2026-12-02": 14,
     "2026-12-03": 7,
@@ -1774,84 +1824,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.imaeil.com/page/view/2026120713214359110": {
-      "title": "울릉군, 민선 9기 조직개편안 공개…공항도시과·통합민원실 신설",
-      "summary": "7일 경북 울릉군이 공항 개항과 100만 관광시대에 대비하고 행정 효율성을 높이기 위한 민선 9기... 기존 안전건설단은 안전건설실로 개편돼 재난안전과 중대재해 예방, 대규모 공공사업 시공 관리 기능을 통합 수행한다....",
-      "url": "https://www.imaeil.com/page/view/2026120713214359110",
-      "date": "Mon, 07 Dec 2026 15:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000782": {
-      "title": "국세청 , 내년 6급 이하 정기전보 1월 15일 단행…관서배치 5일 발표",
-      "summary": "국세청 은 이번 인사 기준을 통해 본청 인력의 균형 있는 확보와 현장 업무의 연속성을 높이는 한편 격무부서 근무자와 성과 우수자, 돌봄 공무원에 대한 인사 상 배려를 강화한다는 방침이다.",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000782",
-      "date": "Mon, 07 Dec 2026 15:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.idaegu.com/news/articleView.html?idxno=667562": {
-      "title": "대구 미분양 절반 줄었지만, '다 짓고 빈집' 85% 넘어 전국 최다",
-      "summary": "대구 의 미분양 공동주택이 1년 새 절반 이하로 줄었지만, 다 짓고도 팔리지 않은 '악성 미분양'은 여전히... 예컨대 자녀 통학이나 출퇴근을 위해 수성구에서 전용 85㎡ 이하 주택을 찾는 수요자라면, 10월 말 기준 조건에...",
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=667562",
-      "date": "Mon, 07 Dec 2026 15:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.inews24.com/view/2034709": {
-      "title": "'평택 공원 한밤중 외국인 집단 난투극' 10명 송치…미검거 6명 추적",
-      "summary": "조사 결과 이들은 지난 9월 28일 외국인 전용 클럽에서 양측 국적자 간 시비가 붙은 뒤 이를 해결하기 위해 공원에서 다시 만났으나, 각자 지인을 대동 해 20여 명이 모이면서 다시 충돌해 집단 난투로 이어진 것으로...",
-      "url": "http://www.inews24.com/view/2034709",
-      "date": "Mon, 07 Dec 2026 15:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.khan.co.kr/article/202612071526001": {
-      "title": "오늘의 인사-통일부, 서울시설공단, NICE그룹 외",
-      "summary": "김영진 이수페타시스 > ◇부사장 승진 △생산본부장 윤경용 △영업본부장 전범석 ◇상무 승진 △기술1팀장 전호윤 △영업팀장 겸 마케팅팀장 하정민 △재경팀장 추주형 △기획팀장 권용철 ■동국대 ◇와이즈(WISE)...",
-      "url": "https://www.khan.co.kr/article/202612071526001",
-      "date": "Mon, 07 Dec 2026 15:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jMTRwTGk3VnRvajhLUGJzYzh1X25mWUVsWDc3RnNidUstZGNvLTVGOWFqZGFDN2RPczJmOXMxcTR6SXBpYW92emZCV0llUkZKcGZSMVAxN2RfRFFmSEpDWXE4S3p6UQ?oc=5": {
-      "title": "안동시, 경상북도 지역개발사업 추진실적 평가 ‘최우수기관’ 선정 - 데일리대구경북뉴스",
-      "summary": "안동시, 경상북도 지역개발사업 추진실적 평가 ‘최우수기관’ 선정 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jMTRwTGk3VnRvajhLUGJzYzh1X25mWUVsWDc3RnNidUstZGNvLTVGOWFqZGFDN2RPczJmOXMxcTR6SXBpYW92emZCV0llUkZKcGZSMVAxN2RfRFFmSEpDWXE4S3p6UQ?oc=5",
-      "date": "Mon, 07 Dec 2026 06:06:29 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.kpinews.kr/newsView/1065596857279930": {
       "title": "포항 구룡포에 '해녀복지비즈니스타운' 준공…총사업비 55억원 투입",
       "summary": "경북 동해안지역 해양·수산업의 거점인 포항 구룡포에 해녀복지비즈니스타운 '해녀마당'이 건립 , 7일 준공식을 갖고 본격 운영에 들어갔다. ▲ 포항 시가 7일 구룡포에서 해녀복지비즈니스타운 '해녀마당' 준공식을...",
@@ -3554,6 +3526,176 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=03752326645676880&mediaCodeNo=257": {
+      "title": "경산 베록스·구미 대성정밀, 방산 생산기반에 177억원 투자",
+      "summary": "(사진= 경북 도) 금속소재 전문기업 베록스는 2028년까지 161억원을 들여 부지를 확보하고 시설 건립 과 설비·장비 도입을 추진한다. 투자가 완료되면 방산용 고강도 광폭 알루미늄 합금 판재를 생산할 수 있게 된다....",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03752326645676880&mediaCodeNo=257",
+      "date": "Wed, 09 Dec 2026 15:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newsmin.co.kr/news/139719/": {
+      "title": "포항 바이오매스 발전 논란 확산…시민사회 사업허가 취소 촉구",
+      "summary": "포항 영일만3산단 내 추진되는 바이오매스 발전소 건립 과 관련해 포항 시민사회에서 추진 중단을 요구하고 나섰다. 앞서 2016년경부터 민간사업자가 바이오매스 발전소 건립 을 추진했는데, 포항 시는 그간 주민 수용성 등을...",
+      "url": "https://www.newsmin.co.kr/news/139719/",
+      "date": "Wed, 09 Dec 2026 15:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261209500429": {
+      "title": "대구 , AI·반도체 유망기업 13곳 초청…투자유치 속도",
+      "summary": "대구 테크노파크와 대구경북 경제자유구역청, 대구 도시개발공사 등 기업지원 및 산업단지 관련 기관도 함께 참여했다. 대구 시는 주요 산업단지 별 입주환경과 스마트공장 구축 지원사업, 기업 투자지원 혜택 등을 소개했다....",
+      "url": "https://www.kbmaeil.com/article/20261209500429",
+      "date": "Wed, 09 Dec 2026 15:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3776961": {
+      "title": "대구 광역시, 잠재투자기업 현장 설명회...첨단산업 13개 사 참석",
+      "summary": "금호워터 폴리스 등 대구 의 주요 산업단지들이 투자기업들의 현장 방문지로 선정됐다고 밝혔다.... 이번 설명회에는 AI·SW, 로봇, 반도체 등 첨단 산업 분야의 13개 기업에서 임직원 40여 명이 참석했으며, 대구테크노 파크...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776961",
+      "date": "Wed, 09 Dec 2026 15:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4123769": {
+      "title": "대구시, 잠재투자기업 초청 현장 투자설명회…첨단산업 유치 총력",
+      "summary": "대구 테크노 파크, 대구 경북 경제자유구역청 등 유관 기관이 참석한 가운데 '2026년 잠재투자기업 초청 현장... 금호워터 폴리스 를 차례로 둘러보며 각 단지의 입지 특성과 기반시설을 직접 점검했습니다. 대구시는 앞으로도...",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123769",
+      "date": "Wed, 09 Dec 2026 15:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://sports.donga.com/region/article/all/20261209/135168796/1": {
+      "title": "경북 , 반도체·방산부터 K-푸드까지…2026년 투자 유치 저변 넓혔다",
+      "summary": "● 구미에 수출용 라면 공장…의성엔 푸드테크 생산시설 오뚜기라면은 지난 7월 경북 도와 투자협약 을 맺고 구미국가산업단지에 수출용 라면 생산공장을 짓기로 했다. 지난 11월에는 경북 도와 의성군이 씨위드·오그래와...",
+      "url": "https://sports.donga.com/region/article/all/20261209/135168796/1",
+      "date": "Wed, 09 Dec 2026 15:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4123681": {
+      "title": "경북, 투자 유치·산단 확충으로 미래 성장 기반 다져",
+      "summary": "◇ K-푸드·푸드테크와 체류형 관광으로 넓힌 투자 영역 식품 분야에서는 지난 7월 오뚜기라면의 구미 수출용 라면 생산공장 투자협약 과 11월 의성 바이오푸드밸리 내 씨위드·오그래 생산시설 투자협약 이 이뤄졌습니다....",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123681",
+      "date": "Wed, 09 Dec 2026 15:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026120915505193713": {
+      "title": "AI 농기계 투자 늘린 대동, 북미 판매 부진·이자 부담에 비상경영",
+      "summary": "대구 에 본사를 둔 국내 농기계 1위 기업 대동이 비상경영에 들어갔다. 인공지능(AI) 트랙터와 농업용 로봇... 인수합병( M＆A ) 등을 검토하고 있다고 밝혔다. 회사 관계자는 매일신문과의 통화에서 \"현재까지 구체적으로...",
+      "url": "https://www.imaeil.com/page/view/2026120915505193713",
+      "date": "Wed, 09 Dec 2026 15:58:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3776978": {
+      "title": "대구 광역시, 시기능 보조기기 사업...매출 22억1400만원·신규 고용 24명",
+      "summary": "대구 시는 기업 성장 단계에 맞춘 맞춤형 지원을 통해 기술 경쟁력 강화와 사업화 성과를 동시에 추구했다. 총 27개 기업에 7억 2,500만 원의 지원이 이뤄졌으며, 그 결과로 해외 업무협약( MOU ) 2건, 국내외 인허가 11건...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776978",
+      "date": "Wed, 09 Dec 2026 16:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kmib.co.kr/article/20261209501092": {
+      "title": "대구 도시개발공사 등 4개 공공기관 양극화 해소 MOU",
+      "summary": "업무협약( MOU )’을 체결했다고 9일 밝혔다. 이 협약은 기존 3개 기관 중심의 공동대응 협의체에 대구 농수산물유통관리공사가 신규 합류함에 따라 이뤄졌다. 4개 기관 협력체계로 확대·개편 돼 더 다양한 사업을 추진할 수...",
+      "url": "https://www.kmib.co.kr/article/20261209501092",
+      "date": "Wed, 09 Dec 2026 15:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026120915012343484": {
+      "title": "최운백 대구 시 경제부시장 \"AI·로봇으로 산업 대전환…기업 투자, 일자...",
+      "summary": "정밀 가공 과 제조 역량을 로봇산업으로 확장하는 것도 주요 과제다. 대구 시는 기술개발과 시제품 제작, 시험... 앞으로 미분양 추이와 거래 량, 입주물량 등을 종합적으로 고려해 주택 공급을 관리할 방침이다. 지역...",
+      "url": "https://www.imaeil.com/page/view/2026120915012343484",
+      "date": "Wed, 09 Dec 2026 15:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.com/news/articleView.html?idxno=667613": {
+      "title": "대구 수성못 연립주택 건축불허가 소송서 건축주 패소…난개발 방지 손...",
+      "summary": "대구 수성못 일대에 연립주택 건립 을 추진하던 건축주들이 수성구청의 건축 불허가 처분에 불복해 제기한 행정소송에서 패소했다. 지난달 수성못 주변 토지에 대한 개발행위허가 제한지역 지정 처분이 위법하다는 법원...",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667613",
+      "date": "Wed, 09 Dec 2026 15:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE12WGtrLXJEVFlnZjBubVJTMG5QUTlEUHBqVDVTSlp3SHpHOVRhbmVIZ1E2aVBNdUdhM3V3TTU2QTNfX3BEempuOXltTUU4UlJDWExyekJDUmVVeDdYdFY3Q01tUTZBM0U4Y2c?oc=5": {
+      "title": "주택공급 막는 알박기·기획부동산…국세청, 탈세혐의자 84명 세무조사 - 경북구미신문",
+      "summary": "주택공급 막는 알박기·기획부동산…국세청, 탈세혐의자 84명 세무조사 경북구미신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12WGtrLXJEVFlnZjBubVJTMG5QUTlEUHBqVDVTSlp3SHpHOVRhbmVIZ1E2aVBNdUdhM3V3TTU2QTNfX3BEempuOXltTUU4UlJDWExyekJDUmVVeDdYdFY3Q01tUTZBM0U4Y2c?oc=5",
+      "date": "Wed, 09 Dec 2026 06:51:01 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3573,56 +3715,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-09",
   "sent_articles": [
-    {
-      "url": "https://www.kado.net/news/articleView.html?idxno=2087246",
-      "title": "'4명 사상' 폭발 사고 에코프로 비엠 전 대표 집유",
-      "date": "Wed, 25 Nov 2026 15:54:00 +0900"
-    },
-    {
-      "url": "https://www.jbnews.com/news/articleView.html?idxno=1516882",
-      "title": "'1명 사망·3명 부상' 에코프로 비엠 폭발 사고…전 대표 징역형 집행유...",
-      "date": "Wed, 25 Nov 2026 15:32:00 +0900"
-    },
-    {
-      "url": "https://www.newsis.com/view/NISX20261125_0003882954",
-      "title": "'1명 사망 폭발사고' 에코프로 비엠 전 대표, 1심 집유",
-      "date": "Wed, 25 Nov 2026 15:12:00 +0900"
-    },
-    {
-      "url": "https://sateconomy.co.kr/news/view/1065595308042264",
-      "title": "iM뱅크 , 한국부동산원 주거래은행 선정…향후 3년간 자금관리",
-      "date": "Wed, 25 Nov 2026 15:56:00 +0900"
-    },
-    {
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732130",
-      "title": "한국부동산원· 아이엠뱅크 , 주거래은행 맞손… '대구 상생' 본격화",
-      "date": "Wed, 25 Nov 2026 15:56:00 +0900"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=562097",
-      "title": "iM뱅크 , 한국부동산원 주거래은행 선정…3년간 자금관리 지원",
-      "date": "Wed, 25 Nov 2026 15:50:00 +0900"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03302966645649328&mediaCodeNo=257",
-      "title": "현대엔지니어링, 용인·호남 발전소 수주…2.3兆 규모",
-      "date": "Wed, 25 Nov 2026 15:42:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=667282",
-      "title": "대미 수출 살아나는데… 대구 ·경북 제조업 덮치는 2차 관세 장벽",
-      "date": "Wed, 25 Nov 2026 15:26:00 +0900"
-    },
-    {
-      "url": "https://www.nocutnews.co.kr/news/6612487",
-      "title": "TK신공항 물류 기반 다지기… 경북 도, 중국 물류기업과 MOU 체결",
-      "date": "Wed, 25 Nov 2026 15:14:00 +0900"
-    },
-    {
-      "url": "https://www.itbiznews.com/news/articleView.html?idxno=232734",
-      "title": "네이버클라우드, 한수원·한전KDN과 MOU…원전 업계 AI전환 가속화 협력",
-      "date": "Wed, 25 Nov 2026 15:10:00 +0900"
-    },
     {
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452918",
       "title": "현대엔지니어링 용인·호남 발전사업 연속 수주, 2조2840억 규모",
@@ -7947,6 +8039,56 @@
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093171",
       "title": "경북 도, 중소 기업 판로 지원 성과…올해 매출 1400억원 달성",
       "date": "Wed, 09 Dec 2026 14:26:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12WGtrLXJEVFlnZjBubVJTMG5QUTlEUHBqVDVTSlp3SHpHOVRhbmVIZ1E2aVBNdUdhM3V3TTU2QTNfX3BEempuOXltTUU4UlJDWExyekJDUmVVeDdYdFY3Q01tUTZBM0U4Y2c?oc=5",
+      "title": "주택공급 막는 알박기·기획부동산…국세청, 탈세혐의자 84명 세무조사 - 경북구미신문",
+      "date": "Wed, 09 Dec 2026 06:51:01 GMT"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776978",
+      "title": "대구 광역시, 시기능 보조기기 사업...매출 22억1400만원·신규 고용 24명",
+      "date": "Wed, 09 Dec 2026 16:00:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026120915505193713",
+      "title": "AI 농기계 투자 늘린 대동, 북미 판매 부진·이자 부담에 비상경영",
+      "date": "Wed, 09 Dec 2026 15:58:00 +0900"
+    },
+    {
+      "url": "https://sports.donga.com/region/article/all/20261209/135168796/1",
+      "title": "경북 , 반도체·방산부터 K-푸드까지…2026년 투자 유치 저변 넓혔다",
+      "date": "Wed, 09 Dec 2026 15:52:00 +0900"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03752326645676880&mediaCodeNo=257",
+      "title": "경산 베록스·구미 대성정밀, 방산 생산기반에 177억원 투자",
+      "date": "Wed, 09 Dec 2026 15:48:00 +0900"
+    },
+    {
+      "url": "https://www.newsmin.co.kr/news/139719/",
+      "title": "포항 바이오매스 발전 논란 확산…시민사회 사업허가 취소 촉구",
+      "date": "Wed, 09 Dec 2026 15:40:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261209500429",
+      "title": "대구 , AI·반도체 유망기업 13곳 초청…투자유치 속도",
+      "date": "Wed, 09 Dec 2026 15:34:00 +0900"
+    },
+    {
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123681",
+      "title": "경북, 투자 유치·산단 확충으로 미래 성장 기반 다져",
+      "date": "Wed, 09 Dec 2026 15:28:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026120915012343484",
+      "title": "최운백 대구 시 경제부시장 \"AI·로봇으로 산업 대전환…기업 투자, 일자...",
+      "date": "Wed, 09 Dec 2026 15:18:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776961",
+      "title": "대구 광역시, 잠재투자기업 현장 설명회...첨단산업 13개 사 참석",
+      "date": "Wed, 09 Dec 2026 15:12:00 +0900"
     }
   ],
   "brief_articles": [
