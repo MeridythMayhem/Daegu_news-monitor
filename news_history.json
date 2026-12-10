@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.dailian.co.kr/news/view/1720321/?sc=Naver": "2026-11-26T23:09:14.831218+09:00",
     "https://www.pressian.com/pages/articles/2026112708262090255": "2026-11-27T09:09:06.008203+09:00",
     "https://www.newsverse.kr/news/articleView.html?idxno=12060": "2026-11-27T09:09:06.008203+09:00",
     "http://www.dtnews24.com/news/articleView.html?idxno=817734": "2026-11-27T09:09:06.008203+09:00",
@@ -830,7 +829,6 @@
     "https://www.sportsworldi.com/newsView/20261210519977": "2026-12-10T22:06:09.612673+09:00"
   },
   "titles": {
-    "294a739f826bbfc9a83fb50830a0942028cdd297eb7451c7b74faefbe1c5b0db": "2026-11-26T23:09:14.831218+09:00",
     "6d05667b95b4c71c2c844a9ad8d89ec3b03cfb00c6935b7953884759306a7959": "2026-11-27T09:09:06.008203+09:00",
     "9f857c61bd1e502a46baecd5b34612d5da4fe5236763abf42f316305539ed65d": "2026-11-27T09:09:06.008203+09:00",
     "ab974086d43b900555a02c8d2211e3add90366720191aa103656f0ecc6956f80": "2026-11-27T09:09:06.008203+09:00",
@@ -1661,7 +1659,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-03": 7,
     "2026-12-04": 8,
     "2026-12-05": 1,
     "2026-12-07": 5,
@@ -1671,71 +1668,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://daily.hankooki.com/news/articleView.html?idxno=1433446": {
-      "title": "최태원 만난 추경호 \"대구는 투자하기에 매력적인 곳\"",
-      "summary": "이어 \"대구· 경북 에서는 매년 2만3000여명의 이공계 인력이 배출되고 전력과 용수, 산업용지, 우수한 인력 등... 아울러 \"영남권의 산업 기반과 강점을 활용해 동남권 제조업 벨트 AI 인재 양성센터를 건립 하는 방안도...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433446",
-      "date": "Wed, 09 Dec 2026 07:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.safetimes.co.kr/news/articleView.html?idxno=248234": {
-      "title": "[안전상황실·9일] 천안-논산고속도서 차량 연쇄 충돌로 2명 '사망'",
-      "summary": "■ 역사속 12월 9일의 안전상황실 ▲ 2020년, 경북 포항제철소 배관 보수 중 추락 … 노동자 1명 사망... ▲ 2006년, 러시아 모스크바 약물중독 치료병원 화재 … 최소 42명 사망 = 러시아 모스크바 남부의 약물중독 치료병원...",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248234",
-      "date": "Wed, 09 Dec 2026 06:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://daily.hankooki.com/news/articleView.html?idxno=1433504": {
-      "title": "대구 시, 문체부에 두류공원 돔구장 건립 제안서 제출",
-      "summary": "사진= 대구 시 제공 대구 시가 두류공원 일대에 최대 3만명을 수용할 수 있는 복합형 돔구장 건립 에 본격적으로 나섰다. 대구 시는 문화체육관광부에 '스포츠·공연 복합형 돔구장 건립 ' 사업제안서를 제출했다고 9일...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433504",
-      "date": "Wed, 09 Dec 2026 07:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.sentv.co.kr/article/view/sentv202612090007": {
-      "title": "추경호 시장, 최태원 회장에 대구 투자 요청…영남권 AX 인재 허브 논의",
-      "summary": "시는 AX 혁신기술 개발 등 국가 프로젝트와 전국 최초 휴머노이드 로봇 국가첨단전략 산업 특화 단지 지정을... 전력·용수· 산업 용지와 교통·교육·의료 등 정주 여건을 대구 의 강점으로 제시했다. 대구경북 권에서 매년...",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612090007",
-      "date": "Wed, 09 Dec 2026 02:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850383.html": {
-      "title": "추경호 대구 시장, 최태원 회장과 회동…‘AI 산업 대전환·기업 투자’...",
-      "summary": "대규모 산업 시설 구축에 필요한 전력과 용수, 산업 용지 확보 여건은 물론 교통·교육·의료 등 정주환경과 풍부한 인적자원을 강점으로 내세웠다. 추경호 시장은 대구 · 경북 권에서 매년 2만 3000명의 이공계 인재가...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850383.html",
-      "date": "Wed, 09 Dec 2026 00:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.straightnews.co.kr/news/articleView.html?idxno=317248": {
       "title": "경북 도, 미래 산업 발판 마련한 투자유치 전략 심층 분석",
       "summary": "[사진= 경북 도] ◼ 산업단지 확충과 산업 용지 공급 강화 기업투자 확대에 발맞춰 경북 도는 산업단지 와... 거점으로서의 입지 확장은 곧 경북 의 지속 가능한 발전을 담보하는 열쇠가 될 것이다. [스트레이트뉴스 대구 · 경북 =]",
@@ -3936,26 +3868,59 @@
       "category": "산재·사업장 사고",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.businesspost.co.kr/BP?command=article_view&num=454115": {
+      "title": "[Who Is ?] 김민영 동아제약 대표이사 사장",
+      "summary": "강정석 회장은 2007년 5월부터 2017년 3월까지 경기와 대구 , 부산 등의 병원 21곳에 979차례에 걸쳐 의약품 리베이트 62억 원을 제공한 혐의 를 샀다. 회사자금 736억 원을 횡령하고 허위 영수증으로 법인세 176억 원을 포탈한...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454115",
+      "date": "Fri, 11 Dec 2026 07:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513174": {
+      "title": "빅테크 AI칩 직구·추적 시대 개막… 이수페타시스 ·LS ELECTRIC 수주 랠리...",
+      "summary": "AI 서버용 기판 분야에서는 이수페타시스 가 관심 대상이다. 고다층 인쇄회로기판(MLB)을 생산해 AI 서버와 네트워크 장비 시장에 공급한다. AI 데이터센터의 연산 규모가 커지고 서버 간 데이터 전송량이 증가하면 고성능...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513174",
+      "date": "Fri, 11 Dec 2026 06:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KOFRLdEw0V3dTcGRTSjd2akhIU3BDeGlxX1J0Q01SclhpSjExZnpxVWpKNnJuYUM2QURVdFdiZHVlV1hoS2Zha1BBQWNyX2dnSjZtSVdXMzRXS0lKaldaUTZrWHUtaVRZVzdhYlp6Zw?oc=5": {
+      "title": "경상북도, 투자유치와 산업거점 조성으로 미래 성장 기반 다졌다 !! - 내외일보",
+      "summary": "경상북도, 투자유치와 산업거점 조성으로 미래 성장 기반 다졌다 !! 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KOFRLdEw0V3dTcGRTSjd2akhIU3BDeGlxX1J0Q01SclhpSjExZnpxVWpKNnJuYUM2QURVdFdiZHVlV1hoS2Zha1BBQWNyX2dnSjZtSVdXMzRXS0lKaldaUTZrWHUtaVRZVzdhYlp6Zw?oc=5",
+      "date": "Thu, 10 Dec 2026 14:03:46 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://www.segye.com/newsView/20261209518212?OutUrl=naver": "2026-12-10T08:10:48.937099+09:00",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512770": "2026-12-10T08:10:48.937099+09:00",
-    "https://news.mtn.co.kr/article/2026120919425359748": "2026-12-10T08:10:48.937099+09:00",
-    "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120902621.html": "2026-12-10T08:10:48.937099+09:00",
-    "https://www.ajunews.com/view/20261210013753414": "2026-12-10T08:10:48.937099+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3776519": "2026-12-10T08:10:48.937099+09:00"
+    "https://www.businesspost.co.kr/BP?command=article_view&num=454115": "2026-12-11T08:09:25.165658+09:00",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513174": "2026-12-11T08:09:25.165658+09:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KOFRLdEw0V3dTcGRTSjd2akhIU3BDeGlxX1J0Q01SclhpSjExZnpxVWpKNnJuYUM2QURVdFdiZHVlV1hoS2Zha1BBQWNyX2dnSjZtSVdXMzRXS0lKaldaUTZrWHUtaVRZVzdhYlp6Zw?oc=5": "2026-12-11T08:09:25.165658+09:00"
   },
   "brief_titles": {
-    "3aee7e640847fabfbee2f0138d40a2d35facf06ba7226d7a06bfc41ea1e0a525": "2026-12-10T08:10:48.937099+09:00",
-    "952caabd353e2925682af9388f0f513f0591949268e9e90bd08d6d3082197f10": "2026-12-10T08:10:48.937099+09:00",
-    "ff7559497e653c331f6e370f4fd36425fbf49eda6ce28de6d058db6078b09f43": "2026-12-10T08:10:48.937099+09:00",
-    "ef2ce7b7ffea4e21880521d40ad7a0044e569f47991044c45a85d6e4f23d2664": "2026-12-10T08:10:48.937099+09:00",
-    "e7b0813bbdd53929c71138802bc9eb657e5c1110d5aa71b5d2746ae76d8dad08": "2026-12-10T08:10:48.937099+09:00",
-    "81d3690f0c4516190c9f219ca3b34c41e3a473e67a33e7a603a4a85e487725f8": "2026-12-10T08:10:48.937099+09:00"
+    "52bb93ac1411eef6595f6195d414dd5c09ef824c388f011773303fb1634c8286": "2026-12-11T08:09:25.165658+09:00",
+    "3314f50a8b72646bce51890132b0432f72eb0a583434c5583740be6754592015": "2026-12-11T08:09:25.165658+09:00",
+    "e0c701555b0f4e71461bb0d52314a248fe3a08301a057054ae046852dcf8fb92": "2026-12-11T08:09:25.165658+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-10",
+  "brief_date": "2026-12-11",
   "sent_articles": [
     {
       "url": "https://www.pressian.com/pages/articles/2026112708262090255",
@@ -8095,38 +8060,22 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.segye.com/newsView/20261209518212?OutUrl=naver",
-      "title": "개발지역 1500억대 탈세 혐의…국세청, 84명 세무조사 [한강로 경제브리...",
-      "date": "Thu, 10 Dec 2026 07:02:00 +0900"
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454115",
+      "title": "[Who Is ?] 김민영 동아제약 대표이사 사장",
+      "date": "Fri, 11 Dec 2026 07:00:00 +0900"
     },
     {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512770",
-      "title": "AI 데이터센터 투자 확대에 광통신·PCB 뜬다… 이수페타시스 주목을",
-      "date": "Thu, 10 Dec 2026 07:56:00 +0900"
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513174",
+      "title": "빅테크 AI칩 직구·추적 시대 개막… 이수페타시스 ·LS ELECTRIC 수주 랠리...",
+      "date": "Fri, 11 Dec 2026 06:46:00 +0900"
     },
     {
-      "url": "https://news.mtn.co.kr/article/2026120919425359748",
-      "title": "뉴로메카, 포항 로봇 파운드리 내년 3월 착공…피지컬 AI 실증 거점 조성",
-      "date": "Thu, 10 Dec 2026 07:32:00 +0900"
-    },
-    {
-      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/09/2026120902621.html",
-      "title": "'1군 브랜드' 현산 vs '용적률 특혜 ' HS화성… 대구 의 강남 재건축 수주전",
-      "date": "Thu, 10 Dec 2026 06:04:00 +0900"
-    },
-    {
-      "url": "https://www.ajunews.com/view/20261210013753414",
-      "title": "포스코 노사, 포항사랑상품권 45억원 구매…지역경제에 온기",
-      "date": "Thu, 10 Dec 2026 05:02:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776519",
-      "title": "\"반도체·수소·푸드테크까지 다 잡았다\"… 경북 도, 투자 유치 결실",
-      "date": "Thu, 10 Dec 2026 00:10:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KOFRLdEw0V3dTcGRTSjd2akhIU3BDeGlxX1J0Q01SclhpSjExZnpxVWpKNnJuYUM2QURVdFdiZHVlV1hoS2Zha1BBQWNyX2dnSjZtSVdXMzRXS0lKaldaUTZrWHUtaVRZVzdhYlp6Zw?oc=5",
+      "title": "경상북도, 투자유치와 산업거점 조성으로 미래 성장 기반 다졌다 !! - 내외일보",
+      "date": "Thu, 10 Dec 2026 14:03:46 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-12-03": 6,
     "2026-12-04": 8,
     "2026-12-05": 1,
     "2026-12-07": 5,
