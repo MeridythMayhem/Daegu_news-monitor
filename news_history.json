@@ -1,15 +1,5 @@
 {
   "sent": {
-    "http://www.joseilbo.com/news/news_read.php?uid=580496&class=7&grp=": "2026-11-26T12:09:22.349556+09:00",
-    "https://www.munhwa.com/article/11634317?ref=naver": "2026-11-26T12:09:22.349556+09:00",
-    "http://www.joseilbo.com/news/news_read.php?uid=580493&class=7&grp=": "2026-11-26T12:09:22.349556+09:00",
-    "http://www.ferrotimes.com/news/articleView.html?idxno=51714": "2026-11-26T12:09:22.349556+09:00",
-    "https://www.dizzotv.com/site/data/html_dir/2026/11/26/2026112680079.html": "2026-11-26T12:09:22.349556+09:00",
-    "https://biz.heraldcorp.com/article/10950195?ref=naver": "2026-11-26T12:09:22.349556+09:00",
-    "https://www.kukinews.com/article/view/kuk202611260080": "2026-11-26T12:09:22.349556+09:00",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wR2RsMXFFOExsUXo3Zi1nM1ZIUnRGNWJoTE83aXlMOGVWWDFDbHhtb055YnFFcTUyLWJVbURqVktQSERHUVFDSFpmMzlZMDBqTFp2dGh0OTBWdmtMcm95VnNNVE1CQUNueEItYUZfOA?oc=5": "2026-11-26T12:09:22.349556+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEOGxpaHctOTRrX1pueWZnQVlMTzRha2NpZ1pJX3lkeDlhOXlZeDlyRXR5elNVdW5Tdm4yOVJZbExuZS00akxiemdZWTBGSjVVTW00NTZOTFpGM0dvRExXNnk5T0RNRFVtRWc?oc=5": "2026-11-26T12:09:22.349556+09:00",
-    "https://www.yna.co.kr/view/AKR20261126092300053?input=1195m": "2026-11-26T12:09:22.349556+09:00",
     "http://www.joseilbo.com/news/news_read.php?uid=580502&class=7&grp=": "2026-11-26T13:02:16.863822+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=02850326645649656&mediaCodeNo=257": "2026-11-26T13:02:16.863822+09:00",
     "http://www.whitepaper.co.kr/news/articleView.html?idxno=269147": "2026-11-26T13:02:16.863822+09:00",
@@ -877,16 +867,6 @@
     "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZV3QzLVJhQWJqaGZDeDdzejlnNGpVS3pyd3R5U2J6OWhnTHpGekRYdWMyMG0tc2JRTmpfOHlCU0F1VnZi?oc=5": "2026-12-10T12:09:14.497188+09:00"
   },
   "titles": {
-    "199fd268d96263a50427705b7943f84de18c647158e4080826a0287cfee65223": "2026-11-26T12:09:22.349556+09:00",
-    "fe0cead7a8af4eb1051d88983ea9247b18e2f458b0db0856de3ab1797978593d": "2026-11-26T12:09:22.349556+09:00",
-    "cf510cc3a6678fea605a909f3e63993df03320ee1adddca4076a428e261a447c": "2026-11-26T12:09:22.349556+09:00",
-    "faf76a991b4a3302d89354898584c0f0976bb6bf0dcd12ea18011a31044c7dff": "2026-11-26T12:09:22.349556+09:00",
-    "b81ae0d63f27117c8455ec35b2a5af2270414aef57dcb36fb1916cf08f82f018": "2026-11-26T12:09:22.349556+09:00",
-    "47a2da1c5c717e0b6a5e2a3604b1a9a02b06369183bee82d27e564a1922d288f": "2026-11-26T12:09:22.349556+09:00",
-    "9b208a4fdaed53fe822bb5ddadb5871ed7b4cf3d67dae32ace3e64d1a5a163b0": "2026-11-26T12:09:22.349556+09:00",
-    "34a30861c03a559f817e4ef92aea0763fae97a3ed5d6b8c9a14122a7cc7532eb": "2026-11-26T12:09:22.349556+09:00",
-    "630a881b60421b18f6a0db24a5826d8347b1ccc4ff40baae81601a76ebb46184": "2026-11-26T12:09:22.349556+09:00",
-    "c5b2dae180e659839a1dbcbd3ce830b9e514f148dd19cf36ba32b5fae82fd8e2": "2026-11-26T12:09:22.349556+09:00",
     "b1b9d17470dd6dd01735b0cf535c2a8466cce5c190cf974331a51051df81babf": "2026-11-26T13:02:16.863822+09:00",
     "6f40dce6c74049fd2de85fc4b0f61714bebeaad261986158ffdc8892f5898800": "2026-11-26T13:02:16.863822+09:00",
     "b203d3920dde203402dbe20a2face21c208d9f1555ad799f747d603742d2f5ff": "2026-11-26T13:02:16.863822+09:00",
@@ -1765,58 +1745,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092565": {
-      "title": "포항시, 구룡포 해녀복지비즈니스타운 '해녀마당' 준공",
-      "summary": "연규식·서재원 경북 도의원, 포항·제주 해녀, 지역 주민 등 100여 명이 참석했다. 지난해 10월 착공해 올해 11월 공사를 마친 해녀마당은 연면적 767.57㎡에 지하 1층·지상 4층 규모로 건립 됐다. 시설은 층별 기능에 따라...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092565",
-      "date": "Tue, 08 Dec 2026 12:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6379644": {
-      "title": "최태원 대구 방문에 쏠린 눈…AI 협력 넘어 지역 투자 물꼬 틀까",
-      "summary": "대구 시는 2023년 12월 SK㈜ C&C, SK리츠운용, 아토리서치 등과 수성알파시티 AI 데이터센터 건립을 포함한 투자 ·협력 협약 을 맺었다. 약 8000억 원을 투자 해 수전용량 40㎿ 규모의 데이터센터를 건립하는 것이 핵심이었다....",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6379644",
-      "date": "Tue, 08 Dec 2026 12:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etoday.co.kr/news/view/2658208": {
-      "title": "포항시 영일만4산단 광업권 소송 최종 승소…40억 예산 절감",
-      "summary": "대구경북 취재본부 최종태 기자 | 채굴 실적 미비 입증하며 항소 기각 이끌어…특화 단지 보상 분쟁 방어선 구축 미채굴 구간 독촉·실적 검증 등 철저한 대응으로 수십억 원 예산 낭비 막아 포항시가 영일만4일반 산업단지 ...",
-      "url": "https://www.etoday.co.kr/news/view/2658208",
-      "date": "Tue, 08 Dec 2026 12:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512037": {
-      "title": "공장 자동화 투자 확대 기대… 포스코 DX·이삭엔지니어링 '훨훨'",
-      "summary": "이삭엔지니어링은 5.47% 상승한 2700원, 포스코 DX는 4.96% 오른 2만5400원에 거래 중이다. 엠엑스온은 공정... 포스코 DX는 제조 현장의 디지털 전환과 산업 자동화 사업을 추진하는 대표적인 기업으로 꼽힌다. 스마트팩토리...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512037",
-      "date": "Tue, 08 Dec 2026 12:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/": {
       "title": "추경호 대구 시장, SK에 투자 요청…최태원 회장과 경제 간담회",
       "summary": "최 회장이 지난 2024년 대구 를 찾았을 때 당시 홍준표 대구 시장은 SK그룹에 데이터센터 건립 등을 포함한 투자 건의서를 전달하며 지역 투자를 요청했다. 다만 사업 추진 과정에서 토지 계약 등이 지연되며 구체적 투자로...",
@@ -4102,31 +4030,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-10",
   "sent_articles": [
-    {
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=580502&class=7&grp=",
-      "title": "안덕수 \"조사연장·수시조사 철저하게 통제할 것\" [ 국세청 장 인사 청문회...",
-      "date": "Thu, 26 Nov 2026 12:56:00 +0900"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02850326645649656&mediaCodeNo=257",
-      "title": "첫돌 축하금 100만원 신설·상품권 12% 할인…영천시 내년 민생지원 강화",
-      "date": "Thu, 26 Nov 2026 12:21:00 +0900"
-    },
-    {
-      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269147",
-      "title": "한국부동산원, 아이엠 뱅크 와 3년간 주거래은행 협약",
-      "date": "Thu, 26 Nov 2026 12:18:00 +0900"
-    },
-    {
-      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602464",
-      "title": "포스코퓨처엠 , 2년 새 매출 1조8천억 증발⋯수조원 양극재시설 투자 '낭...",
-      "date": "Thu, 26 Nov 2026 12:10:00 +0900"
-    },
-    {
-      "url": "https://www.newsis.com/view/NISX20261126_0003884407",
-      "title": "\"202억\" 환동해 관상어 펫 플라자…'입찰비리 의혹' 수사",
-      "date": "Thu, 26 Nov 2026 12:07:00 +0900"
-    },
     {
       "url": "https://www.mk.co.kr/article/12219275",
       "title": "포스코 1%나눔재단, 산불 초기 대응 ‘ 포스코 쉴드’ 가동…포항·광양·...",
