@@ -1,10 +1,5 @@
 {
   "sent": {
-    "http://www.joseilbo.com/news/news_read.php?uid=580502&class=7&grp=": "2026-11-26T13:02:16.863822+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=02850326645649656&mediaCodeNo=257": "2026-11-26T13:02:16.863822+09:00",
-    "http://www.whitepaper.co.kr/news/articleView.html?idxno=269147": "2026-11-26T13:02:16.863822+09:00",
-    "https://www.autodaily.co.kr/news/articleView.html?idxno=602464": "2026-11-26T13:02:16.863822+09:00",
-    "https://www.newsis.com/view/NISX20261126_0003884407": "2026-11-26T13:02:16.863822+09:00",
     "https://www.mk.co.kr/article/12219275": "2026-11-26T14:08:58.830712+09:00",
     "http://www.breaknews.com/1254111": "2026-11-26T14:08:58.830712+09:00",
     "https://sateconomy.co.kr/news/view/1065579955934714": "2026-11-26T14:08:58.830712+09:00",
@@ -864,14 +859,12 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE94Z015d3FWV183MVJSSUtHYTBIdG51R3BwdWN2aTVpanJuQWxHMjV4QkVyOVVXOGY0SHBsYVlnbW1iZmtrdmdJY1pBR2xJczNLS2FnV0poaWtoX0prUVJJRVdfNEU1XzBjNWh0enIydUt1dWs?oc=5": "2026-12-10T12:09:14.497188+09:00",
     "https://www.imaeil.com/page/view/2026121011181242604": "2026-12-10T12:09:14.497188+09:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XXzhEaHE5VXJpZEVXSHMyZXE0ZEkzWWt1VGh2eXVMTzJ1YTFYUklrZVN5X2VmTVE0Uk5PdGxSY2RTZFZTclNnU3AwWDh2QVVoUnNGUW5BY2xya0ZDaFQzdEZn?oc=5": "2026-12-10T12:09:14.497188+09:00",
-    "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZV3QzLVJhQWJqaGZDeDdzejlnNGpVS3pyd3R5U2J6OWhnTHpGekRYdWMyMG0tc2JRTmpfOHlCU0F1VnZi?oc=5": "2026-12-10T12:09:14.497188+09:00"
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZV3QzLVJhQWJqaGZDeDdzejlnNGpVS3pyd3R5U2J6OWhnTHpGekRYdWMyMG0tc2JRTmpfOHlCU0F1VnZi?oc=5": "2026-12-10T12:09:14.497188+09:00",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97243": "2026-12-10T14:09:55.468843+09:00",
+    "https://www.nocutnews.co.kr/news/6619977": "2026-12-10T14:09:55.468843+09:00",
+    "https://www.dkilbo.com/news/articleView.html?idxno=563994": "2026-12-10T14:09:55.468843+09:00"
   },
   "titles": {
-    "b1b9d17470dd6dd01735b0cf535c2a8466cce5c190cf974331a51051df81babf": "2026-11-26T13:02:16.863822+09:00",
-    "6f40dce6c74049fd2de85fc4b0f61714bebeaad261986158ffdc8892f5898800": "2026-11-26T13:02:16.863822+09:00",
-    "b203d3920dde203402dbe20a2face21c208d9f1555ad799f747d603742d2f5ff": "2026-11-26T13:02:16.863822+09:00",
-    "3207894e0ea0d66a09408f5952247199f4f236b877446376dd010b198ea87447": "2026-11-26T13:02:16.863822+09:00",
-    "9785e66688227d7b22325ee9fb22ff1b551c0ece438e5c4cdd26768397de46b5": "2026-11-26T13:02:16.863822+09:00",
     "b3d97164e0b5afa8fa395a6c7af9ecdf1016a62ce21410215e67b9ae8a88db93": "2026-11-26T14:08:58.830712+09:00",
     "8ebfb72e752884f78ad0a78d4ee0d00863199876026bf82feaf8b642a47d8055": "2026-11-26T14:08:58.830712+09:00",
     "cde5e3ff76026edf0dab16da001a65a941f209b7b8d480ce7df6296b3352e6cb": "2026-11-26T14:08:58.830712+09:00",
@@ -1731,7 +1724,10 @@
     "41d973f327ffca63d2f2380ba55d1b8355661f11efa0acf9f0e8552e9a60c9b4": "2026-12-10T12:09:14.497188+09:00",
     "8553ab28d5d956c6e7fb6264f39c99cddd552f3021dcced97c5ae247e30f7d4f": "2026-12-10T12:09:14.497188+09:00",
     "1851e0a2b229978a068593bd490a51ece7f39bd9c9cc7c78036350c8d2e44078": "2026-12-10T12:09:14.497188+09:00",
-    "eadc35ecb3f5be24233deb4408c9c80550a7e0888eaa497e965ccc19593abe18": "2026-12-10T12:09:14.497188+09:00"
+    "eadc35ecb3f5be24233deb4408c9c80550a7e0888eaa497e965ccc19593abe18": "2026-12-10T12:09:14.497188+09:00",
+    "923d6f3511f0fa579d32b3b9f2869ba0ac2622facb51704a0c566b72c30cf5e4": "2026-12-10T14:09:55.468843+09:00",
+    "2b559aedfff54c787849ce48e4766a18646be5b1e7f245fce342db042dd6446f": "2026-12-10T14:09:55.468843+09:00",
+    "e96604e7f400ff0bdb0cd39a091206d261d6bc8f4604a43390e7e49781a9e0f9": "2026-12-10T14:09:55.468843+09:00"
   },
   "pending": {},
   "ai": {
@@ -1745,32 +1741,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/": {
-      "title": "추경호 대구 시장, SK에 투자 요청…최태원 회장과 경제 간담회",
-      "summary": "최 회장이 지난 2024년 대구 를 찾았을 때 당시 홍준표 대구 시장은 SK그룹에 데이터센터 건립 등을 포함한 투자 건의서를 전달하며 지역 투자를 요청했다. 다만 사업 추진 과정에서 토지 계약 등이 지연되며 구체적 투자로...",
-      "url": "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/",
-      "date": "Tue, 08 Dec 2026 13:21:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.theguru.co.kr/news/article.html?no=110742": {
-      "title": "판가 오르고 시너지↑… 포스코 인터 인니 팜유 법인 SGRO '실적 훈풍'",
-      "summary": "1~3분기 매출·순이익 8%대 성장 비료 공동구매·정제공장 가동률 확대 추진 포스코 인터내셔널이... 팜유 원유(CPO) 평균판매가격 상승과 생산 효율 개선이 실적을 뒷받침한 가운데 포스코 인터내셔널과의 법인...",
-      "url": "https://www.theguru.co.kr/news/article.html?no=110742",
-      "date": "Tue, 08 Dec 2026 13:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882970&plink=ORI&cooper=NAVER": {
       "title": "최태원 \" 대구 , AI 시티 도전해야\"…추경호 \"매력적인 투자처\"",
       "summary": "추 시장은 최 회장에게 영남권의 강점을 바탕으로 동남권 제조업 벨트 AI 인재 양성 센터 건립 을 적극적으로 검토해 볼 것을 제안하기도 했습니다. 박윤경 대구 상의 회장은 \" 대구 가 직면한 주력 산업의 성장 정체와 수도권...",
@@ -4009,6 +3979,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.dkilbo.com/news/articleView.html?idxno=563994": {
+      "title": "영주시, 국비 1.8억 확보로 투자 기업 인력난 해소에 나선다",
+      "summary": "실제 운영은 영주소공인복합지원센터(센터장 조규형)가 맡고, 경북 도·영주시 및 지역 대학·유관기관, ㈜코리아화인에프티가 컨소시엄으로 참여한다. 지난 1월 투자협약 을 맺고 풍기읍에 둥지를 튼...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563994",
+      "date": "Thu, 10 Dec 2026 13:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97243": {
+      "title": "전국 5504㎞ 주배관·산불 현장까지 재난 방어선 입증…한국가스공사 재...",
+      "summary": "특히 경북 의성 산불 발생 당시 신속한 현장 대응으로 가스시설 피해를 단 한 건도 발생시키지 않은 점이... 가스 화재 훈련센터를 통해 일반 국민도 참여할 수 있는 체험형 안전 교육을 운영하고 있다. 홍의락 한국가스공사...",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97243",
+      "date": "Thu, 10 Dec 2026 13:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.nocutnews.co.kr/news/6619977": {
+      "title": "대구 달서구, 내년 구민운동장·한실숲속도서관 건립 사업 본격화",
+      "summary": "달서구는 내년 ' 대구 시 달서구 구민운동장 건립 기금 설치 및 운용 조례'를 통해 건립 기금을 조성하고, 구민운동장 부지 선정과 기본계획 및 실시설계 용역에 착수할 방침이다. 달서구는 또한 사업비 158억 원을 들여...",
+      "url": "https://www.nocutnews.co.kr/news/6619977",
+      "date": "Thu, 10 Dec 2026 13:51:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4030,51 +4039,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-10",
   "sent_articles": [
-    {
-      "url": "https://www.mk.co.kr/article/12219275",
-      "title": "포스코 1%나눔재단, 산불 초기 대응 ‘ 포스코 쉴드’ 가동…포항·광양·...",
-      "date": "Thu, 26 Nov 2026 13:58:00 +0900"
-    },
-    {
-      "url": "http://www.breaknews.com/1254111",
-      "title": "포스코 1%나눔재단, ‘ 포스코 쉴드’ 가동…AI·철강 기술로 산불 대응체...",
-      "date": "Thu, 26 Nov 2026 13:44:00 +0900"
-    },
-    {
-      "url": "https://sateconomy.co.kr/news/view/1065579955934714",
-      "title": "포스코 1%나눔재단, 산불 취약마을 4곳에 AI 감지시스템 구축",
-      "date": "Thu, 26 Nov 2026 13:30:00 +0900"
-    },
-    {
-      "url": "https://www.naeil.com/news/read/610162?ref=naver",
-      "title": "포스코 , 산불대응 ‘ 포스코 쉴드’ 가동",
-      "date": "Thu, 26 Nov 2026 13:04:00 +0900"
-    },
-    {
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429360",
-      "title": "BNSI 투자 경로 바꾼 에코프로 비엠…남은 퍼즐은 현물출자",
-      "date": "Thu, 26 Nov 2026 13:40:00 +0900"
-    },
-    {
-      "url": "https://www.seoul.co.kr/news/society/accident/2026/11/26/20261126500133?wlog_tag3=naver",
-      "title": "경북 경찰, 입찰 비리 의혹에 경주시 202억원 사업 수사",
-      "date": "Thu, 26 Nov 2026 13:29:00 +0900"
-    },
-    {
-      "url": "https://www.segye.com/newsView/20261126510090?OutUrl=naver",
-      "title": "경찰, 경주 관상어 펫 플라자 입찰 비리 수사…2명 불구속 입건",
-      "date": "Thu, 26 Nov 2026 13:23:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3763892",
-      "title": "iM 뱅크 ·한국부동산원, 취약계층에 김장 12000kg 나눔...1200세대 전달",
-      "date": "Thu, 26 Nov 2026 13:02:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2023778",
-      "title": "'2026년도 토지정보 분야 종합평가'서 대구 북구 최우수 기관 선정",
-      "date": "Thu, 26 Nov 2026 13:14:00 +0900"
-    },
     {
       "url": "http://www.techholic.co.kr/news/articleView.html?idxno=223829",
       "title": "포스코 1%나눔재단, 산불로부터 지역사회 보호 ' 포스코 쉴드' 가동",
@@ -8329,6 +8293,21 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZV3QzLVJhQWJqaGZDeDdzejlnNGpVS3pyd3R5U2J6OWhnTHpGekRYdWMyMG0tc2JRTmpfOHlCU0F1VnZi?oc=5",
       "title": "영주시, 한국형 퀵스타트 첫 선정…투자기업 인력 확보 지원 - 다경뉴스",
       "date": "Thu, 10 Dec 2026 02:15:00 GMT"
+    },
+    {
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97243",
+      "title": "전국 5504㎞ 주배관·산불 현장까지 재난 방어선 입증…한국가스공사 재...",
+      "date": "Thu, 10 Dec 2026 13:34:00 +0900"
+    },
+    {
+      "url": "https://www.nocutnews.co.kr/news/6619977",
+      "title": "대구 달서구, 내년 구민운동장·한실숲속도서관 건립 사업 본격화",
+      "date": "Thu, 10 Dec 2026 13:51:00 +0900"
+    },
+    {
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563994",
+      "title": "영주시, 국비 1.8억 확보로 투자 기업 인력난 해소에 나선다",
+      "date": "Thu, 10 Dec 2026 13:26:00 +0900"
     }
   ],
   "brief_articles": [
