@@ -885,7 +885,13 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788": "2026-12-09T21:09:15.546265+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567868": "2026-12-09T22:08:36.459758+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tbUw1NWRsbmdvdTJPWlh4dTQxOThYYkM3ay0tTEZfZXdTcjJZMGxaQy0zdnJldjJrS3dQby1OSF9XN19GNTZiMFMtVDE1TU9HY2Z5TUIzQVJ5ODZDZkkzNWZkV3d6X25Cc1E?oc=5": "2026-12-09T23:09:30.887458+09:00",
-    "https://www.newscj.com/news/articleView.html?idxno=3456156": "2026-12-09T23:09:30.887458+09:00"
+    "https://www.newscj.com/news/articleView.html?idxno=3456156": "2026-12-09T23:09:30.887458+09:00",
+    "https://www.greened.kr/news/articleView.html?idxno=357007": "2026-12-10T09:09:07.719590+09:00",
+    "https://dealsite.co.kr/articles/174403": "2026-12-10T09:09:07.719590+09:00",
+    "http://www.newsprime.co.kr/news/article.html?no=758532": "2026-12-10T09:09:07.719590+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6381993": "2026-12-10T09:09:07.719590+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6381916": "2026-12-10T09:09:07.719590+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6381889": "2026-12-10T09:09:07.719590+09:00"
   },
   "titles": {
     "980369dca7b0efca506b6d2249fb9a3d5628bb8b6c08558a54a0219922bdcd26": "2026-11-26T09:09:30.139876+09:00",
@@ -1773,7 +1779,13 @@
     "382bfa9c61fee02334f8cd32cdf357b1fb0073c9dbbc912dc80572f76c87086e": "2026-12-09T21:09:15.546265+09:00",
     "f88ffc37925a84e67a4ebab43f342f361543f1b3acbf01684fff1c1dccd75398": "2026-12-09T22:08:36.459758+09:00",
     "903ae09d47fbf9cdeba064fa262e24a82585ecb410fec9cdbb1999f9b5c8a596": "2026-12-09T23:09:30.887458+09:00",
-    "ae327aebde604ee85e674d821c74399b25bbc974580ca08d2ced70e44aca1db0": "2026-12-09T23:09:30.887458+09:00"
+    "ae327aebde604ee85e674d821c74399b25bbc974580ca08d2ced70e44aca1db0": "2026-12-09T23:09:30.887458+09:00",
+    "2acf1f7de750285c7060416dd0b7bf82b3e81055785d8bc9668476153628d34a": "2026-12-10T09:09:07.719590+09:00",
+    "24d8bb33c2387d83987434960ca1fdad7b44e83228252a1cfb0678bb6b3ec6b8": "2026-12-10T09:09:07.719590+09:00",
+    "194d20c9edba1465b4600902c2952aeed8918330a87f252d4eb3ab33123d6b99": "2026-12-10T09:09:07.719590+09:00",
+    "461b2d62629e3d7469628859a4aaa6e01fbc567f82dc590adfc236b0a878cc49": "2026-12-10T09:09:07.719590+09:00",
+    "770695b1f66cc806cb40fddec8454caf96945f1ba598d5acd9f7df0bca200ac3": "2026-12-10T09:09:07.719590+09:00",
+    "c64b5c36b92153c7a2e1d15fccef18e96445a84c9accbdcdff76517640cd79fe": "2026-12-10T09:09:07.719590+09:00"
   },
   "pending": {},
   "ai": {
@@ -1786,19 +1798,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000794": {
-      "title": "국세청 , \"2026 하반기 서기관 승진자 40명\"",
-      "summary": "본청이 20명으로 최다이고, 서울지방 국세청 3명, 중부지방 국세청 2명, 부산지방 국세청 2명, 광주지방 국세청 과 대구 지방 국세청 , 국세상담센터가 각 1명 순이다. 임용구분별로는 세무대 출신이 12명으로 가장 많고...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000794",
-      "date": "Tue, 08 Dec 2026 08:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html": {
       "title": "구미 시, 국가산단에 건립 한 이차전지 소재공정지원센터 개소식",
       "summary": "뉴데일리 이현종 기자 = 경북 구미 시가 8일 전자정보기술원 주관으로 김장호시장과 지역 국회의원을... 이 센터는 산업통상부와 경상북도, 구미 시가 추진하고 GERI가 주관하는 ‘이차전지 육성 거점센터 구축...",
@@ -3998,6 +3997,84 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "http://www.newsprime.co.kr/news/article.html?no=758532": {
+      "title": "[기자수첩] 지역경제 살리겠다던 포항시, 공공건축 설계는 잇따라 외지...",
+      "summary": "시립박물관은 포항시가 직접 발주하고, 북부소방서는 경북 개발공사가 건립 사업을 위탁받아 추진한다. 두 기관 모두 지역 업체의 참여 확대를 위해 어떤 노력을 했는지 설명할 필요가 있다. 관련 규정상 외지 업체의 당선...",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=758532",
+      "date": "Thu, 10 Dec 2026 08:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6381916": {
+      "title": "빚 1조에 경영권 매각설… 대구 농기계기업 대동 위기",
+      "summary": "신성훈 김종엽 기자 = 79년 역사의 대구 향토기업으로 국내 농기계 1위 업체인 대동이 1조 원이 넘는... 인수·합병( M&A ) 등 다양한 자구책 검토를 위해 주관사를 선정해 진행 중이라고 밝혔다. 다만, 현재까지 구체적으로...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381916",
+      "date": "Thu, 10 Dec 2026 08:35:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://dealsite.co.kr/articles/174403": {
+      "title": "대동 , 추가 자금 조달 카드 막혀…매각 과정도 ‘첩첩산중’",
+      "summary": "1300억대 시가총액에 대규모 유상증자…기업가치 책정 난항·채권단 채무조정 절실 김준식 대동 그룹 회장이 유동성 위기에 직면한 대동 의 경영권 매각을 추진하고 있는 가운데, 실제 거래 성사까지는 넘어야 할 산이...",
+      "url": "https://dealsite.co.kr/articles/174403",
+      "date": "Thu, 10 Dec 2026 08:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.greened.kr/news/articleView.html?idxno=357007": {
+      "title": "218억원 횡령 사태 겪은 아진산업 …회계처리 위반으로 과징금까지",
+      "summary": "218억원 규모의 직원 횡령 사건을 겪었던 자동차부품 제조업체 아진산업 이 회계처리기준 위반으로 금융당국의 제재까지 받는다. 직원들의 횡령으로 원자재가 사라졌는데도 이를 재무제표에 제대로 반영하지 않아...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357007",
+      "date": "Thu, 10 Dec 2026 08:51:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 아진산업",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6381993": {
+      "title": "\"경기 회복 동참\"… 포스코 노조, 포항사랑상품권 45억원어치 구매",
+      "summary": "포스코 노조는 10일 포항지역 경기 회복에 힘을 보태기 위해 포항사랑상품권 45억 원어치를 구입했다고... 김성호 포스코 노조위원장은 \"이웃의 '덕분에 힘이 됐다'는 한마디가 조합원들에게 큰 보람이 된다\"고 말했다.",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381993",
+      "date": "Thu, 10 Dec 2026 08:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6381889": {
+      "title": "경북 포항항에 제철용 LNG 터미널 신설…에너지 거점 육성",
+      "summary": "포스코 인터내셔널은 지난달 10일 9492억 원을 투입한 광양 제2 LNG 터미널을 준공해 저장능력을 기존 93만... 영일만 국가 에너지 복합기지 구축 사업과의 연계 여부와 정부 재정 투입, 포스코 그룹 등 민간기업의 투자 참여...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381889",
+      "date": "Thu, 10 Dec 2026 08:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4019,56 +4096,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-10",
   "sent_articles": [
-    {
-      "url": "http://www.press9.kr/news/articleView.html?idxno=87047",
-      "title": "포스코 , AI 산불 감지부터 주민 대피까지…지역 재난 대응망 구축",
-      "date": "Thu, 26 Nov 2026 09:00:00 +0900"
-    },
-    {
-      "url": "https://view.asiae.co.kr/article/2026112608582507531",
-      "title": "포스코 1%나눔재단, 산불 피해지역에 AI 감지 시스템 등 보급",
-      "date": "Thu, 26 Nov 2026 08:58:00 +0900"
-    },
-    {
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429173",
-      "title": "포스코 1%나눔재단, 산불 취약 지역에 초기 대응 인프라 구축",
-      "date": "Thu, 26 Nov 2026 08:50:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/industry/general-industry/6366434",
-      "title": "포스코 1%나눔재단, 산불 취약 지역 안전 인프라 구축",
-      "date": "Thu, 26 Nov 2026 08:50:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10949724?ref=naver",
-      "title": "포스코 1%나눔재단, 산불 초기 대응 돕는 ‘ 포스코 쉴드’ 가동",
-      "date": "Thu, 26 Nov 2026 08:49:00 +0900"
-    },
-    {
-      "url": "http://www.srtimes.kr/news/articleView.html?idxno=218657",
-      "title": "포스코 1%나눔재단, 산불 초기 대응 ' 포스코 쉴드' 가동",
-      "date": "Thu, 26 Nov 2026 08:46:00 +0900"
-    },
-    {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508222",
-      "title": "포스코 1%나눔재단, ' 포스코 쉴드'로 산불 취약지역 안전 인프라 구축",
-      "date": "Thu, 26 Nov 2026 08:44:00 +0900"
-    },
-    {
-      "url": "https://www.newsis.com/view/NISX20261126_0003883688",
-      "title": "경주 주택 화재 '전기적 원인 추정'…3천여만원 재산피해",
-      "date": "Thu, 26 Nov 2026 08:04:00 +0900"
-    },
-    {
-      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61279",
-      "title": "국세청 'AI 대전환'에 1678억원 투입…안덕수 \"AI 탈루 분석, 세무조사 ...",
-      "date": "Thu, 26 Nov 2026 08:04:00 +0900"
-    },
-    {
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611240803310060108768",
-      "title": "[더벨] 에코프로 비엠, 5700억 CB 발행 추진…1700억은 추가 모집",
-      "date": "Thu, 26 Nov 2026 08:18:00 +0900"
-    },
     {
       "url": "https://www.nocutnews.co.kr/news/6612822",
       "title": "포스코 1%나눔재단, AI·철강 기술 결집해 산불 대응 안전망 구축",
@@ -8448,6 +8475,36 @@
       "url": "https://www.newscj.com/news/articleView.html?idxno=3456156",
       "title": "한수원, 국산 TOSS 신한울 1·2호기 안착...수출 경쟁력 한 단계 도약",
       "date": "Wed, 09 Dec 2026 22:10:00 +0900"
+    },
+    {
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357007",
+      "title": "218억원 횡령 사태 겪은 아진산업 …회계처리 위반으로 과징금까지",
+      "date": "Thu, 10 Dec 2026 08:51:00 +0900"
+    },
+    {
+      "url": "https://dealsite.co.kr/articles/174403",
+      "title": "대동 , 추가 자금 조달 카드 막혀…매각 과정도 ‘첩첩산중’",
+      "date": "Thu, 10 Dec 2026 08:04:00 +0900"
+    },
+    {
+      "url": "http://www.newsprime.co.kr/news/article.html?no=758532",
+      "title": "[기자수첩] 지역경제 살리겠다던 포항시, 공공건축 설계는 잇따라 외지...",
+      "date": "Thu, 10 Dec 2026 08:58:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381993",
+      "title": "\"경기 회복 동참\"… 포스코 노조, 포항사랑상품권 45억원어치 구매",
+      "date": "Thu, 10 Dec 2026 08:50:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381916",
+      "title": "빚 1조에 경영권 매각설… 대구 농기계기업 대동 위기",
+      "date": "Thu, 10 Dec 2026 08:35:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381889",
+      "title": "경북 포항항에 제철용 LNG 터미널 신설…에너지 거점 육성",
+      "date": "Thu, 10 Dec 2026 08:06:00 +0900"
     }
   ],
   "brief_articles": [
