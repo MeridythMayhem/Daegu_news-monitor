@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.obsnews.co.kr/news/articleView.html?idxno=1545114": "2026-11-26T20:08:12.305277+09:00",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00WTAyV0pfV29VeUhaVWdWUXVHYnQ3MjVhYWVYWlJKNUNQZWVNV00yMlBFWlpDdlZSZjV5QTlEWjVEbXRNMDRCTnZWczM1M1RfWDZFZTJYM29FRHA4?oc=5": "2026-11-26T20:08:12.305277+09:00",
-    "https://www.ytn.co.kr/_ln/0103_202611261931396935": "2026-11-26T20:08:12.305277+09:00",
-    "https://www.khan.co.kr/article/202611261910001": "2026-11-26T20:08:12.305277+09:00",
-    "https://www.fnnews.com/news/202611261843337867": "2026-11-26T20:08:12.305277+09:00",
     "https://www.goodmorningcc.com/news/articleView.html?idxno=456590": "2026-11-26T21:09:05.486864+09:00",
     "https://www.vegannews.co.kr/news/article.html?no=411731": "2026-11-26T21:09:05.486864+09:00",
     "https://biz.heraldcorp.com/article/10950984?ref=naver": "2026-11-26T21:09:05.486864+09:00",
@@ -846,14 +841,10 @@
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206860": "2026-12-10T19:08:24.548845+09:00",
     "https://www.idaegu.com/news/articleView.html?idxno=667658": "2026-12-10T19:08:24.548845+09:00",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5": "2026-12-10T20:09:14.053081+09:00",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": "2026-12-10T20:09:14.053081+09:00"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": "2026-12-10T20:09:14.053081+09:00",
+    "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": "2026-12-10T21:08:55.973462+09:00"
   },
   "titles": {
-    "e68c31f0ef70fc65b9cd4fd651ca846aa31731e9cfa8a8f55c79a48a5f7ed8e8": "2026-11-26T20:08:12.305277+09:00",
-    "dfc4aef3712080507d73c8b357d63ce531552621aa7d849a0dcbe7c457680ed3": "2026-11-26T20:08:12.305277+09:00",
-    "a2cb83114b4cb0434dc436026c307d99bff19608ce7a87291d273bacc0d3d54d": "2026-11-26T20:08:12.305277+09:00",
-    "610813037bd37559610adbc72d81701f4b1cd833445bf7fc7c3e252c809c9cbc": "2026-11-26T20:08:12.305277+09:00",
-    "bf72413c75a05294bb155e76d27dc644de7abffe4df094e85493603ee06d0093": "2026-11-26T20:08:12.305277+09:00",
     "0b37f005bec181b6b21866f616696be825b0d8f53f91b5ea9ff36bd4ddb36111": "2026-11-26T21:09:05.486864+09:00",
     "d5c4f5ecd525b58b675aa365d0ee22d65e609644be5218ebce10b9e1665edaf9": "2026-11-26T21:09:05.486864+09:00",
     "2df56c90548c46504a36d202bc1a56358d3ebd4da06732ffc6868b2b11e993b5": "2026-11-26T21:09:05.486864+09:00",
@@ -1695,7 +1686,8 @@
     "4f3caf31f48a53d48487548f1cf0d121b54840cec51418e95bebfa3b6eb3bc63": "2026-12-10T19:08:24.548845+09:00",
     "73adde824f9c2635306f92de22b19a9040f21672593bf980175670acafff75b6": "2026-12-10T19:08:24.548845+09:00",
     "8a5ecbadcc3b95114bb6bf832058e729fc3863338d1e3d282a7678955c093cd8": "2026-12-10T20:09:14.053081+09:00",
-    "6b042e9b5b46ea18997883f837b8fdb536e037dfec5cfc0b8da63d241705c97d": "2026-12-10T20:09:14.053081+09:00"
+    "6b042e9b5b46ea18997883f837b8fdb536e037dfec5cfc0b8da63d241705c97d": "2026-12-10T20:09:14.053081+09:00",
+    "7c29457709af607ad80b5af60eacce4dd5aee20c9331258d768a6865d1174bb8": "2026-12-10T21:08:55.973462+09:00"
   },
   "pending": {},
   "ai": {
@@ -1709,19 +1701,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563": {
-      "title": "\"AI 시티 대변신 대구 에 투자 확대해달라\"",
-      "summary": "전력·용수· 산업 용지는 물론, 우수한 인력과 교통·교육·의료 등 정주여건에서도 충분한 경쟁력을 갖추고 있으며, 대구경북 권에는 매년 2만3000 명의 이공계 인재가 배출되고 있다\"고 설명했다. 그러면서 SK를 비롯한...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563",
-      "date": "Tue, 08 Dec 2026 20:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567695": {
       "title": "포항 구룡포 '해녀마당' 준공...해녀의 삶에 복지·관광 더한다",
       "summary": "포항 시 남구 구룡포 해녀들이 '해녀복지비즈니스타운' 시설을 관람하고 있다. 평생 바다를 삶의 터전으로... 지난 2023년부터 총사업비 55억원을 투입해 연면적 767.57㎡, 지하 1층·지상 4층 규모로 건립 됐다. 지하 1층에는...",
@@ -4000,6 +3979,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": {
+      "title": "경북도, 경제분야 국비 1990억 확보.. 포항 에 중소기업 연구타운 신설",
+      "summary": "경상북도가 내년도 정부 예산안 국회 통과로 경제분야 국비 1,990억원을 확보한 가운데, 포항 에는 중소기업 연구타운 건립 예산이 반영됐습니다. 포항 에는 포스텍 내에 성숙기 기업과 첨단 창업기업의 연구개발을 지원하는...",
+      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view",
+      "date": "Thu, 10 Dec 2026 20:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4021,36 +4013,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-10",
   "sent_articles": [
-    {
-      "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=456590",
-      "title": "우송정보대, 민·관·학 협력으로 대동 하늘공원 벽화 재단장",
-      "date": "Thu, 26 Nov 2026 20:22:00 +0900"
-    },
-    {
-      "url": "https://www.vegannews.co.kr/news/article.html?no=411731",
-      "title": "엘앤에프 , 사모 전환사채 200억원 발행 결정",
-      "date": "Thu, 26 Nov 2026 20:26:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10950984?ref=naver",
-      "title": "노동자 74명 임금 11억 떼먹고 납품대금은 개인 빚 갚는 데…제조업체 ...",
-      "date": "Thu, 26 Nov 2026 20:54:00 +0900"
-    },
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=631320",
-      "title": "대구, 초기 창업 기업 투자 연결 강화…47개사 수요 확인",
-      "date": "Thu, 26 Nov 2026 20:34:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/economy/employment-labor/6367720",
-      "title": "납품대금 4억 빼돌려 잠적…직원 74명 임금·퇴직금 11억 체불 대표 구속",
-      "date": "Thu, 26 Nov 2026 20:24:00 +0900"
-    },
-    {
-      "url": "https://www.newsis.com/view/NISX20261126_0003885324",
-      "title": "노동자 74명 임금 11억 체불…자동차 부품 제조업체 대표 구속",
-      "date": "Thu, 26 Nov 2026 20:14:00 +0900"
-    },
     {
       "url": "http://www.joseilbo.com/news/news_read.php?uid=580561&class=7&grp=",
       "title": "재경위, 30일 안덕수 청문보고서 채택 여부 결정 [ 국세청 장 인사 청문회...",
@@ -8230,6 +8192,11 @@
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A",
       "title": "김천 버스, 대표 가족 고액 급여 논란…식자재 부풀리기 의혹 도",
       "date": "Thu, 10 Dec 2026 19:10:00 +0900"
+    },
+    {
+      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view",
+      "title": "경북도, 경제분야 국비 1990억 확보.. 포항 에 중소기업 연구타운 신설",
+      "date": "Thu, 10 Dec 2026 20:42:00 +0900"
     }
   ],
   "brief_articles": [
