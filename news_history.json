@@ -1,15 +1,5 @@
 {
   "sent": {
-    "http://www.press9.kr/news/articleView.html?idxno=87047": "2026-11-26T09:09:30.139876+09:00",
-    "https://view.asiae.co.kr/article/2026112608582507531": "2026-11-26T09:09:30.139876+09:00",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1429173": "2026-11-26T09:09:30.139876+09:00",
-    "https://www.news1.kr/industry/general-industry/6366434": "2026-11-26T09:09:30.139876+09:00",
-    "https://biz.heraldcorp.com/article/10949724?ref=naver": "2026-11-26T09:09:30.139876+09:00",
-    "http://www.srtimes.kr/news/articleView.html?idxno=218657": "2026-11-26T09:09:30.139876+09:00",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508222": "2026-11-26T09:09:30.139876+09:00",
-    "https://www.newsis.com/view/NISX20261126_0003883688": "2026-11-26T09:09:30.139876+09:00",
-    "https://www.sejungilbo.com/news/articleView.html?idxno=61279": "2026-11-26T09:09:30.139876+09:00",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611240803310060108768": "2026-11-26T09:09:30.139876+09:00",
     "https://www.nocutnews.co.kr/news/6612822": "2026-11-26T10:09:04.104439+09:00",
     "https://www.pressian.com/pages/articles/2026112609240560093": "2026-11-26T10:09:04.104439+09:00",
     "https://www.sedaily.com/article/20119157?ref=naver": "2026-11-26T10:09:04.104439+09:00",
@@ -891,19 +881,10 @@
     "http://www.newsprime.co.kr/news/article.html?no=758532": "2026-12-10T09:09:07.719590+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6381993": "2026-12-10T09:09:07.719590+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6381916": "2026-12-10T09:09:07.719590+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6381889": "2026-12-10T09:09:07.719590+09:00"
+    "https://www.news1.kr/local/daegu-gyeongbuk/6381889": "2026-12-10T09:09:07.719590+09:00",
+    "http://www.press9.kr/news/articleView.html?idxno=88100": "2026-12-10T10:09:26.843398+09:00"
   },
   "titles": {
-    "980369dca7b0efca506b6d2249fb9a3d5628bb8b6c08558a54a0219922bdcd26": "2026-11-26T09:09:30.139876+09:00",
-    "dadc9ba5b49f99995440d6396defd6bf0e05457a1753ddf198350fc4f0e3339f": "2026-11-26T09:09:30.139876+09:00",
-    "267fabec9a1161a60f30fdadaeb1aa89952510ad58ffe980f717cf1a42bedcc3": "2026-11-26T09:09:30.139876+09:00",
-    "343a6ed2f36a38d7e941c6d9bfef9ed0c5aa6725a01ba87d1b698ac54ca2339e": "2026-11-26T09:09:30.139876+09:00",
-    "090dfcc0bd3b5b2f35130a95a6de09362e4433f84e8f96fc63f7ef1d309c5657": "2026-11-26T09:09:30.139876+09:00",
-    "38b7f0efbb60406a71dff5b810b02f6683d4f68bfac5d70c6c5afa30b29c23c3": "2026-11-26T09:09:30.139876+09:00",
-    "f52024af1cfcfeace7c247befc5c3460844fc078faca9c8804984f788b9476a1": "2026-11-26T09:09:30.139876+09:00",
-    "532f489b1074d633d1c4acd9853c6a777d15361e7a092bb518279e9a80eff52f": "2026-11-26T09:09:30.139876+09:00",
-    "c6d44291272e497d4f60b6c1b59f122bafeb1db5b0e0b8d5703067af9b9457ac": "2026-11-26T09:09:30.139876+09:00",
-    "01357481af8341ea5eba5fae3db0bfa74844fb91776b8c8644b8cea850d2a2f7": "2026-11-26T09:09:30.139876+09:00",
     "686f3d9c1e5e8c359fa58f6acf3633d6e6e992f50faf37f70ab6e5ebda1a7c1b": "2026-11-26T10:09:04.104439+09:00",
     "f3968b712e1d51ddc67fcfaf475778e061fd72190ccf78d93b0f6cff211e85b9": "2026-11-26T10:09:04.104439+09:00",
     "0b6ed6121dbfcc38944a5c897c31c97a314d0f7ef1031cb3ffa8913251bbf66e": "2026-11-26T10:09:04.104439+09:00",
@@ -1785,7 +1766,8 @@
     "194d20c9edba1465b4600902c2952aeed8918330a87f252d4eb3ab33123d6b99": "2026-12-10T09:09:07.719590+09:00",
     "461b2d62629e3d7469628859a4aaa6e01fbc567f82dc590adfc236b0a878cc49": "2026-12-10T09:09:07.719590+09:00",
     "770695b1f66cc806cb40fddec8454caf96945f1ba598d5acd9f7df0bca200ac3": "2026-12-10T09:09:07.719590+09:00",
-    "c64b5c36b92153c7a2e1d15fccef18e96445a84c9accbdcdff76517640cd79fe": "2026-12-10T09:09:07.719590+09:00"
+    "c64b5c36b92153c7a2e1d15fccef18e96445a84c9accbdcdff76517640cd79fe": "2026-12-10T09:09:07.719590+09:00",
+    "9d8daca9e7d468cab279bc281e224d801092750b594dbc47918f88c3ab1e7f95": "2026-12-10T10:09:26.843398+09:00"
   },
   "pending": {},
   "ai": {
@@ -1798,58 +1780,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html": {
-      "title": "구미 시, 국가산단에 건립 한 이차전지 소재공정지원센터 개소식",
-      "summary": "뉴데일리 이현종 기자 = 경북 구미 시가 8일 전자정보기술원 주관으로 김장호시장과 지역 국회의원을... 이 센터는 산업통상부와 경상북도, 구미 시가 추진하고 GERI가 주관하는 ‘이차전지 육성 거점센터 구축...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html",
-      "date": "Tue, 08 Dec 2026 09:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newspim.com/news/view/20261208000186": {
-      "title": "드림 씨아이에스 , 글로벌 투자·라이선싱 포럼 성과…\"큐어버스 42억원 규...",
-      "summary": "신약개발 전주기 플랫폼 기업 드림 씨아이에스 가 한국신약개발연구조합(KDRA)과 공동 주관한 글로벌 투자·라이선싱 포럼에서 국내 바이오벤처의 해외 투자 유치 성과를 거뒀다. 8일 드림 씨아이에스 는 지난 7월 3일...",
-      "url": "https://www.newspim.com/news/view/20261208000186",
-      "date": "Tue, 08 Dec 2026 09:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 씨아이에스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.thebigdata.co.kr/view.php?ud=202612080929367567570d99e4c8_23": {
-      "title": "[ 포스코 트리플코어-8] 국내 최대 규모 ‘광양 전기로’ 준공",
-      "summary": "포스코 는 국내외 저탄소 철강 제품 수요에 대응하기 위해 2024년 2월 광양제철소 전기로 신설에 착수해... 포스코 기준으로 전기로 생산은 2017~2019년 평균 고로 생산 대비 조강 1t당 Scope 1·2 배출량을 최대 약 75% 줄일...",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612080929367567570d99e4c8_23",
-      "date": "Tue, 08 Dec 2026 09:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511952": {
-      "title": "POSCO 홀딩스 ·현대제철 뜨거워지네…철강업종 실적 회복 신호 켜지나",
-      "summary": "업종 시가총액 1위인 POSCO 홀딩스 도 3.00% 오른 27만5000원에 거래되고 있다. 외국인과 기관의 대형주 중심 수급... 반면 한국철강과 포스코 스틸리온은 약세를 보이며 업종 내 차별화가 나타난다. 한국철강은 철근 등 전기로...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511952",
-      "date": "Tue, 08 Dec 2026 09:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://biz.heraldcorp.com/article/10962236?ref=naver": {
       "title": "DB월드·미코그룹·미래에셋증권, 구미 데이터센터 개발 MOU",
       "summary": "DB월드는 미코그룹, 미래에셋증권과 경북 구미 시에 있는 미코그룹 소유 부지에 데이터센터를 개발하기 위한 전략적 협업 양해각서( MOU )를 맺었다고 8일 밝혔다. 이번 프로젝트는 세 회사의 개발·부지·금융 역량을 한데...",
@@ -4075,6 +4005,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "http://www.press9.kr/news/articleView.html?idxno=88100": {
+      "title": "신한은행, 대구 시와 공공배달앱 '땡겨요' MOU",
+      "summary": "신한은행이 대구 광역시와 민관협력형 공공배달앱 운영을 위한 업무협약( MOU )을 체결하고 지역 소상공인 지원에 나선다. 이번 협약에 따라 배달앱 '땡겨요'에 대구 지역사랑상품권인 대구 로페이와 아동급식카드 결제...",
+      "url": "http://www.press9.kr/news/articleView.html?idxno=88100",
+      "date": "Thu, 10 Dec 2026 09:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4096,56 +4039,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-10",
   "sent_articles": [
-    {
-      "url": "https://www.nocutnews.co.kr/news/6612822",
-      "title": "포스코 1%나눔재단, AI·철강 기술 결집해 산불 대응 안전망 구축",
-      "date": "Thu, 26 Nov 2026 09:54:00 +0900"
-    },
-    {
-      "url": "https://www.pressian.com/pages/articles/2026112609240560093",
-      "title": "포스코 1%나눔재단, ‘ 포스코 쉴드’로 산불 초기 대응 강화",
-      "date": "Thu, 26 Nov 2026 09:50:00 +0900"
-    },
-    {
-      "url": "https://www.sedaily.com/article/20119157?ref=naver",
-      "title": "포스코 1%나눔재단, 산불 초기 대응 돕는다",
-      "date": "Thu, 26 Nov 2026 09:44:00 +0900"
-    },
-    {
-      "url": "http://www.snmnews.com/news/articleView.html?idxno=577949",
-      "title": "포스코 1%나눔재단, 산불에 맞서는 ' 포스코 쉴드'…AI·철강 기술 총동원",
-      "date": "Thu, 26 Nov 2026 09:44:00 +0900"
-    },
-    {
-      "url": "http://www.inews24.com/view/2030569",
-      "title": "포스코 1%나눔재단, 산불 취약마을에 ' 포스코 쉴드' 구축",
-      "date": "Thu, 26 Nov 2026 09:41:00 +0900"
-    },
-    {
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=154746",
-      "title": "포스코 1%나눔재단, 산불 취약마을에 AI 감지·대피시설 구축",
-      "date": "Thu, 26 Nov 2026 09:38:00 +0900"
-    },
-    {
-      "url": "https://www.g-enews.com/view.php?ud=2026112609111739224debea800_1",
-      "title": "포스코 1%나눔재단, 산불 취약마을 4곳에 초기 대응체계 구축",
-      "date": "Thu, 26 Nov 2026 09:30:00 +0900"
-    },
-    {
-      "url": "https://www.mt.co.kr/industry/2026/11/26/2026112608400938763",
-      "title": "포스코 1%나눔재단, 산불 초기 대응 돕는 ' 포스코 실드' 가동",
-      "date": "Thu, 26 Nov 2026 09:30:00 +0900"
-    },
-    {
-      "url": "http://www.paxetv.com/news/articleView.html?idxno=287908",
-      "title": "포스코 1%나눔재단, 산불 취약 마을 4곳에 AI 감시·대피소 구축",
-      "date": "Thu, 26 Nov 2026 09:28:00 +0900"
-    },
-    {
-      "url": "https://news.tf.co.kr/read/economy/2393526.htm",
-      "title": "포스코 1%나눔재단, AI·철강 기술로 산불 취약지역 안전 지원",
-      "date": "Thu, 26 Nov 2026 09:27:00 +0900"
-    },
     {
       "url": "https://www.kbsm.net/news/view.php?idx=543419",
       "title": "포스코 , AI·철강 기술로 산불 취약마을 안전망 구축",
@@ -8505,6 +8398,11 @@
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381889",
       "title": "경북 포항항에 제철용 LNG 터미널 신설…에너지 거점 육성",
       "date": "Thu, 10 Dec 2026 08:06:00 +0900"
+    },
+    {
+      "url": "http://www.press9.kr/news/articleView.html?idxno=88100",
+      "title": "신한은행, 대구 시와 공공배달앱 '땡겨요' MOU",
+      "date": "Thu, 10 Dec 2026 09:54:00 +0900"
     }
   ],
   "brief_articles": [
