@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.goodmorningcc.com/news/articleView.html?idxno=456590": "2026-11-26T21:09:05.486864+09:00",
-    "https://www.vegannews.co.kr/news/article.html?no=411731": "2026-11-26T21:09:05.486864+09:00",
-    "https://biz.heraldcorp.com/article/10950984?ref=naver": "2026-11-26T21:09:05.486864+09:00",
-    "https://www.ksmnews.co.kr/news/view.php?idx=631320": "2026-11-26T21:09:05.486864+09:00",
-    "https://www.news1.kr/economy/employment-labor/6367720": "2026-11-26T21:09:05.486864+09:00",
-    "https://www.newsis.com/view/NISX20261126_0003885324": "2026-11-26T21:09:05.486864+09:00",
     "http://www.joseilbo.com/news/news_read.php?uid=580561&class=7&grp=": "2026-11-26T22:08:50.200238+09:00",
     "http://www.joseilbo.com/news/news_read.php?uid=580560&class=7&grp=": "2026-11-26T22:08:50.200238+09:00",
     "https://www.pressian.com/pages/articles/2026112616472584338": "2026-11-26T22:08:50.200238+09:00",
@@ -842,15 +836,10 @@
     "https://www.idaegu.com/news/articleView.html?idxno=667658": "2026-12-10T19:08:24.548845+09:00",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5": "2026-12-10T20:09:14.053081+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": "2026-12-10T20:09:14.053081+09:00",
-    "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": "2026-12-10T21:08:55.973462+09:00"
+    "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": "2026-12-10T21:08:55.973462+09:00",
+    "https://www.sportsworldi.com/newsView/20261210519977": "2026-12-10T22:06:09.612673+09:00"
   },
   "titles": {
-    "0b37f005bec181b6b21866f616696be825b0d8f53f91b5ea9ff36bd4ddb36111": "2026-11-26T21:09:05.486864+09:00",
-    "d5c4f5ecd525b58b675aa365d0ee22d65e609644be5218ebce10b9e1665edaf9": "2026-11-26T21:09:05.486864+09:00",
-    "2df56c90548c46504a36d202bc1a56358d3ebd4da06732ffc6868b2b11e993b5": "2026-11-26T21:09:05.486864+09:00",
-    "1dfd3a7d6a7cfa835767bf7d26427288bd65119d9add3aa05070a9012d8d47e0": "2026-11-26T21:09:05.486864+09:00",
-    "4a149ff0e0069bec41cf0aa271be2375a6d04cc0bc2d2fe157b2a65461fafc09": "2026-11-26T21:09:05.486864+09:00",
-    "00458a3a523e02aef625413e0a86acbad42fc879b92e61e6fc44791ef44431fc": "2026-11-26T21:09:05.486864+09:00",
     "b0af6349f612642537ff81a81f8f2cdae6fae6b5063f21a568a1f48bce6d9c97": "2026-11-26T22:08:50.200238+09:00",
     "24c0ef6fcfca48b7d840757677c5c3fff22ca8aa8c6527fec6f499e03269241a": "2026-11-26T22:08:50.200238+09:00",
     "fc830192cea3f6b0e872a9d7ea2536a1fd8ca377b36030d341aba96606544510": "2026-11-26T22:08:50.200238+09:00",
@@ -1687,7 +1676,8 @@
     "73adde824f9c2635306f92de22b19a9040f21672593bf980175670acafff75b6": "2026-12-10T19:08:24.548845+09:00",
     "8a5ecbadcc3b95114bb6bf832058e729fc3863338d1e3d282a7678955c093cd8": "2026-12-10T20:09:14.053081+09:00",
     "6b042e9b5b46ea18997883f837b8fdb536e037dfec5cfc0b8da63d241705c97d": "2026-12-10T20:09:14.053081+09:00",
-    "7c29457709af607ad80b5af60eacce4dd5aee20c9331258d768a6865d1174bb8": "2026-12-10T21:08:55.973462+09:00"
+    "7c29457709af607ad80b5af60eacce4dd5aee20c9331258d768a6865d1174bb8": "2026-12-10T21:08:55.973462+09:00",
+    "0a49468946034e65221d4bbad3f925bb36b79ce7b002915f77f29dbbab8e1403": "2026-12-10T22:06:09.612673+09:00"
   },
   "pending": {},
   "ai": {
@@ -1701,32 +1691,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567695": {
-      "title": "포항 구룡포 '해녀마당' 준공...해녀의 삶에 복지·관광 더한다",
-      "summary": "포항 시 남구 구룡포 해녀들이 '해녀복지비즈니스타운' 시설을 관람하고 있다. 평생 바다를 삶의 터전으로... 지난 2023년부터 총사업비 55억원을 투입해 연면적 767.57㎡, 지하 1층·지상 4층 규모로 건립 됐다. 지하 1층에는...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567695",
-      "date": "Tue, 08 Dec 2026 21:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567734": {
-      "title": "구미 보백씨엔에스, 창사 14년 만에 연매출 1천억 돌파 전망",
-      "summary": "8일 구미시에 따르면 ㈜보백씨엔에스는 2023년 구미시· 경북 도와 1천억원 규모의 투자협약 을 체결한 이후 생산시설 확충과 사업영역 확대를 추진해 올해 매출 1천160억원을 달성할 것으로 전망된다. 창사 14년 만에...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567734",
-      "date": "Tue, 08 Dec 2026 21:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733536&ref=A": {
       "title": "대구 상인동 옛 월곡초에 특수학교 건립 추진",
       "summary": "대구 시교육청이 학령인구 감소로 문을 닫은 상인동 옛 월곡초등학교 부지에 특수학교 건립 을 추진합니다. 신설 특수학교는 사업비 206억 원을 들여 유치원과 초·중학교 과정 28학급 규모로 조성될 예정입니다.",
@@ -3992,6 +3956,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.sportsworldi.com/newsView/20261210519977": {
+      "title": "위기마다 라건아가 있었다… 한국가스공사 , 7위서 단숨에 공동 3위로",
+      "summary": "라건아를 앞세운 한국가스공사 가 촘촘한 순위표를 뒤흔들었다. 가스공사는 10일 대구체육관서 열린 DB와의 2026~2027 KCC 프로농구 정규리그 홈경기서 86-81로 이겼다. 3연승을 질주하며 지난달 4일 이후 36일 만에 승률...",
+      "url": "https://www.sportsworldi.com/newsView/20261210519977",
+      "date": "Thu, 10 Dec 2026 21:15:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4013,56 +3990,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-10",
   "sent_articles": [
-    {
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=580561&class=7&grp=",
-      "title": "재경위, 30일 안덕수 청문보고서 채택 여부 결정 [ 국세청 장 인사 청문회...",
-      "date": "Thu, 26 Nov 2026 21:23:00 +0900"
-    },
-    {
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=580560&class=7&grp=",
-      "title": "[포토] '9부 능선' 넘긴 안덕수 [ 국세청 장 인사 청문회]",
-      "date": "Thu, 26 Nov 2026 21:23:00 +0900"
-    },
-    {
-      "url": "https://www.pressian.com/pages/articles/2026112616472584338",
-      "title": "국세청 장 인사 청문회…'비거주 1주택' 논란에 \"죄송\"",
-      "date": "Thu, 26 Nov 2026 21:01:00 +0900"
-    },
-    {
-      "url": "http://andongmbc.co.kr/adboard/NewsView85962",
-      "title": "'납품 계약 뇌물수수' 안동시장 전 소통비서관 징역 5년",
-      "date": "Thu, 26 Nov 2026 21:38:00 +0900"
-    },
-    {
-      "url": "https://www.sedaily.com/article/20119608?ref=naver",
-      "title": "직원 74명 임금·퇴직급여 11억 체불한 제조업체 대표 구속",
-      "date": "Thu, 26 Nov 2026 21:58:00 +0900"
-    },
-    {
-      "url": "https://www.hankookilbo.com/news/article/A2026112621360001052?did=NA",
-      "title": "노동자 74명 임금·퇴직급여 11억 체불... 업체 대표 구속",
-      "date": "Thu, 26 Nov 2026 21:44:00 +0900"
-    },
-    {
-      "url": "http://andongmbc.co.kr/adboard/NewsView85948",
-      "title": "라]'뇌물 혐의' 안동시 전 소통비서관, 오늘 오후 선고",
-      "date": "Thu, 26 Nov 2026 21:38:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566635",
-      "title": "대구 기업 74% \"올해 목표 실적 못 채울 것\"",
-      "date": "Thu, 26 Nov 2026 21:34:00 +0900"
-    },
-    {
-      "url": "https://www.yna.co.kr/view/AKR20261126193600530?input=1195m",
-      "title": "직원 74명 임금·퇴직금 11억4천만원 체불 제조업체 대표 구속",
-      "date": "Thu, 26 Nov 2026 21:28:00 +0900"
-    },
-    {
-      "url": "https://www.ytn.co.kr/_ln/0103_202611262111512491",
-      "title": "노동자 74명에게 11억 원 체불... 업체 대표 구속",
-      "date": "Thu, 26 Nov 2026 21:11:00 +0900"
-    },
     {
       "url": "https://www.dailian.co.kr/news/view/1720321/?sc=Naver",
       "title": "납품대금 빼돌려 74명 임금 11억 체불... 대구 車부품업체 대표 구속",
@@ -8197,6 +8124,11 @@
       "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view",
       "title": "경북도, 경제분야 국비 1990억 확보.. 포항 에 중소기업 연구타운 신설",
       "date": "Thu, 10 Dec 2026 20:42:00 +0900"
+    },
+    {
+      "url": "https://www.sportsworldi.com/newsView/20261210519977",
+      "title": "위기마다 라건아가 있었다… 한국가스공사 , 7위서 단숨에 공동 3위로",
+      "date": "Thu, 10 Dec 2026 21:15:00 +0900"
     }
   ],
   "brief_articles": [
