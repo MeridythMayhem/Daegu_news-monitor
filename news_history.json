@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.koreareport.co.kr/news/articleView.html?idxno=55197": "2026-11-26T19:06:04.812846+09:00",
-    "https://www.newsis.com/view/NISX20261126_0003885282": "2026-11-26T19:06:04.812846+09:00",
-    "https://weekly.hankooki.com/news/articleView.html?idxno=7195960": "2026-11-26T19:06:04.812846+09:00",
     "https://www.obsnews.co.kr/news/articleView.html?idxno=1545114": "2026-11-26T20:08:12.305277+09:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00WTAyV0pfV29VeUhaVWdWUXVHYnQ3MjVhYWVYWlJKNUNQZWVNV00yMlBFWlpDdlZSZjV5QTlEWjVEbXRNMDRCTnZWczM1M1RfWDZFZTJYM29FRHA4?oc=5": "2026-11-26T20:08:12.305277+09:00",
     "https://www.ytn.co.kr/_ln/0103_202611261931396935": "2026-11-26T20:08:12.305277+09:00",
@@ -847,12 +844,11 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093876": "2026-12-10T19:08:24.548845+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093893": "2026-12-10T19:08:24.548845+09:00",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206860": "2026-12-10T19:08:24.548845+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=667658": "2026-12-10T19:08:24.548845+09:00"
+    "https://www.idaegu.com/news/articleView.html?idxno=667658": "2026-12-10T19:08:24.548845+09:00",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5": "2026-12-10T20:09:14.053081+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": "2026-12-10T20:09:14.053081+09:00"
   },
   "titles": {
-    "a2a37a427c47bb1ab160298bb88c91db750c44c0f06ec769a2ceeea52304b023": "2026-11-26T19:06:04.812846+09:00",
-    "bc0d290d6ca8deb8a8db8f663e227e9db520ac9e44914d9e3a861933209bd2b9": "2026-11-26T19:06:04.812846+09:00",
-    "d0a61de112bd98d903b68c5ff41bf700f54886dc3a572a01a338bfb419f90fb0": "2026-11-26T19:06:04.812846+09:00",
     "e68c31f0ef70fc65b9cd4fd651ca846aa31731e9cfa8a8f55c79a48a5f7ed8e8": "2026-11-26T20:08:12.305277+09:00",
     "dfc4aef3712080507d73c8b357d63ce531552621aa7d849a0dcbe7c457680ed3": "2026-11-26T20:08:12.305277+09:00",
     "a2cb83114b4cb0434dc436026c307d99bff19608ce7a87291d273bacc0d3d54d": "2026-11-26T20:08:12.305277+09:00",
@@ -1697,7 +1693,9 @@
     "d06fbd020f17c3f274e56c1ce9788886826543fdc517d74f2f45aa624664ae4c": "2026-12-10T19:08:24.548845+09:00",
     "6b25333a865bffbe942de40baf3c5ac00645df36ff0f2c63e8a6c9a6292c7dcc": "2026-12-10T19:08:24.548845+09:00",
     "4f3caf31f48a53d48487548f1cf0d121b54840cec51418e95bebfa3b6eb3bc63": "2026-12-10T19:08:24.548845+09:00",
-    "73adde824f9c2635306f92de22b19a9040f21672593bf980175670acafff75b6": "2026-12-10T19:08:24.548845+09:00"
+    "73adde824f9c2635306f92de22b19a9040f21672593bf980175670acafff75b6": "2026-12-10T19:08:24.548845+09:00",
+    "8a5ecbadcc3b95114bb6bf832058e729fc3863338d1e3d282a7678955c093cd8": "2026-12-10T20:09:14.053081+09:00",
+    "6b042e9b5b46ea18997883f837b8fdb536e037dfec5cfc0b8da63d241705c97d": "2026-12-10T20:09:14.053081+09:00"
   },
   "pending": {},
   "ai": {
@@ -1707,101 +1705,10 @@
     "2026-12-07": 5,
     "2026-12-08": 3,
     "2026-12-09": 1,
-    "2026-12-10": 2
+    "2026-12-10": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.khan.co.kr/article/202612081942001": {
-      "title": "조직폭력계 인사 조창조씨 대구 서 사망···경찰, 빈소에 형사 투입",
-      "summary": "1970년대부터 국내 조직폭력계에서 영향력을 행사했던 조창조씨(88)가 8일 대구 에서 지병으로 숨졌다. 경찰... 살해한 혐의 로 수감됐다. 조직폭력계에서 물러난 뒤에도 팔순 잔치에 조직폭력배 등 1000여명이 참석하는 등...",
-      "url": "https://www.khan.co.kr/article/202612081942001",
-      "date": "Tue, 08 Dec 2026 19:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571": {
-      "title": "대구 사이버대, 반려동물산업학과 신설 앞두고 동물보건사협회와 협약",
-      "summary": "대구 사이버대는 지난 7일 서울ON캠퍼스에서 한국동물보건사협회(회장 김수연)와 학술 교류 및 산학협력 활성화를 위한 상호 교류 협약( MOU )을 체결했다고 밝혔다. 이번 협약은 양 기관이 축적한 교육 역량과 현장 노하우...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571",
-      "date": "Tue, 08 Dec 2026 19:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093560": {
-      "title": "대구 시, 두류공원 복합 돔구장 건립 제안…최대 3만 명 수용",
-      "summary": "수도권에 편중된 대형 문화·스포츠 인프라의 불균형 해소 차원으로 추진되고 있는 '스포츠·공연 복합형 돔구장 건립 ' 공모사업 참여를 선언한 대구 시가 '대형투어 맞춤형 공연시설(Plug & Play)' 등 3대 특성화 방안을...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093560",
-      "date": "Tue, 08 Dec 2026 19:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.yeongnam.com/web/view.php?key=20261208029515520": {
-      "title": "‘AI시티 대구 ’ 띄운 추경호·최태원…영남권 AI인재 육성센터 건립 시...",
-      "summary": "대구시와 SK는 인공지능(AI) 기반 산업 대전환을 이끌 '영남권 제조벨트 AI인재육성센터' 대구 건립 을 위한 협력 방안을 모색한다. SK그룹의 AI·반도체 인재양성 프로그램을 내년부터 대구에서 가동하는 방안도...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261208029515520",
-      "date": "Tue, 08 Dec 2026 19:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.heraldcorp.com/article/10963092?ref=naver": {
-      "title": "추경호 대구 시장, 최태원 SK 회장과 지역경제 활성화 방안 논의",
-      "summary": "추 시장은 대구 가 전력·용수· 산업 용지 등 대규모 투자 기반을 갖추고 있을 뿐 아니라 교통·교육·의료 등 정주여건도 우수하다고 설명했다. 특히 대구경북 권에서 매년 2만3,000명의 이공계 인재가 배출되는 점을...",
-      "url": "https://biz.heraldcorp.com/article/10963092?ref=naver",
-      "date": "Tue, 08 Dec 2026 19:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mt.co.kr/living/2026/12/08/2026120818442021484": {
-      "title": "'농슬라' 대동 , 구조조정 돌입…회장 지분 등 경영권 매각 가능성",
-      "summary": "국내 농기계 1위 기업 대동 이 임원 보수를 최대 50% 삭감하고 희망퇴직 신청을 받는 등 비상경영에... 8일 업계에 따르면 김준식 대동 회장은 전날 임직원에게 보낸 메시지에서 \"최근 실적 부진과 재무 부담에 대해...",
-      "url": "https://www.mt.co.kr/living/2026/12/08/2026120818442021484",
-      "date": "Tue, 08 Dec 2026 19:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5": {
-      "title": "대구시, 두류공원에 최대 3만명 수용 '복합형 돔구장' 건립 제안서 제출 - 아시아뉴스통신",
-      "summary": "대구시, 두류공원에 최대 3만명 수용 '복합형 돔구장' 건립 제안서 제출 아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5",
-      "date": "Tue, 08 Dec 2026 10:04:47 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563": {
       "title": "\"AI 시티 대변신 대구 에 투자 확대해달라\"",
       "summary": "전력·용수· 산업 용지는 물론, 우수한 인력과 교통·교육·의료 등 정주여건에서도 충분한 경쟁력을 갖추고 있으며, 대구경북 권에는 매년 2만3000 명의 이공계 인재가 배출되고 있다\"고 설명했다. 그러면서 SK를 비롯한...",
@@ -4054,6 +3961,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": {
+      "title": "김천 버스, 대표 가족 고액 급여 논란…식자재 부풀리기 의혹 도",
+      "summary": "\"] 식자재 대금을 부풀렸다는 의혹 도 제기됐습니다. 지난해 A씨가 납품 업체를 바꾼 뒤 식수 인원은 그대로인데 쌀 구입량이 급증했습니다. 실제 구입한 식자재보다 많은 대금을 지급한 정황도 포착됐습니다. [A 이사/ 김천 ...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A",
+      "date": "Thu, 10 Dec 2026 19:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026121017490021111": {
+      "title": "대구 법원 연호지구 신청사 내년 12월 착공 추진",
+      "summary": "규모로 건립 될 예정이다. 앞서 경관 훼손 우려와 주차장 배치 문제 등으로 두 차례 재검토 결정이 내려졌던 신청사 건축 심의는 지난 6월 세 번째 심의 끝에 통과됐다. 대구 법원청사 이전 논의는 2008년부터...",
+      "url": "https://www.imaeil.com/page/view/2026121017490021111",
+      "date": "Thu, 10 Dec 2026 19:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5": {
+      "title": "송준섭 전 대구경찰청 수사부장, TBN 부산교통방송 본부장 취임 - 국제신문",
+      "summary": "송준섭 전 대구경찰청 수사부장, TBN 부산교통방송 본부장 취임 국제신문",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5",
+      "date": "Thu, 10 Dec 2026 10:37:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4075,31 +4021,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-10",
   "sent_articles": [
-    {
-      "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545114",
-      "title": "송영호 경찰청 차장·김병기 부산 경찰청 장 임명…고위직 인사 단행",
-      "date": "Thu, 26 Nov 2026 19:54:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00WTAyV0pfV29VeUhaVWdWUXVHYnQ3MjVhYWVYWlJKNUNQZWVNV00yMlBFWlpDdlZSZjV5QTlEWjVEbXRNMDRCTnZWczM1M1RfWDZFZTJYM29FRHA4?oc=5",
-      "title": "경북 교육공무직원 759명 파업 참여 예상…220개교 영향 - 뉴스핌",
-      "date": "Thu, 26 Nov 2026 10:50:00 GMT"
-    },
-    {
-      "url": "https://www.ytn.co.kr/_ln/0103_202611261931396935",
-      "title": "경찰청 차장 송영호·부산청장 김병기...경찰 고위직 인사",
-      "date": "Thu, 26 Nov 2026 19:31:00 +0900"
-    },
-    {
-      "url": "https://www.khan.co.kr/article/202611261910001",
-      "title": "경찰청 차장 송영호·부산청장 김병기…경찰 고위직 보직 인사",
-      "date": "Thu, 26 Nov 2026 19:10:00 +0900"
-    },
-    {
-      "url": "https://www.fnnews.com/news/202611261843337867",
-      "title": "경찰청 차장에 송영호·부산 경찰청 장에 김병기…고위직 인사 단행",
-      "date": "Thu, 26 Nov 2026 19:06:00 +0900"
-    },
     {
       "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=456590",
       "title": "우송정보대, 민·관·학 협력으로 대동 하늘공원 벽화 재단장",
@@ -8299,6 +8220,16 @@
       "url": "https://www.idaegu.com/news/articleView.html?idxno=667658",
       "title": "수출로 외형 키운 대동, 왜 비상경영에 들어갔나",
       "date": "Thu, 10 Dec 2026 18:26:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5",
+      "title": "송준섭 전 대구경찰청 수사부장, TBN 부산교통방송 본부장 취임 - 국제신문",
+      "date": "Thu, 10 Dec 2026 10:37:00 GMT"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A",
+      "title": "김천 버스, 대표 가족 고액 급여 논란…식자재 부풀리기 의혹 도",
+      "date": "Thu, 10 Dec 2026 19:10:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8340,7 +8271,7 @@
     "2026-12-07": 5,
     "2026-12-08": 3,
     "2026-12-09": 1,
-    "2026-12-10": 2
+    "2026-12-10": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
