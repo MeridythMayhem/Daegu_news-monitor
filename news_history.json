@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000590": "2026-11-27T19:09:12.630088+09:00",
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000589": "2026-11-27T19:09:12.630088+09:00",
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000588": "2026-11-27T19:09:12.630088+09:00",
-    "https://www.ddaily.co.kr/page/view/2026112718065343848": "2026-11-27T19:09:12.630088+09:00",
-    "http://fpn119.co.kr/260185": "2026-11-27T19:09:12.630088+09:00",
     "https://www.kbmaeil.com/article/20261127500320": "2026-11-27T21:07:18.895461+09:00",
     "https://news.tf.co.kr/read/national/2394526.htm": "2026-11-28T11:11:15.380080+09:00",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rdG1KbUhFcVNoTGJTVW10cGRNaFBSczMyNmw0OGVZN2Ztd0VCV1YxTEVJblhCaTRSRXhSai1xWnFFRllMeDB6VmtOa1I?oc=5": "2026-11-28T16:09:01.921133+09:00",
@@ -854,14 +849,13 @@
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=893167": "2026-12-11T19:02:35.306216+09:00",
     "https://www.seoultimes.news/news/article.html?no=2000103413": "2026-12-11T19:02:35.306216+09:00",
     "https://www.getnews.co.kr/news/articleView.html?idxno=890464": "2026-12-11T19:02:35.306216+09:00",
-    "http://www.ferrotimes.com/news/articleView.html?idxno=52047": "2026-12-11T19:02:35.306216+09:00"
+    "http://www.ferrotimes.com/news/articleView.html?idxno=52047": "2026-12-11T19:02:35.306216+09:00",
+    "https://www.s-journal.co.kr/news/articleView.html?idxno=46271": "2026-12-11T20:10:01.071861+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5": "2026-12-11T20:10:01.071861+09:00",
+    "https://www.eroun.net/news/articleView.html?idxno=98411": "2026-12-11T20:10:01.071861+09:00",
+    "https://www.newscj.com/news/articleView.html?idxno=3456831": "2026-12-11T20:10:01.071861+09:00"
   },
   "titles": {
-    "ac7ffe4c4c2a67f2cf718b05d76ad66f3d0ce15e5744a8244b67d749c3b4731d": "2026-11-27T19:09:12.630088+09:00",
-    "b827883796910a8a369e7b0daf466a779aa2415d043d76b8728f6c99913dbc79": "2026-11-27T19:09:12.630088+09:00",
-    "56d036ee715e7ae8cace55290077637903cea55c5d51d7b4ac134bee437bd825": "2026-11-27T19:09:12.630088+09:00",
-    "2b01aaee6c69b32f850cbe70f5e6ae1aa4ec0ba6c02f81e4f9859efc2cd14817": "2026-11-27T19:09:12.630088+09:00",
-    "07ba20a0a5818e92fd5204f9426371ae16918d515b1615641d26a78991cd6c7f": "2026-11-27T19:09:12.630088+09:00",
     "1c6e1cc8cb0d2dd74df12262dc5034d3a7ca9c7c42b4773d005a35eabb1382b0": "2026-11-27T21:07:18.895461+09:00",
     "87932f2fde2d56348de281c69f46d7c2318b19ea64faddf43fe091c8277132fb": "2026-11-28T11:11:15.380080+09:00",
     "18f9c43fceea4d463d11e025e29b6199cd2c3c0a8be9b51aca849c92f7cca921": "2026-11-28T16:09:01.921133+09:00",
@@ -1711,7 +1705,11 @@
     "99818048396786012d2de4dba892fa7c59685ab4a480df04a8eafc611cbd5fbf": "2026-12-11T19:02:35.306216+09:00",
     "ba4fd8c2630d1462fb7aee481a429ffae82e6175deae88ecd1500e59cea1c12f": "2026-12-11T19:02:35.306216+09:00",
     "ccb093600720e969bb858d0e9a95fc8b1777799c4ff13869c56015129ecfdc46": "2026-12-11T19:02:35.306216+09:00",
-    "d7b4cfc0b13518dc332a18660ddd701e2368d00004f8c632d1ac91c7298e9b5f": "2026-12-11T19:02:35.306216+09:00"
+    "d7b4cfc0b13518dc332a18660ddd701e2368d00004f8c632d1ac91c7298e9b5f": "2026-12-11T19:02:35.306216+09:00",
+    "403f7039a14bf871e1eb1d5836d5a8e11890a6bd631a74b689d7313ccc7a22ed": "2026-12-11T20:10:01.071861+09:00",
+    "963073b5960e9b7816ed8c3433398caeb265fcc61d59e2275566f186bb61facb": "2026-12-11T20:10:01.071861+09:00",
+    "e0aaf8ec096ad12080f4ae77f6ea9ce316da722dad26e5e4470211236959250f": "2026-12-11T20:10:01.071861+09:00",
+    "c699c774895bd438af39317d7aced21caa86f68aa00dbf22b5fcc9e9301c6885": "2026-12-11T20:10:01.071861+09:00"
   },
   "pending": {},
   "ai": {
@@ -1721,64 +1719,10 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 5,
-    "2026-12-11": 12
+    "2026-12-11": 13
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567833": {
-      "title": "경북 방산 소부장 기업 2곳 정부 투자지원 사업에 선정···국비 53억 확...",
-      "summary": "경북 지역 방위산업 소재·부품·장비(소부장) 기업 2곳이 정부의 투자지원 사업에 선정돼 생산기반 확충에... 시설 건립 , 생산설비 도입을 추진한다. 투자가 완료되면 방산용 고강도 광폭 알루미늄 합금 판재를 생산할 수...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567833",
-      "date": "Wed, 09 Dec 2026 19:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.yeongnam.com/web/view.php?key=20261209026305740": {
-      "title": "[위기의 대동] 대동만의 일 아니다…환율·비용 폭탄에 흔들리는 대구·...",
-      "summary": "원·달러 환율이 지난 6월 말 1천549.4원에서 9월 말 1천352.8원으로 196.6원(-12.69%) 급락하자 외화 자산 평가손실이 대거 발생하면서 대구 차부품 상장 빅3(에스엘· 삼보모터스 ·피에이치에이)가 일제히 3분기...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261209026305740",
-      "date": "Wed, 09 Dec 2026 19:24:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734365&ref=A": {
-      "title": "유류비 수사 ‘김천버스’…이번엔 타이어값 부풀리기 의혹",
-      "summary": "부풀리기 의혹 이 불거졌습니다. 값싼 중국산 타이어를 국산보다 비싸게 사들이면서 시 보조금 이 과다하게... 거래 명세표를 보면 경산 의 한 업체에서 개당 38만 원에 구매했습니다. 다른 업체 판매가인 26만 원은 물론 또...",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734365&ref=A",
-      "date": "Wed, 09 Dec 2026 19:07:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.yeongnam.com/web/view.php?key=20261209025585732": {
-      "title": "[위기의 대동] ‘농슬라’ 신화에서 1조 빚…농기계 1위 기업 어쩌다 이...",
-      "summary": "영남 일보 DB 한때 '농슬라(농기계+테슬라)'로 불리며 주식시장을 달궜던 대구 대표이자 국내 1위 농기계 기업 대동이 비상경영체제에 돌입하며 지역 경제 계에 충격을 주고 있다. 국내 농기계 시장을 호령하던 전통...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261209025585732",
-      "date": "Wed, 09 Dec 2026 19:22:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.ksmnews.co.kr/news/view.php?idx=632995": {
       "title": "경북, 첨단산업부터 K-푸드·관광까지… 미래 성장동력 투자 유치 확대",
       "summary": "지난 7월 오뚜기라면과 구미 국가산업단지 내 수출용 라면 생산공장 신설 투자협약 을 체결했으며, 지난달에는 의성군과 씨위드·오그래의 바이오푸드밸리 생산시설 투자협약 을 맺었다.도는 포항의 식품로봇, 구미 의...",
@@ -5508,6 +5452,71 @@
       ],
       "basis": "관심기업: 포스코",
       "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newscj.com/news/articleView.html?idxno=3456847": {
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무 임원 인사… AX·GX 강화",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 2027년 정기인사와 조직개편을 단행했다. 주요 그룹사의 본부장급 이상 후속 인사는 회장 선임 절차가 끝난 뒤 이어갈 예정이다. 포스코 그룹은 11일 그룹 전략의...",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3456847",
+      "date": "Fri, 11 Dec 2026 19:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=98411": {
+      "title": "포스코 광양제철소 노사, 광양사랑상품권 39억 원 구매…지역경제에 온...",
+      "summary": "박성현)와 포스코 광양제철소 노사가 9일 시청에서 상생 동참식을 열고 단체교섭 성과를 나눌... 신재호 포스코 노조 광양지부장은 \"4년간 포스코 지역상품권 구매 약 400억 원 중 광양사랑상품권이 약 200억 원\"이라며...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=98411",
+      "date": "Fri, 11 Dec 2026 19:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.s-journal.co.kr/news/articleView.html?idxno=46271": {
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무진 재편… AX·GX 가속",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심 정기인사를 단행했다. 지주사와 주요 계열사 간 핵심... 포스코 그룹은 11일 이 같은 내용을 담은 2027년 정기 임원인사 및 조직개편을 단행했다고 밝혔다. 이번 인사...",
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46271",
+      "date": "Fri, 11 Dec 2026 19:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.newscj.com/news/articleView.html?idxno=3456831": {
+      "title": "한수원, 기후위기發 복합재난 대응...에너지·환경기관 경계 허문다",
+      "summary": "한국수력원자력 은 지난 10일부터 이틀간 경주 코모도 호텔에서 기후에너지환경부, 산업통상부와 공동으로 '2026년도 하반기 재난안전관리 워크숍'을 개최했다고 밝혔다. 이번 워크숍은 물·환경·전력(기후부)과 석유·가스...",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3456831",
+      "date": "Fri, 11 Dec 2026 19:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5": {
+      "title": "청도군, ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 - 신경북뉴스",
+      "summary": "청도군, ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 신경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5",
+      "date": "Fri, 11 Dec 2026 10:50:01 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
     }
@@ -9774,6 +9783,26 @@
       "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52047",
       "title": "포스코 그룹, 2027년 임원인사…AX 확대·탄소중립에너지전략실 신설",
       "date": "Fri, 11 Dec 2026 18:02:00 +0900"
+    },
+    {
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46271",
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무진 재편… AX·GX 가속",
+      "date": "Fri, 11 Dec 2026 19:34:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5",
+      "title": "청도군, ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 - 신경북뉴스",
+      "date": "Fri, 11 Dec 2026 10:50:01 GMT"
+    },
+    {
+      "url": "https://www.eroun.net/news/articleView.html?idxno=98411",
+      "title": "포스코 광양제철소 노사, 광양사랑상품권 39억 원 구매…지역경제에 온...",
+      "date": "Fri, 11 Dec 2026 19:38:00 +0900"
+    },
+    {
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3456831",
+      "title": "한수원, 기후위기發 복합재난 대응...에너지·환경기관 경계 허문다",
+      "date": "Fri, 11 Dec 2026 19:14:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9800,7 +9829,7 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 4,
-    "2026-12-11": 8
+    "2026-12-11": 9
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
