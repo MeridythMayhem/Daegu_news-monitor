@@ -826,7 +826,9 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5": "2026-12-10T20:09:14.053081+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": "2026-12-10T20:09:14.053081+09:00",
     "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": "2026-12-10T21:08:55.973462+09:00",
-    "https://www.sportsworldi.com/newsView/20261210519977": "2026-12-10T22:06:09.612673+09:00"
+    "https://www.sportsworldi.com/newsView/20261210519977": "2026-12-10T22:06:09.612673+09:00",
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61497": "2026-12-11T09:06:26.023573+09:00",
+    "https://www.mhns.co.kr/news/articleView.html?idxno=772358": "2026-12-11T09:06:26.023573+09:00"
   },
   "titles": {
     "6d05667b95b4c71c2c844a9ad8d89ec3b03cfb00c6935b7953884759306a7959": "2026-11-27T09:09:06.008203+09:00",
@@ -1655,7 +1657,9 @@
     "8a5ecbadcc3b95114bb6bf832058e729fc3863338d1e3d282a7678955c093cd8": "2026-12-10T20:09:14.053081+09:00",
     "6b042e9b5b46ea18997883f837b8fdb536e037dfec5cfc0b8da63d241705c97d": "2026-12-10T20:09:14.053081+09:00",
     "7c29457709af607ad80b5af60eacce4dd5aee20c9331258d768a6865d1174bb8": "2026-12-10T21:08:55.973462+09:00",
-    "0a49468946034e65221d4bbad3f925bb36b79ce7b002915f77f29dbbab8e1403": "2026-12-10T22:06:09.612673+09:00"
+    "0a49468946034e65221d4bbad3f925bb36b79ce7b002915f77f29dbbab8e1403": "2026-12-10T22:06:09.612673+09:00",
+    "2a9afdefa80068e134ceb26cedeb10f574f822fa2ec04250a3e9b40394674026": "2026-12-11T09:06:26.023573+09:00",
+    "625e2d7c9fe13d8658748dfccabcf89c2148c09a83c30187ab0e752eb9c18612": "2026-12-11T09:06:26.023573+09:00"
   },
   "pending": {},
   "ai": {
@@ -1668,45 +1672,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=317248": {
-      "title": "경북 도, 미래 산업 발판 마련한 투자유치 전략 심층 분석",
-      "summary": "[사진= 경북 도] ◼ 산업단지 확충과 산업 용지 공급 강화 기업투자 확대에 발맞춰 경북 도는 산업단지 와... 거점으로서의 입지 확장은 곧 경북 의 지속 가능한 발전을 담보하는 열쇠가 될 것이다. [스트레이트뉴스 대구 · 경북 =]",
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317248",
-      "date": "Wed, 09 Dec 2026 08:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU015R2lQbjNGbkdVLXZFc0J6SEJld3F4Z1FtbHFnVU5hU0ZmY2c4RDV3X0lRZHdrOS1zX0tnN2xocVRDaERSUW9OSlE5S1BGLTNGOGhsemZsaFdCZmFKMDRuQmpTY1hlZG1wb19PTlVNZ0Z6UER6QUd3NW1Bc3Q5dkgwajJPY0NWM3dnaVBnbHRnMUxxYTBWTGRvVTBYOFZzY2RFSWtIQlE2cnNIZVhxR0p4SzNYS2JTa3JwUw?oc=5": {
-      "title": "Isu Petasys stock: Daegu plant investment remains under review - ad-hoc-news.de",
-      "summary": "Isu Petasys stock: Daegu plant investment remains under review ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU015R2lQbjNGbkdVLXZFc0J6SEJld3F4Z1FtbHFnVU5hU0ZmY2c4RDV3X0lRZHdrOS1zX0tnN2xocVRDaERSUW9OSlE5S1BGLTNGOGhsemZsaFdCZmFKMDRuQmpTY1hlZG1wb19PTlVNZ0Z6UER6QUd3NW1Bc3Q5dkgwajJPY0NWM3dnaVBnbHRnMUxxYTBWTGRvVTBYOFZzY2RFSWtIQlE2cnNIZVhxR0p4SzNYS2JTa3JwUw?oc=5",
-      "date": "Tue, 08 Dec 2026 23:20:29 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMmwxckVDTVJ2VzJJMmx6ZVY4aGd3TjNMWnVxOXRnZGp4RUdSOUFZYklmNkllWktVZV94dEhkZ1NQTERWUG9yNV9VM0NHRGs?oc=5": {
-      "title": "\"기업은 경북으로, 경북은 내일로\"… 경북도, 투자유치·산업거점 조성으로 미래 성장 기반 다져 - CCBS뉴스",
-      "summary": "\"기업은 경북으로, 경북은 내일로\"… 경북도, 투자유치·산업거점 조성으로 미래 성장 기반 다져 CCBS뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMmwxckVDTVJ2VzJJMmx6ZVY4aGd3TjNMWnVxOXRnZGp4RUdSOUFZYklmNkllWktVZV94dEhkZ1NQTERWUG9yNV9VM0NHRGs?oc=5",
-      "date": "Tue, 08 Dec 2026 23:45:39 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.kukinews.com/article/view/kuk202612090018?mtm_campaign=naver": {
       "title": "경북 도, 투자유치·산업거점 조성으로 미래 성장 기반 다졌다",
       "summary": "오뚜기라면은 구미국가산업단지에 수출용 라면 생산공장을 새로 건립 한다. 경북 도는 이번 투자가 글로벌 K-푸드 생산거점으로 도약하는 계기가 될 것으로 기대하고 있다. 미래 식품산업을 이끌 푸드테크 기업도 경북 을...",
@@ -3907,6 +3872,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61497": {
+      "title": "[세미콜론] 안덕수 국세청 장의 첫 인사 …'서울'에 '인천'까지?",
+      "summary": "당초 안 청장이 떠난 서울지방 국세청 장 한 자리를 채우는 이른바 '원포인트 인사 ' 가능성에 무게가 실렸으나, 박 인천청장이 연말로 취임 1년을 맞는다는 점에서 국세청 의 인사 관행상 명예퇴직 가능성도 염두에 둬야...",
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61497",
+      "date": "Fri, 11 Dec 2026 08:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.mhns.co.kr/news/articleView.html?idxno=772358": {
+      "title": "대구 광역시, 중대재해 예방사업 평가 '최고등급 A등급' 달성… 산재 사...",
+      "summary": "주관 중대재해 예방사업 성과평가에서 최고등급인 'A등급' 우수기관으로 선정됐다. 대구 시에 따르면 올해 3분기( 재해 조사대상 기준) 지역 내 산업 재해 사고사망자는 6명으로, 지난해 같은 기간(16명)과 비교해 63% 급감하는...",
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772358",
+      "date": "Fri, 11 Dec 2026 08:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3922,31 +3913,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-11",
   "sent_articles": [
-    {
-      "url": "https://www.pressian.com/pages/articles/2026112708262090255",
-      "title": "포항 자동차 필름 시공업체서 화재 …5천만원 재산 피해",
-      "date": "Fri, 27 Nov 2026 08:27:00 +0900"
-    },
-    {
-      "url": "https://www.newsverse.kr/news/articleView.html?idxno=12060",
-      "title": "[단독] 한수원, 체코 원전 시공사 교체 위기에 '현지 발주 확대' 카드",
-      "date": "Fri, 27 Nov 2026 08:52:00 +0900"
-    },
-    {
-      "url": "http://www.dtnews24.com/news/articleView.html?idxno=817734",
-      "title": "경산시, 내년 예산 1조5277억원 편성···민선9기 미래 성장에 투자",
-      "date": "Fri, 27 Nov 2026 08:24:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6SHI3X1JKZ3hYb0J4djlxQ1ItNG9wcDN3NHVsQnp0Mm4xeF9uZFI2NnFoT0FpNDNydm0xVEVtY2hGRTNPMDRxTk9BT2NPaGF6bTI0?oc=5",
-      "title": "경상북도, 청년창업기업 25곳 투자기관과 연결해 성장 지원 - CBN뉴스",
-      "date": "Thu, 26 Nov 2026 23:16:17 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtVXI0YnlDd3U3bnAwTUZzNjhNRmxsSnJkOGhEQVNDak1OSF82UVNKRlNRUGZNSTNvRTJjTWZ1OW1PMVQ4NnJqWEoyc1pzc3Fsdm5N?oc=5",
-      "title": "경상북도, 안동~영덕 잇는 국도 34호선 준공 `이동시간 약 10분 단축` - CBN뉴스",
-      "date": "Thu, 26 Nov 2026 23:09:44 GMT"
-    },
     {
       "url": "https://idsn.co.kr/news/view/1065572611919448",
       "title": "포항 자동차 필름 시공업체 화재 …건물·컨테이너 등 5천만원 피해",
@@ -8056,6 +8022,16 @@
       "url": "https://www.sportsworldi.com/newsView/20261210519977",
       "title": "위기마다 라건아가 있었다… 한국가스공사 , 7위서 단숨에 공동 3위로",
       "date": "Thu, 10 Dec 2026 21:15:00 +0900"
+    },
+    {
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61497",
+      "title": "[세미콜론] 안덕수 국세청 장의 첫 인사 …'서울'에 '인천'까지?",
+      "date": "Fri, 11 Dec 2026 08:22:00 +0900"
+    },
+    {
+      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772358",
+      "title": "대구 광역시, 중대재해 예방사업 평가 '최고등급 A등급' 달성… 산재 사...",
+      "date": "Fri, 11 Dec 2026 08:18:00 +0900"
     }
   ],
   "brief_articles": [
