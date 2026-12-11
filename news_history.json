@@ -857,7 +857,8 @@
     "https://www.delighti.co.kr/news/articleView.html?idxno=126689": "2026-12-11T22:06:18.670327+09:00",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=55853": "2026-12-11T22:06:18.670327+09:00",
     "http://andongmbc.co.kr/adboard/NewsView86212": "2026-12-11T22:06:18.670327+09:00",
-    "https://www.jasm.co.kr/news/view/328093/?sc=Naver": "2026-12-11T22:06:18.670327+09:00"
+    "https://www.jasm.co.kr/news/view/328093/?sc=Naver": "2026-12-11T22:06:18.670327+09:00",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWlKMExCN1JhN2RZcTZ0b1U4TmlLU2E0czdyMzZWVDRLRGU3cGNHa1RlbHNaZXNjM2xxUlJWbjBYS24xTkN2b3VIblN5bUdYRlQtc2dIT21JSHJKZ0dnbzJjTHQ3U0k5aFVrNm55ZVdDbDRWMnR4T3hDVjFQX1FwdEE4V3RUc2xuczVYbExuWlljcHV1aE02M2g3MWwzVFNxN1Q4S19MVDFDRVlZVWlULVVSNTA2TDlXeXF3cU5Ndw?oc=5": "2026-12-11T23:09:09.260558+09:00"
   },
   "titles": {
     "87932f2fde2d56348de281c69f46d7c2318b19ea64faddf43fe091c8277132fb": "2026-11-28T11:11:15.380080+09:00",
@@ -1717,7 +1718,8 @@
     "b6132dde75955dfa7b377073b0fc4e8d4cc381206f40884c26f0a880e0ee470d": "2026-12-11T22:06:18.670327+09:00",
     "7bd748aadd68bc6d9954bb7a4016bdaeb5a074a99a9b8656696bc66a11cdd2b7": "2026-12-11T22:06:18.670327+09:00",
     "054ad77406383b3fb76e76d240fd44bf169230b3aa2e15d9df97196e6b170073": "2026-12-11T22:06:18.670327+09:00",
-    "3709ad4927779a2cfab82a16fe6e90c6cc7b9cc4c8eda3fab0c7103bfef85eba": "2026-12-11T22:06:18.670327+09:00"
+    "3709ad4927779a2cfab82a16fe6e90c6cc7b9cc4c8eda3fab0c7103bfef85eba": "2026-12-11T22:06:18.670327+09:00",
+    "52692ac751d705f303fe92af6298586e8327ea5b243051fc446b42ef68f75219": "2026-12-11T23:09:09.260558+09:00"
   },
   "pending": {},
   "ai": {
@@ -1731,32 +1733,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.newscj.com/news/articleView.html?idxno=3456156": {
-      "title": "한수원, 국산 TOSS 신한울 1·2호기 안착...수출 경쟁력 한 단계 도약",
-      "summary": "한국수력원자력 이 국내 기술로 개발한 원전 운전지원시스템(TOSS)을 신한울 1·2호기에 성공적으로 안착시키며 해외 원전 수출을 위한 운영·정비 소프트웨어 패키지 경쟁력을 한층 끌어올렸다. 한수원은 9일 신한울...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3456156",
-      "date": "Wed, 09 Dec 2026 22:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tbUw1NWRsbmdvdTJPWlh4dTQxOThYYkM3ay0tTEZfZXdTcjJZMGxaQy0zdnJldjJrS3dQby1OSF9XN19GNTZiMFMtVDE1TU9HY2Z5TUIzQVJ5ODZDZkkzNWZkV3d6X25Cc1E?oc=5": {
-      "title": "경북, 올해 4가지 투자유치로 성장 기반 마련 - 천지일보",
-      "summary": "경북, 올해 4가지 투자유치로 성장 기반 마련 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tbUw1NWRsbmdvdTJPWlh4dTQxOThYYkM3ay0tTEZfZXdTcjJZMGxaQy0zdnJldjJrS3dQby1OSF9XN19GNTZiMFMtVDE1TU9HY2Z5TUIzQVJ5ODZDZkkzNWZkV3d6X25Cc1E?oc=5",
-      "date": "Wed, 09 Dec 2026 13:39:59 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.gukjenews.com/news/articleView.html?idxno=3776519": {
       "title": "\"반도체·수소·푸드테크까지 다 잡았다\"… 경북 도, 투자 유치 결실",
       "summary": "생산시설 투자협약 을 체결했다. (제공= 경북 도) 오그래, 씨위드 투자협약 식 김천에서는 제이앤티씨의 차세대 반도체 유리기판 생산시설 투자 를 유치했으며, 월덱스·아바텍·자화전자·LIG D&A 등 반도체 소재와 전자부품...",
@@ -5539,6 +5515,19 @@
       "basis": "관심기업: 포스코",
       "category": "주요인물·기관 인사",
       "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWlKMExCN1JhN2RZcTZ0b1U4TmlLU2E0czdyMzZWVDRLRGU3cGNHa1RlbHNaZXNjM2xxUlJWbjBYS24xTkN2b3VIblN5bUdYRlQtc2dIT21JSHJKZ0dnbzJjTHQ3U0k5aFVrNm55ZVdDbDRWMnR4T3hDVjFQX1FwdEE4V3RUc2xuczVYbExuWlljcHV1aE02M2g3MWwzVFNxN1Q4S19MVDFDRVlZVWlULVVSNTA2TDlXeXF3cU5Ndw?oc=5": {
+      "title": "POSCO Holdings Inc. Files Revision to Disclosure on Acquisition of Shares or Investment Certificates of Other Corporation - Nasdaq",
+      "summary": "POSCO Holdings Inc. Files Revision to Disclosure on Acquisition of Shares or Investment Certificates of Other Corporation Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWlKMExCN1JhN2RZcTZ0b1U4TmlLU2E0czdyMzZWVDRLRGU3cGNHa1RlbHNaZXNjM2xxUlJWbjBYS24xTkN2b3VIblN5bUdYRlQtc2dIT21JSHJKZ0dnbzJjTHQ3U0k5aFVrNm55ZVdDbDRWMnR4T3hDVjFQX1FwdEE4V3RUc2xuczVYbExuWlljcHV1aE02M2g3MWwzVFNxN1Q4S19MVDFDRVlZVWlULVVSNTA2TDlXeXF3cU5Ndw?oc=5",
+      "date": "Fri, 11 Dec 2026 13:08:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
       "filter_version": 18
     }
   },
@@ -9844,6 +9833,11 @@
       "url": "https://www.jasm.co.kr/news/view/328093/?sc=Naver",
       "title": "포스코 그룹, 실무 임원인사·조직개편…AX·GX 가속화 중점",
       "date": "Fri, 11 Dec 2026 21:30:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWlKMExCN1JhN2RZcTZ0b1U4TmlLU2E0czdyMzZWVDRLRGU3cGNHa1RlbHNaZXNjM2xxUlJWbjBYS24xTkN2b3VIblN5bUdYRlQtc2dIT21JSHJKZ0dnbzJjTHQ3U0k5aFVrNm55ZVdDbDRWMnR4T3hDVjFQX1FwdEE4V3RUc2xuczVYbExuWlljcHV1aE02M2g3MWwzVFNxN1Q4S19MVDFDRVlZVWlULVVSNTA2TDlXeXF3cU5Ndw?oc=5",
+      "title": "POSCO Holdings Inc. Files Revision to Disclosure on Acquisition of Shares or Investment Certificates of Other Corporation - Nasdaq",
+      "date": "Fri, 11 Dec 2026 13:08:00 GMT"
     }
   ],
   "brief_articles": [
