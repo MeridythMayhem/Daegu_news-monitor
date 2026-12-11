@@ -853,7 +853,8 @@
     "https://www.s-journal.co.kr/news/articleView.html?idxno=46271": "2026-12-11T20:10:01.071861+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5": "2026-12-11T20:10:01.071861+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=98411": "2026-12-11T20:10:01.071861+09:00",
-    "https://www.newscj.com/news/articleView.html?idxno=3456831": "2026-12-11T20:10:01.071861+09:00"
+    "https://www.newscj.com/news/articleView.html?idxno=3456831": "2026-12-11T20:10:01.071861+09:00",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5": "2026-12-11T21:04:12.715847+09:00"
   },
   "titles": {
     "1c6e1cc8cb0d2dd74df12262dc5034d3a7ca9c7c42b4773d005a35eabb1382b0": "2026-11-27T21:07:18.895461+09:00",
@@ -1709,7 +1710,8 @@
     "403f7039a14bf871e1eb1d5836d5a8e11890a6bd631a74b689d7313ccc7a22ed": "2026-12-11T20:10:01.071861+09:00",
     "963073b5960e9b7816ed8c3433398caeb265fcc61d59e2275566f186bb61facb": "2026-12-11T20:10:01.071861+09:00",
     "e0aaf8ec096ad12080f4ae77f6ea9ce316da722dad26e5e4470211236959250f": "2026-12-11T20:10:01.071861+09:00",
-    "c699c774895bd438af39317d7aced21caa86f68aa00dbf22b5fcc9e9301c6885": "2026-12-11T20:10:01.071861+09:00"
+    "c699c774895bd438af39317d7aced21caa86f68aa00dbf22b5fcc9e9301c6885": "2026-12-11T20:10:01.071861+09:00",
+    "30716db8c7acebaebc6aacf57935636556dbcafe12048e5221b47058119fb831": "2026-12-11T21:04:12.715847+09:00"
   },
   "pending": {},
   "ai": {
@@ -1719,62 +1721,10 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 5,
-    "2026-12-11": 13
+    "2026-12-11": 14
   },
   "cursor": 0,
   "archive": {
-    "https://www.ksmnews.co.kr/news/view.php?idx=632995": {
-      "title": "경북, 첨단산업부터 K-푸드·관광까지… 미래 성장동력 투자 유치 확대",
-      "summary": "지난 7월 오뚜기라면과 구미 국가산업단지 내 수출용 라면 생산공장 신설 투자협약 을 체결했으며, 지난달에는 의성군과 씨위드·오그래의 바이오푸드밸리 생산시설 투자협약 을 맺었다.도는 포항의 식품로봇, 구미 의...",
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=632995",
-      "date": "Wed, 09 Dec 2026 20:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788": {
-      "title": "\"'대체불가' 대구· 경북 , 정부 투자 당위성 키운다\"",
-      "summary": "경북 도가 주최하고 경북일보 와 경북 경제 진흥원이 주관하며 경북 포럼 22개 지역위원회가 후원한 '2026 경북 포럼'이 9일 경일대학교 8호관 메타콘텐츠융합강의실에서 열렸다. '5극 3특 지방시대! 경북 의 선택과 전략은?'을...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788",
-      "date": "Wed, 09 Dec 2026 20:18:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://dgmbc.com/NewsArticle/877910": {
-      "title": "대구 '스토킹 범죄' 증가···피해자 지원 실적 '부족'",
-      "summary": "◀리포트▶ 이태손 대구시의원이 대구경찰청 으로부터 받은 자료에 따르면, 2026년 1월부터 8월까지 경찰 112에 신고된 대구 지역 스토킹 신고는 1,704건. 한 달 평균 213건으로, 2025년 월평균 152.8건보다 39% 증가했습니다....",
-      "url": "https://dgmbc.com/NewsArticle/877910",
-      "date": "Wed, 09 Dec 2026 20:55:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news2day.co.kr/article/20261209500416": {
-      "title": "포스코 노조, 임단협 결실 지역사회와 나눈다…포항사랑상품권 45억 구매...",
-      "summary": "포항시와 포스코 노동조합, 포스코 는 9일 포항시청 대외협력실에서 박용선 포항시장과 김성호 포스코 노동조합 위원장, 김종덕 포항제철소 행정부소장 등이 참석한 가운데 포항사랑상품권 구매 약정식을 진행했다. [사진...",
-      "url": "https://www.news2day.co.kr/article/20261209500416",
-      "date": "Wed, 09 Dec 2026 20:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567868": {
       "title": "11월 대구·경북 투자자 거래 12.6% 급감",
       "summary": "포스코홀딩스(-1조1천94억원), 한전기술(-6천727억원), 이수페타시스 (-6천387억원) 등의 시가총액 감소가 영향을 미쳤다. 반면 코스닥시장 상장사 81곳의 시가총액은 11조4천986억원으로 1.6%(1천801억원) 증가했다....",
@@ -5519,6 +5469,32 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.betanews.net/article/view/beta202612110140": {
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 정기인사…실무형·전문가 전진 배...",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원과 분야별 전문가를 중심으로 경영진을 재정비했다. 인공지능(AI) 전환과 탄소중립 추진을 위한 조직개편도 병행했다. 포스코 그룹은 계열사 간 인재 교류와 전문성...",
+      "url": "https://www.betanews.net/article/view/beta202612110140",
+      "date": "Fri, 11 Dec 2026 20:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5": {
+      "title": "경찰은 김천버스 보조금 비리 의혹을 성역 없이 수사하라! - 평화뉴스",
+      "summary": "경찰은 김천버스 보조금 비리 의혹을 성역 없이 수사하라! 평화뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5",
+      "date": "Fri, 11 Dec 2026 11:04:09 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "기업 비리 의혹",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5534,11 +5510,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-11",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261127500320",
-      "title": "iM뱅크 지역재투자 3년 연속 ‘최우수’… 대구 은행 권 예대율 168.6%",
-      "date": "Fri, 27 Nov 2026 20:32:00 +0900"
-    },
     {
       "url": "https://news.tf.co.kr/read/national/2394526.htm",
       "title": "경북 곳곳서 교통 사고 · 추락 ·화재 잇따라…중상 5명·경상 11명",
@@ -9803,6 +9774,11 @@
       "url": "https://www.newscj.com/news/articleView.html?idxno=3456831",
       "title": "한수원, 기후위기發 복합재난 대응...에너지·환경기관 경계 허문다",
       "date": "Fri, 11 Dec 2026 19:14:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5",
+      "title": "경찰은 김천버스 보조금 비리 의혹을 성역 없이 수사하라! - 평화뉴스",
+      "date": "Fri, 11 Dec 2026 11:04:09 GMT"
     }
   ],
   "brief_articles": [
@@ -9829,7 +9805,7 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 4,
-    "2026-12-11": 9
+    "2026-12-11": 10
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
