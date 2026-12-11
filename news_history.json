@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.kbmaeil.com/article/20261127500320": "2026-11-27T21:07:18.895461+09:00",
     "https://news.tf.co.kr/read/national/2394526.htm": "2026-11-28T11:11:15.380080+09:00",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rdG1KbUhFcVNoTGJTVW10cGRNaFBSczMyNmw0OGVZN2Ztd0VCV1YxTEVJblhCaTRSRXhSai1xWnFFRllMeDB6VmtOa1I?oc=5": "2026-11-28T16:09:01.921133+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092358": "2026-11-28T18:09:00.419234+09:00",
@@ -854,10 +853,13 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5": "2026-12-11T20:10:01.071861+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=98411": "2026-12-11T20:10:01.071861+09:00",
     "https://www.newscj.com/news/articleView.html?idxno=3456831": "2026-12-11T20:10:01.071861+09:00",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5": "2026-12-11T21:04:12.715847+09:00"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5": "2026-12-11T21:04:12.715847+09:00",
+    "https://www.delighti.co.kr/news/articleView.html?idxno=126689": "2026-12-11T22:06:18.670327+09:00",
+    "https://www.koreareport.co.kr/news/articleView.html?idxno=55853": "2026-12-11T22:06:18.670327+09:00",
+    "http://andongmbc.co.kr/adboard/NewsView86212": "2026-12-11T22:06:18.670327+09:00",
+    "https://www.jasm.co.kr/news/view/328093/?sc=Naver": "2026-12-11T22:06:18.670327+09:00"
   },
   "titles": {
-    "1c6e1cc8cb0d2dd74df12262dc5034d3a7ca9c7c42b4773d005a35eabb1382b0": "2026-11-27T21:07:18.895461+09:00",
     "87932f2fde2d56348de281c69f46d7c2318b19ea64faddf43fe091c8277132fb": "2026-11-28T11:11:15.380080+09:00",
     "18f9c43fceea4d463d11e025e29b6199cd2c3c0a8be9b51aca849c92f7cca921": "2026-11-28T16:09:01.921133+09:00",
     "34dba70d0f93868a7f80e4e0f9ee0178c8b5f89f891fbcb36f410135ad73adbf": "2026-11-28T18:09:00.419234+09:00",
@@ -1711,7 +1713,11 @@
     "963073b5960e9b7816ed8c3433398caeb265fcc61d59e2275566f186bb61facb": "2026-12-11T20:10:01.071861+09:00",
     "e0aaf8ec096ad12080f4ae77f6ea9ce316da722dad26e5e4470211236959250f": "2026-12-11T20:10:01.071861+09:00",
     "c699c774895bd438af39317d7aced21caa86f68aa00dbf22b5fcc9e9301c6885": "2026-12-11T20:10:01.071861+09:00",
-    "30716db8c7acebaebc6aacf57935636556dbcafe12048e5221b47058119fb831": "2026-12-11T21:04:12.715847+09:00"
+    "30716db8c7acebaebc6aacf57935636556dbcafe12048e5221b47058119fb831": "2026-12-11T21:04:12.715847+09:00",
+    "b6132dde75955dfa7b377073b0fc4e8d4cc381206f40884c26f0a880e0ee470d": "2026-12-11T22:06:18.670327+09:00",
+    "7bd748aadd68bc6d9954bb7a4016bdaeb5a074a99a9b8656696bc66a11cdd2b7": "2026-12-11T22:06:18.670327+09:00",
+    "054ad77406383b3fb76e76d240fd44bf169230b3aa2e15d9df97196e6b170073": "2026-12-11T22:06:18.670327+09:00",
+    "3709ad4927779a2cfab82a16fe6e90c6cc7b9cc4c8eda3fab0c7103bfef85eba": "2026-12-11T22:06:18.670327+09:00"
   },
   "pending": {},
   "ai": {
@@ -1721,23 +1727,10 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 5,
-    "2026-12-11": 14
+    "2026-12-11": 15
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567868": {
-      "title": "11월 대구·경북 투자자 거래 12.6% 급감",
-      "summary": "포스코홀딩스(-1조1천94억원), 한전기술(-6천727억원), 이수페타시스 (-6천387억원) 등의 시가총액 감소가 영향을 미쳤다. 반면 코스닥시장 상장사 81곳의 시가총액은 11조4천986억원으로 1.6%(1천801억원) 증가했다....",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567868",
-      "date": "Wed, 09 Dec 2026 21:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.newscj.com/news/articleView.html?idxno=3456156": {
       "title": "한수원, 국산 TOSS 신한울 1·2호기 안착...수출 경쟁력 한 단계 도약",
       "summary": "한국수력원자력 이 국내 기술로 개발한 원전 운전지원시스템(TOSS)을 신한울 1·2호기에 성공적으로 안착시키며 해외 원전 수출을 위한 운영·정비 소프트웨어 패키지 경쟁력을 한층 끌어올렸다. 한수원은 9일 신한울...",
@@ -5494,6 +5487,58 @@
       "basis": "제목의 관내 지명/기관",
       "category": "기업 비리 의혹",
       "priority": 100,
+      "filter_version": 18
+    },
+    "http://andongmbc.co.kr/adboard/NewsView86212": {
+      "title": "문경 지역밀착형 공공임대주택 착공..\"공급 확대할 것\"",
+      "summary": "문경시와 경상북도, 경북 개발공사가 추진하는 지역밀착형 공공임대주택사업이 착공했습니다. 공공임대주택은 점촌동 부지에 지하 1층, 지상 15층, 총 48세대 규모로 내년까지 건립 될 예정입니다. 문경시는 이...",
+      "url": "http://andongmbc.co.kr/adboard/NewsView86212",
+      "date": "Fri, 11 Dec 2026 21:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.koreareport.co.kr/news/articleView.html?idxno=55853": {
+      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료...\"핵심광물 공급망 강화...",
+      "summary": "포스코 홀딩스가 호주 광산기업 미네랄리소스(Mineral Resources)의 리튬 광산 지분 인수 절차를 완료했다고 11일 밝혔다. 2025년 11월 투자를 결정한 지 약 1년 만이다. 포스코 홀딩스는 약 7억6500만 달러를 투자해...",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55853",
+      "date": "Fri, 11 Dec 2026 21:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.delighti.co.kr/news/articleView.html?idxno=126689": {
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무진 중심 임원 인사 단행",
+      "summary": "서울 삼성동 포스코 홀딩스 본사. (사진= 포스코 홀딩스) 포스코 그룹이 차기 회장 선임을 앞두고 주요 그룹사 본부장급 이상 인사를 유보한 채 실무 임원 중심의 2027년 정기 임원 인사와 조직개편을 단행했다. 인공지능(AI)...",
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126689",
+      "date": "Fri, 11 Dec 2026 21:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.jasm.co.kr/news/view/328093/?sc=Naver": {
+      "title": "포스코 그룹, 실무 임원인사·조직개편…AX·GX 가속화 중점",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 2027년 정기인사와 조직개편을 단행했다. 포스코 그룹은 11일 우수인재 순환과 전문가 등용에 초점을 맞춘 임원 인사를 단행했다고 밝혔다. 포스코 홀딩스...",
+      "url": "https://www.jasm.co.kr/news/view/328093/?sc=Naver",
+      "date": "Fri, 11 Dec 2026 21:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
       "filter_version": 18
     }
   },
@@ -9779,6 +9824,26 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5",
       "title": "경찰은 김천버스 보조금 비리 의혹을 성역 없이 수사하라! - 평화뉴스",
       "date": "Fri, 11 Dec 2026 11:04:09 GMT"
+    },
+    {
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126689",
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무진 중심 임원 인사 단행",
+      "date": "Fri, 11 Dec 2026 21:36:00 +0900"
+    },
+    {
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55853",
+      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료...\"핵심광물 공급망 강화...",
+      "date": "Fri, 11 Dec 2026 21:54:00 +0900"
+    },
+    {
+      "url": "http://andongmbc.co.kr/adboard/NewsView86212",
+      "title": "문경 지역밀착형 공공임대주택 착공..\"공급 확대할 것\"",
+      "date": "Fri, 11 Dec 2026 21:30:00 +0900"
+    },
+    {
+      "url": "https://www.jasm.co.kr/news/view/328093/?sc=Naver",
+      "title": "포스코 그룹, 실무 임원인사·조직개편…AX·GX 가속화 중점",
+      "date": "Fri, 11 Dec 2026 21:30:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9805,7 +9870,7 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 4,
-    "2026-12-11": 10
+    "2026-12-11": 11
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
