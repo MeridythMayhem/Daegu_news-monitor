@@ -1,15 +1,5 @@
 {
   "sent": {
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000584": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000583": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000582": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.safetimes.co.kr/news/articleView.html?idxno=247976": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1025711": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.newsmin.co.kr/news/139368/": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092342": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.news1.kr/economy/trend/6368687": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.viva100.com/article/20261127500609": "2026-11-27T17:02:15.049247+09:00",
-    "https://www.epnc.co.kr/news/articleView.html?idxno=410418": "2026-11-27T17:02:15.049247+09:00",
     "https://www.datanet.co.kr/news/articleView.html?idxno=300655": "2026-11-27T18:11:35.470164+09:00",
     "https://www.dailysecu.com/news/articleView.html?idxno=209795": "2026-11-27T18:11:35.470164+09:00",
     "https://www.thelec.kr/news/articleView.html?idxno=66027": "2026-11-27T18:11:35.470164+09:00",
@@ -850,19 +840,19 @@
     "https://www.hankookilbo.com/news/article/A2026121115260002224?did=NA": "2026-12-11T17:09:42.233797+09:00",
     "https://www.businesspost.co.kr/BP?command=article_view&num=454328": "2026-12-11T17:09:42.233797+09:00",
     "http://www.financialreview.co.kr/news/articleView.html?idxno=47085": "2026-12-11T17:09:42.233797+09:00",
-    "https://www.newsis.com/view/NISX20261211_0003905883": "2026-12-11T17:09:42.233797+09:00"
+    "https://www.newsis.com/view/NISX20261211_0003905883": "2026-12-11T17:09:42.233797+09:00",
+    "http://www.newstomato.com/ReadNews.aspx?no=1323905&inflow=N": "2026-12-11T18:09:39.980003+09:00",
+    "https://www.joongang.co.kr/article/25486813": "2026-12-11T18:09:39.980003+09:00",
+    "http://www.newsprime.co.kr/news/article.html?no=758954": "2026-12-11T18:09:39.980003+09:00",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111717558440992": "2026-12-11T18:09:39.980003+09:00",
+    "https://www.wikileaks-kr.org/news/articleView.html?idxno=196212": "2026-12-11T18:09:39.980003+09:00",
+    "https://www.dkilbo.com/news/articleView.html?idxno=564161": "2026-12-11T18:09:39.980003+09:00",
+    "https://biz.sbs.co.kr/article_hub/20000352311?division=NAVER": "2026-12-11T18:09:39.980003+09:00",
+    "https://www.segye.com/newsView/20261211513105?OutUrl=naver": "2026-12-11T18:09:39.980003+09:00",
+    "https://www.ppss.kr/news/articleView.html?idxno=326210": "2026-12-11T18:09:39.980003+09:00",
+    "http://www.finomy.com/news/articleView.html?idxno=269731": "2026-12-11T18:09:39.980003+09:00"
   },
   "titles": {
-    "e3672683e96205973ed23647555a2cfa2a85467acfb70ccfd4225616877b9da2": "2026-11-27T17:02:15.049247+09:00",
-    "34f7b4c3a12f49840585f1d05ca9c57dcc9773f89031aa8171b02fded231a37c": "2026-11-27T17:02:15.049247+09:00",
-    "f953eb05d0e93dc4eff810c5e07cc200f31429b94e4978ff968258e003d5d715": "2026-11-27T17:02:15.049247+09:00",
-    "ab6360e00cba084541780dad14d39a9808c3c40bb08ffe94c1aa719e8459c66d": "2026-11-27T17:02:15.049247+09:00",
-    "dd98a7b728005ff8e5790a5e2a47b2ab794ebdb6b31fac2326eeafc800c985ef": "2026-11-27T17:02:15.049247+09:00",
-    "6f9243baca50d159f90f5a8e11f2bdbe186e2d0a9f86469739ca43ecd4d7c08e": "2026-11-27T17:02:15.049247+09:00",
-    "e2f970164d6a718cc79903247db150417f1220401bc8870fb5464a66c9ddfc16": "2026-11-27T17:02:15.049247+09:00",
-    "0e791eed153e4f693c62cf0366b1c19e7c2c2e23e6cd364f7248adacb81de843": "2026-11-27T17:02:15.049247+09:00",
-    "7f64d2ba9655f6401b172961ba889d45d2540853e36c8910d41d8b6a25dc7db5": "2026-11-27T17:02:15.049247+09:00",
-    "2eba939238664e22c08eb06e8608b11449738f29c26eda3d0243f30233c614d9": "2026-11-27T17:02:15.049247+09:00",
     "c919d44c39ff145189ebfcd81d5efe51114648a776e718dec58ce8b9ef5e4585": "2026-11-27T18:11:35.470164+09:00",
     "a1a7b93ea9c74b6b8d8c3753fa6784733210d30d9d2875268d0eb616ddbf7f95": "2026-11-27T18:11:35.470164+09:00",
     "0e6b64227b48cf375eba3f1eaa3365b3312cd1ee1a6d626b82a8cd957014e581": "2026-11-27T18:11:35.470164+09:00",
@@ -1703,248 +1693,37 @@
     "57760c30b773dfd8b17e74625fae810a574fe3c49ba317b3d27f2c52dfd2714f": "2026-12-11T17:09:42.233797+09:00",
     "eb95a2d79c139f2ae55f5639eb996b6be3b21d79fd6c1dbe65f42be26916fbaf": "2026-12-11T17:09:42.233797+09:00",
     "e31ea038550539e872785686f3abd61773685619904257c45afb480eb351b3c2": "2026-12-11T17:09:42.233797+09:00",
-    "a7039d7552ef2cba54193b18dd43a8d3b36cd332838cafca078792ab62617ffa": "2026-12-11T17:09:42.233797+09:00"
+    "a7039d7552ef2cba54193b18dd43a8d3b36cd332838cafca078792ab62617ffa": "2026-12-11T17:09:42.233797+09:00",
+    "55c890c2e0656301d0f732fb70ea6b8a41ebd3ccb2e4e188ba9cd849540f6211": "2026-12-11T18:09:39.980003+09:00",
+    "9ab350f1aa996adc53b7c1e0151fe5a255be3743c833bb9a932812907213ff8e": "2026-12-11T18:09:39.980003+09:00",
+    "697ea7b461f5dafec9182e71d729d5ce559ba918612919e2753f6da5b7d80a2f": "2026-12-11T18:09:39.980003+09:00",
+    "c88714179c06b621ce6479e93784a0b12a2e85f88fcf96788947577a9028612b": "2026-12-11T18:09:39.980003+09:00",
+    "4a26da79ae226490dbd2d386fad8f17342e8f4663d89ff94645a4e0fa49df68f": "2026-12-11T18:09:39.980003+09:00",
+    "f9971d9e3a9daf292443d41cf2700be0f551d2ba22c615ec47b5aadc355e62b8": "2026-12-11T18:09:39.980003+09:00",
+    "8be6aab1157bc27d7930bc7719c0de607bd0fe33b76272f22aa5164246013a24": "2026-12-11T18:09:39.980003+09:00",
+    "b3ebce0910172736267a4e20be26b66e2efef4594fbc358525f1f79f8d8694d6": "2026-12-11T18:09:39.980003+09:00",
+    "4cfe594240a0a5b55a68aff5ccba51f1cb48ae3a9d68f8af9ee0fb5962002ffe": "2026-12-11T18:09:39.980003+09:00",
+    "57ec667cf342d680b0d783f4dc217afe55d5963543fbf4ecbe04e32d5c59f973": "2026-12-11T18:09:39.980003+09:00"
   },
   "pending": {
-    "https://www.getnews.co.kr/news/articleView.html?idxno=890428": {
-      "title": "경북 기업 수출 저력 빛났다… 제63회 무역의 날 81개사 수출의 탑 수상",
-      "summary": "이어 '산업포장'은 ㈜에스앤비인터내셔널 박석욱 이사, ㈜신독 정두현 부사장, ㈜ 에코프로 이노베이션 김윤태 사장이 각각 수상했으며, '대통령표창'은 세계적인 벨벳 전문기업인 ㈜영도벨벳 이충열 대표이사 등이 수상의...",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890428",
-      "date": "Fri, 11 Dec 2026 16:06:00 +0900",
+    "https://www.hankyung.com/article/2026121150931": {
+      "title": "\"적자\" \"흑자\" 엇갈린 에코프로 비엠 전망치",
+      "summary": "코스닥시장 시가총액 3위인 에코프로 비엠의 올 4분기 실적을 두고 증권가 전망이 흑자와 적자로 갈렸다. 11일 금융투자업계에 따르면 다올투자증권은 에코프로 비엠의 4분기 영업이익을 150억원, IBK투자증권은...",
+      "url": "https://www.hankyung.com/article/2026121150931",
+      "date": "Fri, 11 Dec 2026 17:54:00 +0900",
       "channels": [
         "domestic"
       ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9489": {
-      "title": "포스코 그룹, 실무 중심 '27년 정기 임원인사 단행…조직 안정·미래 전환...",
-      "summary": "포스코홀딩스 와 주요 계열사의 본부장급 이상 인사는 회장 선임 절차가 종료되는 시점에 이어서 실시할 예정이다. 이번 조직개편은 산업·전략·에너지자원을 중심으로 한 '트리플코어(Triple Core)' 전략 실행과 안전관리...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9489",
-      "date": "Fri, 11 Dec 2026 16:53:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.cnbizm.com/news/articleView.html?idxno=324665": {
-      "title": "포스코 그룹 정기 임원인사·조직개편…\"미래 경쟁력 확보 주안점\"",
-      "summary": "문화경제 CNB저널 | CNB저널 | 씨앤비저널 포스코 그룹이 조직개편과 임원인사를 단행했다고 11일 밝혔다.... 회장 선임 프로세스가 종료되는 시점에 포스코 홀딩스 및 주요 그룹사 본부장 이상 인사를 지속할 예정이다....",
-      "url": "https://www.cnbizm.com/news/articleView.html?idxno=324665",
-      "date": "Fri, 11 Dec 2026 16:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.fnnews.com/news/202612111627365544": {
-      "title": "포스코 'AX·GX 확대' 실무임원 인사",
-      "summary": "포스코 그룹이 차기 회장 선임 절차를 앞두고 실무 임원 중심의 정기 인사를 단행했다. 주요 계열사의... 포스코 그룹은 11일 포스코 , 포스코 인터내셔널, 포스코 이앤씨, 포스코 퓨처엠을 포함한 그룹사의 2027년도 정기...",
-      "url": "https://www.fnnews.com/news/202612111627365544",
-      "date": "Fri, 11 Dec 2026 16:51:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.seoulfn.com/news/articleView.html?idxno=645609": {
-      "title": "포스코 그룹, '안정 속 실행' 실무 임원 인사···지주·사업사 핵심 인...",
-      "summary": "포스코 그룹이 차기 회장 선임 절차를 앞두고 조직 안정과 전략 실행력을 동시에 확보하기 위해 포스코 홀딩스와 주요 사업회사의 재무·기획 핵심 임원을 교차 배치했다. 회장 선임프로세스가 종료되는 내년 2~3월...",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645609",
-      "date": "Fri, 11 Dec 2026 16:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.popcornnews.net/news/articleView.html?idxno=143841": {
-      "title": "포스코 그룹, '실무·안정' 방점 2027년 임원인사…AX·GX 컨트롤타워 전...",
-      "summary": "포스코 그룹이 차기 회장 선임 프로세스 가동에 맞춰 조직 안정과 핵심 전략 실행에 초점을 맞춘 2027년 정기... 포스코 그룹은 올해 '트리플 코어(Triple Core·산업, 전략, 에너지자원)' 전략을 통해 '국가대표 핵심자원...",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=143841",
-      "date": "Fri, 11 Dec 2026 16:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.iminju.net/news/articleView.html?idxno=174019": {
-      "title": "포스코 그룹, 2027년 정기 임원 인사…조직 안정에 무게",
-      "summary": "민주신문=조환흠 기자｜ 포스코 그룹이 차기 회장 선임을 앞두고 조직 안정에 무게를 둔 2027년 정기 임원 인사를 단행했다. 11일 업계에 따르면 포스코 그룹은 이번 인사에서 실무 임원을 중심으로 지주사와 계열사 간 인재...",
-      "url": "http://www.iminju.net/news/articleView.html?idxno=174019",
-      "date": "Fri, 11 Dec 2026 16:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.widedaily.com/news/articleView.html?idxno=306275": {
-      "title": "포스코 그룹, 조직 안정·실행력 초점 2027년 정기 임원인사…'중국전략...",
-      "summary": "포스코 그룹이 차기 회장 선임 절차가 진행되는 가운데 경영 연속성과 조직 안정을 꾀하기 위해 현장... 11일 업계에 따르면 포스코 그룹은 이번 인사에서 그룹 전반의 실행력 강화를 지속하기 위해 지주사인 포스코 홀딩스와...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306275",
-      "date": "Fri, 11 Dec 2026 16:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503553": {
-      "title": "포스코 그룹, 실무 임원 중심 인사 단행···트리플 코어 실행력↑",
-      "summary": "포스코홀딩스 와 주요 그룹사의 본부장 이상 인사는 회장 선임 절차가 종료되는 시점에 추가로 실시할 예정이다. 포스코그룹은 올해 트리플 코어(Triple Core) 전략을 통해 '국가대표 핵심자원 공급자'로 기업 정체성을...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503553",
-      "date": "Fri, 11 Dec 2026 16:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.bizwork.co.kr/news/articleView.html?idxno=421724": {
-      "title": "포스코 그룹, 2027년 조직개편·임원인사…AX·GX 실행력 강화",
-      "summary": "포스코 그룹이 안전관리 체계의 연속성을 유지하고 인공지능 전환(AX)과 녹색 전환(GX) 실행력을 높이는 2027년 조직개편과 임원인사를 단행했다고 11일 밝혔다. 포스코 그룹은 회장 선임 절차 가동 시점을 고려해 조직...",
-      "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421724",
-      "date": "Fri, 11 Dec 2026 16:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.nocutnews.co.kr/news/6620644": {
-      "title": "경북 수출 기업 81개사, '수출의 탑' 수상…지난해보다 20개사 늘어",
-      "summary": "포스코 김창수 실장(철탑산업훈장)을 포함해 정부포상 17명과 경북도지사 표창 38명, 한국무역협회장 표창 2명 등이 포상을 거머쥐었다. 양금희 경북도 경제부지사는 \"수출 유관기관과 긴밀히 협력해 중소·중견기업의...",
-      "url": "https://www.nocutnews.co.kr/news/6620644",
-      "date": "Fri, 11 Dec 2026 16:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=306442": {
-      "title": "회추위 앞둔 포스코 그룹 '안정 속 실행' 인사…트리플 코어·AX·GX 본궤...",
-      "summary": "회추위 이후 회장 선임 프로세스가 종료되는 시점에 포스코홀딩스 및 주요 그룹사 본부장 이상 사장단 인사를 이어갈 예정이다. 포스코그룹은 올해 Triple Core(산업, 전략, 에너지자원) 전략을 통해 '국가대표 핵심자원...",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306442",
-      "date": "Fri, 11 Dec 2026 16:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4449233": {
-      "title": "포스코 그룹, 실무 임원 인사 단행…탄소중립에너지실 신설",
-      "summary": "포스코 그룹이 2027년 조직개편과 임원인사를 단행했다고 11일 밝혔다. 포스코 그룹은 회장 선임 프로세스 가동 시점임을 고려해 그룹 전략의 실행, 조직의 안정과 업무 몰입을 위해 실무 임원 중심의 인사를 단행했다고...",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449233",
-      "date": "Fri, 11 Dec 2026 16:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etnews.com/20261211000337": {
-      "title": "포스코 그룹, 조직개편·임원인사…핵심 키워드에 'AI·안전'",
-      "summary": "포스코 그룹이 2027년 조직개편과 임원인사를 단행했다고 11일 밝혔다. 이번 인사는 회장 선임 프로세스 가동... 회장 선임 프로세스가 종료되는 시점에 포스코 홀딩스 및 주요 그룹사 본부장 이상 인사를 지속할 예정이다....",
-      "url": "https://www.etnews.com/20261211000337",
-      "date": "Fri, 11 Dec 2026 16:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.metroseoul.co.kr/article/20261211500288": {
-      "title": "포스코 그룹, 2027년 조직개편·임원인사…AX·GX 가속화",
-      "summary": "포스코홀딩스 와 주요 그룹사의 본부장 이상 인사는 회장 선임 절차가 마무리되는 시점에 실시할 예정이다. 포스코그룹은 올해 산업·전략·에너지자원을 중심으로 한 ‘트리플 코어(Triple Core)’ 전략을 수립하고 기업...",
-      "url": "https://www.metroseoul.co.kr/article/20261211500288",
-      "date": "Fri, 11 Dec 2026 16:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.tf.co.kr/read/economy/2400177.htm": {
-      "title": "포스코 그룹, 2027년 임원인사·조직개편…AX·GX 조직 강화",
-      "summary": "신설 포스코 그룹은 2027년 조직개편과 임원인사를 단행했다고 11일 밝혔다. 이번 인사는 차기 회장 선임 절차를 고려해 실무임원 중심으로 이뤄졌다. 포스코 홀딩스와 주요 그룹사의 본부장 이상 인사는 회장 선임 절차가...",
-      "url": "https://news.tf.co.kr/read/economy/2400177.htm",
-      "date": "Fri, 11 Dec 2026 16:33:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbmaeil.com/article/20261211500179": {
-      "title": "포스코 그룹, 2027년 정기 임원인사·조직개편 단행…‘안전·AI·탈탄소’...",
-      "summary": "포스코 그룹이 내년 3월 차기 회장 선임을 앞둔 가운데, 안전·인공지능(AI)·탈탄소를 핵심 키워드로 삼은... 이에 따라 포스코 홀딩스와 주요 계열사의 본부장급 이상 고위 임원 인사는 차기 회장 선임 절차가 마무리된 뒤...",
-      "url": "https://www.kbmaeil.com/article/20261211500179",
-      "date": "Fri, 11 Dec 2026 16:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=98717": {
-      "title": "포항시, 박태준 포스코 명예회장 15주기 추모…산업위기 극복 의지 다져",
-      "summary": "박용선 시장·시의회 의장단 등 포스텍 노벨동산 찾아 헌화 '제철보국·교육보국' 정신 계승…철강산업 위기 극복과 지역 발전 다짐 이로운넷 = 강진구 기자 포항시는 11일 고(故) 청암 박태준 포스코 명예회장 서거 15주기를...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=98717",
-      "date": "Fri, 11 Dec 2026 16:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
+      "basis": "관심기업: 에코프로비엠",
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
     },
-    "https://www.newsis.com/view/NISX20261211_0003905793": {
-      "title": "포스코 그룹, 조직 안정·실행력 무게 정기 임원인사…'중국전략담당' 신...",
-      "summary": "포스코 그룹이 차기 회장 선임 절차가 진행 중인 가운데 조직 안정을 위해 실무 임원 중심의 2027년 정기 인사를 단행했다. 11일 업계에 따르면 포스코 그룹은 이번 인사에서 지주사와 계열사 간 인재 교류에 무게를 뒀다....",
-      "url": "https://www.newsis.com/view/NISX20261211_0003905793",
-      "date": "Fri, 11 Dec 2026 16:21:00 +0900",
+    "https://www.peoplewatch.co.kr/article/view/ppw202612110008": {
+      "title": "포스코 그룹, 2027년 정기 임원 인사 및 조직 개편 단행",
+      "summary": "포스코홀딩스 및 주요 그룹사 사장단과 본부장 이상 인사는 회장 선임 프로세스 종료 이후로 미루고, 안전·인공지능 전환(AX)·녹색 전환(GX) 실행력 강화에 초점을 맞췄다. 올해 '트리플 코어(Triple Core·산업, 전략...",
+      "url": "https://www.peoplewatch.co.kr/article/view/ppw202612110008",
+      "date": "Fri, 11 Dec 2026 17:58:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -1953,11 +1732,11 @@
       "priority": 70,
       "filter_version": 18
     },
-    "https://www.catchnews.kr/news/articleView.html?idxno=131612": {
-      "title": "\"AX·GX 조직 키운다\" 포스코 그룹, 2027년 정기 임원인사·조직개편 단행",
-      "summary": "회장 선임 절차가 돌아가는 시점임을 고려해 실무 임원 중심으로 꾸렸고, 선임 절차가 끝나면 포스코홀딩스 와 주요 그룹사의 본부장 이상 인사를 이어갈 예정이다. [캐치뉴스 ai제작 이미지] 포스코그룹이 11일 2027년...",
-      "url": "https://www.catchnews.kr/news/articleView.html?idxno=131612",
-      "date": "Fri, 11 Dec 2026 16:21:00 +0900",
+    "https://www.bloter.net/news/articleView.html?idxno=681158": {
+      "title": "포스코 그룹, 인사 키워드 '연속성'…장인화 연임 시그널인가",
+      "summary": "포스코 그룹이 2027년 조직개편과 임원인사에서 조직 안정에 방점을 찍었다. 차기 회장 선임 절차가 진행 중인... 회장 인선 앞두고 주요 경영진은 '유보' 11일 포스코 그룹에 따르면 이번 인사는 전체적인 임원 인사 규모를...",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681158",
+      "date": "Fri, 11 Dec 2026 17:43:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -1966,11 +1745,11 @@
       "priority": 70,
       "filter_version": 18
     },
-    "https://www.sentv.co.kr/article/view/sentv202612110195": {
-      "title": "포스코 그룹, 2027년 임원인사 단행…안전담당 유임·AX 조직 확대",
-      "summary": "포스코 그룹이 차기 회장 선임 절차를 고려해 실무 임원 중심의 정기 인사를 단행했다. 주요 그룹사의 안전담당 임원을 유임하는 한편 인공지능(AI) 전환과 탈탄소 사업을 담당하는 조직을 확대 및 개편했다. 포스코 그룹...",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612110195",
-      "date": "Fri, 11 Dec 2026 16:20:00 +0900",
+    "https://www.nocutnews.co.kr/news/6620675": {
+      "title": "포스코 그룹, 정기 임원인사·조직개편…실무 임원 중심",
+      "summary": "포스코 그룹이 2027년 조직개편과 임원인사를 단행했다고 11일 밝혔다. 이번 인사는 회장 선임 프로세스 가동... 회장 선임 프로세스가 종료되는 시점에 포스코 홀딩스와 주요 그룹사 본부장 이상 인사도 이뤄질 예정이다....",
+      "url": "https://www.nocutnews.co.kr/news/6620675",
+      "date": "Fri, 11 Dec 2026 17:36:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -1979,11 +1758,11 @@
       "priority": 70,
       "filter_version": 18
     },
-    "https://www.ajunews.com/view/20261211160819263": {
-      "title": "포스코 그룹, 2027년 임원인사 단행…안전·AX·GX 강화",
-      "summary": "회장 선임 절차 고려해 실무 임원 중심 인사 주요 그룹사 안전담당 임원 유임…AX 조직 확대 지주사·계열사 간 인력 순환으로 전략 실행 강화 아주경제=신지아 기자 fromjia@ajunews.com 포스코 CI [사진= 포스코 ] 포스코 그룹이...",
-      "url": "https://www.ajunews.com/view/20261211160819263",
-      "date": "Fri, 11 Dec 2026 16:18:00 +0900",
+    "https://www.eroun.net/news/articleView.html?idxno=98734": {
+      "title": "포스코 그룹, 2027년 정기 임원인사·조직개편 단행…실무 중심 배치",
+      "summary": "포스코홀딩스 와 주요 사업회사의 본부장급 이상 고위 경영진 인사는 차기 회장 선임 절차가 마무리되는 시점에 맞춰 후속으로 진행할 계획이다. 앞서 산업·전략·에너지자원을 축으로 하는 '트리플 코어(Triple Core)...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=98734",
+      "date": "Fri, 11 Dec 2026 17:30:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -1992,11 +1771,115 @@
       "priority": 70,
       "filter_version": 18
     },
-    "https://www.sedaily.com/article/20125697?ref=naver": {
-      "title": "포스코 홀딩스, 濠 리튬광산 지분 투자 완료…공급망 강화 속도",
-      "summary": "포스코 홀딩스가 1조 1000억 원 규모의 호주 리튬광산 지분 인수를 완료하며 글로벌 리튬자원 공급망을 강화했다. 포스코 홀딩스는 호주 광산기업 미네랄리소스와 리튬광산 지분 인수 절차를 완료했다고 11일 밝혔다....",
-      "url": "https://www.sedaily.com/article/20125697?ref=naver",
-      "date": "Fri, 11 Dec 2026 16:18:00 +0900",
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=770353": {
+      "title": "포스코 그룹, 실무 임원 인사 단행…AX·탄소중립 조직 힘실어",
+      "summary": "포스코 그룹이 2027년 정기 임원인사와 조직개편을 단행했다. 회장 선임 절차 가동 시점을 고려해 이번에는 실무 임원 중심으로 인사하고 포스코 홀딩스와 주요 그룹사의 본부장 이상 인사는 회장 선임 절차가 끝난 뒤...",
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=770353",
+      "date": "Fri, 11 Dec 2026 17:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://thetracker.co.kr/View.aspx?No=4354677": {
+      "title": "포스코 그룹, 2027년 조직개편·임원인사 단행…조직 안정에 방점",
+      "summary": "더트래커 장진 기­자 jjin@thetracker.co.kr 더트래커 = 장진 기자 포스코 그룹이 회장 선임 절차가 진행 중인 점을 고려해 조직 안정과 그룹 전략 실행에 초점을 맞춘 실무 임원 중심의 인사를 단행했다. 11일 포스코 그룹은...",
+      "url": "https://thetracker.co.kr/View.aspx?No=4354677",
+      "date": "Fri, 11 Dec 2026 17:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ezyeconomy.com/news/articleView.html?idxno=242791": {
+      "title": "포스코 그룹, 2027년 임원인사…AX·탄소중립 조직 강화",
+      "summary": "실무 임원 중심으로 인사를 우선 시행하고, 회장 선임 절차가 끝나는 시점에 포스코홀딩스 와 주요 그룹사의 본부장급 이상 인사를 추가로 진행할 예정이다. 조직개편에서는 AX와 녹색전환(GX) 실행체계 강화가 핵심이다....",
+      "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242791",
+      "date": "Fri, 11 Dec 2026 17:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.smartbizn.com/news/articleView.html?idxno=162277": {
+      "title": "포스코 그룹, AI·탈탄소 조직 강화···2027년 실무 임원 중심 인사",
+      "summary": "| 스마트비즈 = 김종훈 기자 | 포스코 그룹이 인공지능(AI) 활용과 탈탄소·에너지 전환을 담당할 조직을 강화하는 2027년 조직개편과 임원인사를 단행했다. 포스코 그룹은 회장 선임 절차를 고려해 조직 안정과 전략 실행에...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162277",
+      "date": "Fri, 11 Dec 2026 17:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.sedaily.com/article/20125725?ref=naver": {
+      "title": "포스코 그룹, 회장 선임 앞두고 실무 임원 인사…AX·GX 속도",
+      "summary": "포스코 그룹이 내년 초 차기 회장 선임 절차를 앞두고 실무 임원을 중심으로 인사를 단행하고 조직을 개편했다. 그룹 전략 실행과 AX(인공지능 전환)·GX(녹색 전환)에 방점을 뒀다는 평가다. 포스코 그룹은 11일 이 같은...",
+      "url": "https://www.sedaily.com/article/20125725?ref=naver",
+      "date": "Fri, 11 Dec 2026 17:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003211": {
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 임원인사 단행",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 2027년 조직개편과 임원인사를 단행했다. 그룹 지주사인 포스코 홀딩스와 주요 그룹사 사장단·본부장 등 인사는 내년 1~2월 차기 회장 후보 확정 이후 이뤄질 예정이다. 포스코 그룹은...",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003211",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.pressian.com/pages/articles/2026121116551839201": {
+      "title": "포스코 그룹, 2027년 조직개편·임원인사… AX·GX 전환 가속",
+      "summary": "회장 선임 절차가 마무리되면 포스코홀딩스 와 주요 그룹사의 본부장급 이상 인사를 추가로 실시할 예정이다. 포스코그룹은 올해 ‘트리플 코어(Triple Core)’ 전략을 통해 국가대표 핵심자원 공급자로 기업 정체성을...",
+      "url": "https://www.pressian.com/pages/articles/2026121116551839201",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://view.asiae.co.kr/article/2026121117120001687": {
+      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…공급망 강화 속도",
+      "summary": "포스코 홀딩스가 호주 우량 리튬광산 지분 인수를 마쳤다. 아르헨티나 리튬 염호에 이어 호주 광산까지 확보하면서 글로벌 리튬 원료 공급망을 강화했다. 포스코 홀딩스는 호주 광산기업 미네랄리소스와 리튬광산...",
+      "url": "https://view.asiae.co.kr/article/2026121117120001687",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=306444": {
+      "title": "[프로필] '전략·투자통' 김동윤, 포스코 홀딩스 에너지자원 총괄",
+      "summary": "포스코 그룹은 2027년 조직개편과 정기 임원인사를 단행하고 지주사-그룹사 간 우수인재 순환 배치·핵심 분야 전문가 전격 등용을 통해 그룹 전략 실행력을 한층 강화한다고 11일 밝혔다. 김동윤 포스코 인터내셔널...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306444",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -2005,11 +1888,37 @@
       "priority": 70,
       "filter_version": 18
     },
-    "http://www.press9.kr/news/articleView.html?idxno=88228": {
-      "title": "포스코 그룹, 2027년 인사 단행…AX 조직 확대·탄소중립 컨트롤타워 신...",
-      "summary": "포스코 그룹이 2027년 정기 임원인사에서 회장 선임 절차를 고려해 실무 임원 중심의 인사를 단행했다.... 포스코 그룹은 2027년 조직개편과 정기 임원인사를 실시했다고 밝혔다. 이번 인사는 회장 선임 프로세스가 진행...",
-      "url": "http://www.press9.kr/news/articleView.html?idxno=88228",
-      "date": "Fri, 11 Dec 2026 16:14:00 +0900",
+    "https://news.bizwatch.co.kr/article/industry/2026/12/11/0034": {
+      "title": "포스코 그룹, 실무임원 중심 연말 인사…회장 선임 전 '안정'",
+      "summary": "포스코 그룹이 실무임원 중심의 2027년 정기 임원인사 및 조직개편을 단행했다. 차기 회장 선임 절차가... 포스코 그룹은 11일 이 같은 내용을 골자로 하는 정기 임원인사 및 조직개편을 단행했다고 밝혔다. 포스코 홀딩스와...",
+      "url": "https://news.bizwatch.co.kr/article/industry/2026/12/11/0034",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.inews24.com/view/2036618": {
+      "title": "포스코 그룹, 회장 선임 앞두고 '실무 임원' 인사…본부장 이상은 선임 ...",
+      "summary": "포스코홀딩스 와 주요 그룹사의 본부장 이상 인사는 회장 선임 절차가 끝나는 시점에 이어갈 예정이다. 회장 선임을 앞두고 그룹 전략의 실행과 조직 안정, 업무 몰입에 무게를 둔 인사다. 포스코는 2023년 12월에도 회장...",
+      "url": "http://www.inews24.com/view/2036618",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.yna.co.kr/view/AKR20261211149400003?input=1195m": {
+      "title": "포스코 그룹, 실무 임원인사…AX·GX 조직개편",
+      "summary": "주요 그룹사 임원 순환…중국전략담당 신설 포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 2027년 정기인사와 조직개편을 단행했다. 포스코 그룹은 11일 우수인재 순환과 전문가 등용에 초점을 맞춘 임원 인사를...",
+      "url": "https://www.yna.co.kr/view/AKR20261211149400003?input=1195m",
+      "date": "Fri, 11 Dec 2026 17:11:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -2018,24 +1927,24 @@
       "priority": 70,
       "filter_version": 18
     },
-    "https://www.livebiz.today/news/articleView.html?idxno=207532": {
-      "title": "포스코 홀딩스, 호주 리튬광산 투자 완료…정광 30% 구매권 확보",
-      "summary": "포스코 홀딩스가 호주 광산기업 미네랄리소스와 리튬광산 지분 인수 절차를 마무리졌다고 11일 밝혔다. 지난해 11월 투자를 결정한 포스코 홀딩스는 약 7억 6500만달러(계약 당시 약 1조1000억원)를 투자해...",
-      "url": "https://www.livebiz.today/news/articleView.html?idxno=207532",
-      "date": "Fri, 11 Dec 2026 16:10:00 +0900",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110131&t=NN": {
+      "title": "회장 선임 앞둔 포스코 임원 인사…\"AI·안전 초점\"",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 정기 인사에 나섰다. 포스코 그룹은 11일 2027년 정기 임원인사 및 조직개편을 발표했다. 장인화 포스코 그룹 회장의 임기가 내년 3월 만료되는 가운데 회장 선임...",
+      "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110131&t=NN",
+      "date": "Fri, 11 Dec 2026 17:09:00 +0900",
       "channels": [
         "domestic"
       ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
       "filter_version": 18
     },
-    "https://www.m-i.kr/news/articleView.html?idxno=2030123": {
-      "title": "포스코 그룹, 정기 임원인사·조직개편…안전담당 임원 전원 유임",
-      "summary": "포스코홀딩스 및 주요 그룹사의 본부장 이상 인사는 회장 선임 프로세스가 종료되는 시점에 진행할 예정이다. 그룹은 올해 수립한 '트리플 코어' 전략의 실행과 안전 최우선 가치 유지, 인공지능 전환(AX) 및 그린 전환(GX)...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030123",
-      "date": "Fri, 11 Dec 2026 16:06:00 +0900",
+    "http://www.srtimes.kr/news/articleView.html?idxno=220140": {
+      "title": "포스코 , 정기 임원인사·조직개편…'안전 임원 유임·실무 인재 전면 배...",
+      "summary": "포스코 그룹이 차기 회장 선임 프로세스 가동 시점을 고려해 조직 안정과 전략 실행에 초점을 맞춘 실무... 포스코 그룹은 11일 이 같은 내용이 포함된 '2027년 조직개편과 정기 임원인사'를 실시했다고 밝혔다. 이번 인사는...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220140",
+      "date": "Fri, 11 Dec 2026 17:04:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -2044,16 +1953,42 @@
       "priority": 70,
       "filter_version": 18
     },
-    "https://news.google.com/rss/articles/CBMiREFVX3lxTE9WX0JOcG9kS3MzT0d4d2RNblQ2anNGTmtORjVPbkZEb3BsamlGSHdiUkZuaGR5TDhZaWVEbFQ3bTVHQ25S?oc=5": {
-      "title": "청송군 진보면 행정문화센터 준공식 개최 - 다경뉴스",
-      "summary": "청송군 진보면 행정문화센터 준공식 개최 다경뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9WX0JOcG9kS3MzT0d4d2RNblQ2anNGTmtORjVPbkZEb3BsamlGSHdiUkZuaGR5TDhZaWVEbFQ3bTVHQ25S?oc=5",
-      "date": "Fri, 11 Dec 2026 07:11:00 GMT",
+    "https://economist.co.kr/article/view/ecn202612110048": {
+      "title": "포스코 그룹, 회장 선임 앞두고 ‘안정’ 택했다…실무 임원 중심 인사",
+      "summary": "포스코 그룹이 2027년 정기 임원인사와 조직개편을 단행했다. 차기 회장 선임 절차가 진행 중인 만큼... 포스코 홀딩스와 주요 그룹사의 본부장급 이상 인사는 회장 선임 절차가 마무리되는 시점에 추가로 실시할 예정이다....",
+      "url": "https://economist.co.kr/article/view/ecn202612110048",
+      "date": "Fri, 11 Dec 2026 17:04:00 +0900",
       "channels": [
         "domestic"
       ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734442": {
+      "title": "포스코 그룹, 회장 선임 앞두고 실무진 재정비...안전담당 임원 유임",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 정기인사를 단행했다. 주요 그룹사의 안전담당 임원을 유임하는 등 조직 안정과 경영 연속성에 무게를 뒀다. 포스코 그룹은 11일 2027년 정기 임원인사 및...",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734442",
+      "date": "Fri, 11 Dec 2026 17:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://dealsite.co.kr/articles/174535": {
+      "title": "포스코 그룹, 2027년 정기 임원인사…안전조직 현행 유지",
+      "summary": "AI·GX 가속화에 초점…지주-그룹사간 우수인재 순환 포스코 그룹이 2027년 조직개편 및 임원인사를 단행했다.... 회장 선임 프로세스가 종료되는 시점에 포스코 홀딩스 및 주요 그룹사 본부장 이상 인사를 지속할 예정이다....",
+      "url": "https://dealsite.co.kr/articles/174535",
+      "date": "Fri, 11 Dec 2026 17:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 18
     }
@@ -2065,166 +2000,10 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 5,
-    "2026-12-11": 9
+    "2026-12-11": 10
   },
   "cursor": 0,
   "archive": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093714": {
-      "title": "경북 방산 소재·부품 투자에 국비 53억 원…2개 기업 선정",
-      "summary": "경북 도는 산업통상부가 주관한 '국가첨단전략산업 소재·부품·장비 중소·중견기업 투자지원금 사업... 2028년까지 161억 원을 투입해 부지 확보와 생산시설 건립 , 설비·장비 도입을 추진한다. 사업이 완료되면 방산용...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093714",
-      "date": "Wed, 09 Dec 2026 17:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093715": {
-      "title": "경북, 반도체·수소 투자 유치…안동 바이오 국가산단 예타 통과",
-      "summary": "지난 7월 오뚜기라면과 구미 국가산업단지 내 수출용 라면 생산공장 건립 을 위한 투자협약을 체결한 데 이어 11월에는 의성군과 함께 씨위드·오그래의 의성 바이오푸드밸리 생산시설 구축 투자를 이끌어냈다. 도는 포항...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093715",
-      "date": "Wed, 09 Dec 2026 17:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.bbsi.co.kr/news/articleView.html?idxno=4123822": {
-      "title": "경북 메이커교육관 이전 건립 ...전시체험물 협의회 개최",
-      "summary": "새롭게 이전 건립 될 경북 교육청 메이커교육관의 체험 공간 구성을 논의하는 자리가 열렸습니다. 경북 교육청은 메이커교육관 이전 건립 에 따른 전시체험공간 조성 방향과 전시체험물 제작·설치 방안을 모색하는 협의회를...",
-      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123822",
-      "date": "Wed, 09 Dec 2026 17:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pressian.com/pages/articles/2026120916302031369": {
-      "title": "경북 도, 반도체·방산부터 K-푸드까지…미래산업 투자 지형 넓혔다",
-      "summary": "■ 반도체·방산·첨단소재 기업 유치…미래산업 경쟁력 강화 올해 경북 의 투자 유치는 포항·구미·김천 등... 위한 투자협약 을 체결했다. 반도체 분야에서는 제이앤티씨(JNTC)의 김천 차세대 반도체 유리기판 생산시설을...",
-      "url": "https://www.pressian.com/pages/articles/2026120916302031369",
-      "date": "Wed, 09 Dec 2026 17:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090714288750530": {
-      "title": "[ 경북 브리핑 모음(12월 9일)] 경북 , 미래산업 투자 유치·산업단지 확충...",
-      "summary": "경북 도는 2022년 울란바타르시와 우호교류 협약 을 체결한 데 이어 2024년 몽골 현지 유통기업과 경북 농식품 수출 확대 협약 을 맺었다. 최근에는 몽골 주요 기업인들과 산업· 투자 협력 방안도 논의하고 있다. 이철우...",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090714288750530",
-      "date": "Wed, 09 Dec 2026 17:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=98394": {
-      "title": "대구 시, AI·반도체 유망기업 투자유치 나서…기업 맞춤형 입지·투자 지...",
-      "summary": "첨단 산업 분야 13개 기업 임직원 40여명과 대구 테크노파크, 대구경북 경제자유구역청, 대구 도시개발공사 등... 대구 시는 이날 설명회에서 △주요 산업단지 입주 여건 △스마트공장 구축 지원사업 △기업 투자 인센티브...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=98394",
-      "date": "Wed, 09 Dec 2026 18:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.dkilbo.com/news/articleView.html?idxno=563919": {
-      "title": "대구시, AI·반도체 등 13개 첨단기업 초청 현장 투자설명회",
-      "summary": "설명회에는 AI·소프트웨어, 로봇, 반도체 분야 기업 13곳의 임직원 40여명과 함께 대구 테크노 파크, 대구 경북 경... 금호워터 폴리스 를 차례로 둘러보며 기반시설과 입지 특성을 확인했다. 행사에 참석한 기업들이 현장에서...",
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563919",
-      "date": "Wed, 09 Dec 2026 17:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=906134": {
-      "title": "경북 도, 올 한해 투자 유치·산업거점 조성 박차…미래 성장 기반 다졌다",
-      "summary": "미래 식품산업을 이끌 푸드테크 기업도 경북 을 찾았다. 도는 지난 11월 의성군과 함께 씨위드·오그래와 의성 바이오푸드밸리 내 생산시설 구축을 위한 투자협약 을 맺었다. 도는 이를 바탕으로 포항의 식품로봇, 구미의...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906134",
-      "date": "Wed, 09 Dec 2026 17:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kpinews.kr/newsView/1065601942848107": {
-      "title": "포스코 노사, 포항사랑상품권 45억 원 구매…지역경제 활성화 힘 보태",
-      "summary": "포스코 노사가 올해 임금·단체협약 타결의 성과를 지역사회와 나누기 위해 45억 원 규모의 포항사랑상품권을 구매하며 지역경제 활성화에 힘을 보탰다. ▲ 포항시, 포스코 노동조합, 포스코 가 9일 시청 대외협력실에서...",
-      "url": "https://www.kpinews.kr/newsView/1065601942848107",
-      "date": "Wed, 09 Dec 2026 17:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.nocutnews.co.kr/news/6619588": {
-      "title": "포스코 노사, 포항사랑상품권 45억 원 구매…지역경제 상생 실천",
-      "summary": "포스코 노사가 올해 임금·단체협약 타결의 성과를 지역사회와 나누기 위해 45억 원 규모의 포항사랑상품권을 구매하며 지역경제 활성화에 힘을 보탰다. 포항시와 포스코 노동조합, 포스코 는 9일 시청 대외협력실에서...",
-      "url": "https://www.nocutnews.co.kr/news/6619588",
-      "date": "Wed, 09 Dec 2026 17:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.tbc.co.kr/news/view?pno=20261209111826AE09853&id=214355": {
-      "title": "포항 시민단체, 바이오매스 발전소 건립 철회 촉구",
-      "summary": "포항 지역 시민사회단체들이 오늘(9일) 기자회견을 열고 영일만 일반산업단지 내 110메가와트 규모 바이오매스 발전소 건립 철회를 촉구했습니다. 이들 단체는 포항 시가 환경영향평가 재협의 절차를 거치지 않은 데다...",
-      "url": "https://www.tbc.co.kr/news/view?pno=20261209111826AE09853&id=214355",
-      "date": "Wed, 09 Dec 2026 17:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2SmppQ1pJeXNyVE1OanZiVmhXVzJfUU5ITTI4N2owc1FvSGpTMmo2Umxzc1o3bnliVmZzLUNhR3ExbE13ejRsQjJyZ3JEZXduYkxlTGpPN2YyQ004NDVfSS1qeWFGSDg?oc=5": {
-      "title": "경북교육청, 메이커교육관 이전 건립 전시체험물 제작 협의회 개최 - 국제i저널",
-      "summary": "경북교육청, 메이커교육관 이전 건립 전시체험물 제작 협의회 개최 국제i저널",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2SmppQ1pJeXNyVE1OanZiVmhXVzJfUU5ITTI4N2owc1FvSGpTMmo2Umxzc1o3bnliVmZzLUNhR3ExbE13ejRsQjJyZ3JEZXduYkxlTGpPN2YyQ004NDVfSS1qeWFGSDg?oc=5",
-      "date": "Wed, 09 Dec 2026 08:29:48 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093757": {
       "title": "경북 바이오산업연구원·백신안전기술지원센터, 지역 기업 지원 협약",
       "summary": "경북 바이오산업연구원(원장 조인호)은 9일 연구원 대회의실에서 백신안전기술지원센터와 백신·바이오의약품 산업 경쟁력 강화 및 지역기업 지원을 위한 업무협약( MOU )을 체결했다고 밝혔다. 이번 협약은 양 기관이 보유한...",
@@ -5568,6 +5347,422 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.hankyung.com/article/2026121150931": {
+      "title": "\"적자\" \"흑자\" 엇갈린 에코프로 비엠 전망치",
+      "summary": "코스닥시장 시가총액 3위인 에코프로 비엠의 올 4분기 실적을 두고 증권가 전망이 흑자와 적자로 갈렸다. 11일 금융투자업계에 따르면 다올투자증권은 에코프로 비엠의 4분기 영업이익을 150억원, IBK투자증권은...",
+      "url": "https://www.hankyung.com/article/2026121150931",
+      "date": "Fri, 11 Dec 2026 17:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.peoplewatch.co.kr/article/view/ppw202612110008": {
+      "title": "포스코 그룹, 2027년 정기 임원 인사 및 조직 개편 단행",
+      "summary": "포스코홀딩스 및 주요 그룹사 사장단과 본부장 이상 인사는 회장 선임 프로세스 종료 이후로 미루고, 안전·인공지능 전환(AX)·녹색 전환(GX) 실행력 강화에 초점을 맞췄다. 올해 '트리플 코어(Triple Core·산업, 전략...",
+      "url": "https://www.peoplewatch.co.kr/article/view/ppw202612110008",
+      "date": "Fri, 11 Dec 2026 17:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.bloter.net/news/articleView.html?idxno=681158": {
+      "title": "포스코 그룹, 인사 키워드 '연속성'…장인화 연임 시그널인가",
+      "summary": "포스코 그룹이 2027년 조직개편과 임원인사에서 조직 안정에 방점을 찍었다. 차기 회장 선임 절차가 진행 중인... 회장 인선 앞두고 주요 경영진은 '유보' 11일 포스코 그룹에 따르면 이번 인사는 전체적인 임원 인사 규모를...",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681158",
+      "date": "Fri, 11 Dec 2026 17:43:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.newstomato.com/ReadNews.aspx?no=1323905&inflow=N": {
+      "title": "포스코 그룹, 실무 임원 중심 인사…회장 선임 앞두고 ‘안정’ 방점",
+      "summary": "뉴스토마토 = 윤영혜 기자 | 포스코 그룹이 회장 선임 절차를 앞두고 실무 임원 중심의 2027년 정기... 포스코 그룹 2027년 정기 임원인사로 보임된 김성태 포스코 홀딩스 재무실장, 김영규 포스코 퓨처엠 경영기획실장(전무)...",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1323905&inflow=N",
+      "date": "Fri, 11 Dec 2026 17:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.joongang.co.kr/article/25486813": {
+      "title": "포스코 그룹, 회장 선출 전 임원 인사…안전조직·AX 강화",
+      "summary": "새 회장 선임을 앞둔 포스코 그룹이 조직 개편과 임원 인사를 실시했다고 11일 밝혔다. 포스코 · 포스코 인터내셔널· 포스코 이앤씨· 포스코 퓨처엠 등 그룹사의 안전 조직 체계를 유지하고 담당 임원은 유임했다. 포스코 측은...",
+      "url": "https://www.joongang.co.kr/article/25486813",
+      "date": "Fri, 11 Dec 2026 17:41:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.newsprime.co.kr/news/article.html?no=758954": {
+      "title": "'회장 선임' 앞둔 포스코 그룹, '실무 임원 중심' 인사 단행",
+      "summary": "포스코 그룹이 2027년 조직개편·임원인사를 단행했다. 키워드는 '안정'과 '실행'이다. 회장 선임 절차를 앞둔... 포스코 그룹은 11일 이같은 정기 임원인사·조직개편을 발표했다. 이번 인사는 회장 선임 프로세스가...",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=758954",
+      "date": "Fri, 11 Dec 2026 17:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111717558440992": {
+      "title": "포스코 그룹, 실무 임원 중심 정기인사…내년 회장 선임 후 본부장급 후...",
+      "summary": "포스코홀딩스 와 주요 그룹사의 본부장급 이상 인사는 내년 회장 선임 절차가 마무리되는 시점에 진행할 예정이다. 포스코그룹은 11일 정기 임원인사와 함께 안전 조직을 유지하고 인공지능 전환(AX)과 녹색 전환(GX) 추진...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111717558440992",
+      "date": "Fri, 11 Dec 2026 17:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.wikileaks-kr.org/news/articleView.html?idxno=196212": {
+      "title": "포스코 그룹, 회장 선임 프로세스 속 실무 중심·AX·GX 가속",
+      "summary": "포스코홀딩스 , 포스코, 포스코인터내셔널은 기존 'DX전략실'을 'AX전략실'로 명칭을 바꿔 전사 AX 확산을 주도하고, 포스코퓨처엠 역시 임원급 AX전략실로 확대 개편해 전문인력을 보강함으로써 에너지소재 분야의 AX...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196212",
+      "date": "Fri, 11 Dec 2026 17:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.nocutnews.co.kr/news/6620675": {
+      "title": "포스코 그룹, 정기 임원인사·조직개편…실무 임원 중심",
+      "summary": "포스코 그룹이 2027년 조직개편과 임원인사를 단행했다고 11일 밝혔다. 이번 인사는 회장 선임 프로세스 가동... 회장 선임 프로세스가 종료되는 시점에 포스코 홀딩스와 주요 그룹사 본부장 이상 인사도 이뤄질 예정이다....",
+      "url": "https://www.nocutnews.co.kr/news/6620675",
+      "date": "Fri, 11 Dec 2026 17:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dkilbo.com/news/articleView.html?idxno=564161": {
+      "title": "포스코 그룹, 사장단 인사 미뤘다…차기 회장 선임 이후 단행",
+      "summary": "속보= 포스코 그룹의 차기 회장 선임과 연말 임원인사에 관심〈본보 12월 8일자 1면 보도〉이 쏠리는 가운데... 포스코 그룹은 11일 2027년 정기 임원인사 및 조직개편을 발표했다. 이번 인사는 회장 선임 절차 가동 시점을...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564161",
+      "date": "Fri, 11 Dec 2026 17:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://biz.sbs.co.kr/article_hub/20000352311?division=NAVER": {
+      "title": "포스코 그룹, AX·탄소중립 조직 강화…회장 선임 앞두고 실무진 중심 인...",
+      "summary": "포스코 그룹이 2027년 조직개편과 임원인사를 단행했습니다. 회장 선임 절차가 진행 중인 만큼 이번에는 실무... 포스코 그룹은 사업회사별 AI 전환을 확대하기 위해 포스코 홀딩스와 포스코 , 포스코 인터내셔널의 DX전략실을...",
+      "url": "https://biz.sbs.co.kr/article_hub/20000352311?division=NAVER",
+      "date": "Fri, 11 Dec 2026 17:33:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=98734": {
+      "title": "포스코 그룹, 2027년 정기 임원인사·조직개편 단행…실무 중심 배치",
+      "summary": "포스코홀딩스 와 주요 사업회사의 본부장급 이상 고위 경영진 인사는 차기 회장 선임 절차가 마무리되는 시점에 맞춰 후속으로 진행할 계획이다. 앞서 산업·전략·에너지자원을 축으로 하는 '트리플 코어(Triple Core)...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=98734",
+      "date": "Fri, 11 Dec 2026 17:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.segye.com/newsView/20261211513105?OutUrl=naver": {
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무형 인사…안전·AI·탈탄소에 방...",
+      "summary": "신설 포스코 그룹이 차기 회장 선임 절차를 앞두고 실무 임원 중심의 2027년 정기 임원인사와 조직개편을... 포스코 그룹은 11일 정기 임원인사 및 조직개편을 실시했다고 밝혔다. 올해 산업·전략·에너지자원을 3대 축으로...",
+      "url": "https://www.segye.com/newsView/20261211513105?OutUrl=naver",
+      "date": "Fri, 11 Dec 2026 17:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=770353": {
+      "title": "포스코 그룹, 실무 임원 인사 단행…AX·탄소중립 조직 힘실어",
+      "summary": "포스코 그룹이 2027년 정기 임원인사와 조직개편을 단행했다. 회장 선임 절차 가동 시점을 고려해 이번에는 실무 임원 중심으로 인사하고 포스코 홀딩스와 주요 그룹사의 본부장 이상 인사는 회장 선임 절차가 끝난 뒤...",
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=770353",
+      "date": "Fri, 11 Dec 2026 17:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ppss.kr/news/articleView.html?idxno=326210": {
+      "title": "[인사] 포스코 2027년 임원인사…회장 선임 앞두고 해외사업 전문가 전...",
+      "summary": "2013년 포스코 스테인리스냉연판매그룹 리더를 거쳐 2014년부터 중국 장가항 포항 불수강에서 근무했으며... 중국대표 가공 센터장을 맡았다. 중국 현지 철강 거래 플랫폼에 공개된 기업 영업집조 정보에 따르면 변 전무는...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=326210",
+      "date": "Fri, 11 Dec 2026 17:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://thetracker.co.kr/View.aspx?No=4354677": {
+      "title": "포스코 그룹, 2027년 조직개편·임원인사 단행…조직 안정에 방점",
+      "summary": "더트래커 장진 기­자 jjin@thetracker.co.kr 더트래커 = 장진 기자 포스코 그룹이 회장 선임 절차가 진행 중인 점을 고려해 조직 안정과 그룹 전략 실행에 초점을 맞춘 실무 임원 중심의 인사를 단행했다. 11일 포스코 그룹은...",
+      "url": "https://thetracker.co.kr/View.aspx?No=4354677",
+      "date": "Fri, 11 Dec 2026 17:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ezyeconomy.com/news/articleView.html?idxno=242791": {
+      "title": "포스코 그룹, 2027년 임원인사…AX·탄소중립 조직 강화",
+      "summary": "실무 임원 중심으로 인사를 우선 시행하고, 회장 선임 절차가 끝나는 시점에 포스코홀딩스 와 주요 그룹사의 본부장급 이상 인사를 추가로 진행할 예정이다. 조직개편에서는 AX와 녹색전환(GX) 실행체계 강화가 핵심이다....",
+      "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242791",
+      "date": "Fri, 11 Dec 2026 17:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.finomy.com/news/articleView.html?idxno=269731": {
+      "title": "포스코 그룹, 2027년 실무 임원 인사···회장 선임 뒤 후속 인사",
+      "summary": "회장 선임 절차가 끝나면 포스코홀딩스 와 주요 그룹사의 본부장 이상 인사를 이어갈 예정이다. ◆안전 조직 유지···AX·GX 추진 체계 개편 포스코그룹은 올해 산업·전략·에너지자원을 3대 축으로 하는 '트리플 코어...",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=269731",
+      "date": "Fri, 11 Dec 2026 17:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.smartbizn.com/news/articleView.html?idxno=162277": {
+      "title": "포스코 그룹, AI·탈탄소 조직 강화···2027년 실무 임원 중심 인사",
+      "summary": "| 스마트비즈 = 김종훈 기자 | 포스코 그룹이 인공지능(AI) 활용과 탈탄소·에너지 전환을 담당할 조직을 강화하는 2027년 조직개편과 임원인사를 단행했다. 포스코 그룹은 회장 선임 절차를 고려해 조직 안정과 전략 실행에...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162277",
+      "date": "Fri, 11 Dec 2026 17:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.sedaily.com/article/20125725?ref=naver": {
+      "title": "포스코 그룹, 회장 선임 앞두고 실무 임원 인사…AX·GX 속도",
+      "summary": "포스코 그룹이 내년 초 차기 회장 선임 절차를 앞두고 실무 임원을 중심으로 인사를 단행하고 조직을 개편했다. 그룹 전략 실행과 AX(인공지능 전환)·GX(녹색 전환)에 방점을 뒀다는 평가다. 포스코 그룹은 11일 이 같은...",
+      "url": "https://www.sedaily.com/article/20125725?ref=naver",
+      "date": "Fri, 11 Dec 2026 17:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003211": {
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 임원인사 단행",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 2027년 조직개편과 임원인사를 단행했다. 그룹 지주사인 포스코 홀딩스와 주요 그룹사 사장단·본부장 등 인사는 내년 1~2월 차기 회장 후보 확정 이후 이뤄질 예정이다. 포스코 그룹은...",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003211",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.pressian.com/pages/articles/2026121116551839201": {
+      "title": "포스코 그룹, 2027년 조직개편·임원인사… AX·GX 전환 가속",
+      "summary": "회장 선임 절차가 마무리되면 포스코홀딩스 와 주요 그룹사의 본부장급 이상 인사를 추가로 실시할 예정이다. 포스코그룹은 올해 ‘트리플 코어(Triple Core)’ 전략을 통해 국가대표 핵심자원 공급자로 기업 정체성을...",
+      "url": "https://www.pressian.com/pages/articles/2026121116551839201",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://view.asiae.co.kr/article/2026121117120001687": {
+      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…공급망 강화 속도",
+      "summary": "포스코 홀딩스가 호주 우량 리튬광산 지분 인수를 마쳤다. 아르헨티나 리튬 염호에 이어 호주 광산까지 확보하면서 글로벌 리튬 원료 공급망을 강화했다. 포스코 홀딩스는 호주 광산기업 미네랄리소스와 리튬광산...",
+      "url": "https://view.asiae.co.kr/article/2026121117120001687",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=306444": {
+      "title": "[프로필] '전략·투자통' 김동윤, 포스코 홀딩스 에너지자원 총괄",
+      "summary": "포스코 그룹은 2027년 조직개편과 정기 임원인사를 단행하고 지주사-그룹사 간 우수인재 순환 배치·핵심 분야 전문가 전격 등용을 통해 그룹 전략 실행력을 한층 강화한다고 11일 밝혔다. 김동윤 포스코 인터내셔널...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306444",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.bizwatch.co.kr/article/industry/2026/12/11/0034": {
+      "title": "포스코 그룹, 실무임원 중심 연말 인사…회장 선임 전 '안정'",
+      "summary": "포스코 그룹이 실무임원 중심의 2027년 정기 임원인사 및 조직개편을 단행했다. 차기 회장 선임 절차가... 포스코 그룹은 11일 이 같은 내용을 골자로 하는 정기 임원인사 및 조직개편을 단행했다고 밝혔다. 포스코 홀딩스와...",
+      "url": "https://news.bizwatch.co.kr/article/industry/2026/12/11/0034",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.inews24.com/view/2036618": {
+      "title": "포스코 그룹, 회장 선임 앞두고 '실무 임원' 인사…본부장 이상은 선임 ...",
+      "summary": "포스코홀딩스 와 주요 그룹사의 본부장 이상 인사는 회장 선임 절차가 끝나는 시점에 이어갈 예정이다. 회장 선임을 앞두고 그룹 전략의 실행과 조직 안정, 업무 몰입에 무게를 둔 인사다. 포스코는 2023년 12월에도 회장...",
+      "url": "http://www.inews24.com/view/2036618",
+      "date": "Fri, 11 Dec 2026 17:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.yna.co.kr/view/AKR20261211149400003?input=1195m": {
+      "title": "포스코 그룹, 실무 임원인사…AX·GX 조직개편",
+      "summary": "주요 그룹사 임원 순환…중국전략담당 신설 포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 2027년 정기인사와 조직개편을 단행했다. 포스코 그룹은 11일 우수인재 순환과 전문가 등용에 초점을 맞춘 임원 인사를...",
+      "url": "https://www.yna.co.kr/view/AKR20261211149400003?input=1195m",
+      "date": "Fri, 11 Dec 2026 17:11:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110131&t=NN": {
+      "title": "회장 선임 앞둔 포스코 임원 인사…\"AI·안전 초점\"",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 정기 인사에 나섰다. 포스코 그룹은 11일 2027년 정기 임원인사 및 조직개편을 발표했다. 장인화 포스코 그룹 회장의 임기가 내년 3월 만료되는 가운데 회장 선임...",
+      "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110131&t=NN",
+      "date": "Fri, 11 Dec 2026 17:09:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.srtimes.kr/news/articleView.html?idxno=220140": {
+      "title": "포스코 , 정기 임원인사·조직개편…'안전 임원 유임·실무 인재 전면 배...",
+      "summary": "포스코 그룹이 차기 회장 선임 프로세스 가동 시점을 고려해 조직 안정과 전략 실행에 초점을 맞춘 실무... 포스코 그룹은 11일 이 같은 내용이 포함된 '2027년 조직개편과 정기 임원인사'를 실시했다고 밝혔다. 이번 인사는...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220140",
+      "date": "Fri, 11 Dec 2026 17:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://economist.co.kr/article/view/ecn202612110048": {
+      "title": "포스코 그룹, 회장 선임 앞두고 ‘안정’ 택했다…실무 임원 중심 인사",
+      "summary": "포스코 그룹이 2027년 정기 임원인사와 조직개편을 단행했다. 차기 회장 선임 절차가 진행 중인 만큼... 포스코 홀딩스와 주요 그룹사의 본부장급 이상 인사는 회장 선임 절차가 마무리되는 시점에 추가로 실시할 예정이다....",
+      "url": "https://economist.co.kr/article/view/ecn202612110048",
+      "date": "Fri, 11 Dec 2026 17:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734442": {
+      "title": "포스코 그룹, 회장 선임 앞두고 실무진 재정비...안전담당 임원 유임",
+      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 정기인사를 단행했다. 주요 그룹사의 안전담당 임원을 유임하는 등 조직 안정과 경영 연속성에 무게를 뒀다. 포스코 그룹은 11일 2027년 정기 임원인사 및...",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734442",
+      "date": "Fri, 11 Dec 2026 17:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://dealsite.co.kr/articles/174535": {
+      "title": "포스코 그룹, 2027년 정기 임원인사…안전조직 현행 유지",
+      "summary": "AI·GX 가속화에 초점…지주-그룹사간 우수인재 순환 포스코 그룹이 2027년 조직개편 및 임원인사를 단행했다.... 회장 선임 프로세스가 종료되는 시점에 포스코 홀딩스 및 주요 그룹사 본부장 이상 인사를 지속할 예정이다....",
+      "url": "https://dealsite.co.kr/articles/174535",
+      "date": "Fri, 11 Dec 2026 17:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5583,36 +5778,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-11",
   "sent_articles": [
-    {
-      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300655",
-      "title": "노조미네트웍스· 포스코 DX, 인텔리전트 팩토리 보안 강화 '협력'",
-      "date": "Fri, 27 Nov 2026 17:48:00 +0900"
-    },
-    {
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209795",
-      "title": "포스코 DX, 노조미네트웍스와 맞손...제조 현장 OT 보안 역량 키운다",
-      "date": "Fri, 27 Nov 2026 17:44:00 +0900"
-    },
-    {
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66027",
-      "title": "노조미· 포스코 DX, OT 보안 동맹...지능형 공장 사업 강화",
-      "date": "Fri, 27 Nov 2026 17:34:00 +0900"
-    },
-    {
-      "url": "http://www.finomy.com/news/articleView.html?idxno=268157",
-      "title": "한수원, 두코바니 원전 착공 일정 점검",
-      "date": "Fri, 27 Nov 2026 17:12:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088754",
-      "title": "포스코 노조, 28일 2차 잠정합의안 찬반투표…임협 타결 분수령",
-      "date": "Fri, 27 Nov 2026 17:10:00 +0900"
-    },
-    {
-      "url": "https://www.it-b.co.kr/news/articleView.html?idxno=90893",
-      "title": "포스코 DX-노조미네트웍스, OT 보안 사업 협력…팩토리 사업 강화",
-      "date": "Fri, 27 Nov 2026 17:08:00 +0900"
-    },
     {
       "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000590",
       "title": "[ 인사 ] 2026 하반기 부산지방 국세청 6급 이하 승진 (2026.11.30)",
@@ -9787,6 +9952,56 @@
       "url": "https://www.newsis.com/view/NISX20261211_0003905883",
       "title": "포스코 그룹, 지주·계열사 핵심 보직 교차 배치…AI·에너지 전환 조직...",
       "date": "Fri, 11 Dec 2026 16:54:00 +0900"
+    },
+    {
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1323905&inflow=N",
+      "title": "포스코 그룹, 실무 임원 중심 인사…회장 선임 앞두고 ‘안정’ 방점",
+      "date": "Fri, 11 Dec 2026 17:42:00 +0900"
+    },
+    {
+      "url": "https://www.joongang.co.kr/article/25486813",
+      "title": "포스코 그룹, 회장 선출 전 임원 인사…안전조직·AX 강화",
+      "date": "Fri, 11 Dec 2026 17:41:00 +0900"
+    },
+    {
+      "url": "http://www.newsprime.co.kr/news/article.html?no=758954",
+      "title": "'회장 선임' 앞둔 포스코 그룹, '실무 임원 중심' 인사 단행",
+      "date": "Fri, 11 Dec 2026 17:40:00 +0900"
+    },
+    {
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111717558440992",
+      "title": "포스코 그룹, 실무 임원 중심 정기인사…내년 회장 선임 후 본부장급 후...",
+      "date": "Fri, 11 Dec 2026 17:40:00 +0900"
+    },
+    {
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196212",
+      "title": "포스코 그룹, 회장 선임 프로세스 속 실무 중심·AX·GX 가속",
+      "date": "Fri, 11 Dec 2026 17:38:00 +0900"
+    },
+    {
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564161",
+      "title": "포스코 그룹, 사장단 인사 미뤘다…차기 회장 선임 이후 단행",
+      "date": "Fri, 11 Dec 2026 17:36:00 +0900"
+    },
+    {
+      "url": "https://biz.sbs.co.kr/article_hub/20000352311?division=NAVER",
+      "title": "포스코 그룹, AX·탄소중립 조직 강화…회장 선임 앞두고 실무진 중심 인...",
+      "date": "Fri, 11 Dec 2026 17:33:00 +0900"
+    },
+    {
+      "url": "https://www.segye.com/newsView/20261211513105?OutUrl=naver",
+      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무형 인사…안전·AI·탈탄소에 방...",
+      "date": "Fri, 11 Dec 2026 17:26:00 +0900"
+    },
+    {
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=326210",
+      "title": "[인사] 포스코 2027년 임원인사…회장 선임 앞두고 해외사업 전문가 전...",
+      "date": "Fri, 11 Dec 2026 17:22:00 +0900"
+    },
+    {
+      "url": "http://www.finomy.com/news/articleView.html?idxno=269731",
+      "title": "포스코 그룹, 2027년 실무 임원 인사···회장 선임 뒤 후속 인사",
+      "date": "Fri, 11 Dec 2026 17:18:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9813,7 +10028,7 @@
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 4,
-    "2026-12-11": 6
+    "2026-12-11": 7
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
