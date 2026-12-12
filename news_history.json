@@ -1691,7 +1691,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-05": 1,
     "2026-12-07": 5,
     "2026-12-08": 3,
     "2026-12-09": 1,
@@ -1701,45 +1700,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454115": {
-      "title": "[Who Is ?] 김민영 동아제약 대표이사 사장",
-      "summary": "강정석 회장은 2007년 5월부터 2017년 3월까지 경기와 대구 , 부산 등의 병원 21곳에 979차례에 걸쳐 의약품 리베이트 62억 원을 제공한 혐의 를 샀다. 회사자금 736억 원을 횡령하고 허위 영수증으로 법인세 176억 원을 포탈한...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454115",
-      "date": "Fri, 11 Dec 2026 07:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513174": {
-      "title": "빅테크 AI칩 직구·추적 시대 개막… 이수페타시스 ·LS ELECTRIC 수주 랠리...",
-      "summary": "AI 서버용 기판 분야에서는 이수페타시스 가 관심 대상이다. 고다층 인쇄회로기판(MLB)을 생산해 AI 서버와 네트워크 장비 시장에 공급한다. AI 데이터센터의 연산 규모가 커지고 서버 간 데이터 전송량이 증가하면 고성능...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513174",
-      "date": "Fri, 11 Dec 2026 06:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KOFRLdEw0V3dTcGRTSjd2akhIU3BDeGlxX1J0Q01SclhpSjExZnpxVWpKNnJuYUM2QURVdFdiZHVlV1hoS2Zha1BBQWNyX2dnSjZtSVdXMzRXS0lKaldaUTZrWHUtaVRZVzdhYlp6Zw?oc=5": {
-      "title": "경상북도, 투자유치와 산업거점 조성으로 미래 성장 기반 다졌다 !! - 내외일보",
-      "summary": "경상북도, 투자유치와 산업거점 조성으로 미래 성장 기반 다졌다 !! 내외일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KOFRLdEw0V3dTcGRTSjd2akhIU3BDeGlxX1J0Q01SclhpSjExZnpxVWpKNnJuYUM2QURVdFdiZHVlV1hoS2Zha1BBQWNyX2dnSjZtSVdXMzRXS0lKaldaUTZrWHUtaVRZVzdhYlp6Zw?oc=5",
-      "date": "Thu, 10 Dec 2026 14:03:46 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.sejungilbo.com/news/articleView.html?idxno=61497": {
       "title": "[세미콜론] 안덕수 국세청 장의 첫 인사 …'서울'에 '인천'까지?",
       "summary": "당초 안 청장이 떠난 서울지방 국세청 장 한 자리를 채우는 이른바 '원포인트 인사 ' 가능성에 무게가 실렸으나, 박 인천청장이 연말로 취임 1년을 맞는다는 점에서 국세청 의 인사 관행상 명예퇴직 가능성도 염두에 둬야...",
@@ -4835,26 +4795,10 @@
       "filter_version": 18
     }
   },
-  "brief_sent": {
-    "https://www.apnews.kr/news/articleView.html?idxno=3054095": "2026-12-12T08:09:27.655071+09:00",
-    "https://kpenews.com/View.aspx?No=4355197": "2026-12-12T08:09:27.655071+09:00",
-    "https://sports.donga.com/region/article/all/20261212/135187775/1": "2026-12-12T08:09:27.655071+09:00",
-    "https://www.ajunews.com/view/20261212003543883": "2026-12-12T08:09:27.655071+09:00",
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/11/2026121150304.html": "2026-12-12T08:09:27.655071+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE12ckhRemoyTS05NVhpUE5heHRVc0tjVXdHMEEyVzFkVHBQM2k4QmdGdEZ5TGtfV1NraVl1eE9VSVFPLUxYRk1sTVlWTjlrWXJvOWh2T2tVcGkzSGJMaVN6bkxBZmxRTTd5SEE?oc=5": "2026-12-12T08:09:27.655071+09:00",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=750606": "2026-12-12T08:09:27.655071+09:00"
-  },
-  "brief_titles": {
-    "8e028dda0df455be1573340f60d92f91a986c7eef548eb766fb88a3a04aaa3f5": "2026-12-12T08:09:27.655071+09:00",
-    "3251e0e917b2e0ec9b87c6912eabe354f019d55827d89fe3c2e1238124c2373f": "2026-12-12T08:09:27.655071+09:00",
-    "7fda92a3f0c036081c1d683127aca5676fa9f00e9e93ceef881e1afbb77890df": "2026-12-12T08:09:27.655071+09:00",
-    "7eded0b5040a4e344ac2dc2f6a7557ab595aeb8cf52f3d028d2672554796adb0": "2026-12-12T08:09:27.655071+09:00",
-    "a0c0b638e193023866331ec99a4cacc16af653251cd380b27fdc6c12a9ca8b50": "2026-12-12T08:09:27.655071+09:00",
-    "a2d79abb924b1f5a0a269492424379426a13fc9b2331ab3beac42bfee97d5a8e": "2026-12-12T08:09:27.655071+09:00",
-    "c2408c593eb51cfc110f26dce8a771d2600df6347629d98b2b7a3b36a9dabee4": "2026-12-12T08:09:27.655071+09:00"
-  },
+  "brief_sent": {},
+  "brief_titles": {},
   "brief_pending": {},
-  "brief_date": "2026-12-12",
+  "brief_date": "2026-12-13",
   "sent_articles": [
     {
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827",
@@ -9072,43 +9016,7 @@
       "date": "Sat, 12 Dec 2026 11:55:10 GMT"
     }
   ],
-  "brief_articles": [
-    {
-      "url": "https://www.apnews.kr/news/articleView.html?idxno=3054095",
-      "title": "포스코 그룹, 회장 선임 앞두고 실무형 인사…'트리플 코어' 실행력↑",
-      "date": "Sat, 12 Dec 2026 01:32:00 +0900"
-    },
-    {
-      "url": "https://kpenews.com/View.aspx?No=4355197",
-      "title": "'우량자원 선제 확보' 포스코 홀딩스, 호주 리튬광산 지분투자 완료..글...",
-      "date": "Sat, 12 Dec 2026 07:38:00 +0900"
-    },
-    {
-      "url": "https://sports.donga.com/region/article/all/20261212/135187775/1",
-      "title": "경산 진량119안전센터 신청사 준공…산업단지·경산IC 소방 대응 강화",
-      "date": "Sat, 12 Dec 2026 07:06:00 +0900"
-    },
-    {
-      "url": "https://www.ajunews.com/view/20261212003543883",
-      "title": "경북 수출기업 81개 사 '수출의 탑' 수상…전년보다 20개 사 증가",
-      "date": "Sat, 12 Dec 2026 05:02:00 +0900"
-    },
-    {
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/11/2026121150304.html",
-      "title": "경북 수출기업 81개사, ‘수출의 탑’ 수상 역대 성과 빛내",
-      "date": "Fri, 11 Dec 2026 23:34:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12ckhRemoyTS05NVhpUE5heHRVc0tjVXdHMEEyVzFkVHBQM2k4QmdGdEZ5TGtfV1NraVl1eE9VSVFPLUxYRk1sTVlWTjlrWXJvOWh2T2tVcGkzSGJMaVN6bkxBZmxRTTd5SEE?oc=5",
-      "title": "경북, 경제분야 국비 1,990억 원...AI방산 공유공장·중소기업 연구타운 신설 - 경북구미신문",
-      "date": "Fri, 11 Dec 2026 14:06:41 GMT"
-    },
-    {
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750606",
-      "title": "포스코 그룹, AX·GX 중심 조직개편 단행… 탄소중립 컨트롤타워 신설 및...",
-      "date": "Fri, 11 Dec 2026 23:00:00 +0900"
-    }
-  ],
+  "brief_articles": [],
   "gemini_ai": {
     "2026-12-05": 1,
     "2026-12-07": 5,
