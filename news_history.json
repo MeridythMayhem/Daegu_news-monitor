@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGVuTHJfSkh3eC1naGtHWUZVdHEwai1wNGg3T3FqcTEzN0JuT3FfeDlncHY3bVV5bmlMVVFWNTNMYmFmcVJ2dUpGMHgzYXdPRzlRcGtxdmdRV3JoTlJPY2Zxc1kyQzlQZkgyTkwtS01id19sS19jVmtTbktwRlF5X0lyOWl6VGktRDc0VWZySTQ?oc=5": "2026-11-28T21:09:50.329944+09:00",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02b1FHcWwzZXRORHRjcUx3YkhJU2JwaWZOYlhUS3dTaC1va3BkOGVVRGs2eWQwcjFQajBhX3hNQ2lOeFJwS2pmQmNHQWRZVnpMRnVWT0EydEw?oc=5": "2026-11-28T21:09:50.329944+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827": "2026-11-29T09:02:31.137523+09:00",
     "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00",
@@ -847,8 +845,6 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zQ1hpd3FlcEo0dFd1bUljakNYWlJYbjZva1FsWnY0YVN5UHNFOHZuSjlfXzBHMjhUM0R2NjhMZE5RQ2hTWGY5RFZIMmIxQUdFUUJwMUlLczg1Q19PTmJ1QWttRnFwZjFBTHJNR1VPUQ?oc=5": "2026-12-12T21:09:21.252690+09:00"
   },
   "titles": {
-    "4f20424f96ca730adf9c36c1287be836ca875218f356d75fd15ef4e5257cb1ae": "2026-11-28T21:09:50.329944+09:00",
-    "7e1842533617b4bfe6347d78557ce269d69aae0236edae7238357cf22b207d9e": "2026-11-28T21:09:50.329944+09:00",
     "243795b5f80b8f836560fd486a36c27c97337e36272d86e3b21eee8e8c3eb3f3": "2026-11-29T09:02:31.137523+09:00",
     "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00",
     "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00",
@@ -1705,19 +1701,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.sportsworldi.com/newsView/20261210519977": {
-      "title": "위기마다 라건아가 있었다… 한국가스공사 , 7위서 단숨에 공동 3위로",
-      "summary": "라건아를 앞세운 한국가스공사 가 촘촘한 순위표를 뒤흔들었다. 가스공사는 10일 대구체육관서 열린 DB와의 2026~2027 KCC 프로농구 정규리그 홈경기서 86-81로 이겼다. 3연승을 질주하며 지난달 4일 이후 36일 만에 승률...",
-      "url": "https://www.sportsworldi.com/newsView/20261210519977",
-      "date": "Thu, 10 Dec 2026 21:15:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.idaegu.co.kr/news/articleView.html?idxno=568081": {
       "title": "대구 법원 연호동 신청사 내년 12월 착공 계획",
       "summary": "신청사는 지하 1층∼지상 20층, 연면적 6만4천208㎡ 규모로 건립 될 예정이다. 대구 법원 종합청사 이전사업은 수성구 연호동 연호공공주택지구 일원에 지하 1층~지상 20층, 연면적 6만4208㎡ 규모의 신청사를 건립 하는...",
