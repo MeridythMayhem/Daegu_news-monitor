@@ -1733,84 +1733,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.news2day.co.kr/article/20261210500132": {
-      "title": "경북 고령군, 450억 규모 국립고령박물관 건립 추진… 경북 도와 공동 대...",
-      "summary": "고령군이 역점적으로 추진하는 핵심 현안은 총사업비 450억 원 규모로 구상 중인 국립고령박물관 건립 사업이다. 황명석 경북 도 행정부지사는 지난 9일 고령군을 방문해 주요 문화유산과 사업 현장을 둘러보고 지역...",
-      "url": "https://www.news2day.co.kr/article/20261210500132",
-      "date": "Thu, 10 Dec 2026 10:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.mk.co.kr/article/12230767": {
-      "title": "대구 시, 첨단산업 유망기업 투자유치 총력…잠재투자기업 현장 설명회",
-      "summary": "AI·SW·로봇·반도체 등 13개 기업 참석 수성알파시티·율하산단·금호워터 폴리스 방문 2027년 투자보조금 개편... 이날 행사에는 AI·SW, 로봇, 반도체 등 첨단산업 분야 13개 기업 임직원 40여 명을 비롯해 대구테크노 파크...",
-      "url": "https://www.mk.co.kr/article/12230767",
-      "date": "Thu, 10 Dec 2026 10:39:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.joongang.co.kr/article/25486293": {
-      "title": "지방의원·가족 업체 에 수의계약 2864건…78개 기관서 81억원 적발",
-      "summary": "의원·가족 소유 업체 에 공사 몰아줘…영동군서 29억원 계약 경상북도 에서는 도의원 본인이 대표로 있는... 토착 비리 와 불공정 관행을 뿌리 뽑고 공직자가 공정하게 직무를 수행할 수 있도록 최선을 다할 것”이라고...",
-      "url": "https://www.joongang.co.kr/article/25486293",
-      "date": "Thu, 10 Dec 2026 10:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093456": {
-      "title": "대구 지역 공기업 4곳, 저출생·지방소멸 위기 극복 공동대응",
-      "summary": "4개 기관은 각 기관이 보유한 인적·물적 자원의 교류를 확대하고 지역 경제 활성화와 양극화 해소를 위한... 데 의미가 있다\"며 지역 현안 해결과 지방공기업의 사회적 책임 이행에 힘쓰겠다는 뜻을 밝혔다. [신아 일보 ] 대구",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093456",
-      "date": "Thu, 10 Dec 2026 10:16:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bl9PTlJnV2syVGdwWGxxbVZsc011Q2NGS2x6ZXNXc0JDV0tiWTRlVHU2aFd4SndFenhhOENXaEFJVFQ2RXpxUGVld21XQzNyNFRIZ2R6TjFCV1RNNnc?oc=5": {
-      "title": "경북 고령군, 450억 규모 국립고령박물관 건립 추진…경북도와 공동 대응 모색 - 뉴스투데이",
-      "summary": "경북 고령군, 450억 규모 국립고령박물관 건립 추진…경북도와 공동 대응 모색 뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bl9PTlJnV2syVGdwWGxxbVZsc011Q2NGS2x6ZXNXc0JDV0tiWTRlVHU2aFd4SndFenhhOENXaEFJVFQ2RXpxUGVld21XQzNyNFRIZ2R6TjFCV1RNNnc?oc=5",
-      "date": "Thu, 10 Dec 2026 01:45:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11SVRqSl9JaTlBOUpVMHBWQnhVRnhsblFoYUtKWWkzY0lMOU9UZkMwTTJjbk9XUlZ5V0ZXM2MxeC01VTNpSVJaNjhaV1Q5TGsydFV3T1YwNU9kMXN3dDRNSDJhU2dLdw?oc=5": {
-      "title": "고령군, 2026년 지역개발사업 추진실적 경북도 평가 우수기관 선정! - 데일리대구경북뉴스",
-      "summary": "고령군, 2026년 지역개발사업 추진실적 경북도 평가 우수기관 선정! 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11SVRqSl9JaTlBOUpVMHBWQnhVRnhsblFoYUtKWWkzY0lMOU9UZkMwTTJjbk9XUlZ5V0ZXM2MxeC01VTNpSVJaNjhaV1Q5TGsydFV3T1YwNU9kMXN3dDRNSDJhU2dLdw?oc=5",
-      "date": "Thu, 10 Dec 2026 01:25:20 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.imaeil.com/page/view/2026121011181242604": {
       "title": "대구 C-Lab 246곳 누적 매출 1조원 넘어…현장 실증이 납품·해외 계약으...",
       "summary": "자동차부품 기업인 삼보모터스와 에스엘을 비롯해 삼익THK, iM뱅크 , 한국가스공사 등이 참여했다. 지역 제조기업이 필요로 하는 AI·디지털 기술을 생산 현장에서 시험하고, 검증된 기술은 구매와 도입으로 이어지게...",
@@ -5487,11 +5409,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-12",
   "sent_articles": [
-    {
-      "url": "https://news.tf.co.kr/read/national/2394526.htm",
-      "title": "경북 곳곳서 교통 사고 · 추락 ·화재 잇따라…중상 5명·경상 11명",
-      "date": "Sat, 28 Nov 2026 10:11:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rdG1KbUhFcVNoTGJTVW10cGRNaFBSczMyNmw0OGVZN2Ztd0VCV1YxTEVJblhCaTRSRXhSai1xWnFFRllMeDB6VmtOa1I?oc=5",
       "title": "경북교육청, 메이커교육관 구미 금오공고 부지에 … 2029년 2월 준공 목표 - 한길뉴스",
