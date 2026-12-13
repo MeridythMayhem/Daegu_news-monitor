@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00",
     "https://www.kbmaeil.com/article/20261129500296": "2026-11-29T12:08:56.866193+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3766424": "2026-11-29T12:08:56.866193+09:00",
@@ -847,10 +846,11 @@
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFR2ZZTVpMSktkUTMtMkxIWGJ4c01PX3NHNE9VNWZFaldVdXlPd2lzb2lXMVVtWFV2QVh2eWVrWjlJQmJsOUQ3UERIUGI3d09OMFNJ?oc=5": "2026-12-13T09:08:28.757177+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xTENZaW94RnlGcmEzYzJlUmdXNlFxcmhlRDd0d0tMTlFjSFBnOWJ1Mlk2VHl0UjR5RkZrS2hTZXNfTXZPczZYaWhhTHo3TElFQ2xsZmN3bko?oc=5": "2026-12-13T09:08:28.757177+09:00",
     "https://sports.donga.com/region/article/all/20261213/135188618/1": "2026-12-13T09:08:28.757177+09:00",
-    "https://www.joongdo.co.kr/web/view.php?key=20261211010004134": "2026-12-13T10:08:59.447412+09:00"
+    "https://www.joongdo.co.kr/web/view.php?key=20261211010004134": "2026-12-13T10:08:59.447412+09:00",
+    "https://www.kbmaeil.com/article/20261213500057": "2026-12-13T11:09:09.077301+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5": "2026-12-13T11:09:09.077301+09:00"
   },
   "titles": {
-    "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00",
     "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00",
     "b6ac55c15cb94e6fda4af68b8652eea4efccad52aef4a4b2cd4aaf48d75e3cd2": "2026-11-29T12:08:56.866193+09:00",
     "fac8a02f8e7e27e0ceab508e3b04b088a9dbfac7298f48f69fe5ea22c0bb04e8": "2026-11-29T12:08:56.866193+09:00",
@@ -1697,7 +1697,9 @@
     "fd83f2e7fa6000ad82593488de57f4dab4783383fa5d9153fee73f3ea6160a5c": "2026-12-13T09:08:28.757177+09:00",
     "7b983187ab717e63992ea7091ad6cf47ffb49c9649503c21e17fec0e34ec83b5": "2026-12-13T09:08:28.757177+09:00",
     "298f04ef71cbfddf3bc78c549200134acbcdff4e4651313051bdaf1ad9b86fa8": "2026-12-13T09:08:28.757177+09:00",
-    "5e07271dc4e033cb670ddf32fccc10f895edc11ace4a86a10164e9e0f56cfc1f": "2026-12-13T10:08:59.447412+09:00"
+    "5e07271dc4e033cb670ddf32fccc10f895edc11ace4a86a10164e9e0f56cfc1f": "2026-12-13T10:08:59.447412+09:00",
+    "c3b953aeb9c680ec0f71456a5152807ed8a8b05c38ab1052f7e7ce74e576da89": "2026-12-13T11:09:09.077301+09:00",
+    "7f00322af9202a484c9c6f499cd4dbf0db031eb3377075c3333a4f509435f297": "2026-12-13T11:09:09.077301+09:00"
   },
   "pending": {},
   "ai": {
@@ -1710,136 +1712,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.etoday.co.kr/news/view/2659844": {
-      "title": "[속보] 동국제강 포항 공장 서 화재 발생",
-      "summary": "이투데이=기정아 기자 | 안전재난문자 발송…소방당국 진화 중 11일 오전 10시께 경북 포항시 남구 대송면... 포항시는 이날 오전 10시 48분 안전재난문자를 보내 “대송면 송동리 880, 공장 화재 로 인해 연기가 발생하고...",
-      "url": "https://www.etoday.co.kr/news/view/2659844",
-      "date": "Fri, 11 Dec 2026 10:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.hankookilbo.com/news/article/A2026121016330003580?did=NA": {
-      "title": "의성 산불에도 가스시설 피해 '0'... 한국가스공사 대통령상",
-      "summary": "한국가스공사가 경북 의성 산불 당시 가스시설 피해를 단 한 건도 발생하지 않도록 하는 등 재난관리... 국내 유일의 가스 화재 훈련센터를 운영하며 국민을 대상으로 체험형 재난 대응 교육도 실시하고 있다. 홍의락...",
-      "url": "https://www.hankookilbo.com/news/article/A2026121016330003580?did=NA",
-      "date": "Fri, 11 Dec 2026 10:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086482": {
-      "title": "대구 시 산업 재해 사망자 63% 줄었다",
-      "summary": "대구 시, 중대재해 ,A등급 대구 시가 올해 고용노동부 중대재해 예방사업 성과평가에서 최고등급인 A등급을 받았다. 대구 시 제공 대구 시가 올해 산업 재해 사고사망자를 지난해보다 63% 줄이며 고용노동부 중대재해 예방사업...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086482",
-      "date": "Fri, 11 Dec 2026 10:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.mk.co.kr/article/12231770": {
-      "title": "대구 시, TK신공항 배후지역 경제자유구역 지정 추진",
-      "summary": "구성 대구 시 군위군 소보면과 경북 의성군 비안면 일대에 들어서는 대구경북 신공항 배후 지역을... 국가 산업단지 조성 용역에 참여하는 등 전문성과 실적을 갖춘 기업이다. 대구 시는 용역 결과를 토대로 산업 통상부와...",
-      "url": "https://www.mk.co.kr/article/12231770",
-      "date": "Fri, 11 Dec 2026 10:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.sidae.com/article/2026121109474467013": {
-      "title": "경북 수출기업 81개사 '수출의 탑' 수상",
-      "summary": "박석욱 에스앤비인터내셔널 이사와 정두현 신독 부사장, 김윤태 에코프로 이노베이션 사장은 산업포장을, 이충열 영도벨벳 대표 등은 대통령표창을 받았다. 경북도지사 표창은 수출 진흥에 기여한 기업 15곳과 근로자...",
-      "url": "https://www.sidae.com/article/2026121109474467013",
-      "date": "Fri, 11 Dec 2026 10:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.yna.co.kr/view/AKR20261211066900053?input=1195m": {
-      "title": "[경북소식] 경북 기업 81곳 '수출의 탑' 수상",
-      "summary": "2억불탑 동원모빌리티㈜와 ㈜일지테크, 1억불탑 ㈜원익큐엔씨가 수상했다. 수출 유공자 정부포상에서는 포스코 김창수 실장이 철탑산업훈장을 받았다. 경북의 올해 수출 규모는 450억달러에 이를 전망이다.",
-      "url": "https://www.yna.co.kr/view/AKR20261211066900053?input=1195m",
-      "date": "Fri, 11 Dec 2026 10:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.heraldcorp.com/article/10966491?ref=naver": {
-      "title": "경북 수출기업 81개사 ‘수출의 탑’ 수상…지난해보다 20개사 증가",
-      "summary": "정부포상에서는 포스코 김창수 실장이 철탑산업훈장을 수상했으며 ㈜에스앤비인터내셔널 박석욱 이사 등 3명이 산업포장을 받았다. ㈜영도벨벳 이충열 대표이사 등은 대통령표창을 수상했다. 경북지사 표창은 수출...",
-      "url": "https://biz.heraldcorp.com/article/10966491?ref=naver",
-      "date": "Fri, 11 Dec 2026 10:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.chosun.com/topics/law_firm/2026/12/11/M6UEXDWLG5AH3HMZFTF5QPASKA/": {
-      "title": "법무법인 동인, 공공기관 중대재해 예방 자문 강화",
-      "summary": "동인은 지난 10월 한국수력원자력 에 안전보건 확보 의무 이행 적절성 컨설팅을 제공했다. 중대재해처벌법에 따라 한수원의 안전보건 확보 의무 이행 여부를 확인하고, 관련 법령에 비춰 관리 체계가 적절한지 검토했다....",
-      "url": "https://biz.chosun.com/topics/law_firm/2026/12/11/M6UEXDWLG5AH3HMZFTF5QPASKA/",
-      "date": "Fri, 11 Dec 2026 10:13:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82M0JFZXhtcjg4M1c5Ymt0U3czQWVrZ2NUbVQ3YTdkYkpZRHI1V3VNLTFVYS1LNUlTTS14WTlXeHJMM0pScDRKLU05cC1Wa0lZUmJYOUNMVUhiSWh3d2lNMmV3?oc=5": {
-      "title": "동국제강 포항공장서 화재…소방당국 진화 중 - 매일신문",
-      "summary": "동국제강 포항공장서 화재…소방당국 진화 중 매일신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82M0JFZXhtcjg4M1c5Ymt0U3czQWVrZ2NUbVQ3YTdkYkpZRHI1V3VNLTFVYS1LNUlTTS14WTlXeHJMM0pScDRKLU05cC1Wa0lZUmJYOUNMVUhiSWh3d2lNMmV3?oc=5",
-      "date": "Fri, 11 Dec 2026 01:53:57 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrVGJXUEowMUthcFJnWlByRzU3TEpoMnljei1KV3NsVFhmRVBaelZFaHA1cVVFNUlfSEQ4SFNNQnlOOWk2RjFiQ293TWZ3dzNYeGJteDJISnNKN0ZRcW9HYUc5RlJqZw?oc=5": {
-      "title": "수출 1조 달러 시대, 경북 81개사 수출의 탑 수상 - 데일리대구경북뉴스",
-      "summary": "수출 1조 달러 시대, 경북 81개사 수출의 탑 수상 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrVGJXUEowMUthcFJnWlByRzU3TEpoMnljei1KV3NsVFhmRVBaelZFaHA1cVVFNUlfSEQ4SFNNQnlOOWk2RjFiQ293TWZ3dzNYeGJteDJISnNKN0ZRcW9HYUc5RlJqZw?oc=5",
-      "date": "Fri, 11 Dec 2026 01:47:21 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://biz.chosun.com/industry/company/2026/12/11/ZEP5URL55BFW3LGW2ZMMC2H24U/": {
       "title": "동국제강 포항 공장 서 화재 발생…소방 당국 “진화 중”",
       "summary": "11일 오전 10시쯤 경북 포항시 남구의 동국제강 포항 공장 에서 화재 가 발생해 소방당국이 진화 작업을 벌이고 있다. 소방당국은 대응 1단계를 발령하고, 소방대원 40여 명과 장비 20여 대를 투입했다. 포항시는 공장 화재 로...",
@@ -4764,6 +4636,32 @@
       "category": "자본이동",
       "priority": 80,
       "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261213500057": {
+      "title": "동국제강 포항 CS공장 ‘안전개선명령’ 무색한 화재...한 달 멈춤에 25...",
+      "summary": "고용노동부가 지난해 11월 실시한 포항 공장 산업안전보건 감독 결과에 따르면, 동국제강 포항 공장은 과태료 2936만원 처분과 함께 ‘ 중대재해 발생 및 재해 발생 위험이 현저히 높은 사업장’으로 지정된 바 있다. 올해...",
+      "url": "https://www.kbmaeil.com/article/20261213500057",
+      "date": "Sun, 13 Dec 2026 10:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5": {
+      "title": "경주 e-모빌리티 연구단지, 연구시설 3곳 운영… 미래차 편의안전 연구센터 건립 추진 - 경북매일",
+      "summary": "경주 e-모빌리티 연구단지, 연구시설 3곳 운영… 미래차 편의안전 연구센터 건립 추진 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5",
+      "date": "Sun, 13 Dec 2026 01:48:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {},
@@ -4771,11 +4669,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-13",
   "sent_articles": [
-    {
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430063",
-      "title": "상주소방서, 한국형 화재 전술 연구·직원 화합 워크숍",
-      "date": "Sun, 29 Nov 2026 10:48:00 +0900"
-    },
     {
       "url": "https://www.kbmaeil.com/article/20261129500296",
       "title": "무기한 파업·1차 부결 위기 넘었다…포항시의회, 포스코 임금협상 타결...",
@@ -9005,6 +8898,16 @@
       "url": "https://www.joongdo.co.kr/web/view.php?key=20261211010004134",
       "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 마무리… 연 생산량 30% 확보",
       "date": "Sun, 13 Dec 2026 09:36:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261213500057",
+      "title": "동국제강 포항 CS공장 ‘안전개선명령’ 무색한 화재...한 달 멈춤에 25...",
+      "date": "Sun, 13 Dec 2026 10:16:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5",
+      "title": "경주 e-모빌리티 연구단지, 연구시설 3곳 운영… 미래차 편의안전 연구센터 건립 추진 - 경북매일",
+      "date": "Sun, 13 Dec 2026 01:48:00 GMT"
     }
   ],
   "brief_articles": [],
