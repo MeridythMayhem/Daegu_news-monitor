@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.gukjenews.com/news/articleView.html?idxno=3766633": "2026-11-29T19:07:34.882332+09:00",
-    "https://www.kbmaeil.com/article/20261129500420": "2026-11-29T19:07:34.882332+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": "2026-11-29T20:09:15.933237+09:00",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5": "2026-11-29T21:07:43.207529+09:00",
     "https://www.newsis.com/view/NISX20261129_0003887828": "2026-11-29T21:07:43.207529+09:00",
@@ -847,8 +845,6 @@
     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005179": "2026-12-13T19:09:49.206576+09:00"
   },
   "titles": {
-    "d80864762118f6ac0ed594a1c85fa7d58f1c49381e9237c7df65379e990a20e3": "2026-11-29T19:07:34.882332+09:00",
-    "a4ba0a05c0036af402b106bd9c5e903c20fc176f009418577832c7bdcce0c7f6": "2026-11-29T19:07:34.882332+09:00",
     "477eb0ff7d3c774f288397ccb83f94f6317436c51cdc112a14f141eadacef21f": "2026-11-29T20:09:15.933237+09:00",
     "2ae3a5835fc31be93197eb1098845b8928d06845752dfbb9a2d759c4f5164ad0": "2026-11-29T21:07:43.207529+09:00",
     "863f0232ad8c60e0c6f97136185ac3b6e669b94e90c565bc2821b89382264477": "2026-11-29T21:07:43.207529+09:00",
@@ -1701,75 +1697,10 @@
     "2026-12-10": 5,
     "2026-12-11": 15,
     "2026-12-12": 4,
-    "2026-12-13": 11
+    "2026-12-13": 14
   },
   "cursor": 0,
   "archive": {
-    "https://www.newscj.com/news/articleView.html?idxno=3456847": {
-      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무 임원 인사… AX·GX 강화",
-      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심의 2027년 정기인사와 조직개편을 단행했다. 주요 그룹사의 본부장급 이상 후속 인사는 회장 선임 절차가 끝난 뒤 이어갈 예정이다. 포스코 그룹은 11일 그룹 전략의...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3456847",
-      "date": "Fri, 11 Dec 2026 19:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=98411": {
-      "title": "포스코 광양제철소 노사, 광양사랑상품권 39억 원 구매…지역경제에 온...",
-      "summary": "박성현)와 포스코 광양제철소 노사가 9일 시청에서 상생 동참식을 열고 단체교섭 성과를 나눌... 신재호 포스코 노조 광양지부장은 \"4년간 포스코 지역상품권 구매 약 400억 원 중 광양사랑상품권이 약 200억 원\"이라며...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=98411",
-      "date": "Fri, 11 Dec 2026 19:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.s-journal.co.kr/news/articleView.html?idxno=46271": {
-      "title": "포스코 그룹, 차기 회장 선임 앞두고 실무진 재편… AX·GX 가속",
-      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원 중심 정기인사를 단행했다. 지주사와 주요 계열사 간 핵심... 포스코 그룹은 11일 이 같은 내용을 담은 2027년 정기 임원인사 및 조직개편을 단행했다고 밝혔다. 이번 인사...",
-      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46271",
-      "date": "Fri, 11 Dec 2026 19:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newscj.com/news/articleView.html?idxno=3456831": {
-      "title": "한수원, 기후위기發 복합재난 대응...에너지·환경기관 경계 허문다",
-      "summary": "한국수력원자력 은 지난 10일부터 이틀간 경주 코모도 호텔에서 기후에너지환경부, 산업통상부와 공동으로 '2026년도 하반기 재난안전관리 워크숍'을 개최했다고 밝혔다. 이번 워크숍은 물·환경·전력(기후부)과 석유·가스...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3456831",
-      "date": "Fri, 11 Dec 2026 19:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5": {
-      "title": "청도군, ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 - 신경북뉴스",
-      "summary": "청도군, ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 신경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5",
-      "date": "Fri, 11 Dec 2026 10:50:01 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.betanews.net/article/view/beta202612110140": {
       "title": "포스코 그룹, 차기 회장 선임 앞두고 정기인사…실무형·전문가 전진 배...",
       "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원과 분야별 전문가를 중심으로 경영진을 재정비했다. 인공지능(AI) 전환과 탄소중립 추진을 위한 조직개편도 병행했다. 포스코 그룹은 계열사 간 인재 교류와 전문성...",
@@ -2679,6 +2610,58 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3780587": {
+      "title": "안동소방서 김준연 화재조사관, ' 경북 화재 조사학술대회' 최우수상",
+      "summary": "경북 안동소방서가 '2026년 경상북도 화재 조사학술대회'에서 최우수상을 수상하며 내년 국제 화재 감식컨퍼런스 경북 대표 출전 자격을 얻었다. 2026년 경상북도 화재 조사학술대회 경북 소방본부는 12월 10일 영덕...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780587",
+      "date": "Sun, 13 Dec 2026 19:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/13/2026121350103.html": {
+      "title": "포항 대동 고 총동문회 제25대 허정 회장 취임···“모교 발전과 동문 화...",
+      "summary": "뉴데일리 박진호 기자 = 포항 대동 고등학교 총동문회가 제25대 허정(12회) 신임 회장 체제로 새롭게 출발했다.... 행사에는 박용선 포항시장과 김정재 국회의원, 김정규 동인교육재단 이사장, 김준철 대동 고 교장 등 내빈과...",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/13/2026121350103.html",
+      "date": "Sun, 13 Dec 2026 19:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://m.sports.naver.com/basketball/article/065/0000306140": {
+      "title": "[화보] 한국가스공사 , 부산에서 폭발적인 에너지 과시하며 KCC에 100-79로...",
+      "summary": "13일 부산사직체육관에서 열린 2026-2027 KCC 프로농구 부산 KCC와 대구 한국가스공사 의 경기, 한국가스공사 가 KCC에 100-79로 승리했다. 한국가스공사 이주영은 팀 내 최다인 23점을 올렸고 케베 알루마가 22점...",
+      "url": "https://m.sports.naver.com/basketball/article/065/0000306140",
+      "date": "Sun, 13 Dec 2026 19:39:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.rookie.co.kr/news/articleView.html?idxno=132373": {
+      "title": "'23점 대폭발' 한국가스공사 이주영 \"신인왕보다 팀 승리가 먼저\"",
+      "summary": "\"팀이 이기는 것이 우선이다.\" 대구 한국가스공사 페가수스는 13일 부산 사직체육관에서 열린 2026-2027 KCC 프로농구 정규리그 부산 KCC 이지스와의 경기에서 100-79로 이겼다. 이날 이주영은 23점 5리바운드 3어시스트를...",
+      "url": "http://www.rookie.co.kr/news/articleView.html?idxno=132373",
+      "date": "Sun, 13 Dec 2026 19:11:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {},
@@ -2686,11 +2669,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-13",
   "sent_articles": [
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516",
-      "title": "한수원, 체코 두코바니 원전 건설소 개소…2029년 착공 준비",
-      "date": "Sun, 29 Nov 2026 19:22:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5",
       "title": "경산 식품공장 화재…2층 건물 전소 : 사회 - 재경일보",
@@ -6910,7 +6888,7 @@
     "2026-12-10": 4,
     "2026-12-11": 11,
     "2026-12-12": 3,
-    "2026-12-13": 6
+    "2026-12-13": 7
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
