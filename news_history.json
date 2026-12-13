@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00",
     "https://www.kbmaeil.com/article/20261129500296": "2026-11-29T12:08:56.866193+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3766424": "2026-11-29T12:08:56.866193+09:00",
     "https://www.joongdo.co.kr/web/view.php?key=20261127010009811": "2026-11-29T13:09:33.380940+09:00",
@@ -848,10 +847,11 @@
     "https://sports.donga.com/region/article/all/20261213/135188618/1": "2026-12-13T09:08:28.757177+09:00",
     "https://www.joongdo.co.kr/web/view.php?key=20261211010004134": "2026-12-13T10:08:59.447412+09:00",
     "https://www.kbmaeil.com/article/20261213500057": "2026-12-13T11:09:09.077301+09:00",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5": "2026-12-13T11:09:09.077301+09:00"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5": "2026-12-13T11:09:09.077301+09:00",
+    "https://www.newscj.com/news/articleView.html?idxno=3457047": "2026-12-13T12:09:18.322558+09:00",
+    "https://www.kbmaeil.com/article/20261213500141": "2026-12-13T12:09:18.322558+09:00"
   },
   "titles": {
-    "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00",
     "b6ac55c15cb94e6fda4af68b8652eea4efccad52aef4a4b2cd4aaf48d75e3cd2": "2026-11-29T12:08:56.866193+09:00",
     "fac8a02f8e7e27e0ceab508e3b04b088a9dbfac7298f48f69fe5ea22c0bb04e8": "2026-11-29T12:08:56.866193+09:00",
     "038c7aa3629fc301c4f58ff70cc98731fff1565d134214a55c2dfef3e52a7a22": "2026-11-29T13:09:33.380940+09:00",
@@ -1699,7 +1699,9 @@
     "298f04ef71cbfddf3bc78c549200134acbcdff4e4651313051bdaf1ad9b86fa8": "2026-12-13T09:08:28.757177+09:00",
     "5e07271dc4e033cb670ddf32fccc10f895edc11ace4a86a10164e9e0f56cfc1f": "2026-12-13T10:08:59.447412+09:00",
     "c3b953aeb9c680ec0f71456a5152807ed8a8b05c38ab1052f7e7ce74e576da89": "2026-12-13T11:09:09.077301+09:00",
-    "7f00322af9202a484c9c6f499cd4dbf0db031eb3377075c3333a4f509435f297": "2026-12-13T11:09:09.077301+09:00"
+    "7f00322af9202a484c9c6f499cd4dbf0db031eb3377075c3333a4f509435f297": "2026-12-13T11:09:09.077301+09:00",
+    "2eec1b759a71763912aae12040b2f74367ca19db6a8ee52b718bad32e3e6c969": "2026-12-13T12:09:18.322558+09:00",
+    "f6482bc437e84c7648665e50beaf7f60d11b62f7fe920e5f3c36e39b75c864d2": "2026-12-13T12:09:18.322558+09:00"
   },
   "pending": {},
   "ai": {
@@ -1712,344 +1714,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://biz.chosun.com/industry/company/2026/12/11/ZEP5URL55BFW3LGW2ZMMC2H24U/": {
-      "title": "동국제강 포항 공장 서 화재 발생…소방 당국 “진화 중”",
-      "summary": "11일 오전 10시쯤 경북 포항시 남구의 동국제강 포항 공장 에서 화재 가 발생해 소방당국이 진화 작업을 벌이고 있다. 소방당국은 대응 1단계를 발령하고, 소방대원 40여 명과 장비 20여 대를 투입했다. 포항시는 공장 화재 로...",
-      "url": "https://biz.chosun.com/industry/company/2026/12/11/ZEP5URL55BFW3LGW2ZMMC2H24U/",
-      "date": "Fri, 11 Dec 2026 11:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://idsn.co.kr/news/view/1065580246169672": {
-      "title": "포항 동국제강 공장 화재 50분 만에 초진…인명피해 없어",
-      "summary": "▲ 경북 포항시 남구 대송면 동국제강 공장 에서 화재 가 발생했다.(사진= 연합뉴스 제공) 11일 오전 10시경 경북 포항시 남구 대송면 동국제강 공장 에서 화재 가 발생했다. 신고를 받고 출동한 소방당국은 연소 확대 가능성을...",
-      "url": "https://idsn.co.kr/news/view/1065580246169672",
-      "date": "Fri, 11 Dec 2026 11:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568085": {
-      "title": "포항 동국제강 공장 화재 …소방당국 진화 중",
-      "summary": "11일 오전 10시께 경북 포항시 남구 대송면 동국제강 공장 에서 불이 나 소방당국이 진화 작업을 벌이고 있다. 화재 발생 이후 포항시는 공장 에서 연기가 발생하고 있다며 차량 운행과 안전에 주의해 달라는 재난안전문자를...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568085",
-      "date": "Fri, 11 Dec 2026 11:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.newsis.com/view/NISX20261211_0003905229": {
-      "title": "동국제강 포항 공장 서 화재 …1시간여 만에 진화",
-      "summary": "동국제강 포항 공장 에서 발생한 화재 가 1시간여 만에 진화됐다. 11일 경북 소방본부에 따르면 이날 오전 9시59분께 포항시 남구 대송면 동국제강 포항 공장 에서 화재 가 발생했다. 이 화재 로 철골샌드위치패널 2층 1동과...",
-      "url": "https://www.newsis.com/view/NISX20261211_0003905229",
-      "date": "Fri, 11 Dec 2026 11:25:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.kmib.co.kr/article/20261211500154": {
-      "title": "동국제강 포항 공장 화재 …건물 1동 전소",
-      "summary": "경북 포항철강공단의 동국제강에서 화재 가 발생해 공장 건물 1동이 전소되고 내부 설비 등이 소실됐다. 인명 피해는 발생하지 않았다. 11일 경북 소방본부에 따르면 이날 오전 9시59분쯤 포항시 남구 대송면 송동리...",
-      "url": "https://www.kmib.co.kr/article/20261211500154",
-      "date": "Fri, 11 Dec 2026 11:23:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.pressian.com/pages/articles/2026121111194788134": {
-      "title": "동국제강 포항 공장 화재 …소방당국, 50여분 만에 초진",
-      "summary": "오전 9시 59분 신고 접수…대응 1단계 발령, 인명피해 없어 11일 오전 9시 59분께 경북 포항시 남구 대송면 송동리 동국제강 포항 공장 에서 화재 가 발생해 소방당국이 진화 작업을 벌였다. 포항남부소방서 등에 따르면...",
-      "url": "https://www.pressian.com/pages/articles/2026121111194788134",
-      "date": "Fri, 11 Dec 2026 11:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.yeongnam.com/web/view.php?key=20261211022536181": {
-      "title": "포항 대송면 공장 화재 오전 10시 50분 초진…소방 대응 1단계 발령",
-      "summary": "경북 포항시 남구 대송면 송동리의 한 공장 에서 화재 가 발생했다. 독자 제공 11일 오전 9시 59분쯤 경북 포항시 남구 대송면 송동리의 한 공장 에서 화재 가 발생했다.신고를 받은 소방당국은 오전 10시 4분께 현장에...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261211022536181",
-      "date": "Fri, 11 Dec 2026 11:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3779199": {
-      "title": "포항 대송면 송동리 공장 서 화재 발생…다량 연기 확산",
-      "summary": "경북 포항시 남구 대송면 송동리의 한 공장 에서 화재 가 발생해 다량의 연기가 피어오르고 있다. 포항시는 11일 재난안전문자를 통해 대송면 송동리 일대 공장 에서 화재 가 발생해 연기가 확산하고 있다고 밝혔다. 시는...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779199",
-      "date": "Fri, 11 Dec 2026 11:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6383760": {
-      "title": "포항철강공단 제강공장 화재 51분 만에 초진…대응 1단계 유지(종합)",
-      "summary": "신성훈 최창호 기자 = 11일 오전 9시 59분쯤 경북 포항 시 남구 대송면 송동리 철강공단 의 한 제강공장에서 원인을 알 수 없는 불이 났다. 소방 당국은 불길이 주변으로 번질 우려가 있다고 판단, 오전 10시 9분쯤 대응...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6383760",
-      "date": "Fri, 11 Dec 2026 11:03:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.cnbnews.com/news/articleView.html?idxno=1027749": {
-      "title": "대구 산업 재해 사고사망자 63% 감소, 소규모 공사장 집중관리",
-      "summary": "대구 시는 고용노동부 중대재해 예방사업 성과평가에서도 최고등급인 A등급을 받았다고 밝혔다. 시는 올해를 '추락사 제로화 추진 원년'으로 정하고 구·군, 대구 지방고용노동청, 한국산업안전보건공단과 추락사...",
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027749",
-      "date": "Fri, 11 Dec 2026 11:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=98665": {
-      "title": "경북 수출기업 81개사 '수출의 탑' 수상…지난해보다 20개사 늘어",
-      "summary": "올해 경북 수출액 450억 달러 전망…㈜화신 5억불탑 수상 수출 유공자 57명 포상… 포스코 김창수 실장... 포스코 김창수 실장은 수출 진흥에 기여한 공로로 철탑산업훈장을 수상했다. ㈜에스앤비인터내셔널 박석욱...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=98665",
-      "date": "Fri, 11 Dec 2026 11:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3779030": {
-      "title": "\"대외 악재 뚫은 경북 수출기업\"…81개사 '수출의 탑' 수상",
-      "summary": "정부포상에서는 포스코 김창수 실장이 철탑산업훈장을, ㈜에스앤비인터내셔널 박석욱 이사와 ㈜신독 정두현 부사장, ㈜ 에코프로 이노베이션 김윤태 사장이 산업포장을 받았다. ㈜영도벨벳 이충열 대표이사 등은...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779030",
-      "date": "Fri, 11 Dec 2026 11:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503342": {
-      "title": "수출 1조 달러 시대 주역 우뚝… 경북 81개 기업 '수출의 탑' 영예",
-      "summary": "◇ 포스코 김창수 실장 철탑산업훈장… 정부포상 17명·도지사 표창 38명 영예 수출 현장에서 땀 흘린 주역... 정부포상 부문에서는 \" 포스코 김창수 실장\"이 대한민국 철강 산업의 글로벌 경쟁력 제고에 기여한 공로로...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503342",
-      "date": "Fri, 11 Dec 2026 11:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbsm.net/news/view.php?idx=545565": {
-      "title": "무역의 날 경북 수출기업 81개사 ‘수출의 탑’ 수상",
-      "summary": "제63회 무역의 날을 맞아 포스코 김창수 실장이 철탑산업훈장을 받고 화신 등 경북 수출기업 81개사가 수출의 탑을 수상했다.경북도와 대구시, 한국무역협회는 10일 대구 호텔 인터불고에서 무역의 날 기념식을 열고...",
-      "url": "https://www.kbsm.net/news/view.php?idx=545565",
-      "date": "Fri, 11 Dec 2026 11:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094019": {
-      "title": "포스코 홀딩스 장인화, 7억6500만달러 호주 리튬광산 투자…자원 공급망...",
-      "summary": "포스코 홀딩스가 아르헨티나 리튬 염호에 이어 호주 우량 리튬광산을 확보하며 장인화 포스코 홀딩스 회장의 핵심자원 중심 성장 전략에 속도를 낸다. 포스코 홀딩스는 11일 호주 광산기업 미네랄리소스(Mineral...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094019",
-      "date": "Fri, 11 Dec 2026 12:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4449182": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분투자 완료…핵심광물 공급망 강화",
-      "summary": "워지나 광산[출처: 포스코 홀딩스] 포스코 홀딩스[005490]가 호주 리튬 광산 지분 인수를 마무리하고 글로벌 자원확보 시장에서 '우량자원 선제 확보' 전략을 앞세워 글로벌 리튬 자원 공급망을 강화했다. 포스코 홀딩스는...",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449182",
-      "date": "Fri, 11 Dec 2026 11:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kukinews.com/article/view/kuk202612110077?mtm_campaign=naver": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…‘워지나·마운트마리온...",
-      "summary": "기자 | 포스코 홀딩스가 호주 리튬광산 지분 인수를 완료하며 글로벌 자원확보 시장에서 ‘우량자원 선제확보’ 전략을 통한 국가대표 핵심자원 공급자로서 글로벌 리튬자원 공급망을 한층 강화했다. 포스코 홀딩스는...",
-      "url": "https://www.kukinews.com/article/view/kuk202612110077?mtm_campaign=naver",
-      "date": "Fri, 11 Dec 2026 11:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150136.html": {
-      "title": "포스코 홀딩스, 1조원 규모 호주 리튬광산 투자 완료 … 핵심광물 공급망...",
-      "summary": "뉴데일리 김서연 기자 = 포스코 홀딩스가 1조원 규모의 호주 리튬광산 지분 인수를 마무리했다. 이미... 포스코 홀딩스는 11일 호주 광산기업 미네랄리소스와의 리튬광산 지분 인수 절차를 완료했다고 밝혔다. 지난해 11월...",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150136.html",
-      "date": "Fri, 11 Dec 2026 11:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newspim.com/news/view/20261211000562": {
-      "title": "[종합] 포항 동국제강공장 냉각탑 화재 1시간여 만에 완진…인명피해 없...",
-      "summary": "11일 오전 경북 포항 시 남구 대송면 송동리 철강공단 내 동국제강 냉각탑(쿨링타워)에서 불이 나 1시간여 만에 꺼졌다. 이 불로 다행히 인명피해는 없었다. 소방당국에 따르면 이날 오전 9시 59분쯤 \"공장에서 불이 났다...",
-      "url": "https://www.newspim.com/news/view/20261211000562",
-      "date": "Fri, 11 Dec 2026 12:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.hani.co.kr/arti/sports/basketball/1291579.html": {
-      "title": "신인 이주영, 한국가스공사 분위기를 바꾸다",
-      "summary": "대구 한국가스공사 (공동 3위)가 이주영(22)의 활약으로 3연승을 달렸다. 이주영은 지난 11월 드래프트에서 1라운드 5순위로 한국가스공사 유니폼을 입었다. 예상보다 낮은 순위로 지명되어 스스로 자존심도 상했을...",
-      "url": "https://www.hani.co.kr/arti/sports/basketball/1291579.html",
-      "date": "Fri, 11 Dec 2026 11:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GNjVZYks5dFVtN0dYMzZ1NWp0NWdDQVkwY2dTYndLNkpHZmFuckJqRFNGY0hFaDZXREc5Vjk2ODJ6VE1yUjRmaDNobHJ5WF9UMTVvU2JnaElaM3lHZldPQmkzQVI1Qk1aRVRlU1lsMmVRSVk?oc=5": {
-      "title": "포항 동국제강 공장 화재 1시간여 만에 진화 - 스페셜타임스",
-      "summary": "포항 동국제강 공장 화재 1시간여 만에 진화 스페셜타임스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GNjVZYks5dFVtN0dYMzZ1NWp0NWdDQVkwY2dTYndLNkpHZmFuckJqRFNGY0hFaDZXREc5Vjk2ODJ6VE1yUjRmaDNobHJ5WF9UMTVvU2JnaElaM3lHZldPQmkzQVI1Qk1aRVRlU1lsMmVRSVk?oc=5",
-      "date": "Fri, 11 Dec 2026 02:37:21 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vRGg0NVpUX2I5aUVXMnVybnRTd0RtXzM5XzNOZ3VSRUswcEpVR0NUWFFFcmF4UFFDeXRhTWt1UFNkU3U4N0ttMlA4emZJekszVnNLdkRQcXBXUE5T?oc=5": {
-      "title": "[종합] 포항 동국제강공장 냉각탑 화재 1시간여 만에 완진…인명피해 없어 - 뉴스핌",
-      "summary": "[종합] 포항 동국제강공장 냉각탑 화재 1시간여 만에 완진…인명피해 없어 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vRGg0NVpUX2I5aUVXMnVybnRTd0RtXzM5XzNOZ3VSRUswcEpVR0NUWFFFcmF4UFFDeXRhTWt1UFNkU3U4N0ttMlA4emZJekszVnNLdkRQcXBXUE5T?oc=5",
-      "date": "Fri, 11 Dec 2026 03:00:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZlVqQW1JOXFFWHRhMTkxVGFPenkzLVR3NDRlenBSNWRQLTBzbmw0TEJ0RWxaXzZBU3AwMkJ0RmsxekI5YlRtMjJ1YkFFaXo3US1aUWFPNTA?oc=5": {
-      "title": "동국제강 포항공장서 화재⋯포항시 재난안전문자 발송 - 경북신문",
-      "summary": "동국제강 포항공장서 화재⋯포항시 재난안전문자 발송 경북신문",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZlVqQW1JOXFFWHRhMTkxVGFPenkzLVR3NDRlenBSNWRQLTBzbmw0TEJ0RWxaXzZBU3AwMkJ0RmsxekI5YlRtMjJ1YkFFaXo3US1aUWFPNTA?oc=5",
-      "date": "Fri, 11 Dec 2026 02:06:45 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41NmIzX1FJc20tSU5YRDB3RXZiSThOQldWenlvTHcwamt1MWQ4LUE5UGk2TmhRMXhmV2pDNDhoSmR0LWxkS3NrM1NPdw?oc=5": {
-      "title": "동국제강 포항공장 화재로 연기 발생…진화 중 - 재경일보",
-      "summary": "동국제강 포항공장 화재로 연기 발생…진화 중 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41NmIzX1FJc20tSU5YRDB3RXZiSThOQldWenlvTHcwamt1MWQ4LUE5UGk2TmhRMXhmV2pDNDhoSmR0LWxkS3NrM1NPdw?oc=5",
-      "date": "Fri, 11 Dec 2026 02:19:40 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQUtUQ3AyVy1jd3ozdFNPN0ktVlNwWnJyVkJER0VXQTkwdGJUdVVRTTF5ZmhZR2ZBaTdRWEpVbkhPV2V4MGQ4b0c5aS1ZZ1FKYjY4RlNxOGhZM3hwVFlDeGdoclJjZF90cTVBYnpCTWxDQ2M?oc=5": {
-      "title": "동국제강 포항공장 화재, 약 50분 만에 초진 - 스페셜타임스",
-      "summary": "동국제강 포항공장 화재, 약 50분 만에 초진 스페셜타임스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQUtUQ3AyVy1jd3ozdFNPN0ktVlNwWnJyVkJER0VXQTkwdGJUdVVRTTF5ZmhZR2ZBaTdRWEpVbkhPV2V4MGQ4b0c5aS1ZZ1FKYjY4RlNxOGhZM3hwVFlDeGdoclJjZF90cTVBYnpCTWxDQ2M?oc=5",
-      "date": "Fri, 11 Dec 2026 02:17:21 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PQm1vUHU5R3dzaTRUTmJmMlFYZXAwZWtfb1d6aW9HOTlLakRQSk9iLV9XQUtkYzNzUVduTnJKZl84WXJiUlNielVyaw?oc=5": {
-      "title": "동국제강 포항공장 화재, 소방 대응 1단계 발령 후 진화 - 재경일보",
-      "summary": "동국제강 포항공장 화재, 소방 대응 1단계 발령 후 진화 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PQm1vUHU5R3dzaTRUTmJmMlFYZXAwZWtfb1d6aW9HOTlLakRQSk9iLV9XQUtkYzNzUVduTnJKZl84WXJiUlNielVyaw?oc=5",
-      "date": "Fri, 11 Dec 2026 02:35:20 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.wikitree.co.kr/articles/1182419": {
       "title": "동국제강포항 공장 화재 '완진'...인명피해 없어",
       "summary": "[포항=위키트리]이창형 기자=포항시 대송면 송동리 동국제강포항 공장 에서 11일 오전 발생한 화재 가 1시간여만에 진화됐다. 화재 로 인근에 연기가 가득 차면서 포항시는 시민들에게 재난안전문자를 보내기도 했다. 경북 ...",
@@ -4662,6 +4326,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261213500141": {
+      "title": "안동시, 풍산 의료폐기물 처리시설 행정소송 항소심도 승소",
+      "summary": "이에 불복한 사업자는 행정심판을 청구 했으나 2024년 7월 29일 안동시의 처분이 유지됐다. 이후 대구 지방법원... 여러분께 감사 드린다”며 “앞으로도 환경과 시민의 삶에 영향을 미치는 사안을 신중하게 검토하겠다”고...",
+      "url": "https://www.kbmaeil.com/article/20261213500141",
+      "date": "Sun, 13 Dec 2026 11:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newscj.com/news/articleView.html?idxno=3457047": {
+      "title": "포스코 차기 회장 선임 절차 돌입… 장인화 연임이냐 새 리더십이냐",
+      "summary": "포스코 그룹이 차기 회장 선임 절차에 들어간다. 장인화 회장이 철강과 전략자원, 에너지자원을 축으로 한... 13일 재계에 따르면 포스코 홀딩스는 오는 16일 임시이사회를 열고 독립이사 7명으로 구성된 회장후보추천위원회...",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3457047",
+      "date": "Sun, 13 Dec 2026 11:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {},
@@ -4669,16 +4359,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-13",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261129500296",
-      "title": "무기한 파업·1차 부결 위기 넘었다…포항시의회, 포스코 임금협상 타결...",
-      "date": "Sun, 29 Nov 2026 11:40:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766424",
-      "title": "현대엔지니어링, 발전사업 2조2840억원 잇단 수주…용인·호남 건설",
-      "date": "Sun, 29 Nov 2026 11:10:00 +0900"
-    },
     {
       "url": "https://www.joongdo.co.kr/web/view.php?key=20261127010009811",
       "title": "포항 바이오매스 화력발전소, 영일만3산단 건립 길 열릴까?… 市, 변경계...",
@@ -8908,6 +8588,16 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5",
       "title": "경주 e-모빌리티 연구단지, 연구시설 3곳 운영… 미래차 편의안전 연구센터 건립 추진 - 경북매일",
       "date": "Sun, 13 Dec 2026 01:48:00 GMT"
+    },
+    {
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3457047",
+      "title": "포스코 차기 회장 선임 절차 돌입… 장인화 연임이냐 새 리더십이냐",
+      "date": "Sun, 13 Dec 2026 11:20:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261213500141",
+      "title": "안동시, 풍산 의료폐기물 처리시설 행정소송 항소심도 승소",
+      "date": "Sun, 13 Dec 2026 11:16:00 +0900"
     }
   ],
   "brief_articles": [],
