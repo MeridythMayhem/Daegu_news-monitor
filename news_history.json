@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.joongdo.co.kr/web/view.php?key=20261127010009811": "2026-11-29T13:09:33.380940+09:00",
-    "https://www.joongdo.co.kr/web/view.php?key=20261128010009918": "2026-11-29T13:09:33.380940+09:00",
     "http://www.inews24.com/view/2031555": "2026-11-29T14:08:51.713203+09:00",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82SUNyRXVEWXZmZzFITE1rUjEwZEtfckUtZDJnRGVBcFZTcVFiR0F2bFpVZGJtVEpoT0RpclNSUVBMdk1LXzh6MXZyX2k?oc=5": "2026-11-29T14:08:51.713203+09:00",
     "https://sports.donga.com/region/article/all/20261129/135109076/1": "2026-11-29T14:08:51.713203+09:00",
@@ -851,11 +849,11 @@
     "https://www.imaeil.com/page/view/2026121111591526431": "2026-12-13T13:09:58.153570+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=733490": "2026-12-13T13:09:58.153570+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=733494": "2026-12-13T13:09:58.153570+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094407": "2026-12-13T13:09:58.153570+09:00"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094407": "2026-12-13T13:09:58.153570+09:00",
+    "https://www.m-i.kr/news/articleView.html?idxno=2030352": "2026-12-13T14:09:24.422852+09:00",
+    "https://www.imaeil.com/page/view/2026121309561924186": "2026-12-13T14:09:24.422852+09:00"
   },
   "titles": {
-    "038c7aa3629fc301c4f58ff70cc98731fff1565d134214a55c2dfef3e52a7a22": "2026-11-29T13:09:33.380940+09:00",
-    "b894537f418aa9ddb1d4df395a27bf5b7600fb91c8becd4d36aba715f3ecd870": "2026-11-29T13:09:33.380940+09:00",
     "9f30215e3ff062b85e67e364578fb828cf3b6ab8e754d43876a24695cdd0c833": "2026-11-29T14:08:51.713203+09:00",
     "4f8fb38e0816aadc501fd81535bc0b859099c0c21c6166f5d79ef30ad7e6e1c4": "2026-11-29T14:08:51.713203+09:00",
     "3093205e12e270aba5a0b809802c42b1d24ac1f7a080c178e084ed5783cd6c2f": "2026-11-29T14:08:51.713203+09:00",
@@ -1705,7 +1703,9 @@
     "407877a396e4e0722ca7b40ad8dc4f1ce8fd739d605b05487a84ff8dae9bc002": "2026-12-13T13:09:58.153570+09:00",
     "c75ad049c20bd2c3a461255350bc2276e293657855d8ea885672c129f6a81e2b": "2026-12-13T13:09:58.153570+09:00",
     "52c674ad471cddacf3d03250cbaaed76eaae101daaad0b214c4ce78a1b44fc78": "2026-12-13T13:09:58.153570+09:00",
-    "97f104c52f9181107fbfa7058c0d7e2c918bf82ea406f6e094673d7cc8ba3eb2": "2026-12-13T13:09:58.153570+09:00"
+    "97f104c52f9181107fbfa7058c0d7e2c918bf82ea406f6e094673d7cc8ba3eb2": "2026-12-13T13:09:58.153570+09:00",
+    "f65160009b507e43e43e7ce275a99d2ab4b21023334701a916aebc2187cf7dc2": "2026-12-13T14:09:24.422852+09:00",
+    "ec8bbc6e14e239d49a1a6f62b6130dec88f7a8f38e6f1d27eff2eabaf2c8d1b6": "2026-12-13T14:09:24.422852+09:00"
   },
   "pending": {},
   "ai": {
@@ -1715,218 +1715,10 @@
     "2026-12-10": 5,
     "2026-12-11": 15,
     "2026-12-12": 4,
-    "2026-12-13": 2
+    "2026-12-13": 4
   },
   "cursor": 0,
   "archive": {
-    "https://www.newspost.kr/news/articleView.html?idxno=228385": {
-      "title": "권준희 iM투자파트너스 대표, 대통령 표창 이어 대구 시장 표창",
-      "summary": "지역 창업기관과 업무협약( MOU )을 체결해 청년 창업기업 발굴과 투자를 연계하고 있으며, 대구 창조경제혁신센터와 대구 테크노파크, DGIST 등과도 협력 관계를 구축했다. DGIST 교원창업 멘토 활동 등 스타트업 보육과...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=228385",
-      "date": "Fri, 11 Dec 2026 13:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003158": {
-      "title": "동국제강 포항 공장 서 화재 … 1시간여 만에 완진",
-      "summary": "11일 오전 10시쯤 경북 포항시 남구 동국제강 포항 공장 에서 화재 가 발생해 소방당국이 진화에 나섰다. 소방 당국은 신고를 받고 대응 1단계를 발령하고 소방대원 40여명과 장비 20여대를 투입했다. 화재 발생 50여분 만에...",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003158",
-      "date": "Fri, 11 Dec 2026 13:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://www.breaknews.com/1259071": {
-      "title": "동국제강 포항 공장 화재 …건물 1동 전소·인명피해 없어",
-      "summary": "11일 경북 포항철강공단 내 동국제강 포항 공장 에서 화재 가 발생해 공장 건물 1동과... of the fire and the full extent of the property damage. 원본 기사 보기:브레이크뉴스 대구 경북",
-      "url": "http://www.breaknews.com/1259071",
-      "date": "Fri, 11 Dec 2026 13:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.ytn.co.kr/_ln/0115_202612111308546081": {
-      "title": "동국제강 포항 공장 화재 로 한때 대응 1단계...1시간 만에 꺼져",
-      "summary": "오늘(11일) 오전 10시쯤 경북 포항시 대송면에 있는 동국제강 포항 공장 에서 불이 났습니다. 소방당국은 한때 담당 소방서 인력과 장비를 모두 동원하는 대응 1단계를 내리고 진화작업을 벌여 1시간 만에 불을 모두...",
-      "url": "https://www.ytn.co.kr/_ln/0115_202612111308546081",
-      "date": "Fri, 11 Dec 2026 13:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.news2day.co.kr/article/20261211500164": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…약 1조원 투자",
-      "summary": "선점 포스코 홀딩스가 지난 4월 30일 호주 퍼스에서 미네랄리소스社와 7억 6,500만 달러 규모의 리튬광산 투자 계약을 체결했다.(왼쪽부터) 미네랄리소스 크리스 엘리슨(Chris Ellison) CEO, 포스코 홀딩스 이주태 사장....",
-      "url": "https://www.news2day.co.kr/article/20261211500164",
-      "date": "Fri, 11 Dec 2026 13:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.s-journal.co.kr/news/articleView.html?idxno=46248": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료… 장기 원료 구매권 확보",
-      "summary": "포스코 홀딩스가 호주에서 상업생산 중인 리튬광산에 투자해 장기 원료 구매권을 확보했다. 아르헨티나 염호에 더해 호주 광산 지분을 추가로 취득하면서 리튬 원료 조달 기반을 넓혔다. 포스코 홀딩스는 호주...",
-      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46248",
-      "date": "Fri, 11 Dec 2026 13:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.segye.com/newsView/20261211508687?OutUrl=naver": {
-      "title": "‘리튬 영토’ 넓히는 포스코 …호주 핵심 광산 2곳 지분 인수 완료",
-      "summary": "7억6500만달러 투자해 간접지분 15%씩 확보 ‘염수·광석’ 아우르는 리튬 포트폴리오 완성 포스코 홀딩스가 호주 우량 리튬광산 지분 인수 절차를 마무리하며 글로벌 핵심광물 공급망 강화에 나섰다. 포스코 홀딩스는...",
-      "url": "https://www.segye.com/newsView/20261211508687?OutUrl=naver",
-      "date": "Fri, 11 Dec 2026 13:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "http://www.efnews.co.kr/news/articleView.html?idxno=134712": {
-      "title": "포스코 홀딩스, 濠 리튬광산 지분투자 완료… 글로벌 핵심광물 공급망 강...",
-      "summary": "포스코 홀딩스가 지난 4월 30일 호주 퍼스에서 미네랄리소스社와 7억 6,500만 달러 규모의 리튬광산 투자 계약을 체결했다. 미네랄리소스 크리스 엘리슨(Chris Ellison) CEO, 포스코 홀딩스 이주태 사장 (사진= 포스코 홀딩스)...",
-      "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134712",
-      "date": "Fri, 11 Dec 2026 13:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724092": {
-      "title": "포스코 홀딩스, 1.1조 호주 리튬광산 인수···내년 실적 시험대",
-      "summary": "포스코 홀딩스가 약 1조1000억원을 투입한 호주 리튬광산 지분 투자를 최종 완료했다. 지난해 11월 투자 합의... 포스코 홀딩스는 호주 광산기업 미네랄리소스(Mineral Resources)와 설립한 중간지주사 지분 30% 인수 절차를...",
-      "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724092",
-      "date": "Fri, 11 Dec 2026 13:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsis.com/view/NISX20261211_0003905278": {
-      "title": "장인화號 포스코 홀딩스, 호주 리튬광산 지분 인수 완료…\"우량자원 확보...",
-      "summary": "포스코 홀딩스가 호주 리튬 광산 지분 투자를 결정한 지 1년 만에 지분 인수를 완료하며 우량 자원을 지속 확보하고 있다. 장인화 포스코 그룹 회장이 중점 추진해 온 트리플 코어를 바탕으로 우량 자원의 선제적 확보...",
-      "url": "https://www.newsis.com/view/NISX20261211_0003905278",
-      "date": "Fri, 11 Dec 2026 13:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.etnews.com/20261211000225": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분투자 완료…“핵심광물 공급망 강화”",
-      "summary": "포스코 홀딩스가 호주 리튬광산 지분 인수를 완료했다. 지난해 11월 투자 결정 이후 약 1년 만이다. 포스코 홀딩스는 호주 광산기업 미네랄리소스와의 리튬광산 지분 인수 절차를 완료했다고 11일 밝혔다. 포스코 홀딩스는...",
-      "url": "https://www.etnews.com/20261211000225",
-      "date": "Fri, 11 Dec 2026 13:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.finomy.com/news/articleView.html?idxno=269674": {
-      "title": "포스코 홀딩스, 호주 리튬광산 투자 완료···정광 장기 구매권 확보",
-      "summary": "현대경제신문 박희민 기자 | 포스코 홀딩스가 호주 리튬광산 두 곳의 지분 인수를 마치며 리튬 원료 공급망을 넓혔다. 11일 포스코 홀딩스에 따르면 회사는 약 7억6500만 달러를 투자해 호주 광산기업 미네랄리소스와...",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=269674",
-      "date": "Fri, 11 Dec 2026 13:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513348": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…7억6500만달러 투자",
-      "summary": "포스코 홀딩스가 미네랄리소스와 7억6500만 달러 규모의 리튬광산 투자 계약을 체결했다. 포스코 홀딩스가 약 7억6500만달러를 투자해 호주 주요 리튬광산 2곳의 지분 인수를 완료했다. 이미 상업생산 중인 광산의 지분과...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513348",
-      "date": "Fri, 11 Dec 2026 13:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=02660086645677536&mediaCodeNo=257": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…\"리튬 공급망 강화\"",
-      "summary": "워지나 광산 전경 (사진= 포스코 홀딩스) 포스코 홀딩스가 호주 리튬광산 지분 인수를 마무리하며 글로벌 핵심광물 공급망 강화에 나섰다. 포스코 홀딩스는 호주 광산기업 미네랄리소스와의 리튬광산 지분 인수 절차를...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02660086645677536&mediaCodeNo=257",
-      "date": "Fri, 11 Dec 2026 13:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "http://www.srtimes.kr/news/articleView.html?idxno=220088": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수…'염수·광석' 포트폴리오 완성",
-      "summary": "포스코 홀딩스가 호주 대표 우량 리튬광산에 대한 지분 인수 절차를 마무리하며 글로벌 핵심광물 공급망을... 포스코 홀딩스는 지난해 11월 투자 결정 이후 약 1년 만인 11일 호주 광산기업 미네랄리소스와 리튬광산 지분...",
-      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220088",
-      "date": "Fri, 11 Dec 2026 13:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BQ0xlT193b0xITmE4NnlKTG8wR3BCSmJDVjc4RWpXVko5V1h1QmVia1gzWjZCUXBxSlBXM2dPSEhqSG9pWXZad1otYlFxaFlRX29mbTVVcW1wTER2U3I3MlJkcVVoUQ?oc=5": {
-      "title": "포항시, G-토큰 인프라 구축을 위한 업무협약…지역경제 활성화 모색 - 데일리대구경북뉴스",
-      "summary": "포항시, G-토큰 인프라 구축을 위한 업무협약…지역경제 활성화 모색 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BQ0xlT193b0xITmE4NnlKTG8wR3BCSmJDVjc4RWpXVko5V1h1QmVia1gzWjZCUXBxSlBXM2dPSEhqSG9pWXZad1otYlFxaFlRX29mbTVVcW1wTER2U3I3MlJkcVVoUQ?oc=5",
-      "date": "Fri, 11 Dec 2026 04:58:04 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.joongangenews.com/news/articleView.html?idxno=570572": {
       "title": "iM투자파트너스, 대구 시장 표창…올해 신설 유공 첫 수상사",
       "summary": "대구 ·경북 지역기업에 꾸준히 투자하고 지역 창업 유관기관과 업무협약( MOU )을 맺어 청년 기업 발굴과 투자를 연계하고 있으며, 대구 창조경제혁신센터· 대구 테크노파크·DGIST 교원창업 멘토 활동 등 지역 스타트업...",
@@ -4318,6 +4110,45 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026121309561924186": {
+      "title": "경북 수출기업 81곳 '수출의 탑'… 전년보다 32.8%↑",
+      "summary": "㈜에스앤비인터내셔널 박석욱 이사와 ㈜신독 정두현 부사장, ㈜ 에코프로 이노베이션 김윤태 사장은 산업포장을 수상했다. ㈜영도벨벳 이충열 대표이사 등은 대통령표창을 받았다. 수출 진흥 우수 시군에는 상주시와...",
+      "url": "https://www.imaeil.com/page/view/2026121309561924186",
+      "date": "Sun, 13 Dec 2026 13:51:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2030352": {
+      "title": "포스코 차기 회장 인선 본격화…투자·인사 방향 시험대",
+      "summary": "매일일보 = 이강민 기자 | 포스코 그룹이 주요 보직 인사를 차기 회장 선출 뒤로 넘기면서 새 경영진의... 13일 재계에 따르면 차기 회장 선출 기구의 출범이 오는 16일 포스코 홀딩스 임시이사회에서 결정될 전망이다....",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030352",
+      "date": "Sun, 13 Dec 2026 13:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBVMktLWExSZUZJVFRpSXNHME9QeGo3V1puX0JuSUVFU21OX004d1ZMc1ByQ1Z1QkhxT2p2WHlKUDZyWXBnRC13cDNCczRmS0RiaWlIVFBZTTNQb1NsMnN2STVvNWVvamwtV3J6QXlqMU40dw?oc=5": {
+      "title": "경북도소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서도 학술대회 최우수상, 국제무대 경북 대표로 - 웹이코노미",
+      "summary": "경북도소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서도 학술대회 최우수상, 국제무대 경북 대표로 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVMktLWExSZUZJVFRpSXNHME9QeGo3V1puX0JuSUVFU21OX004d1ZMc1ByQ1Z1QkhxT2p2WHlKUDZyWXBnRC13cDNCczRmS0RiaWlIVFBZTTNQb1NsMnN2STVvNWVvamwtV3J6QXlqMU40dw?oc=5",
+      "date": "Sun, 13 Dec 2026 04:19:13 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {},
@@ -4325,26 +4156,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-13",
   "sent_articles": [
-    {
-      "url": "http://www.inews24.com/view/2031555",
-      "title": "경북 교육청, 281억 투입 메이커교육관 이전 건립 …미래 창의융합교육 거...",
-      "date": "Sun, 29 Nov 2026 13:49:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82SUNyRXVEWXZmZzFITE1rUjEwZEtfckUtZDJnRGVBcFZTcVFiR0F2bFpVZGJtVEpoT0RpclNSUVBMdk1LXzh6MXZyX2k?oc=5",
-      "title": "경북교육청, 281억 투입 메이커교육관 이전 건립…미래 창의융합교육 거점 만든다 - 아이뉴스24",
-      "date": "Sun, 29 Nov 2026 04:48:26 GMT"
-    },
-    {
-      "url": "https://sports.donga.com/region/article/all/20261129/135109076/1",
-      "title": "포항시의회, 포스코 임금협상 타결 환영…“지역경제 활력 기대”",
-      "date": "Sun, 29 Nov 2026 13:24:00 +0900"
-    },
-    {
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316489",
-      "title": "포스코 퓨처엠 노조, 본사 앞 출퇴근 농성 돌입… \"임금 보전 약속 이행...",
-      "date": "Sun, 29 Nov 2026 13:16:00 +0900"
-    },
     {
       "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749539",
       "title": "포스코 노사 상생 결단에 포항시의회 '환영' 입장 내… \"지역경제 재도...",
@@ -8574,6 +8385,16 @@
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094407",
       "title": "크레텍 최영수 회장, 대구 중구새마을회관 건립 기금 1억원 기탁",
       "date": "Sun, 13 Dec 2026 12:18:00 +0900"
+    },
+    {
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030352",
+      "title": "포스코 차기 회장 인선 본격화…투자·인사 방향 시험대",
+      "date": "Sun, 13 Dec 2026 13:22:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026121309561924186",
+      "title": "경북 수출기업 81곳 '수출의 탑'… 전년보다 32.8%↑",
+      "date": "Sun, 13 Dec 2026 13:51:00 +0900"
     }
   ],
   "brief_articles": [],
@@ -8584,7 +8405,7 @@
     "2026-12-10": 4,
     "2026-12-11": 11,
     "2026-12-12": 3,
-    "2026-12-13": 1
+    "2026-12-13": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
