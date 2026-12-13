@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092516": "2026-11-29T20:09:15.933237+09:00",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5": "2026-11-29T21:07:43.207529+09:00",
     "https://www.newsis.com/view/NISX20261129_0003887828": "2026-11-29T21:07:43.207529+09:00",
     "https://www.newspim.com/news/view/20261129000158": "2026-11-29T21:07:43.207529+09:00",
@@ -845,7 +844,6 @@
     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005179": "2026-12-13T19:09:49.206576+09:00"
   },
   "titles": {
-    "477eb0ff7d3c774f288397ccb83f94f6317436c51cdc112a14f141eadacef21f": "2026-11-29T20:09:15.933237+09:00",
     "2ae3a5835fc31be93197eb1098845b8928d06845752dfbb9a2d759c4f5164ad0": "2026-11-29T21:07:43.207529+09:00",
     "863f0232ad8c60e0c6f97136185ac3b6e669b94e90c565bc2821b89382264477": "2026-11-29T21:07:43.207529+09:00",
     "ebdd9874b10456549572e5ea2a02ec38baa7fd853dab09b5c26b373feafba4b9": "2026-11-29T21:07:43.207529+09:00",
@@ -1697,36 +1695,10 @@
     "2026-12-10": 5,
     "2026-12-11": 15,
     "2026-12-12": 4,
-    "2026-12-13": 14
+    "2026-12-13": 15
   },
   "cursor": 0,
   "archive": {
-    "https://www.betanews.net/article/view/beta202612110140": {
-      "title": "포스코 그룹, 차기 회장 선임 앞두고 정기인사…실무형·전문가 전진 배...",
-      "summary": "포스코 그룹이 차기 회장 선임을 앞두고 실무 임원과 분야별 전문가를 중심으로 경영진을 재정비했다. 인공지능(AI) 전환과 탄소중립 추진을 위한 조직개편도 병행했다. 포스코 그룹은 계열사 간 인재 교류와 전문성...",
-      "url": "https://www.betanews.net/article/view/beta202612110140",
-      "date": "Fri, 11 Dec 2026 20:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5": {
-      "title": "경찰은 김천버스 보조금 비리 의혹을 성역 없이 수사하라! - 평화뉴스",
-      "summary": "경찰은 김천버스 보조금 비리 의혹을 성역 없이 수사하라! 평화뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5",
-      "date": "Fri, 11 Dec 2026 11:04:09 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "기업 비리 의혹",
-      "priority": 100,
-      "filter_version": 18
-    },
     "http://andongmbc.co.kr/adboard/NewsView86212": {
       "title": "문경 지역밀착형 공공임대주택 착공..\"공급 확대할 것\"",
       "summary": "문경시와 경상북도, 경북 개발공사가 추진하는 지역밀착형 공공임대주택사업이 착공했습니다. 공공임대주택은 점촌동 부지에 지하 1층, 지상 15층, 총 48세대 규모로 내년까지 건립 될 예정입니다. 문경시는 이...",
@@ -2662,6 +2634,19 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.ksmnews.co.kr/news/view.php?idx=633300": {
+      "title": "포항 대동 고 총동문회, 제25대 허정 신임 회장 취임… “모교 발전과 동...",
+      "summary": "포항 대동 고등학교 총동문회가 제25대 허정(12회) 신임 회장을 필두로 새로운 도약의 닻을 올렸다. 총동문회는... 헌신한 대동 고 출신 인사들의 발자취를 기리며 의미를 더했다. 1981년 출범한 포항 대동 고 총동문회는...",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=633300",
+      "date": "Sun, 13 Dec 2026 20:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {},
@@ -2669,21 +2654,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-13",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ccy1pWDFoaXJkYmtqMk53ZWhpRGxtVUI4ZVFRZjhsNktNNldaSlZUemktN2FKUV9uMGFJUVZMeGlPX21nY0hmSWJiYw?oc=5",
-      "title": "경산 식품공장 화재…2층 건물 전소 : 사회 - 재경일보",
-      "date": "Sun, 29 Nov 2026 11:53:40 GMT"
-    },
-    {
-      "url": "https://www.newsis.com/view/NISX20261129_0003887828",
-      "title": "경산 식품가공 공장 서 화재 …건물 1동 전소",
-      "date": "Sun, 29 Nov 2026 20:23:00 +0900"
-    },
-    {
-      "url": "https://www.newspim.com/news/view/20261129000158",
-      "title": "경산 식품가공공장서 화재 진화 중....현재까지 인명피해 없어",
-      "date": "Sun, 29 Nov 2026 20:06:00 +0900"
-    },
     {
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566769",
       "title": "경북 교육청, 메이커교육관 이전 건립 본격화",
@@ -6888,7 +6858,7 @@
     "2026-12-10": 4,
     "2026-12-11": 11,
     "2026-12-12": 3,
-    "2026-12-13": 7
+    "2026-12-13": 8
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
