@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566769": "2026-11-29T22:09:53.633027+09:00",
     "https://www.mt.co.kr/stock/2026/11/30/2026113008593747571": "2026-11-30T09:09:45.337402+09:00",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5b0tUSVVqZlFYa184SUlZeXRsMi1Qa2NqX3F4R3BHODlpOGpTVy01TlJ6ajhBRl9pdEdjLTl1WFlnR0VtUDQ0SkNTc2NPN3pZWnB0T2swUnktZU1ZcGFN?oc=5": "2026-11-30T09:09:45.337402+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257": "2026-11-30T09:09:45.337402+09:00",
@@ -842,7 +841,6 @@
     "https://www.idaegu.co.kr/news/articleView.html?idxno=568216": "2026-12-13T22:10:19.868782+09:00"
   },
   "titles": {
-    "e1d5ea21f80bd2d8ee51721c08ea0fec7392ab06d29f073e236d79e90814b51d": "2026-11-29T22:09:53.633027+09:00",
     "1eccc0b6cd0894a1ef63d1e638a7d4cee8cdd8dc316e03ec6f357d3d9ba80d8a": "2026-11-30T09:09:45.337402+09:00",
     "6aeddec1dc2ea61a41de3d31019d1b3599740693bd08c1d1509077d02293f243": "2026-11-30T09:09:45.337402+09:00",
     "5cb77e9c6b6fee99c98b94514379d1b75813035ea7ad93d4e5d42eed94010947": "2026-11-30T09:09:45.337402+09:00",
@@ -1695,19 +1693,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWlKMExCN1JhN2RZcTZ0b1U4TmlLU2E0czdyMzZWVDRLRGU3cGNHa1RlbHNaZXNjM2xxUlJWbjBYS24xTkN2b3VIblN5bUdYRlQtc2dIT21JSHJKZ0dnbzJjTHQ3U0k5aFVrNm55ZVdDbDRWMnR4T3hDVjFQX1FwdEE4V3RUc2xuczVYbExuWlljcHV1aE02M2g3MWwzVFNxN1Q4S19MVDFDRVlZVWlULVVSNTA2TDlXeXF3cU5Ndw?oc=5": {
-      "title": "POSCO Holdings Inc. Files Revision to Disclosure on Acquisition of Shares or Investment Certificates of Other Corporation - Nasdaq",
-      "summary": "POSCO Holdings Inc. Files Revision to Disclosure on Acquisition of Shares or Investment Certificates of Other Corporation Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWlKMExCN1JhN2RZcTZ0b1U4TmlLU2E0czdyMzZWVDRLRGU3cGNHa1RlbHNaZXNjM2xxUlJWbjBYS24xTkN2b3VIblN5bUdYRlQtc2dIT21JSHJKZ0dnbzJjTHQ3U0k5aFVrNm55ZVdDbDRWMnR4T3hDVjFQX1FwdEE4V3RUc2xuczVYbExuWlljcHV1aE02M2g3MWwzVFNxN1Q4S19MVDFDRVlZVWlULVVSNTA2TDlXeXF3cU5Ndw?oc=5",
-      "date": "Fri, 11 Dec 2026 13:08:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
     "https://sports.donga.com/region/article/all/20261212/135187775/1": {
       "title": "경산 진량119안전센터 신청사 준공…산업단지·경산IC 소방 대응 강화",
       "summary": "이들은 진량읍 일대에서 화재 진압과 인명 구조, 응급환자 이송 등 소방 현장 업무를 담당한다. 산업단지와 경산IC 등 관내 주요 산업·교통 거점에서 발생하는 각종 재난에도 대응한다. 준공식에는 성호선 경북 소방본...",
@@ -1784,19 +1769,6 @@
       "basis": "관심기업: 포스코",
       "category": "주요인물·기관 인사",
       "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.polinews.co.kr/news/articleView.html?idxno=750606": {
-      "title": "포스코 그룹, AX·GX 중심 조직개편 단행… 탄소중립 컨트롤타워 신설 및...",
-      "summary": "포스코 그룹이 2027년 정기 임원인사와 조직개편을 단행했다. 회장 선임 절차가 진행 중인 상황을 고려해... 회장 선임 프로세스가 종료되는 시점에 포스코 홀딩스와 주요 그룹사의 본부장 이상 인사를 추가로 진행할...",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750606",
-      "date": "Fri, 11 Dec 2026 23:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
       "filter_version": 18
     },
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE12ckhRemoyTS05NVhpUE5heHRVc0tjVXdHMEEyVzFkVHBQM2k4QmdGdEZ5TGtfV1NraVl1eE9VSVFPLUxYRk1sTVlWTjlrWXJvOWh2T2tVcGkzSGJMaVN6bkxBZmxRTTd5SEE?oc=5": {
