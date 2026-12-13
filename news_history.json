@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088827": "2026-11-29T09:02:31.137523+09:00",
     "https://www.mydaily.co.kr/page/view/2026112716072752073": "2026-11-29T10:03:37.495249+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1430063": "2026-11-29T11:08:57.225858+09:00",
     "https://www.kbmaeil.com/article/20261129500296": "2026-11-29T12:08:56.866193+09:00",
@@ -847,10 +846,10 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZlFPMkUtV0Vob1N2LUlhZ2s5X3lteGRsQzJxZFFfbkpGd1Q4YnJIMWYySVZXVW1VS2F1WVJYSFNuUlU2SEJUUXl5VjRFZFlmai1VanVuZlhqb29QU08tZ1NVSQ?oc=5": "2026-12-13T09:08:28.757177+09:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFR2ZZTVpMSktkUTMtMkxIWGJ4c01PX3NHNE9VNWZFaldVdXlPd2lzb2lXMVVtWFV2QVh2eWVrWjlJQmJsOUQ3UERIUGI3d09OMFNJ?oc=5": "2026-12-13T09:08:28.757177+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xTENZaW94RnlGcmEzYzJlUmdXNlFxcmhlRDd0d0tMTlFjSFBnOWJ1Mlk2VHl0UjR5RkZrS2hTZXNfTXZPczZYaWhhTHo3TElFQ2xsZmN3bko?oc=5": "2026-12-13T09:08:28.757177+09:00",
-    "https://sports.donga.com/region/article/all/20261213/135188618/1": "2026-12-13T09:08:28.757177+09:00"
+    "https://sports.donga.com/region/article/all/20261213/135188618/1": "2026-12-13T09:08:28.757177+09:00",
+    "https://www.joongdo.co.kr/web/view.php?key=20261211010004134": "2026-12-13T10:08:59.447412+09:00"
   },
   "titles": {
-    "243795b5f80b8f836560fd486a36c27c97337e36272d86e3b21eee8e8c3eb3f3": "2026-11-29T09:02:31.137523+09:00",
     "8849ca35ea6de57b35167d62790fea757446e93b9bb7d5b416be1fcbd38e62bc": "2026-11-29T10:03:37.495249+09:00",
     "edafbd2f79390b97b942c648cffa8a28c9f1f70bf01cd5ab48ec3e6d50a480bb": "2026-11-29T11:08:57.225858+09:00",
     "b6ac55c15cb94e6fda4af68b8652eea4efccad52aef4a4b2cd4aaf48d75e3cd2": "2026-11-29T12:08:56.866193+09:00",
@@ -1697,7 +1696,8 @@
     "892e9c559d6c8efa47c26d82de943ec994b9af70d495c74770873ac84539c0e6": "2026-12-13T09:08:28.757177+09:00",
     "fd83f2e7fa6000ad82593488de57f4dab4783383fa5d9153fee73f3ea6160a5c": "2026-12-13T09:08:28.757177+09:00",
     "7b983187ab717e63992ea7091ad6cf47ffb49c9649503c21e17fec0e34ec83b5": "2026-12-13T09:08:28.757177+09:00",
-    "298f04ef71cbfddf3bc78c549200134acbcdff4e4651313051bdaf1ad9b86fa8": "2026-12-13T09:08:28.757177+09:00"
+    "298f04ef71cbfddf3bc78c549200134acbcdff4e4651313051bdaf1ad9b86fa8": "2026-12-13T09:08:28.757177+09:00",
+    "5e07271dc4e033cb670ddf32fccc10f895edc11ace4a86a10164e9e0f56cfc1f": "2026-12-13T10:08:59.447412+09:00"
   },
   "pending": {},
   "ai": {
@@ -1710,97 +1710,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093904": {
-      "title": "구미시, 농업과 지역 경제 잇는 먹거리 선순환 체계 구축",
-      "summary": "경북 구미시가 산업도시의 기업 기반과 제조기술을 농업에 접목해 지역농산물의 부가가치를 높이는 데... 시민에게도 돌아갈 수 있도록 농업과 지역 경제 의 연결고리를 더욱 강화해나갈 것\"이라고 말했다. [신아 일보 ]",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093904",
-      "date": "Fri, 11 Dec 2026 09:22:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 18
-    },
-    "https://www.viva100.com/article/20261211500074": {
-      "title": "군위 미래 100년 위해 …2293억 원 투자로 미래 성장 기반 구축",
-      "summary": "군위의 미래 발전을 논할 때 대구경북 신공항과 군부대 통합이전을 빼놓을 수 없다. 군위군은 이러한 대형 사업을 지역 발전의 전환점으로 삼아 첨단 산업단지 와 스카이시티 조성계획, 광역교통망 확충 등을 추진할...",
-      "url": "https://www.viva100.com/article/20261211500074",
-      "date": "Fri, 11 Dec 2026 09:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110835556150889": {
-      "title": "경북 수출기업 81개사 ‘수출의 탑’ 수상…전년보다 20개사 증가",
-      "summary": "정부포상 17명 가운데 포스코 김창수 실장이 철탑산업훈장을, ㈜에스앤비인터내셔널 박석욱 이사와 ㈜신독 정두현 부사장, ㈜ 에코프로 이노베이션 김윤태 사장이 산업포장을 수상했다. 대통령표창은 ㈜영도벨벳...",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612110835556150889",
-      "date": "Fri, 11 Dec 2026 09:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.sisafocus.co.kr/news/articleView.html?idxno=368812": {
-      "title": "경북 수출기업 81곳 수출의 탑 수상…봉화군도 표창",
-      "summary": "포스코 김창수 실장은 철탑산업훈장을 받았고, ㈜에스앤비인터내셔널 박석욱 이사, ㈜신독 정두현 부사장, ㈜ 에코프로 이노베이션 김윤태 사장은 산업포장을 수상했다. 지난 10일 양금희 경북도 경제부지사가 대구·경북...",
-      "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368812",
-      "date": "Fri, 11 Dec 2026 09:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kT2ZjUm54LURiOVlmY1g2YVFpaWxLNEtSazEtNjg2U29oY2s5R190eE1UcWZHUEVSTEdhNkpPaVlta0I3SVFpbXN6dXVYeldaR3UyMGo0UQ?oc=5": {
-      "title": "[AI서머리] Npay, 대구 소상공인 100억 협약보증‧비트바이트, 백만불 수출의 탑 수상 - 스타트업레시피",
-      "summary": "[AI서머리] Npay, 대구 소상공인 100억 협약보증‧비트바이트, 백만불 수출의 탑 수상 스타트업레시피",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kT2ZjUm54LURiOVlmY1g2YVFpaWxLNEtSazEtNjg2U29oY2s5R190eE1UcWZHUEVSTEdhNkpPaVlta0I3SVFpbXN6dXVYeldaR3UyMGo0UQ?oc=5",
-      "date": "Fri, 11 Dec 2026 00:15:46 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wM3lRZ2pwZHRsWGF1cDdsUTNzR3lRVEFvWTJKMWQ2Vjd2aEwwYkhQSjYtNDhJZVNNSDM2NDVGWGJLbE5zOTBVd3RWeVgtZzlrWk94QjFYRlkwLVVzb2I5ODlUcUp4UQ?oc=5": {
-      "title": "(주)에스팩토리, 경산에 맛있는 나눔 더하다 - 데일리대구경북뉴스",
-      "summary": "(주)에스팩토리, 경산에 맛있는 나눔 더하다 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wM3lRZ2pwZHRsWGF1cDdsUTNzR3lRVEFvWTJKMWQ2Vjd2aEwwYkhQSjYtNDhJZVNNSDM2NDVGWGJLbE5zOTBVd3RWeVgtZzlrWk94QjFYRlkwLVVzb2I5ODlUcUp4UQ?oc=5",
-      "date": "Fri, 11 Dec 2026 00:33:35 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZ3V4NUp0Tkdzb2x1WFc2MjNUeHR1ZllXM1pzNWNtZTJlMkdxenBubm95MEVfWE5VX09rVnFqRlJKQnc3LW1ZUnVWS0dsUXkzcDd0Z0M2T2ZDRUJzdkxtTGtaZ0U?oc=5": {
-      "title": "대구 수출기업 57개사, 무역의 날 ‘수출의 탑’ 수상 - OMATE 시니어",
-      "summary": "대구 수출기업 57개사, 무역의 날 ‘수출의 탑’ 수상 OMATE 시니어",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZ3V4NUp0Tkdzb2x1WFc2MjNUeHR1ZllXM1pzNWNtZTJlMkdxenBubm95MEVfWE5VX09rVnFqRlJKQnc3LW1ZUnVWS0dsUXkzcDd0Z0M2T2ZDRUJzdkxtTGtaZ0U?oc=5",
-      "date": "Fri, 11 Dec 2026 01:00:08 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.etoday.co.kr/news/view/2659844": {
       "title": "[속보] 동국제강 포항 공장 서 화재 발생",
       "summary": "이투데이=기정아 기자 | 안전재난문자 발송…소방당국 진화 중 11일 오전 10시께 경북 포항시 남구 대송면... 포항시는 이날 오전 10시 48분 안전재난문자를 보내 “대송면 송동리 880, 공장 화재 로 인해 연기가 발생하고...",
@@ -4842,6 +4751,19 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.joongdo.co.kr/web/view.php?key=20261211010004134": {
+      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 마무리… 연 생산량 30% 확보",
+      "summary": "포스코 홀딩스가 호주 리튬광산 지분 인수를 마무리했다. 글로벌 자원확보 시장에서 '우량자원 선제확보' 전략에 따라서다. 포스코 홀딩스는 호주 광산기업 미네랄리소스와의 리튬광산 지분 인수 절차를 완료했다고...",
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20261211010004134",
+      "date": "Sun, 13 Dec 2026 09:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
     }
   },
   "brief_sent": {},
@@ -4849,11 +4771,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-13",
   "sent_articles": [
-    {
-      "url": "https://www.mydaily.co.kr/page/view/2026112716072752073",
-      "title": "작년엔 바꿨고, 올해는 성과 물었다…재계 2027 인사 트렌드는 ‘검증’",
-      "date": "Sun, 29 Nov 2026 10:00:00 +0900"
-    },
     {
       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430063",
       "title": "상주소방서, 한국형 화재 전술 연구·직원 화합 워크숍",
@@ -9083,6 +9000,11 @@
       "url": "https://sports.donga.com/region/article/all/20261213/135188618/1",
       "title": "광양제철소, 포스코 그룹 2027년 조직개편·임원인사 단행",
       "date": "Sun, 13 Dec 2026 08:04:00 +0900"
+    },
+    {
+      "url": "https://www.joongdo.co.kr/web/view.php?key=20261211010004134",
+      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 마무리… 연 생산량 30% 확보",
+      "date": "Sun, 13 Dec 2026 09:36:00 +0900"
     }
   ],
   "brief_articles": [],
