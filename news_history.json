@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=566911": "2026-11-30T22:08:10.948161+09:00",
-    "https://www.klnews.co.kr/news/articleView.html?idxno=323783": "2026-11-30T22:08:10.948161+09:00",
-    "http://www.breaknews.com/1255428": "2026-11-30T22:08:10.948161+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682": "2026-11-30T22:08:10.948161+09:00",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5": "2026-11-30T23:10:22.185536+09:00",
     "https://dgmbc.com/NewsArticle/876310": "2026-12-01T09:02:53.137043+09:00",
     "http://www.yonhapnewstv.co.kr/news/AKR20261201082602ZtG": "2026-12-01T09:02:53.137043+09:00",
@@ -844,10 +840,6 @@
     "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": "2026-12-14T22:02:15.797482+09:00"
   },
   "titles": {
-    "3b77217dd7623ed9056acfdea83b3495377cc51c546bea4f80982510ace22f1e": "2026-11-30T22:08:10.948161+09:00",
-    "ee97bbcd939901fbde3a26ba419bca5e1a56be2742a38cd390717102b08a0826": "2026-11-30T22:08:10.948161+09:00",
-    "dfcf90ac6f2ef4f99008d9600135122d0dd554eb0255bcee596ec79d2591d36a": "2026-11-30T22:08:10.948161+09:00",
-    "2b6362d1cf7ff862457eff3410c8896ea70a2260f68a4c7c221f4d1b3fd1e51a": "2026-11-30T22:08:10.948161+09:00",
     "bd69c115a33278865f1a6c76d9b067218ff1f0cdec6752c2f4de2f425ea48a00": "2026-11-30T23:10:22.185536+09:00",
     "998dd0c47364626b53692cb4febb6d6e0a90a32344b0528f1cb875c8bdcd0e6b": "2026-12-01T09:02:53.137043+09:00",
     "74a1197ee2b5f7547e5686264ff4075a10f5936d24a3b055cd6378046b426eb7": "2026-12-01T09:02:53.137043+09:00",
@@ -1696,7 +1688,7 @@
     "2026-12-11": 15,
     "2026-12-12": 4,
     "2026-12-13": 15,
-    "2026-12-14": 15
+    "2026-12-14": 16
   },
   "cursor": 0,
   "archive": {
@@ -3403,6 +3395,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.newscj.com/news/articleView.html?idxno=3457500": {
+      "title": "한수원·안전보건공단, 산업현장 안전문화 확산 '맞손'",
+      "summary": "한국수력원자력 이 자체 보유한 안전교육 인프라를 중소 협력사와 지역 영세 사업장에 개방하며 산업 현장의 '안전격차' 해소에 나선다. 한수원(사장 김회천)은 14일 본사에서 한국산업안전보건공단과 '안전체험 기반...",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3457500",
+      "date": "Mon, 14 Dec 2026 22:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3414,11 +3419,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-14",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5",
-      "title": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared - Minichart",
-      "date": "Mon, 30 Nov 2026 13:19:00 GMT"
-    },
     {
       "url": "https://dgmbc.com/NewsArticle/876310",
       "title": "경북 경산 공장 화재 ···1명 부상, 4천여 만원 피해 발생",
@@ -7620,7 +7620,7 @@
     "2026-12-11": 11,
     "2026-12-12": 3,
     "2026-12-13": 8,
-    "2026-12-14": 9
+    "2026-12-14": 10
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
