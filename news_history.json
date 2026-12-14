@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084804": "2026-11-30T16:03:23.389839+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2025144": "2026-11-30T16:03:23.389839+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=731674": "2026-11-30T16:03:23.389839+09:00",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453272": "2026-11-30T17:02:58.111851+09:00",
     "https://www.viva100.com/article/20261130501207": "2026-11-30T17:02:58.111851+09:00",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=306174": "2026-11-30T18:09:36.292825+09:00",
@@ -840,12 +837,13 @@
     "https://www.sisajournal.com/news/articleView.html?idxno=397433": "2026-12-14T16:09:35.080421+09:00",
     "https://www.energy-news.co.kr/news/articleView.html?idxno=230596": "2026-12-14T16:09:35.080421+09:00",
     "https://www.g-enews.com/view.php?ud=202612141536149993112616b072_1": "2026-12-14T16:09:35.080421+09:00",
-    "http://www.4th.kr/news/articleView.html?idxno=2124119": "2026-12-14T16:09:35.080421+09:00"
+    "http://www.4th.kr/news/articleView.html?idxno=2124119": "2026-12-14T16:09:35.080421+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094243": "2026-12-14T17:02:51.257630+09:00",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=329908": "2026-12-14T17:02:51.257630+09:00",
+    "https://imnews.imbc.com/news/2026/society/article/10000419_36918.html": "2026-12-14T17:02:51.257630+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRWc2My1kLWtNYTdIdU9mYkNhcW9Bd0M2cGoyZ2Rpa2huWlJtOG84Y0RxeTVjWUo5dGM4YVlJUmdyZDBDTWhPd214cWxGRHcxU0NOTHRCZXA?oc=5": "2026-12-14T17:02:51.257630+09:00"
   },
   "titles": {
-    "c82f37c6c93d26f1fea3bad5407619d0308d6acc27460a5f1c11400bf62ec3be": "2026-11-30T16:03:23.389839+09:00",
-    "4b34f7c856c3a4958c108eee91a1552bc9465d2d8dd1333ba6ec926f8fbe074c": "2026-11-30T16:03:23.389839+09:00",
-    "fcd3aff2b97d55376bef6fcf8442f8be98ead1df22c5824fdad158e04721617a": "2026-11-30T16:03:23.389839+09:00",
     "6a70adab44ad806c062750950311aaeb0791b357c81809c2d6f6cc1613683b05": "2026-11-30T17:02:58.111851+09:00",
     "c41e2a5ebf2942267d39a0a0c823eae2f1aaacc9325ffe25a746b524a392b7b1": "2026-11-30T17:02:58.111851+09:00",
     "06ec3a52de4a3053fa2f6fe987ad2abbbc6714f087ae8245f6c36c0d9f58fa26": "2026-11-30T18:09:36.292825+09:00",
@@ -1683,7 +1681,11 @@
     "4ebd8b0876a79a1c67f9c496358fbd909babeb9a9d43fd44eb578056b21fb91a": "2026-12-14T16:09:35.080421+09:00",
     "5651e330bde6d9c1720a85260d390dfa080ec865e811a132895c704ea9896589": "2026-12-14T16:09:35.080421+09:00",
     "6cb66022d0ff56b4f59782de40e31b3acdfe16fd53536901a150d9a7d8ca7cd8": "2026-12-14T16:09:35.080421+09:00",
-    "d8c104bc4e8d2a5861af4f989a6de7ab06915b6ce9207c8d6cd707f32b90ce83": "2026-12-14T16:09:35.080421+09:00"
+    "d8c104bc4e8d2a5861af4f989a6de7ab06915b6ce9207c8d6cd707f32b90ce83": "2026-12-14T16:09:35.080421+09:00",
+    "37631234feef7528c6a991fa0826d57218ff833044d18916be92303a5eda86f4": "2026-12-14T17:02:51.257630+09:00",
+    "955fe0909f1f4f39d4e5fc34ac52a1998f385b87bb21f0586948000f4c52735a": "2026-12-14T17:02:51.257630+09:00",
+    "b6053cda52b24f06b75bbb374fb6bf09d435fe1619ea8b02d02fbc4cbf53a186": "2026-12-14T17:02:51.257630+09:00",
+    "9703e7a5805bd21a43dc05841cead0f791bbf85a5cd53edc74be877298edc3b8": "2026-12-14T17:02:51.257630+09:00"
   },
   "pending": {},
   "ai": {
@@ -1694,23 +1696,10 @@
     "2026-12-11": 15,
     "2026-12-12": 4,
     "2026-12-13": 15,
-    "2026-12-14": 8
+    "2026-12-14": 10
   },
   "cursor": 0,
   "archive": {
-    "https://www.yeongnam.com/web/view.php?key=20261212026201014": {
-      "title": "[주말 인터뷰] 경산 차(茶) 제조업체 김익중 대본 대표 “베트남 수출,...",
-      "summary": "\" 경북 경산의 차(茶) 제조업체인 농업회사법인 대본 의 김익중 대표는 최근 베트남 호찌민에서 열린 '2026... 김 대표는 2010년 연근을 재배해 온라인으로 판매하다가 연근과 우엉을 건조·분쇄해 분말과 차로 가공 하기...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261212026201014",
-      "date": "Sat, 12 Dec 2026 16:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbndsbmRfZDc3ZlhGODl4YktIRldrejZIN1NjNGxEbkFYbERETUdEbERJTlVzQm5PcXZ5NHNEcGYxaVRuelV5QkpCcUhWOGhNclRYa25jZw?oc=5": {
       "title": "iM Bank signs MOU with North Gyeongsang Province to build G-token payment infrastructure - 헤럴드경제",
       "summary": "iM Bank signs MOU with North Gyeongsang Province to build G-token payment infrastructure 헤럴드경제",
@@ -3102,6 +3091,110 @@
       "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://imnews.imbc.com/news/2026/society/article/10000419_36918.html": {
+      "title": "노동부, '채용비리' 의혹 ' 경북 항운노조 위원장' 조사 착수",
+      "summary": "MBC스트레이트가 제기한 경북 항운노조 위원장의 채용 비리 의혹 에 대해 고용노동부가 철저히 조사하겠다는 입장을 내놨습니다. 노동부는 오늘 설명자료를 내고 \"보도로 제기된 경북 항운노조 취업 과정에서의 금품수수...",
+      "url": "https://imnews.imbc.com/news/2026/society/article/10000419_36918.html",
+      "date": "Mon, 14 Dec 2026 16:11:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094243": {
+      "title": "올해 11월까지 구미 산단에 356개사 4조6064억원 투자",
+      "summary": "반도체 소재·부품 제조기업들이 집적된 구미 국가산업단지가 방산과 이차전지, 로봇, 인공지능(AI) 등... 특히 올해 투자 업무 협약 (MOU)을 체결한 기업은 9개사로 투자 액 4조3219억원, 고용인원 3267명이다. 국내 기업...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094243",
+      "date": "Mon, 14 Dec 2026 16:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=329908": {
+      "title": "밀양시, 밀양나노융합국가산단 기업 투자 확대로 성장 기반 다져",
+      "summary": "시는 신규 기업 입주와 선도(앵커)기업의 투자가 이어짐에 따라 공장 건립 과 조기 가동을 적극 지원해 지역... △ 교통망·특구·연구시설 연계… 기업 성장 여건 확충 국가산단은 대구 ·부산·울산을 연결하는...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329908",
+      "date": "Mon, 14 Dec 2026 16:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=733746": {
+      "title": "대동 , 호주·뉴질랜드서 매출 50% 껑충...해외 매출 포트폴리오 다변화...",
+      "summary": "기록한 대동 이 호주와 뉴질랜드 등 대양주 시장에서 돌파구를 찾고 있다. 판매 단가가 높은 중대형 트랙터를 앞세워 올해 대양주 매출을 전년보다 50% 끌어올렸다. 대동 은 14일 올해 대양주 지역 매출이 전년 대비 50...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=733746",
+      "date": "Mon, 14 Dec 2026 16:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.knpnews.com/news/articleView.html?idxno=35009": {
+      "title": "한수원-산업안전보건공단, 근로자 안전문화 확산 '맞손'",
+      "summary": "한국수력원자력 (사장 김회천, 이하 한수원)과 한국산업안전보건공단이 안전문화 확산과 산업재해 예방을 위해 맞손을 잡았다. 한수원과 한국산업안전보건공단은 14일 한수원 본사에서 안전체험 기반 안전문화 확산과...",
+      "url": "http://www.knpnews.com/news/articleView.html?idxno=35009",
+      "date": "Mon, 14 Dec 2026 16:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newsquest.co.kr/news/articleView.html?idxno=307077": {
+      "title": "한수원·산업안전보건공단, 안전체험교육 협력…협력사·소규모 사업장...",
+      "summary": "한국수력원자력 (사장 김회천, 이하 한수원)이 14일 한수원 본사에서 한국산업안전보건공단과 안전문화 확산 및 안전격차 해소를 위한 업무협약을 맺었다. 양측은 재해 예방 분야의 전문성과 안전교육 시설을 연계해 체험...",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307077",
+      "date": "Mon, 14 Dec 2026 16:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57467": {
+      "title": "VR로 산업재해 예방한다···한수원-산업안전보건공단, 안전교육 협력",
+      "summary": "한국수력원자력 (사장 김회천, 한수원)이 한국산업안전보건공단(이사장 김현중, KOSHA)과 협력해 협력사와 지역 소규모 사업장의 안전교육을 확대하고 산업재해 예방에 나선다. 한수원은 14일 경주 본사에서...",
+      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57467",
+      "date": "Mon, 14 Dec 2026 16:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRWc2My1kLWtNYTdIdU9mYkNhcW9Bd0M2cGoyZ2Rpa2huWlJtOG84Y0RxeTVjWUo5dGM4YVlJUmdyZDBDTWhPd214cWxGRHcxU0NOTHRCZXA?oc=5": {
+      "title": "POSCO, Hyundai Steel Plan $13 Billion Overseas Mills: Local Profitability Key - 파이낸셜뉴스",
+      "summary": "POSCO, Hyundai Steel Plan $13 Billion Overseas Mills: Local Profitability Key 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRWc2My1kLWtNYTdIdU9mYkNhcW9Bd0M2cGoyZ2Rpa2huWlJtOG84Y0RxeTVjWUo5dGM4YVlJUmdyZDBDTWhPd214cWxGRHcxU0NOTHRCZXA?oc=5",
+      "date": "Mon, 14 Dec 2026 07:10:28 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3113,16 +3206,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-14",
   "sent_articles": [
-    {
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453272",
-      "title": "콩고 코발트 수출 중단에 양극재 업계 비상, 엘앤에프 허제홍 LS그룹과...",
-      "date": "Mon, 30 Nov 2026 16:24:00 +0900"
-    },
-    {
-      "url": "https://www.viva100.com/article/20261130501207",
-      "title": "철강 위기 속 포스코 노사 대타협…박성현 광양시장, 노사의 결단에 박...",
-      "date": "Mon, 30 Nov 2026 16:16:00 +0900"
-    },
     {
       "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306174",
       "title": "\" 포스코 인터내셔널, 4분기 영업이익 '반토막' 위기…발전 대수리·미얀...",
@@ -7302,6 +7385,26 @@
       "url": "http://www.4th.kr/news/articleView.html?idxno=2124119",
       "title": "목동 재건축 단지, 건설사 5곳이 하나씩..남은 9곳 수주전은",
       "date": "Mon, 14 Dec 2026 15:10:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094243",
+      "title": "올해 11월까지 구미 산단에 356개사 4조6064억원 투자",
+      "date": "Mon, 14 Dec 2026 16:58:00 +0900"
+    },
+    {
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329908",
+      "title": "밀양시, 밀양나노융합국가산단 기업 투자 확대로 성장 기반 다져",
+      "date": "Mon, 14 Dec 2026 16:32:00 +0900"
+    },
+    {
+      "url": "https://imnews.imbc.com/news/2026/society/article/10000419_36918.html",
+      "title": "노동부, '채용비리' 의혹 ' 경북 항운노조 위원장' 조사 착수",
+      "date": "Mon, 14 Dec 2026 16:11:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VRWc2My1kLWtNYTdIdU9mYkNhcW9Bd0M2cGoyZ2Rpa2huWlJtOG84Y0RxeTVjWUo5dGM4YVlJUmdyZDBDTWhPd214cWxGRHcxU0NOTHRCZXA?oc=5",
+      "title": "POSCO, Hyundai Steel Plan $13 Billion Overseas Mills: Local Profitability Key - 파이낸셜뉴스",
+      "date": "Mon, 14 Dec 2026 07:10:28 GMT"
     }
   ],
   "brief_articles": [
@@ -7319,7 +7422,7 @@
     "2026-12-11": 11,
     "2026-12-12": 3,
     "2026-12-13": 8,
-    "2026-12-14": 5
+    "2026-12-14": 6
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
