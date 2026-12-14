@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://dgmbc.com/NewsArticle/876142": "2026-11-30T21:09:22.412071+09:00",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS3BSVF9DTFlQRzUwTE83VGdyTnA4T0doQTVyLU1ZUW5GQ2JWZkhES0U1UkY0dklBekxGVTBkblRScTBsUzBEV0Vkc092aUxTYXNiOVh5bHIxUTVESHBuVjcwTjV1YTVMTU01cm4zb3FXUEdXaEpDdzhyb1c3bWxZUjV6U0xiWmY4MHlaajN5SkRmNjd2cURoeS1DRXdZbC1DcmMybUZxaDdFV1ZPNnA4ZFRuUQ?oc=5": "2026-11-30T21:09:22.412071+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=566911": "2026-11-30T22:08:10.948161+09:00",
     "https://www.klnews.co.kr/news/articleView.html?idxno=323783": "2026-11-30T22:08:10.948161+09:00",
     "http://www.breaknews.com/1255428": "2026-11-30T22:08:10.948161+09:00",
@@ -842,11 +840,10 @@
     "https://www.hidomin.com/news/articleView.html?idxno=733803": "2026-12-14T19:09:44.134745+09:00",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005651": "2026-12-14T19:09:44.134745+09:00",
     "https://www.newspim.com/news/view/20261214001281": "2026-12-14T19:09:44.134745+09:00",
-    "https://www.fnnews.com/news/202612141809323938": "2026-12-14T19:09:44.134745+09:00"
+    "https://www.fnnews.com/news/202612141809323938": "2026-12-14T19:09:44.134745+09:00",
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": "2026-12-14T22:02:15.797482+09:00"
   },
   "titles": {
-    "3a22d6047589864eca30d9412f4ae5d736bd8489308d551ea172e596fcd8c959": "2026-11-30T21:09:22.412071+09:00",
-    "e9fcd086f1f89d7a4f055ede0b31f57de288b2db495a63af2153eed9a1d185ff": "2026-11-30T21:09:22.412071+09:00",
     "3b77217dd7623ed9056acfdea83b3495377cc51c546bea4f80982510ace22f1e": "2026-11-30T22:08:10.948161+09:00",
     "ee97bbcd939901fbde3a26ba419bca5e1a56be2742a38cd390717102b08a0826": "2026-11-30T22:08:10.948161+09:00",
     "dfcf90ac6f2ef4f99008d9600135122d0dd554eb0255bcee596ec79d2591d36a": "2026-11-30T22:08:10.948161+09:00",
@@ -1687,7 +1684,8 @@
     "d008d42ae2d8d89f4a4b524710c9f0d02a871188dba54b7381b3b915ef4c7dd5": "2026-12-14T19:09:44.134745+09:00",
     "1b889d98c6e941486fcfdfcb7c2cb72b4dbbf5b157f59a8542cc81b9e29c5b55": "2026-12-14T19:09:44.134745+09:00",
     "dc95e6b1284c1c1ba3e4b792539727887ac565b3bb2ccd29ddca8a121c58af1b": "2026-12-14T19:09:44.134745+09:00",
-    "86fcabd24ee51b11d4e252049e31c16df43a9899ed6c318e9965a2f178c72476": "2026-12-14T19:09:44.134745+09:00"
+    "86fcabd24ee51b11d4e252049e31c16df43a9899ed6c318e9965a2f178c72476": "2026-12-14T19:09:44.134745+09:00",
+    "b9edf8f7ea5cff303cba11d82ee817400bf3068ba5982146204aa1323cd59ed6": "2026-12-14T22:02:15.797482+09:00"
   },
   "pending": {},
   "ai": {
@@ -3392,6 +3390,19 @@
       "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": {
+      "title": "밀양시, \" 밀양나노융합국가산단 기업 투자 확대 \"…산업시설용지 계약...",
+      "summary": "기업별 공장 건립 일정과 기반시설 수요를 파악하고 한국토지주택공사(LH), 한국산업단지공단 등... 밀양나노융합국가산단은 대구 ·부산·울산을 연결하는 고속도로망과 KTX·SRT가 정차하는 밀양역을 활용할 수 있는...",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406990",
+      "date": "Mon, 14 Dec 2026 21:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3403,26 +3414,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-14",
   "sent_articles": [
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566911",
-      "title": "포스코 '산불 방패' 포항·안동 가동…산불 초기 대응 '쉴드' 사업 추진",
-      "date": "Mon, 30 Nov 2026 21:24:00 +0900"
-    },
-    {
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323783",
-      "title": "포스코 DX-노조미네트웍스, 산업현장 OT·IoT 보안사업 협력",
-      "date": "Mon, 30 Nov 2026 21:56:00 +0900"
-    },
-    {
-      "url": "http://www.breaknews.com/1255428",
-      "title": "하중환 대구 시의회 운영위원장, “기업 유치 발목 잡는 지방투자촉진보...",
-      "date": "Mon, 30 Nov 2026 21:36:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092682",
-      "title": "멈췄던 의성 공장 다시 돈다…소담푸드 33억 투자 ·18명 채용",
-      "date": "Mon, 30 Nov 2026 21:34:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5",
       "title": "POSCO Holdings 3Q 2026 Results: Profit Up, FX Loss, Dividend Declared - Minichart",
@@ -7607,6 +7598,11 @@
       "url": "https://www.fnnews.com/news/202612141809323938",
       "title": "\"韓 토큰화 성공하려면 증권 발행 넘어 거래·정산까지 뚫어야\" [토큰人...",
       "date": "Mon, 14 Dec 2026 18:10:00 +0900"
+    },
+    {
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406990",
+      "title": "밀양시, \" 밀양나노융합국가산단 기업 투자 확대 \"…산업시설용지 계약...",
+      "date": "Mon, 14 Dec 2026 21:32:00 +0900"
     }
   ],
   "brief_articles": [
