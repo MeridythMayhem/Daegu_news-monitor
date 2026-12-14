@@ -838,7 +838,11 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094130": "2026-12-13T19:09:49.206576+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094128": "2026-12-13T19:09:49.206576+09:00",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005179": "2026-12-13T19:09:49.206576+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568216": "2026-12-13T22:10:19.868782+09:00"
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568216": "2026-12-13T22:10:19.868782+09:00",
+    "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502": "2026-12-14T09:08:20.704360+09:00",
+    "https://www.etoday.co.kr/news/view/2660301": "2026-12-14T09:08:20.704360+09:00",
+    "https://www.g-enews.com/view.php?ud=202612111713412126de70f162d1_1": "2026-12-14T09:08:20.704360+09:00",
+    "https://www.youthdaily.co.kr/news/article.html?no=230609": "2026-12-14T09:08:20.704360+09:00"
   },
   "titles": {
     "1eccc0b6cd0894a1ef63d1e638a7d4cee8cdd8dc316e03ec6f357d3d9ba80d8a": "2026-11-30T09:09:45.337402+09:00",
@@ -1679,7 +1683,11 @@
     "f5b3f271cc3c2cc1ae9a22a4ea4c0a36023baa8f6b46e1f31001f4d8dc104bd6": "2026-12-13T19:09:49.206576+09:00",
     "2022841ac60f75e60ebede635c909e8af3f3913e60329626729b7b6e19fcb0b9": "2026-12-13T19:09:49.206576+09:00",
     "ae3f7b527103b83f4e01122df77cdb7a095f337828311e72590ffcd38ac79b21": "2026-12-13T19:09:49.206576+09:00",
-    "d51adceb52c8914cb79969614e8910d54b703a8869ecfe961b094f68e89496f9": "2026-12-13T22:10:19.868782+09:00"
+    "d51adceb52c8914cb79969614e8910d54b703a8869ecfe961b094f68e89496f9": "2026-12-13T22:10:19.868782+09:00",
+    "041e4d60d60e5307aa9db3f0e603b8ec06c978cab87f0f17eabc6c2df05d7f74": "2026-12-14T09:08:20.704360+09:00",
+    "fc02bbe6230e60187e40d47fdbbbdce2eac33c3e00f0486095f3463efe888f82": "2026-12-14T09:08:20.704360+09:00",
+    "0d77b7e3f363a19cdf963e6ef1d574f870499b9cf66b237c7a20e8737d28dbd8": "2026-12-14T09:08:20.704360+09:00",
+    "6b371b49091650d8bf02c31c333101a66c8dc694758e22a3ed99f4bd7dbad277": "2026-12-14T09:08:20.704360+09:00"
   },
   "pending": {},
   "ai": {
@@ -2498,6 +2506,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502": {
+      "title": "상주시.의회, 통합신청사 건립 주민투표에 무게 ?",
+      "summary": "투자 심사위원회 심의 등의 절차를 거쳐 신청사 건립을 추진할 계획입니다. 2023년 통합신청사 건립 부지를 선정하고도 극심한 갈등으로 건립이 무산된 만큼, 주민들이 이번에는 어떤 선택을 할지 결과가 주목됩니다. TBC ...",
+      "url": "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502",
+      "date": "Mon, 14 Dec 2026 08:58:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.etoday.co.kr/news/view/2660301": {
+      "title": "구미시, 기업투자 규제 개선‘ 산업 통상부장관’ 표창",
+      "summary": "이투데이= 대구경북 취재본부 이종팔 기자 | 폐배터리ㆍ폐웨이퍼 등 핵심광물 재자원화 투자 해소 7월 ‘ 산업 ... 구미시는 산업 현장의 투자 애로사항을 발굴하고 관계부처와 지속적 협의를 통해 국가 산업단지 입주 규제...",
+      "url": "https://www.etoday.co.kr/news/view/2660301",
+      "date": "Mon, 14 Dec 2026 08:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.g-enews.com/view.php?ud=202612111713412126de70f162d1_1": {
+      "title": "포항시, 청암 박태준 명예회장 서거 15주기 헌화…\"철강 위기, 도전정신...",
+      "summary": "포항시는 11일 고(故) 청암 박태준 포스코 명예회장 서거 15주기를 맞아 포스텍(POSTECH) 노벨동산에서 헌화하고... 도약과 지속가능한 발전을 이끌어 나가겠다\"고 말했다. # 포스코 , #포항시, #박태준 조성출 글로벌이코노믹 기자",
+      "url": "https://www.g-enews.com/view.php?ud=202612111713412126de70f162d1_1",
+      "date": "Mon, 14 Dec 2026 08:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.youthdaily.co.kr/news/article.html?no=230609": {
+      "title": "수주잔고 53조 쌓아놨지만... 포스코 이앤씨, 해외시장 등 신규수주 일감...",
+      "summary": "6% 급감 도시정비 하반기 만회…해외 수주 회복·수익성 관리 과제 【 청년일보 】 포스코 이앤씨가 53조원을... ◆ 9월 말 수주잔고 53조원…1년 새 14.7% 증가 14일 금융감독원 전자공시시스템에 따르면 포스코 이앤씨의...",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230609",
+      "date": "Mon, 14 Dec 2026 08:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2509,36 +2569,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-14",
   "sent_articles": [
-    {
-      "url": "https://www.mt.co.kr/stock/2026/11/30/2026113008593747571",
-      "title": "에코프로 비엠, 악재는 끝나가지만 이미 너무 떨어진 듯…목표가 48%↓-다...",
-      "date": "Mon, 30 Nov 2026 09:00:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5b0tUSVVqZlFYa184SUlZeXRsMi1Qa2NqX3F4R3BHODlpOGpTVy01TlJ6ajhBRl9pdEdjLTl1WFlnR0VtUDQ0SkNTc2NPN3pZWnB0T2swUnktZU1ZcGFN?oc=5",
-      "title": "대구 건설·소비 '부진' 속 생산 '호조'…건설수주액 2845억↓ - 뉴스1",
-      "date": "Sun, 29 Nov 2026 23:43:41 GMT"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257",
-      "title": "에코프로 비엠, 목표가 48% 하향…실적 회복 지연에 눈높이 조정-다올",
-      "date": "Mon, 30 Nov 2026 08:37:00 +0900"
-    },
-    {
-      "url": "http://www.press9.kr/news/articleView.html?idxno=87206",
-      "title": "에코프로 비엠, 내년 전기차 수요 회복...실적 반등-다올투자證",
-      "date": "Mon, 30 Nov 2026 08:36:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/industry/distribution/6369795",
-      "title": "신세계프라퍼티, '건축R&D' 조직 신설… 포스코 ·삼성전자와 '공간 혁신'...",
-      "date": "Mon, 30 Nov 2026 08:27:00 +0900"
-    },
-    {
-      "url": "https://view.asiae.co.kr/article/2026113008142871455",
-      "title": "신세계프라퍼티, 건축기술 연구조직 신설… 포스코 ·삼성전자와 개발",
-      "date": "Mon, 30 Nov 2026 08:24:00 +0900"
-    },
     {
       "url": "http://www.epj.co.kr/news/articleView.html?idxno=39886",
       "title": "한수원, 지역 상생 분산형 연료전지 준공 기념 지역사회에 기부",
@@ -6703,6 +6733,26 @@
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568216",
       "title": "로봇산업진흥원- 경북 대, 혁신인재 양성 MOU 체결",
       "date": "Sun, 13 Dec 2026 21:24:00 +0900"
+    },
+    {
+      "url": "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502",
+      "title": "상주시.의회, 통합신청사 건립 주민투표에 무게 ?",
+      "date": "Mon, 14 Dec 2026 08:58:00 +0900"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2660301",
+      "title": "구미시, 기업투자 규제 개선‘ 산업 통상부장관’ 표창",
+      "date": "Mon, 14 Dec 2026 08:56:00 +0900"
+    },
+    {
+      "url": "https://www.g-enews.com/view.php?ud=202612111713412126de70f162d1_1",
+      "title": "포항시, 청암 박태준 명예회장 서거 15주기 헌화…\"철강 위기, 도전정신...",
+      "date": "Mon, 14 Dec 2026 08:54:00 +0900"
+    },
+    {
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230609",
+      "title": "수주잔고 53조 쌓아놨지만... 포스코 이앤씨, 해외시장 등 신규수주 일감...",
+      "date": "Mon, 14 Dec 2026 08:02:00 +0900"
     }
   ],
   "brief_articles": [
