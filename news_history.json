@@ -1,12 +1,5 @@
 {
   "sent": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6370158": "2026-11-30T11:07:09.142754+09:00",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306110": "2026-11-30T11:07:09.142754+09:00",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SRzVGYWJ2NW5STlNrdVdqNFdIVHRGYWZScEdKZDBmcXotX190d3NCSUVYU3hXTUVJMzRTb1JybFBZMmJnQTFkX2JwYm0zTFU2a0QxTTl2bXZnX0JFc2lkZTl5aw?oc=5": "2026-11-30T11:07:09.142754+09:00",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wbUJnLUY5VjFZUmNxU1k2T2ZWRFl0Rm5lT3lnS1pLV1R3MldLZ2ZCNnpFNWJ5VGdoU19mMFcyMnBtdXRyb2VaUHlyQzhmSHBPOGRJelItTGx1b3lMOTlpWWpxaXpzM3hCdlpGZGRuZi1YTlFiV2pJVA?oc=5": "2026-11-30T11:07:09.142754+09:00",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=904897": "2026-11-30T11:07:09.142754+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjVnljQTAzNFpDS3hvZW8tMkg0am5FUF9PeFo4UUFlb2ItU2ZvZGxkcE9oYVVSdHhtcFppZ3ZiX0lfbUNLZWt6WDVjRGFhNXhJc1VmcTdMaEpSalRqZXdnc2RnWHVxUG5mWUE?oc=5": "2026-11-30T11:07:09.142754+09:00",
-    "https://kpenews.com/View.aspx?No=4335107": "2026-11-30T11:07:09.142754+09:00",
     "https://www.safetynews.co.kr/news/articleView.html?idxno=251859": "2026-11-30T12:08:23.298885+09:00",
     "http://www.whitepaper.co.kr/news/articleView.html?idxno=269294": "2026-11-30T12:08:23.298885+09:00",
     "http://www.metroseoul.co.kr/article/20261130500071": "2026-11-30T12:08:23.298885+09:00",
@@ -837,16 +830,14 @@
     "https://www.tbc.co.kr/news/view?pno=20261214090827AE00091&id=214538": "2026-12-14T11:09:49.070319+09:00",
     "https://kpenews.com/View.aspx?No=4356541": "2026-12-14T11:09:49.070319+09:00",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=906548": "2026-12-14T11:09:49.070319+09:00",
-    "https://www.news1.kr/industry/general-industry/6385695": "2026-12-14T11:09:49.070319+09:00"
+    "https://www.news1.kr/industry/general-industry/6385695": "2026-12-14T11:09:49.070319+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3781080": "2026-12-14T12:07:17.280291+09:00",
+    "https://www.kmib.co.kr/article/20261214500345": "2026-12-14T12:07:17.280291+09:00",
+    "https://www.socialvalue.kr/news/view/1065579462683375": "2026-12-14T12:07:17.280291+09:00",
+    "https://www.theguru.co.kr/news/article.html?no=110988": "2026-12-14T12:07:17.280291+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568257": "2026-12-14T12:07:17.280291+09:00"
   },
   "titles": {
-    "860087d6e67a5d77b217bae170021e9e1f2e86f9e99f3ceb6af5b8b364aec038": "2026-11-30T11:07:09.142754+09:00",
-    "1923d9cb28d4761d6988bff7404bb6dcba996cc6c35fd05060831dd72aaf98dd": "2026-11-30T11:07:09.142754+09:00",
-    "e66a747a5fc07f3dcbc4a09e304d98fb93d18cc8a0e89c3cec71ed68973bdccd": "2026-11-30T11:07:09.142754+09:00",
-    "87711c1d3772ae43cde7d15a289fa8c818e53016d6a06c92c09bd8aad5762def": "2026-11-30T11:07:09.142754+09:00",
-    "9bef4221bc8b2e85833cba620e917cbc6f1fe37233da785a819a8e8ecad35392": "2026-11-30T11:07:09.142754+09:00",
-    "7d539d20260e3392e434c3baa9d06e10eecd73618a6920ec6aa4da2d669ee6c6": "2026-11-30T11:07:09.142754+09:00",
-    "55533ba43e35722f43ea99e9ae05e939c280e410303fc70010f4b4ff858ca6d1": "2026-11-30T11:07:09.142754+09:00",
     "218d2ac61712113f129ba8146afa2afa89fcac81830fe5f38998b1ec35ffbadc": "2026-11-30T12:08:23.298885+09:00",
     "ba57f9a0288380a08daa401e0fc2e160b6331af4c0031ba2046ebea44c8ad867": "2026-11-30T12:08:23.298885+09:00",
     "4e75a40022f215d048fdd027de5bcd891837cc6b531061e64752efb9d852f411": "2026-11-30T12:08:23.298885+09:00",
@@ -1677,7 +1668,12 @@
     "465c6c1a95a4354f13e8a782940f2f35f5537c7538ced7288a110f60b303da6e": "2026-12-14T11:09:49.070319+09:00",
     "061a0c2c9268cc4b480a92ad5edcf07cbc2e1983baff773725140c96942381a5": "2026-12-14T11:09:49.070319+09:00",
     "4a269cac8cfb66bcf0e3644ecf385d0018a4706a871f9dcff324033b6bbf45c6": "2026-12-14T11:09:49.070319+09:00",
-    "d764f55fe2ce1cea065347b92fda3e74d06cb1d3c54de58aa538aaeebb773445": "2026-12-14T11:09:49.070319+09:00"
+    "d764f55fe2ce1cea065347b92fda3e74d06cb1d3c54de58aa538aaeebb773445": "2026-12-14T11:09:49.070319+09:00",
+    "da411e8e78d999830e114f2a7ad023e367191a6419d16915ff5ad2b2fde8e238": "2026-12-14T12:07:17.280291+09:00",
+    "13cac7e3875292d0bbcf4e30c5e94f5279a1965a55cb4d56c809d5075a6d5dcc": "2026-12-14T12:07:17.280291+09:00",
+    "d49707ea03a0ba83c0a4a85c5c1f233fa551246d078198ac5b43b30d0569a627": "2026-12-14T12:07:17.280291+09:00",
+    "4bce57d6e8376af276dd89bb37271ffa7d4ff33c223fd4e0738f8caab421b22b": "2026-12-14T12:07:17.280291+09:00",
+    "5175003b7d1dd0a7fcabb3f4e2fbbcb4769d642a5ae9c124db66c03401907c29": "2026-12-14T12:07:17.280291+09:00"
   },
   "pending": {},
   "ai": {
@@ -1688,62 +1684,10 @@
     "2026-12-11": 15,
     "2026-12-12": 4,
     "2026-12-13": 15,
-    "2026-12-14": 2
+    "2026-12-14": 4
   },
   "cursor": 0,
   "archive": {
-    "https://www.sedaily.com/article/20125880?ref=naver": {
-      "title": "포스코 그룹, 회장 선임 앞두고 실무 임원 인사…본부장 이상은 뒤로 미...",
-      "summary": "포스코 그룹은 11일 차기 회장 선임 절차 가동을 앞두고 실무 임원 중심의 2027년 정기 임원인사와 조직개편을 단행했다. 그룹 전략의 실행과 조직 안정, 업무 몰입에 무게를 뒀다는 평가다. 포스코 홀딩스와 주요 그룹사의...",
-      "url": "https://www.sedaily.com/article/20125880?ref=naver",
-      "date": "Sat, 12 Dec 2026 11:01:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2c1Njc1YWZKUndNcmNteFhIc3hZckt0VUFaX1RvUXNvc0hxZHIwSVpqZ0JUcmh0RTNGOEs1V25GZUY5Qkt1azdSX2c4YjJPeVhhLV94ZHFXbDdJX0NEc254ZjJFbFVBXzAzSE44cDZoS0dWdXBaYl9WVmRXRnk0QjhZeWNScVFjLWE4MnRzR3pNUQ?oc=5": {
-      "title": "Posco International Poised to Acquire Harbour Energy's 20% Stake in Indonesia's South Andaman Contract - Wisevoter",
-      "summary": "Posco International Poised to Acquire Harbour Energy's 20% Stake in Indonesia's South Andaman Contract Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2c1Njc1YWZKUndNcmNteFhIc3hZckt0VUFaX1RvUXNvc0hxZHIwSVpqZ0JUcmh0RTNGOEs1V25GZUY5Qkt1azdSX2c4YjJPeVhhLV94ZHFXbDdJX0NEc254ZjJFbFVBXzAzSE44cDZoS0dWdXBaYl9WVmRXRnk0QjhZeWNScVFjLWE4MnRzR3pNUQ?oc=5",
-      "date": "Sat, 12 Dec 2026 02:04:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NM0tXSzNyNmdmMXVDS2RwSUFlM3NZUkU0U2dnb3ZBcjVwNEpvSUh6dFdzejlfSWY2SkNHTUk4cDZLNUxINnZoRHNMWTZ6TS14aEQxdHVOYmoyM283c3c?oc=5": {
-      "title": "[오늘(11일)의 사건·사고] 서울 약수역 차량 인도 돌진으로 2명 사망.. 동국제강 포항공장 화재 - 한국재난안전뉴스",
-      "summary": "[오늘(11일)의 사건·사고] 서울 약수역 차량 인도 돌진으로 2명 사망.. 동국제강 포항공장 화재 한국재난안전뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NM0tXSzNyNmdmMXVDS2RwSUFlM3NZUkU0U2dnb3ZBcjVwNEpvSUh6dFdzejlfSWY2SkNHTUk4cDZLNUxINnZoRHNMWTZ6TS14aEQxdHVOYmoyM283c3c?oc=5",
-      "date": "Sat, 12 Dec 2026 02:48:31 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9maHR4blJzRExkc05IOTJnaWlyLVpzQTRuZGRmZ3h0djk0Y3ZEWnF6ZFlzRXJlWFNFRk5qQk9oWmZwTzlSVnVNTndONV9vMXRGN3Q0Y1ZfQl95VzlfckJtUg?oc=5": {
-      "title": "[이슈&논란] 동국제강 포항 CS공장 화재…한 달 가동 멈춰, 매출 3054억분 공백 생겼다 - 뉴스스페이스",
-      "summary": "[이슈&논란] 동국제강 포항 CS공장 화재…한 달 가동 멈춰, 매출 3054억분 공백 생겼다 뉴스스페이스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9maHR4blJzRExkc05IOTJnaWlyLVpzQTRuZGRmZ3h0djk0Y3ZEWnF6ZFlzRXJlWFNFRk5qQk9oWmZwTzlSVnVNTndONV9vMXRGN3Q0Y1ZfQl95VzlfckJtUg?oc=5",
-      "date": "Sat, 12 Dec 2026 02:04:22 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE05V0VUcnNJT0ZIeXU1WWdVUF9nYnpWQXEwc0NUYUJMeFpHdUV3QU5NMXY4TmdmVmQ0WGd3bUJXQzlXNWJrYUI1LTlpMlY3ZXg1YkxVeE1JbnZja252QUZLMUt5RVIzb3BmeEJz?oc=5": {
       "title": "경산 진량119안전센터 준공…47억 투입해 소방관 28명 배치 - 한국사회복지저널",
       "summary": "경산 진량119안전센터 준공…47억 투입해 소방관 28명 배치 한국사회복지저널",
@@ -2679,6 +2623,110 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.kmib.co.kr/article/20261214500345": {
+      "title": "경주시 미래차 편의안전 기술연구센터 건립 순항",
+      "summary": "경북 경주시가 자동차부품 산업의 미래차 전환을 뒷받침할 연구 인프라 확충에 나섰다. 경주시는 외동읍 구어2산업단지 내 미래차 편의안전 기술연구센터 건립 사업이 설계 단계에 들어섰다고 13일 밝혔다. 미래차...",
+      "url": "https://www.kmib.co.kr/article/20261214500345",
+      "date": "Mon, 14 Dec 2026 11:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568257": {
+      "title": "' 경북 형 민생경제 정책, 성과로 답하다' 고유가 속 10월 누계 수출 368억...",
+      "summary": "' 경북 형 민생경제 정책, 성과로 답하다' 고유가 속 10월 누계 수출 368억 달러로 15.9% 늘었다 -고용노동부... 도는 신규사업으로 추진해 온 대경선 예비 전동차 추가 구매비 70억 원과 영천역 복합환승센터 건립 설계비...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568257",
+      "date": "Mon, 14 Dec 2026 11:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3781080": {
+      "title": "밀양나노융합국가산단 계약률 56.2%…기업 투자 확대",
+      "summary": "방식으로 투자협약 을 실제 계약으로 연결했다. ㈜한국카본은 밀양에 본사를 두고 지난 4월 3만 4,850.4㎡를... 국가산단은 대구 ·부산·울산을 잇는 고속도로망과 KTX·SRT가 정차하는 밀양역 등 교통 인프라를 갖췄다....",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781080",
+      "date": "Mon, 14 Dec 2026 11:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2030569": {
+      "title": "대동 , 대양주 매출 50% 성장…중대형 트랙터 판매 호조",
+      "summary": "매일일보 = 이지완 기자 | 대동 이 호주와 뉴질랜드의 농장 대형화 추세에 맞춰 중대형 트랙터 판매를 확대하며 대양주 시장에서 성장세를 보이고 있다. 대동 은 올해 대양주 지역 매출이 전년 대비 50% 증가한 334억원을...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030569",
+      "date": "Mon, 14 Dec 2026 11:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newspim.com/news/view/20261214000413": {
+      "title": "대동 , 북미 의존 낮춘다…대양주 중대형 트랙터 매출 50% 성장",
+      "summary": "대동 이 북미에 쏠린 해외 매출 구조를 다변화하기 위해 공략해 온 대양주 시장에서 성과를 냈다. 대동 은 중대형 트랙터 판매 확대에 힘입어 올해 대양주 지역 매출이 전년 대비 50% 증가한 334억원을 기록했다고 14일...",
+      "url": "https://www.newspim.com/news/view/20261214000413",
+      "date": "Mon, 14 Dec 2026 11:33:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://daily.hankooki.com/news/articleView.html?idxno=1435136": {
+      "title": "대동 , 올해 대양주 매출 334억원 기록…전년 대비 50% 증가",
+      "summary": "사진= 대동 제공 대동 이 올해 대양주 지역에서 전년 대비 50% 늘어난 334억원의 매출을 올렸다고 14일 밝혔다. 판매 대수는 전년보다 14% 증가했으며, 단가가 높은 중대형 트랙터 비중 확대가 평균 판매 단가를...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435136",
+      "date": "Mon, 14 Dec 2026 11:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.socialvalue.kr/news/view/1065579462683375": {
+      "title": "대동 , 대양주 매출 50% 늘어 334억원…중대형 트랙터 판매 호조",
+      "summary": "대동 이 중대형 트랙터 판매 확대에 힘입어 올해 대양주에서 전년보다 50% 늘어난 334억원의 매출을... 대동 은 14일 대양주 최대 시장인 호주에서 올해 매출이 전년 대비 약 24% 증가했다고 밝혔다. 고성능 트랙터 ‘HX’...",
+      "url": "https://www.socialvalue.kr/news/view/1065579462683375",
+      "date": "Mon, 14 Dec 2026 11:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.theguru.co.kr/news/article.html?no=110988": {
+      "title": "엘앤에프 , 인도 투자청과 NCM·LFP 양극재 공급망 협력 방안 논의",
+      "summary": "전문기업 엘앤에프 (L&F)가 인도 정부 외국인직접투자(FDI) 유치 전담기관과 만나 협력 방안을 논의했다. 탈중국 배터리 공급망 재편 움직임 속 리튬인산철(LFP) 양극재 사업을 확대하고 있는 엘앤에프 가 인도 시장에서도...",
+      "url": "https://www.theguru.co.kr/news/article.html?no=110988",
+      "date": "Mon, 14 Dec 2026 11:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2690,21 +2738,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-14",
   "sent_articles": [
-    {
-      "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251859",
-      "title": "[인터뷰]이동경 한국중대재해학회 회장",
-      "date": "Mon, 30 Nov 2026 11:24:00 +0900"
-    },
-    {
-      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269294",
-      "title": "신세계프라퍼티, 건축기술 R&D조직 신설··· 포스코 ·삼성전자와 협업",
-      "date": "Mon, 30 Nov 2026 11:22:00 +0900"
-    },
-    {
-      "url": "http://www.metroseoul.co.kr/article/20261130500071",
-      "title": "영덕 정승식품, 일본 수출길 개척…월 1억엔 규모 시장 진출",
-      "date": "Mon, 30 Nov 2026 11:16:00 +0900"
-    },
     {
       "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513853",
       "title": "[단독] 경북 경찰청 총경 '승진 대가' 수백만원 뇌물수수 혐의로 대기발...",
@@ -6844,6 +6877,31 @@
       "url": "https://www.news1.kr/industry/general-industry/6385695",
       "title": "대동 , 대양주 매출 50%↑…중대형 트랙터 판매 확대",
       "date": "Mon, 14 Dec 2026 10:39:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781080",
+      "title": "밀양나노융합국가산단 계약률 56.2%…기업 투자 확대",
+      "date": "Mon, 14 Dec 2026 11:36:00 +0900"
+    },
+    {
+      "url": "https://www.kmib.co.kr/article/20261214500345",
+      "title": "경주시 미래차 편의안전 기술연구센터 건립 순항",
+      "date": "Mon, 14 Dec 2026 11:26:00 +0900"
+    },
+    {
+      "url": "https://www.socialvalue.kr/news/view/1065579462683375",
+      "title": "대동 , 대양주 매출 50% 늘어 334억원…중대형 트랙터 판매 호조",
+      "date": "Mon, 14 Dec 2026 11:20:00 +0900"
+    },
+    {
+      "url": "https://www.theguru.co.kr/news/article.html?no=110988",
+      "title": "엘앤에프 , 인도 투자청과 NCM·LFP 양극재 공급망 협력 방안 논의",
+      "date": "Mon, 14 Dec 2026 11:18:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568257",
+      "title": "' 경북 형 민생경제 정책, 성과로 답하다' 고유가 속 10월 누계 수출 368억...",
+      "date": "Mon, 14 Dec 2026 11:14:00 +0900"
     }
   ],
   "brief_articles": [
@@ -6861,7 +6919,7 @@
     "2026-12-11": 11,
     "2026-12-12": 3,
     "2026-12-13": 8,
-    "2026-12-14": 1
+    "2026-12-14": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
