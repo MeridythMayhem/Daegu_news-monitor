@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNR3VGUTcyUmlPMjdvMlk2ZldDRTFBVnk2Q0N6UHBweEx3VGRoV01paEdnQ0Z2THdBM0x6WjAySk0yOUttNndrNG82M25yQlpnU29ma01wS1AtLXVoM0VjOXd4X056cUQxMUc0cmFmY3BUYS11OEN2b1BTZGFoeWVsaEhoUzl4b1Y4c1JOODJTdFgxcTNWUkFCMW12RWMxWlNBaDVwZE1JQ3B6RllHbEkwNTNQT3lHNWV1OVhieXMtSjlzWkpIa3l3WFdVRkFEMzZqVDA3YnQzdzNqTF9IeDJScFZR?oc=5": "2026-11-30T23:10:22.185536+09:00",
     "https://dgmbc.com/NewsArticle/876310": "2026-12-01T09:02:53.137043+09:00",
     "http://www.yonhapnewstv.co.kr/news/AKR20261201082602ZtG": "2026-12-01T09:02:53.137043+09:00",
     "https://www.khan.co.kr/article/202612010825001": "2026-12-01T09:02:53.137043+09:00",
@@ -840,7 +839,6 @@
     "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": "2026-12-14T22:02:15.797482+09:00"
   },
   "titles": {
-    "bd69c115a33278865f1a6c76d9b067218ff1f0cdec6752c2f4de2f425ea48a00": "2026-11-30T23:10:22.185536+09:00",
     "998dd0c47364626b53692cb4febb6d6e0a90a32344b0528f1cb875c8bdcd0e6b": "2026-12-01T09:02:53.137043+09:00",
     "74a1197ee2b5f7547e5686264ff4075a10f5936d24a3b055cd6378046b426eb7": "2026-12-01T09:02:53.137043+09:00",
     "50cce8f48e19902d8119e8e8788b4589f0241f86346265ded4b3e7f7d1f586d6": "2026-12-01T09:02:53.137043+09:00",
@@ -1681,7 +1679,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-07": 5,
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 5,
@@ -3408,16 +3405,149 @@
       "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261214028346574": {
+      "title": "[사설] 장쑤성과 손잡는 대구 ·경산 새 수출 활로 마련하길",
+      "summary": "이번 만남이 의례적 환대나 보여주기식 업무협약( MOU )에 그치지 않고 실질적 성과로 이어지게 하는 것이 중요하다. 그동안 지자체의 해외 교류 행사가 용두사미에 그친 사례가 적지 않았기 때문이다. 대구 시와 경산시...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261214028346574",
+      "date": "Tue, 15 Dec 2026 06:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://dealsite.co.kr/articles/174573": {
+      "title": "[ 대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성",
+      "summary": "총차입금 1조로 연 437억 이자도 못 버는 본업…김준식 회장 지분가치 낮아 채권단 주도 구조조정 필요 김준식 대동 그룹 회장이 추진하는 대동 경영권 매각을 두고 거래의 실효성에 의문이 제기된다. 1조원을 웃도는...",
+      "url": "https://dealsite.co.kr/articles/174573",
+      "date": "Tue, 15 Dec 2026 07:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261214232617384": {
+      "title": "중대형 트랙터 날개 달았다… 대동 , 올해 대양주 매출 50% 급증한 '334억원...",
+      "summary": "com 대동 중대형 트랙터 HX시리즈.[사진= 대동 ] 대규모 곡물 농장과 낙농 목장을 겨냥한 현지 맞춤형 전략이 대양주 시장에서 가파른 실적 성장으로 이어지며 글로벌 매출 다변화의 새 축으로 자리 잡았다. 대동 은 중대형...",
+      "url": "https://www.ajunews.com/view/20261214232617384",
+      "date": "Mon, 14 Dec 2026 23:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/": {
+      "title": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스· 에스엘 주목",
+      "summary": "국내 기업 중에서는 현대모비스와 에스엘 이 주목받고 있다. 현대모비스는 보스턴다이내믹스의 아틀라스에 액추에이터와 헤드 모듈을 공급한다. 아틀라스의 본격적인 양산은 2028년으로 예상된다. 에스엘 은 이미 로봇...",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/",
+      "date": "Tue, 15 Dec 2026 07:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에스엘",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.vegannews.co.kr/news/article.html?no=422501": {
+      "title": "엘앤에프 , 200억원 사모 전환사채 납입 완료",
+      "summary": "엘앤에프 (066970)가 제11회와 제12회 사모 전환사채 총 200억원의 납입을 마쳤다. 두 건 모두 발행 예정액 전액이 납입됐다. 엘앤에프 가 14일 제출한 ‘유상증자 또는 주식관련사채 등의 발행결과(자율공시)’에...",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=422501",
+      "date": "Tue, 15 Dec 2026 05:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.cstimes.com/news/articleView.html?idxno=731889": {
+      "title": "한수원, 한국 산업안전보건공단과 '안전문화 확산' MOU 체결",
+      "summary": "컨슈머타임스=안성렬 기자 | 한국수력원자력 (한수원)이 한국산업안전보건공단과 손잡고 체험 중심의 안전교육을 확대하며 협력사와 지역 소규모 사업장 간의 안전격차 해소에 나선다. 한수원은 14일 한수원 본사에서...",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=731889",
+      "date": "Mon, 14 Dec 2026 23:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5": {
+      "title": "포항시, G-토큰 인프라 구축을 위한 업무협약체결 …지역경제 활성화 모색 !! - 내외일보",
+      "summary": "포항시, G-토큰 인프라 구축을 위한 업무협약체결 …지역경제 활성화 모색 !! 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5",
+      "date": "Mon, 14 Dec 2026 14:08:27 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5": {
+      "title": "경북 소상공인, 투자유치 25억원·수출협약 267만 달러 성과 - 아주경제",
+      "summary": "경북 소상공인, 투자유치 25억원·수출협약 267만 달러 성과 아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5",
+      "date": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5": {
+      "title": "경북 소상공인, 투자유치 25억·수출협약 267만 달러 성과 - 헤럴드경제",
+      "summary": "경북 소상공인, 투자유치 25억·수출협약 267만 달러 성과 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5",
+      "date": "Mon, 14 Dec 2026 21:32:53 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://www.g-enews.com/view.php?ud=2026121320373890472bd56fbc3c_1": "2026-12-14T08:02:26.853953+09:00"
+    "https://www.vegannews.co.kr/news/article.html?no=422501": "2026-12-15T08:09:10.915289+09:00",
+    "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/": "2026-12-15T08:09:10.915289+09:00",
+    "https://dealsite.co.kr/articles/174573": "2026-12-15T08:09:10.915289+09:00",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5": "2026-12-15T08:09:10.915289+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261214028346574": "2026-12-15T08:09:10.915289+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5": "2026-12-15T08:09:10.915289+09:00",
+    "https://www.cstimes.com/news/articleView.html?idxno=731889": "2026-12-15T08:09:10.915289+09:00",
+    "https://www.ajunews.com/view/20261214232617384": "2026-12-15T08:09:10.915289+09:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5": "2026-12-15T08:09:10.915289+09:00"
   },
   "brief_titles": {
-    "36161a495fe5fe676f747a7a2016af9717012f7f734cf76d85b19459c8f64a47": "2026-12-14T08:02:26.853953+09:00"
+    "ff6947d2613b6106f17365bd427c93dc6fc1d004211d5689fcf47aaef7a014f2": "2026-12-15T08:09:10.915289+09:00",
+    "8bf02924a2611f1511e2b83dd4b419fa502f5df4cc5a6f22f3163491bb0b7dcb": "2026-12-15T08:09:10.915289+09:00",
+    "7ee6225f626e4f3c19a30028de3a0d9cb9e6c59e47f82983a65998857eff5596": "2026-12-15T08:09:10.915289+09:00",
+    "9cddc0c6cc60e12c2b74be056084572a400a6ffe9a18439dfd83fd9289a91172": "2026-12-15T08:09:10.915289+09:00",
+    "7ee3ae2fc0cf7891dc5546107180b96e3370a6a84d6315adb3092d88c6217342": "2026-12-15T08:09:10.915289+09:00",
+    "a2efe93deecf59bc0271e4d1ee7f23456e574f77658aa4b09d0d4d5ed40bee13": "2026-12-15T08:09:10.915289+09:00",
+    "8cd43d9c182ae81b6e271542a5f301a6e66bace4f658edce5999d8ad229b627a": "2026-12-15T08:09:10.915289+09:00",
+    "24051c42b23e4a3396886e91b903e8a59501304792e1a8d2087279fd48a58f6d": "2026-12-15T08:09:10.915289+09:00",
+    "d63bbf08dc94da2d2b3473463292eb0b3440b20867a8eafa49354030d69302dd": "2026-12-15T08:09:10.915289+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-14",
+  "brief_date": "2026-12-15",
   "sent_articles": [
     {
       "url": "https://dgmbc.com/NewsArticle/876310",
@@ -7607,13 +7737,52 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.g-enews.com/view.php?ud=2026121320373890472bd56fbc3c_1",
-      "title": "헝가리 마비르, 데브레첸 400kV 변전소 준공… 에코프로 비엠·CATL 전력 확...",
-      "date": "Mon, 14 Dec 2026 04:16:00 +0900"
+      "url": "https://www.vegannews.co.kr/news/article.html?no=422501",
+      "title": "엘앤에프 , 200억원 사모 전환사채 납입 완료",
+      "date": "Tue, 15 Dec 2026 05:56:00 +0900"
+    },
+    {
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/",
+      "title": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스· 에스엘 주목",
+      "date": "Tue, 15 Dec 2026 07:38:00 +0900"
+    },
+    {
+      "url": "https://dealsite.co.kr/articles/174573",
+      "title": "[ 대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성",
+      "date": "Tue, 15 Dec 2026 07:04:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5",
+      "title": "경북 소상공인, 투자유치 25억·수출협약 267만 달러 성과 - 헤럴드경제",
+      "date": "Mon, 14 Dec 2026 21:32:53 GMT"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261214028346574",
+      "title": "[사설] 장쑤성과 손잡는 대구 ·경산 새 수출 활로 마련하길",
+      "date": "Tue, 15 Dec 2026 06:00:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5",
+      "title": "경북 소상공인, 투자유치 25억원·수출협약 267만 달러 성과 - 아주경제",
+      "date": "Mon, 14 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=731889",
+      "title": "한수원, 한국 산업안전보건공단과 '안전문화 확산' MOU 체결",
+      "date": "Mon, 14 Dec 2026 23:50:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261214232617384",
+      "title": "중대형 트랙터 날개 달았다… 대동 , 올해 대양주 매출 50% 급증한 '334억원...",
+      "date": "Mon, 14 Dec 2026 23:32:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5",
+      "title": "포항시, G-토큰 인프라 구축을 위한 업무협약체결 …지역경제 활성화 모색 !! - 내외일보",
+      "date": "Mon, 14 Dec 2026 14:08:27 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-12-07": 5,
     "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 4,
