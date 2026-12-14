@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.mt.co.kr/stock/2026/11/30/2026113008593747571": "2026-11-30T09:09:45.337402+09:00",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5b0tUSVVqZlFYa184SUlZeXRsMi1Qa2NqX3F4R3BHODlpOGpTVy01TlJ6ajhBRl9pdEdjLTl1WFlnR0VtUDQ0SkNTc2NPN3pZWnB0T2swUnktZU1ZcGFN?oc=5": "2026-11-30T09:09:45.337402+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=01420246645650968&mediaCodeNo=257": "2026-11-30T09:09:45.337402+09:00",
-    "http://www.press9.kr/news/articleView.html?idxno=87206": "2026-11-30T09:09:45.337402+09:00",
-    "https://www.news1.kr/industry/distribution/6369795": "2026-11-30T09:09:45.337402+09:00",
-    "https://view.asiae.co.kr/article/2026113008142871455": "2026-11-30T09:09:45.337402+09:00",
     "http://www.epj.co.kr/news/articleView.html?idxno=39886": "2026-11-30T10:09:39.704605+09:00",
     "https://sports.donga.com/region/article/all/20261130/135112617/1": "2026-11-30T10:09:39.704605+09:00",
     "https://economist.co.kr/article/view/ecn202611250038": "2026-11-30T10:09:39.704605+09:00",
@@ -842,15 +836,10 @@
     "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502": "2026-12-14T09:08:20.704360+09:00",
     "https://www.etoday.co.kr/news/view/2660301": "2026-12-14T09:08:20.704360+09:00",
     "https://www.g-enews.com/view.php?ud=202612111713412126de70f162d1_1": "2026-12-14T09:08:20.704360+09:00",
-    "https://www.youthdaily.co.kr/news/article.html?no=230609": "2026-12-14T09:08:20.704360+09:00"
+    "https://www.youthdaily.co.kr/news/article.html?no=230609": "2026-12-14T09:08:20.704360+09:00",
+    "https://news.tf.co.kr/read/national/2400453.htm": "2026-12-14T10:09:14.528586+09:00"
   },
   "titles": {
-    "1eccc0b6cd0894a1ef63d1e638a7d4cee8cdd8dc316e03ec6f357d3d9ba80d8a": "2026-11-30T09:09:45.337402+09:00",
-    "6aeddec1dc2ea61a41de3d31019d1b3599740693bd08c1d1509077d02293f243": "2026-11-30T09:09:45.337402+09:00",
-    "5cb77e9c6b6fee99c98b94514379d1b75813035ea7ad93d4e5d42eed94010947": "2026-11-30T09:09:45.337402+09:00",
-    "66bd60400d233629dad593aaf23cd2875b86cdce3ed70303ec199271591ade61": "2026-11-30T09:09:45.337402+09:00",
-    "435b42535229face14c45f8044e39d997abc716775487f4acbb098206f74df5c": "2026-11-30T09:09:45.337402+09:00",
-    "cf810b28e1ac0a87042c153842c16f62a0ec5b48b4da59853df32116f07dc934": "2026-11-30T09:09:45.337402+09:00",
     "00e0c22a4f23f61204764f3cb9b5573633b4dbbfe8acf52d24450da0aa1f892f": "2026-11-30T10:09:39.704605+09:00",
     "f68db154699bbb961b0d2b69b080b9679315fc9630956f53bd00faa6b4994278": "2026-11-30T10:09:39.704605+09:00",
     "7df21b44518271eaabb59fb7c50ab535f5a7f182ffcd5e2c678945b109c48ad4": "2026-11-30T10:09:39.704605+09:00",
@@ -1687,7 +1676,8 @@
     "041e4d60d60e5307aa9db3f0e603b8ec06c978cab87f0f17eabc6c2df05d7f74": "2026-12-14T09:08:20.704360+09:00",
     "fc02bbe6230e60187e40d47fdbbbdce2eac33c3e00f0486095f3463efe888f82": "2026-12-14T09:08:20.704360+09:00",
     "0d77b7e3f363a19cdf963e6ef1d574f870499b9cf66b237c7a20e8737d28dbd8": "2026-12-14T09:08:20.704360+09:00",
-    "6b371b49091650d8bf02c31c333101a66c8dc694758e22a3ed99f4bd7dbad277": "2026-12-14T09:08:20.704360+09:00"
+    "6b371b49091650d8bf02c31c333101a66c8dc694758e22a3ed99f4bd7dbad277": "2026-12-14T09:08:20.704360+09:00",
+    "32451117f4dfd412ba5897c4addd15dfd0b1fb0939d7696e535c358c694ffa18": "2026-12-14T10:09:14.528586+09:00"
   },
   "pending": {},
   "ai": {
@@ -2558,6 +2548,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://news.tf.co.kr/read/national/2400453.htm": {
+      "title": "경주시의회 '한수원 일부 부서 도심 이전' 촉구에 동경주 민심 폭발",
+      "summary": "주민 동의 없는 추진에 '사전 교감설' 의혹 제기돼...3개 읍·면 반발 경북 경주시의회에서 ' 한국수력원자력 (한수원) 본사 일부 부서 도심 이전' 주장이 다시 고개를 들면서 동경주 지역 민심이 들끓고 있다. 지난해 7월 주민...",
+      "url": "https://news.tf.co.kr/read/national/2400453.htm",
+      "date": "Mon, 14 Dec 2026 10:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -2569,26 +2572,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-14",
   "sent_articles": [
-    {
-      "url": "http://www.epj.co.kr/news/articleView.html?idxno=39886",
-      "title": "한수원, 지역 상생 분산형 연료전지 준공 기념 지역사회에 기부",
-      "date": "Mon, 30 Nov 2026 09:40:00 +0900"
-    },
-    {
-      "url": "https://sports.donga.com/region/article/all/20261130/135112617/1",
-      "title": "포항시, 포스코 임금협상 타결 환영…“노사 협력, 지역경제의 기반”",
-      "date": "Mon, 30 Nov 2026 09:30:00 +0900"
-    },
-    {
-      "url": "https://economist.co.kr/article/view/ecn202611250038",
-      "title": "대동 보다 매출 적어도 이익은 12배…TYM은 어떻게 더 남겼나",
-      "date": "Mon, 30 Nov 2026 09:11:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZnBaamhpN2NtdFZaa1BIekdkYVNxMnhmTEN5OWc1MHNTa3pGUnp2Rkxqby0xLWZyV29nbkRsTjBjOVJPbFNpMy1LQWFaUjl1anVDRllhaFdYQk1iZlBJMUpTSkJ4M0hEUGNpeDBNcFFrVTA3ZGc?oc=5",
-      "title": "Daol Cuts EcoPro BM Target Price by Half, From 270,000 to 140,000 Won, Citing Delayed Earnings Recovery - BigGo Finance",
-      "date": "Mon, 30 Nov 2026 00:35:00 GMT"
-    },
     {
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6370158",
       "title": "직원 74명 임금·퇴직금 11억 체불… 대구 차부품업체 대표 구속",
@@ -6753,6 +6736,11 @@
       "url": "https://www.youthdaily.co.kr/news/article.html?no=230609",
       "title": "수주잔고 53조 쌓아놨지만... 포스코 이앤씨, 해외시장 등 신규수주 일감...",
       "date": "Mon, 14 Dec 2026 08:02:00 +0900"
+    },
+    {
+      "url": "https://news.tf.co.kr/read/national/2400453.htm",
+      "title": "경주시의회 '한수원 일부 부서 도심 이전' 촉구에 동경주 민심 폭발",
+      "date": "Mon, 14 Dec 2026 10:00:00 +0900"
     }
   ],
   "brief_articles": [
