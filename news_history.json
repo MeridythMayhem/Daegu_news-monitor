@@ -836,7 +836,11 @@
     "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005651": "2026-12-14T19:09:44.134745+09:00",
     "https://www.newspim.com/news/view/20261214001281": "2026-12-14T19:09:44.134745+09:00",
     "https://www.fnnews.com/news/202612141809323938": "2026-12-14T19:09:44.134745+09:00",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": "2026-12-14T22:02:15.797482+09:00"
+    "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": "2026-12-14T22:02:15.797482+09:00",
+    "https://www.agrinet.co.kr/news/articleView.html?idxno=409675": "2026-12-15T09:08:54.476003+09:00",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261": "2026-12-15T09:08:54.476003+09:00",
+    "https://news.dealsitetv.com/articles/179979": "2026-12-15T09:08:54.476003+09:00",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSHVXWGoyX0tCdXNyVzhJand5TGNNVVNGNHpWQkZhQWZ2UGxuN28waHdBUWVzMktkR3NBRngxSWwyYmp6LXdib05BU1VvNDd2d2IwNnV3NkJOOHJCRmVjbkZVaG5aMVZ0RlAxTkVUNzZDQW1DZGhBT1ZpRWlJSUVFT3hEaEV1cGR3eWxWZWJBeml3d2d2OHNTb1A1NXRqeHBjdGxEdTk0WV84SXBsX002UVhoLWlPd2lOQ2RXUDg1Mlh3QlR6VE5qM3R2V25jMFd3S2hJZE1IdENiQW81S1MtWlpVY2hWUQ?oc=5": "2026-12-15T09:08:54.476003+09:00"
   },
   "titles": {
     "998dd0c47364626b53692cb4febb6d6e0a90a32344b0528f1cb875c8bdcd0e6b": "2026-12-01T09:02:53.137043+09:00",
@@ -1675,7 +1679,11 @@
     "1b889d98c6e941486fcfdfcb7c2cb72b4dbbf5b157f59a8542cc81b9e29c5b55": "2026-12-14T19:09:44.134745+09:00",
     "dc95e6b1284c1c1ba3e4b792539727887ac565b3bb2ccd29ddca8a121c58af1b": "2026-12-14T19:09:44.134745+09:00",
     "86fcabd24ee51b11d4e252049e31c16df43a9899ed6c318e9965a2f178c72476": "2026-12-14T19:09:44.134745+09:00",
-    "b9edf8f7ea5cff303cba11d82ee817400bf3068ba5982146204aa1323cd59ed6": "2026-12-14T22:02:15.797482+09:00"
+    "b9edf8f7ea5cff303cba11d82ee817400bf3068ba5982146204aa1323cd59ed6": "2026-12-14T22:02:15.797482+09:00",
+    "5e5476cc7ca5b6efd9411a6d586887ea4859ce6d0f845ef11198607481061acf": "2026-12-15T09:08:54.476003+09:00",
+    "e1fd9aec094cc5b86819391fd23b62af90a8de033372feac4e8c2433b104ea55": "2026-12-15T09:08:54.476003+09:00",
+    "8ae9f78ae496f879c9f7f0036ee50b1617979392bca5f5e40ba0b6c6c1f09aaa": "2026-12-15T09:08:54.476003+09:00",
+    "ecaf6aa5c29c7d86149c4cae38824f3f75025552441873c744c2e5f2c035fa72": "2026-12-15T09:08:54.476003+09:00"
   },
   "pending": {},
   "ai": {
@@ -1685,75 +1693,11 @@
     "2026-12-11": 15,
     "2026-12-12": 4,
     "2026-12-13": 15,
-    "2026-12-14": 16
+    "2026-12-14": 16,
+    "2026-12-15": 1
   },
   "cursor": 0,
   "archive": {
-    "https://sports.donga.com/region/article/all/20261213/135188618/1": {
-      "title": "광양제철소, 포스코 그룹 2027년 조직개편·임원인사 단행",
-      "summary": "포스코홀딩스 및 주요 그룹사의 본부장 이상 고위 임원 인사는 회장 선임 프로세스가 마무리되는 시점에 추가로 진행할 계획이다. 이번 조직개편은 ▲안전 조직체계 현행 유지 ▲사업회사별 AX 확산 및 R&D 최적 추진...",
-      "url": "https://sports.donga.com/region/article/all/20261213/135188618/1",
-      "date": "Sun, 13 Dec 2026 08:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFR2ZZTVpMSktkUTMtMkxIWGJ4c01PX3NHNE9VNWZFaldVdXlPd2lzb2lXMVVtWFV2QVh2eWVrWjlJQmJsOUQ3UERIUGI3d09OMFNJ?oc=5": {
-      "title": "경상북도, 수산기업 매출 20.7% 껑충. 신규 일자리 439명 창출. 수출상담 440만 5천 달러 - CBN뉴스",
-      "summary": "경상북도, 수산기업 매출 20.7% 껑충. 신규 일자리 439명 창출. 수출상담 440만 5천 달러 CBN뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFR2ZZTVpMSktkUTMtMkxIWGJ4c01PX3NHNE9VNWZFaldVdXlPd2lzb2lXMVVtWFV2QVh2eWVrWjlJQmJsOUQ3UERIUGI3d09OMFNJ?oc=5",
-      "date": "Sat, 12 Dec 2026 23:31:56 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZlFPMkUtV0Vob1N2LUlhZ2s5X3lteGRsQzJxZFFfbkpGd1Q4YnJIMWYySVZXVW1VS2F1WVJYSFNuUlU2SEJUUXl5VjRFZFlmai1VanVuZlhqb29QU08tZ1NVSQ?oc=5": {
-      "title": "청도군 - ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 - 시사뉴스",
-      "summary": "청도군 - ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 시사뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZlFPMkUtV0Vob1N2LUlhZ2s5X3lteGRsQzJxZFFfbkpGd1Q4YnJIMWYySVZXVW1VS2F1WVJYSFNuUlU2SEJUUXl5VjRFZFlmai1VanVuZlhqb29QU08tZ1NVSQ?oc=5",
-      "date": "Sat, 12 Dec 2026 23:34:30 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xTENZaW94RnlGcmEzYzJlUmdXNlFxcmhlRDd0d0tMTlFjSFBnOWJ1Mlk2VHl0UjR5RkZrS2hTZXNfTXZPczZYaWhhTHo3TElFQ2xsZmN3bko?oc=5": {
-      "title": "경북 수산기업, 매출 20.7%↑… 신규 일자리 439명 창출 - 충청뉴스큐",
-      "summary": "경북 수산기업, 매출 20.7%↑… 신규 일자리 439명 창출 충청뉴스큐",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xTENZaW94RnlGcmEzYzJlUmdXNlFxcmhlRDd0d0tMTlFjSFBnOWJ1Mlk2VHl0UjR5RkZrS2hTZXNfTXZPczZYaWhhTHo3TElFQ2xsZmN3bko?oc=5",
-      "date": "Sat, 12 Dec 2026 23:07:57 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BRE5ZM0x4Yy12NW5xQU9qczNmNUFnWkh6QWVJVUVlOEFXdHlWRlpIakt1aDMwc2dkc3J2QUwwYk5PVTZuM3FkR2NKRUgxbC1GV0RN?oc=5": {
-      "title": "경북소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서 도 학술대회 최우수상 `국제무대 경북 대표로` - CBN뉴스",
-      "summary": "경북소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서 도 학술대회 최우수상 `국제무대 경북 대표로` CBN뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BRE5ZM0x4Yy12NW5xQU9qczNmNUFnWkh6QWVJVUVlOEFXdHlWRlpIakt1aDMwc2dkc3J2QUwwYk5PVTZuM3FkR2NKRUgxbC1GV0RN?oc=5",
-      "date": "Sat, 12 Dec 2026 23:35:46 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.joongdo.co.kr/web/view.php?key=20261211010004134": {
       "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 마무리… 연 생산량 30% 확보",
       "summary": "포스코 홀딩스가 호주 리튬광산 지분 인수를 마무리했다. 글로벌 자원확보 시장에서 '우량자원 선제확보' 전략에 따라서다. 포스코 홀딩스는 호주 광산기업 미네랄리소스와의 리튬광산 지분 인수 절차를 완료했다고...",
@@ -3522,6 +3466,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.agrinet.co.kr/news/articleView.html?idxno=409675": {
+      "title": "경북 도, 해양수산 창업·투자 지원사업 매출 늘었다",
+      "summary": "경북 도가 올해 추진한 해양수산 창업·투자 지원사업 중 지원기업 매출이 전년 대비 20.7% 늘었다. 신규... 업무협약( MOU )을 체결했다. 경상북도 수산물 공동브랜드 '바다주이소' 인증기업도 늘었다. 신규 인증기업으로...",
+      "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409675",
+      "date": "Tue, 15 Dec 2026 08:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261": {
+      "title": "밀양시, 밀양나노융합국가산단 기업 투자 확대…계약률 56.2%",
+      "summary": "한국카본 500억 원 투자 등 신규 입주 잇따라…공장 건립 ·일자리 창출 기대 밀양나노융합국가산업단지가... 교통망·특구·연구시설 연계… 기업 성장 여건 확충 국가산단은 대구 ·부산·울산을 연결하는 고속도로망과...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261",
+      "date": "Tue, 15 Dec 2026 08:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.dealsitetv.com/articles/179979": {
+      "title": "[핀포인트] [포스코이앤씨] 새 일감 85%가 건축…플랜트와 수주 격차 5....",
+      "summary": "수주 가 맞물리면서 플랜트·인프라 수주 비중이 2024년 12.2%에서 28.0%로 높아졌다. 올해도 그룹의 대규모 ... 지난해에는 포항 발전소가 플랜트 수주 에 보탬이 됐다면 올해는 그룹의 업무시설 투자가 건축 실적으로...",
+      "url": "https://news.dealsitetv.com/articles/179979",
+      "date": "Tue, 15 Dec 2026 08:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSHVXWGoyX0tCdXNyVzhJand5TGNNVVNGNHpWQkZhQWZ2UGxuN28waHdBUWVzMktkR3NBRngxSWwyYmp6LXdib05BU1VvNDd2d2IwNnV3NkJOOHJCRmVjbkZVaG5aMVZ0RlAxTkVUNzZDQW1DZGhBT1ZpRWlJSUVFT3hEaEV1cGR3eWxWZWJBeml3d2d2OHNTb1A1NXRqeHBjdGxEdTk0WV84SXBsX002UVhoLWlPd2lOQ2RXUDg1Mlh3QlR6VE5qM3R2V25jMFd3S2hJZE1IdENiQW81S1MtWlpVY2hWUQ?oc=5": {
+      "title": "Anson Resources Receives A$3 Million Second Tranche Payment from POSCO Under DLE Demonstration Plant Agreement - Kalkine",
+      "summary": "Anson Resources Receives A$3 Million Second Tranche Payment from POSCO Under DLE Demonstration Plant Agreement Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSHVXWGoyX0tCdXNyVzhJand5TGNNVVNGNHpWQkZhQWZ2UGxuN28waHdBUWVzMktkR3NBRngxSWwyYmp6LXdib05BU1VvNDd2d2IwNnV3NkJOOHJCRmVjbkZVaG5aMVZ0RlAxTkVUNzZDQW1DZGhBT1ZpRWlJSUVFT3hEaEV1cGR3eWxWZWJBeml3d2d2OHNTb1A1NXRqeHBjdGxEdTk0WV84SXBsX002UVhoLWlPd2lOQ2RXUDg1Mlh3QlR6VE5qM3R2V25jMFd3S2hJZE1IdENiQW81S1MtWlpVY2hWUQ?oc=5",
+      "date": "Mon, 14 Dec 2026 23:15:01 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3549,36 +3545,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-15",
   "sent_articles": [
-    {
-      "url": "https://dgmbc.com/NewsArticle/876310",
-      "title": "경북 경산 공장 화재 ···1명 부상, 4천여 만원 피해 발생",
-      "date": "Tue, 01 Dec 2026 08:56:00 +0900"
-    },
-    {
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261201082602ZtG",
-      "title": "경북 경산 공장 화재 고립된 50대 여성 구조·중상",
-      "date": "Tue, 01 Dec 2026 08:26:00 +0900"
-    },
-    {
-      "url": "https://www.khan.co.kr/article/202612010825001",
-      "title": "경북 경산 공장 서 불···내부에 고립된 50대 여성 중상",
-      "date": "Tue, 01 Dec 2026 08:25:00 +0900"
-    },
-    {
-      "url": "https://www.newspim.com/news/view/20261201000062",
-      "title": "경산 공장 서 화재 50대 여성 심정지 상태 구조…병원 이송",
-      "date": "Tue, 01 Dec 2026 08:12:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6371225",
-      "title": "경산 공장 서 불…고립된 50대 여성 심정지 상태 구조",
-      "date": "Tue, 01 Dec 2026 08:10:00 +0900"
-    },
-    {
-      "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170135",
-      "title": "아파트 조명 교체 중 50대 추락 사…안전관리 주의 요망",
-      "date": "Tue, 01 Dec 2026 08:38:00 +0900"
-    },
     {
       "url": "https://www.kukinews.com/article/view/kuk202612010026",
       "title": "경산 공장 불길 3시간 만에 잡혀…50대 여성 심정지 상태 구조",
@@ -7733,6 +7699,26 @@
       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406990",
       "title": "밀양시, \" 밀양나노융합국가산단 기업 투자 확대 \"…산업시설용지 계약...",
       "date": "Mon, 14 Dec 2026 21:32:00 +0900"
+    },
+    {
+      "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409675",
+      "title": "경북 도, 해양수산 창업·투자 지원사업 매출 늘었다",
+      "date": "Tue, 15 Dec 2026 08:48:00 +0900"
+    },
+    {
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261",
+      "title": "밀양시, 밀양나노융합국가산단 기업 투자 확대…계약률 56.2%",
+      "date": "Tue, 15 Dec 2026 08:42:00 +0900"
+    },
+    {
+      "url": "https://news.dealsitetv.com/articles/179979",
+      "title": "[핀포인트] [포스코이앤씨] 새 일감 85%가 건축…플랜트와 수주 격차 5....",
+      "date": "Tue, 15 Dec 2026 08:02:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSHVXWGoyX0tCdXNyVzhJand5TGNNVVNGNHpWQkZhQWZ2UGxuN28waHdBUWVzMktkR3NBRngxSWwyYmp6LXdib05BU1VvNDd2d2IwNnV3NkJOOHJCRmVjbkZVaG5aMVZ0RlAxTkVUNzZDQW1DZGhBT1ZpRWlJSUVFT3hEaEV1cGR3eWxWZWJBeml3d2d2OHNTb1A1NXRqeHBjdGxEdTk0WV84SXBsX002UVhoLWlPd2lOQ2RXUDg1Mlh3QlR6VE5qM3R2V25jMFd3S2hJZE1IdENiQW81S1MtWlpVY2hWUQ?oc=5",
+      "title": "Anson Resources Receives A$3 Million Second Tranche Payment from POSCO Under DLE Demonstration Plant Agreement - Kalkine",
+      "date": "Mon, 14 Dec 2026 23:15:01 GMT"
     }
   ],
   "brief_articles": [
@@ -7789,7 +7775,8 @@
     "2026-12-11": 11,
     "2026-12-12": 3,
     "2026-12-13": 8,
-    "2026-12-14": 10
+    "2026-12-14": 10,
+    "2026-12-15": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
