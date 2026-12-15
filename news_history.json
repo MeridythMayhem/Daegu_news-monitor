@@ -1,13 +1,5 @@
 {
   "sent": {
-    "https://www.dkilbo.com/news/articleView.html?idxno=562927": "2026-12-01T18:09:23.237902+09:00",
-    "https://biz.heraldcorp.com/article/10955762?ref=naver": "2026-12-01T18:09:23.237902+09:00",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=905183": "2026-12-01T18:09:23.237902+09:00",
-    "https://www.joongdo.co.kr/web/view.php?key=20261201010000473": "2026-12-01T18:09:23.237902+09:00",
-    "https://www.kukinews.com/article/view/kuk202612010199": "2026-12-01T18:09:23.237902+09:00",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084962": "2026-12-01T18:09:23.237902+09:00",
-    "http://www.newsprime.co.kr/news/article.html?no=757337": "2026-12-01T18:09:23.237902+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=97173": "2026-12-01T18:09:23.237902+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2025838": "2026-12-01T19:09:28.177020+09:00",
     "https://www.cbci.co.kr/news/articleView.html?idxno=632365": "2026-12-01T19:09:28.177020+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3768828": "2026-12-01T19:09:28.177020+09:00",
@@ -845,17 +837,10 @@
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=894533": "2026-12-15T18:09:19.664709+09:00",
     "https://www.news1.kr/local/jeonbuk/6387927": "2026-12-15T18:09:19.664709+09:00",
     "https://www.daejonilbo.com/news/articleView.html?idxno=2320982": "2026-12-15T18:09:19.664709+09:00",
-    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322670": "2026-12-15T18:09:19.664709+09:00"
+    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322670": "2026-12-15T18:09:19.664709+09:00",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html": "2026-12-15T19:09:30.998057+09:00"
   },
   "titles": {
-    "afc71c1baaa5b09f06925e99169e562c0f67d0f97d3e93f43e0a5b2331d2a99a": "2026-12-01T18:09:23.237902+09:00",
-    "fad03ae2fe3001637e066356460ce2d3adcf9d501a6863039eb485ecaa00cb03": "2026-12-01T18:09:23.237902+09:00",
-    "4d0760c03475dcfea03d3c5faf9ea1e7e71fa11e9aa1deb577543b9fec1e434e": "2026-12-01T18:09:23.237902+09:00",
-    "6abf550789bf6f0bcd22b0f5a11faf584e7e82df45c5e0a6af83eaf3e71558c1": "2026-12-01T18:09:23.237902+09:00",
-    "0357b54b45ef54cc0e4a43a58bd7955a12129dc50ae647aa7b4210c8c458936a": "2026-12-01T18:09:23.237902+09:00",
-    "63c0648ef105d21323813fa40e9c046262410a9f0de0f2eb3ea20adfd1fd11be": "2026-12-01T18:09:23.237902+09:00",
-    "b149eb16f90204d3c650e8ac283b5eef4b0a2cdfcfb3b357121f3c7fb5d2c3d3": "2026-12-01T18:09:23.237902+09:00",
-    "e04cee1f58e446e203e85676f5c986c04613e6594612c3438777f89eac9b32c1": "2026-12-01T18:09:23.237902+09:00",
     "b1e71613c83e603f8df10e3813fa5e6ba6067a2c37af67b33fdb2088250c789f": "2026-12-01T19:09:28.177020+09:00",
     "8a686be52d77d5f8a992cba0befe9b73b0d9fbab69814b4320b2a05265fb5bd6": "2026-12-01T19:09:28.177020+09:00",
     "cc1cb21b07df3896c5e84392026b823023586e0151068c3dc76c69ddc7d146b8": "2026-12-01T19:09:28.177020+09:00",
@@ -1693,7 +1678,8 @@
     "a88fa20d0f42d5c9a9f157ec9f9bd0d697db252b564702e7371e60bb899995e8": "2026-12-15T18:09:19.664709+09:00",
     "2a65aac2b52a0fbb95ccb638fcc7d7b21043fc3245329d9d20e77a776a5702b5": "2026-12-15T18:09:19.664709+09:00",
     "ae4823c8fe77b25d448e62f00b2b5a03c797e8635a06e526a705fbcae7361e79": "2026-12-15T18:09:19.664709+09:00",
-    "8fdb1f7a334561f82811037b0bfd33b28e0c047073b80f6b1bfe93fb8ffb78f9": "2026-12-15T18:09:19.664709+09:00"
+    "8fdb1f7a334561f82811037b0bfd33b28e0c047073b80f6b1bfe93fb8ffb78f9": "2026-12-15T18:09:19.664709+09:00",
+    "7d94d78a23a71ebc98bbb9fc59aa088161b6d5190ff7563b9c4739c2e6e2aadc": "2026-12-15T19:09:30.998057+09:00"
   },
   "pending": {},
   "ai": {
@@ -1704,88 +1690,10 @@
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
-    "2026-12-15": 13
+    "2026-12-15": 14
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261213500572": {
-      "title": "포항 대동 고 총동문회 제25대 허정 회장 취임…“모교에 도움 되고 선후...",
-      "summary": "포항 대동 고등학교 총동문회가 허정(12회) 제25대 회장 체제로 출범했다. 허 신임 회장은 모교 지원과 동문... 김준철 대동 고 교장을 비롯한 지역 인사와 동문들이 참석했다. 행사는 오후 6시 동문 시상식을 시작으로 오후...",
-      "url": "https://www.kbmaeil.com/article/20261213500572",
-      "date": "Sun, 13 Dec 2026 18:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094130": {
-      "title": "포스코 홀딩스, 호주 리튬광산 2곳에 7억6500만 달러 투자",
-      "summary": "포스코 홀딩스가 호주 리튬광산 지분 인수를 완료, 글로벌 자원확보 시장에서 '우량자원 선제확보' 전략을 통한 '국가대표 핵심자원 공급자'로서 글로벌 리튬자원 공급망을 한층 강화시켰다. 포스코 홀딩스는 지난 11일...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094130",
-      "date": "Sun, 13 Dec 2026 18:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094128": {
-      "title": "포스코 그룹, 실무 임원 중심 인사…안전 담당 임원 유임",
-      "summary": "포스코홀딩스 및 주요 그룹사 본부장 이상 인사는 회장 선임프로세스가 종료되는 시점에 진행될 예정이다. 포스코그룹은 이번 인사는 올해 Triple Core(산업·전략·에너지자원) 전략을 통한 '국가대표 핵심자원 공급'로...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094128",
-      "date": "Sun, 13 Dec 2026 18:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005179": {
-      "title": "실적개선·두터운 신임도… 포스코 장인화 회장 연임 청신호",
-      "summary": "포스코 그룹이 오는 16일 회장후보추천위원회(회추위) 가동을 시작으로 차기 회장 선임 절차에 들어간다.... 취임 이후 글로벌 공급과잉과 수요 부진으로 철강 업황이 녹록지 않았지만, 포스코 홀딩스의 올해 3분기 누적...",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005179",
-      "date": "Sun, 13 Dec 2026 18:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://basketkorea.com/news/newsview.php?ncode=1065605183350377": {
-      "title": "[BK 리뷰] ‘이주영 23P’ 한국가스공사 100점 폭발... KCC 21점 차 완파...",
-      "summary": "대구 한국가스공사 가 시즌 첫 4연승을 기록했다. 한국가스공사 는 12일 부산사직체육관에서 열린 2026~2027 KCC 프로농구 정규리그 3라운드 부산 KCC와의 맞대결에서 100-79로 승리했다. 시즌 첫 4연승, 시즌 첫 100득점...",
-      "url": "https://basketkorea.com/news/newsview.php?ncode=1065605183350377",
-      "date": "Sun, 13 Dec 2026 18:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RaTJKS2xSeHp3ZWNNS2VxeHhoSXdMUmRwcHFRYWgxTG1Qc2NrRm5mUXdDSGd6NHRHN21OaHZEM2p3ekxPdmExRDF3ZFBlak5sVUhhSjkzRlljbVZDN3RF?oc=5": {
-      "title": "경북 수산기업 매출 20.7% 증가…신규 일자리 439명 - 뉴스1",
-      "summary": "경북 수산기업 매출 20.7% 증가…신규 일자리 439명 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RaTJKS2xSeHp3ZWNNS2VxeHhoSXdMUmRwcHFRYWgxTG1Qc2NrRm5mUXdDSGd6NHRHN21OaHZEM2p3ekxPdmExRDF3ZFBlak5sVUhhSjkzRlljbVZDN3RF?oc=5",
-      "date": "Sun, 13 Dec 2026 09:41:34 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.gukjenews.com/news/articleView.html?idxno=3780587": {
       "title": "안동소방서 김준연 화재조사관, ' 경북 화재 조사학술대회' 최우수상",
       "summary": "경북 안동소방서가 '2026년 경상북도 화재 조사학술대회'에서 최우수상을 수상하며 내년 국제 화재 감식컨퍼런스 경북 대표 출전 자격을 얻었다. 2026년 경상북도 화재 조사학술대회 경북 소방본부는 12월 10일 영덕...",
@@ -4077,6 +3985,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html": {
+      "title": "포스코 , 16일 차기 회장 인선 착수 … 실적 회복한 장인화 연임에 무게",
+      "summary": "뉴데일리 김서연 기자 = 포스코 그룹이 오는 16일 차기 회장 선임 절차에 돌입한다. 내년 3월 임기 만료를... 15일 철강업계에 따르면 포스코 홀딩스는 오는 16일 임시이사회를 열고 독립이사 7명 전원으로 구성된...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html",
+      "date": "Tue, 15 Dec 2026 18:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.lawissue.co.kr/view.php?ud=202612151818471171204ead0791_12": {
+      "title": "제논, 한국가스공사 AI 고도화 사업 수주…23억원 규모",
+      "summary": "생성형 AI 솔루션 기업 제논이 한국가스공사 의 인공지능 전환(AX) 후속사업을 수주했다. 지난해 사내 전용 생성형 AI 플랫폼 구축에 이어 업무 수행형 AI 에이전트 개발과 운영 체계 확장에 나선다. 제논은...",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612151818471171204ead0791_12",
+      "date": "Tue, 15 Dec 2026 18:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4104,31 +4038,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-15",
   "sent_articles": [
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025838",
-      "title": "포스코 홀딩스, 자회사 지분 매각대금 10% 주주환원",
-      "date": "Tue, 01 Dec 2026 18:58:00 +0900"
-    },
-    {
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632365",
-      "title": "엘앤에프 , 2000억원 규모 해외 전환사채 발행…기존 교환사채 재매입·소...",
-      "date": "Tue, 01 Dec 2026 18:40:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768828",
-      "title": "포항시, 3조 2천억 원 AI 데이터센터 투자 유치…260MW 구축",
-      "date": "Tue, 01 Dec 2026 18:30:00 +0900"
-    },
-    {
-      "url": "http://www.gndomin.com/news/articleView.html?idxno=499235",
-      "title": "경상국립대· 포스코홀딩스 , 창업기업 6개사 협력 투자 IR 1박2일 개최",
-      "date": "Tue, 01 Dec 2026 18:18:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092774",
-      "title": "포항시, 3조 2천억 원 규모 AI 데이터센터 2단계 투자협약",
-      "date": "Tue, 01 Dec 2026 18:06:00 +0900"
-    },
     {
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A",
       "title": "[뉴스초대석] 국립경국대, 경북 국립의대 신설 확정…의미와 기대 효과...",
@@ -8293,6 +8202,11 @@
       "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322670",
       "title": "영양군, 농어촌 기본소득 시행 첫해 지역경제 활력",
       "date": "Tue, 15 Dec 2026 17:14:00 +0900"
+    },
+    {
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html",
+      "title": "포스코 , 16일 차기 회장 인선 착수 … 실적 회복한 장인화 연임에 무게",
+      "date": "Tue, 15 Dec 2026 18:18:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8350,7 +8264,7 @@
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
-    "2026-12-15": 8
+    "2026-12-15": 9
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
