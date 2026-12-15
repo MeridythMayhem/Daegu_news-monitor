@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiREFVX3lxTE5MckZlV042QzhLenhzOTdTTzZEbnFiTWpQUzhXLW5VVlRiNlZJWWxtS21GODNTeFktLVdSNU9FY2ZhWUlr?oc=5": "2026-12-01T11:09:26.798787+09:00",
-    "https://www.ytn.co.kr/_ln/0115_202612011011341511": "2026-12-01T11:09:26.798787+09:00",
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010639333450328": "2026-12-01T11:09:26.798787+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2025455": "2026-12-01T11:09:26.798787+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE93SFFSYXQ2WjdZN0NmY1REV3Y3UlRJSXN0eUVWQmV6bjczaXYzWWZIb1VlTG55YTlBQWY4ejF1LWllQ2QxUS1ZQWpsWkQ1WTVTeTk2bnViMEw2M1U1QnYtWFBzMnNVNEtzVmc?oc=5": "2026-12-01T12:09:41.229442+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=562788": "2026-12-01T12:09:41.229442+09:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQWw3Wm82WGc4TTk5XzJTTlllZ2ZKdVBqYmhwemVVYVRVc3NQQ05mMnlESDFHdG5KS0dndFNVcEZldnFWR2J3S3VBQ0tqOXJ1YVJiaXJnazJiQzlVUzVPaEx0Y1Qwdw?oc=5": "2026-12-01T12:09:41.229442+09:00",
@@ -843,13 +839,15 @@
     "https://www.wikitree.co.kr/articles/1183341": "2026-12-15T11:09:51.723840+09:00",
     "https://www.kbmaeil.com/article/20261215500116": "2026-12-15T11:09:51.723840+09:00",
     "https://www.khan.co.kr/article/202612151016001": "2026-12-15T11:09:51.723840+09:00",
-    "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12": "2026-12-15T11:09:51.723840+09:00"
+    "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.kmib.co.kr/article/20261215500423": "2026-12-15T12:08:24.280687+09:00",
+    "https://biz.chosun.com/industry/company/2026/12/15/I5744TYM6BDI3OKOVBOMGSXFMI/": "2026-12-15T12:08:24.280687+09:00",
+    "https://www.mhj21.com/news/articleView.html?idxno=255312": "2026-12-15T12:08:24.280687+09:00",
+    "https://www.bloter.net/news/articleView.html?idxno=681374": "2026-12-15T12:08:24.280687+09:00",
+    "https://www.hidomin.com/news/articleView.html?idxno=733864": "2026-12-15T12:08:24.280687+09:00",
+    "https://www.dkilbo.com/news/articleView.html?idxno=564492": "2026-12-15T12:08:24.280687+09:00"
   },
   "titles": {
-    "d7776b6367ea46349c6412afb0dad00afaaf46cc547e4eb34d57dcc7d5c1386d": "2026-12-01T11:09:26.798787+09:00",
-    "4a2b8f495fd10d977adfc3b7659969b1aaa1e1f2f6f9461f85dbcbbf8b802d8d": "2026-12-01T11:09:26.798787+09:00",
-    "890b1178ca0c45bdfbeeaa4c24fc69f1c75bbbca011c663cf5c1f952ffdd56df": "2026-12-01T11:09:26.798787+09:00",
-    "698365a36093358cd1542520d8cdfbd45c0f4a76c092b05fc8391ef4579a961c": "2026-12-01T11:09:26.798787+09:00",
     "1a4576e78b22a13837efb30d7ad7ecaa158c986e73a15b7bad76155680276fd4": "2026-12-01T12:09:41.229442+09:00",
     "80f5ccc712072fbf94254d8806dd7ab3b9ac803e7ddd7b98b53a9b86cb7bae60": "2026-12-01T12:09:41.229442+09:00",
     "52e49f14c938ecdb2b8a1a0bdc302a4d7ec78523c66418f10b6d7278a43e1b63": "2026-12-01T12:09:41.229442+09:00",
@@ -1689,7 +1687,13 @@
     "e69743473800df8327489d14acaecacdaddc0848a86ebc90298d65063b12be8e": "2026-12-15T11:09:51.723840+09:00",
     "89302f33183031819e3345f9c4408e83f614225daa3674ee6242eece6079eac6": "2026-12-15T11:09:51.723840+09:00",
     "34a5b6ab2f5f6fc9907a489c85994f1ef8bb769c6131e9624f00c4bc56010d22": "2026-12-15T11:09:51.723840+09:00",
-    "9bd01deba29bd1934063d0d0e91510ce593f08b612e51bbc8169fe2e503559b0": "2026-12-15T11:09:51.723840+09:00"
+    "9bd01deba29bd1934063d0d0e91510ce593f08b612e51bbc8169fe2e503559b0": "2026-12-15T11:09:51.723840+09:00",
+    "644c67737809b4906989cfc09d2003ad825fe1cc6a9704680bacedae2b18c5c2": "2026-12-15T12:08:24.280687+09:00",
+    "d3a998d6f7b3189794c1c715856d3ff829a7bab1c6733f44bc57b0adc4d28018": "2026-12-15T12:08:24.280687+09:00",
+    "c207cfa792926b862bb03dc099e6beb9452a629b5fb80c3d86d5e58e6a680b31": "2026-12-15T12:08:24.280687+09:00",
+    "510f342f998a48ae0a8284c589f43addd470cb83857702364c737fd0250b0b52": "2026-12-15T12:08:24.280687+09:00",
+    "01495ebd80bf5f852e93520787497efea71efc4759d3d9482d9bdc309f3fbc41": "2026-12-15T12:08:24.280687+09:00",
+    "f085ee6fd2a4aa505d2ccffe2d9d22444a726376d48643d2928f83ff5451dfac": "2026-12-15T12:08:24.280687+09:00"
   },
   "pending": {},
   "ai": {
@@ -1700,36 +1704,10 @@
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
-    "2026-12-15": 3
+    "2026-12-15": 4
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261213500141": {
-      "title": "안동시, 풍산 의료폐기물 처리시설 행정소송 항소심도 승소",
-      "summary": "이에 불복한 사업자는 행정심판을 청구 했으나 2024년 7월 29일 안동시의 처분이 유지됐다. 이후 대구 지방법원... 여러분께 감사 드린다”며 “앞으로도 환경과 시민의 삶에 영향을 미치는 사안을 신중하게 검토하겠다”고...",
-      "url": "https://www.kbmaeil.com/article/20261213500141",
-      "date": "Sun, 13 Dec 2026 11:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newscj.com/news/articleView.html?idxno=3457047": {
-      "title": "포스코 차기 회장 선임 절차 돌입… 장인화 연임이냐 새 리더십이냐",
-      "summary": "포스코 그룹이 차기 회장 선임 절차에 들어간다. 장인화 회장이 철강과 전략자원, 에너지자원을 축으로 한... 13일 재계에 따르면 포스코 홀딩스는 오는 16일 임시이사회를 열고 독립이사 7명으로 구성된 회장후보추천위원회...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3457047",
-      "date": "Sun, 13 Dec 2026 11:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.hidomin.com/news/articleView.html?idxno=733490": {
       "title": "경북 수산기업 매출 20.7% 성장… 경북 도, 창업·투자 지원 효과 가시화",
       "summary": "다만 상담 실적이 실제 수출계약과 매출로 이어지기 위해서는 후속 협상과 지속적인 거래 처 관리가 중요할... 특히 경북 동해안의 수산자원과 가공 ·유통 기반을 활용해 부가가치를 높이려면 기업의 제품 경쟁력 확보와...",
@@ -3694,6 +3672,110 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "http://www.breaknews.com/1260138": {
+      "title": "경주 중수로해체연구소 17일 개소…원전해체 로봇실증센터도 착공",
+      "summary": "함께 건립 되면서 경주가 원전 해체산업의 연구·기술 거점으로 영역을 넓힐... and demonstration in nuclear decommissioning technology. 원본 기사 보기:브레이크뉴스 대구 경북",
+      "url": "http://www.breaknews.com/1260138",
+      "date": "Tue, 15 Dec 2026 11:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kbsm.net/news/view.php?idx=546021": {
+      "title": "경주에 국내 유일 중수로해체연구소 문 연다…로봇실증센터도 착공",
+      "summary": "로봇실증센터도 건립 에 들어간다.경주시는 오는 17일 양남면 나산리에서 ‘중수로해체연구소 개소 및 로봇실증센터 착공식’을 개최한다고 15일 밝혔다.이날 행사에는 기후에너지환경부와 경북 도, 경주시 등 관계기관...",
+      "url": "https://www.kbsm.net/news/view.php?idx=546021",
+      "date": "Tue, 15 Dec 2026 11:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=733864": {
+      "title": "부동산실명법 위반 혐의 40대 법인 대표 등 2명 불구속 송치",
+      "summary": "대구 성서경찰서는 15일 '부동산실명법' 위반 혐의 로 법인 대표 A(40대)씨 등 2명을 불구속 송치했다고 밝혔다. 경찰에 따르면 A씨는 2022년 5월쯤 종합부동산세를 줄이려고 자신이 대표로 있는 법인 소유 아파트 2채의...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=733864",
+      "date": "Tue, 15 Dec 2026 11:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dkilbo.com/news/articleView.html?idxno=564492": {
+      "title": "명의는 친척, 권한은 그대로··· 종부세 줄이려던 법인 대표 송치",
+      "summary": "연합뉴스 대구 성서경찰서는 부동산 실권리자명의 등기에 관한 법률(부동산실명법) 위반 혐의 로 법인 대표 A(40대)씨와 친인척 B(40대)씨를 지난달 불구속 송치했다고 15일 밝혔다. 경찰에 따르면 A씨는 2022년 5월쯤...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564492",
+      "date": "Tue, 15 Dec 2026 11:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kmib.co.kr/article/20261215500423": {
+      "title": "대구 성서경찰서 세금 줄이려 불법 명의신탁 법인 대표 등 2명 송치",
+      "summary": "대구 성서경찰서는 종합부동산세를 줄이려고 법인 소유 부동산 명의를 친인척에게 신탁한 혐의 (부동산실명법 위반)로 법인 대표 A씨(40대) 등 2명을 불구속 송치했다고 15일 밝혔다. 경찰에 따르면 A씨는 2022년 5월경...",
+      "url": "https://www.kmib.co.kr/article/20261215500423",
+      "date": "Tue, 15 Dec 2026 11:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.bloter.net/news/articleView.html?idxno=681374": {
+      "title": "[ 삼보모터스 줌인]② 밑 빠진 멕시코 투자…손실 누적에 '완전자본잠식...",
+      "summary": "삼보모터스 가 멕시코 현지 생산법인에 대한 출자를 이어가고 있지만 해당 법인의 손실이 누적되면서 자본총계는 감소하는 것으로 나타났다. 올해 201억원의 추가 출자에도 멕시코 1공장 법인의 자본총계는 지난해...",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681374",
+      "date": "Tue, 15 Dec 2026 11:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 삼보모터스",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://biz.chosun.com/industry/company/2026/12/15/I5744TYM6BDI3OKOVBOMGSXFMI/": {
+      "title": "포스코 차기 회장 선임 착수… 시험대 오른 장인화",
+      "summary": "16일 후보추천위원회 가동… 차기 회장 선임 절차 본격화 현직 프리미엄 없앴다… 장인화, 연임 관측 속 공개 경쟁 장인화 포스코 그룹 회장의 임기 만료를 앞두고 지주사 포스코 홀딩스가 차기 회장 선임을 위한 절차에...",
+      "url": "https://biz.chosun.com/industry/company/2026/12/15/I5744TYM6BDI3OKOVBOMGSXFMI/",
+      "date": "Tue, 15 Dec 2026 11:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.mhj21.com/news/articleView.html?idxno=255312": {
+      "title": "포스코 , 16일 차기 회장 선임 절차 돌입···장인화 연임 여부 주목",
+      "summary": "포스코 그룹이 오는 16일 차기 회장 선임 절차에 돌입한다. 장인화 회장의 임기가 내년 3월 만료되는 가운데 장 회장의 연임 여부에 관심이 쏠리고 있다. 15일 업계에 따르면 포스코 홀딩스는 오는 16일 임시이사회를...",
+      "url": "https://www.mhj21.com/news/articleView.html?idxno=255312",
+      "date": "Tue, 15 Dec 2026 11:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3721,31 +3803,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-15",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93SFFSYXQ2WjdZN0NmY1REV3Y3UlRJSXN0eUVWQmV6bjczaXYzWWZIb1VlTG55YTlBQWY4ejF1LWllQ2QxUS1ZQWpsWkQ1WTVTeTk2bnViMEw2M1U1QnYtWFBzMnNVNEtzVmc?oc=5",
-      "title": "영주 주택 화목보일러 화재, 간이 스프링클러가 확산 막아 - www.hidomin.com",
-      "date": "Tue, 01 Dec 2026 02:20:58 GMT"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=562788",
-      "title": "경산 다용도 공장 서 화재 ··· 50대 여성 중상",
-      "date": "Tue, 01 Dec 2026 11:08:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQWw3Wm82WGc4TTk5XzJTTlllZ2ZKdVBqYmhwemVVYVRVc3NQQ05mMnlESDFHdG5KS0dndFNVcEZldnFWR2J3S3VBQ0tqOXJ1YVJiaXJnazJiQzlVUzVPaEx0Y1Qwdw?oc=5",
-      "title": "의성군, 과수거점APC 사과 베트남 수출길 오르다 - 데일리대구경북뉴스",
-      "date": "Tue, 01 Dec 2026 02:41:20 GMT"
-    },
-    {
-      "url": "https://ilyo.co.kr/?ac=article_view&entry_id=513870",
-      "title": "포스코 노사 진통 끝 임금협상 타결…철강산업 위기 극복에 힘 모은다",
-      "date": "Tue, 01 Dec 2026 11:34:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025521",
-      "title": "포스코 임단협 잠정합의안 가결…광양시, 철강산업 위기 극복 기대",
-      "date": "Tue, 01 Dec 2026 11:04:00 +0900"
-    },
     {
       "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011508",
       "title": "[단독] 파업·제재 겪고도…현대건설, 파나마 현장서 한달새 2명 사망",
@@ -7920,6 +7977,36 @@
       "url": "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12",
       "title": "대구 성서경찰서, 종부세 줄이기 위해 법인 부동산 명의신탁한 법인대표...",
       "date": "Tue, 15 Dec 2026 10:06:00 +0900"
+    },
+    {
+      "url": "https://www.kmib.co.kr/article/20261215500423",
+      "title": "대구 성서경찰서 세금 줄이려 불법 명의신탁 법인 대표 등 2명 송치",
+      "date": "Tue, 15 Dec 2026 11:24:00 +0900"
+    },
+    {
+      "url": "https://biz.chosun.com/industry/company/2026/12/15/I5744TYM6BDI3OKOVBOMGSXFMI/",
+      "title": "포스코 차기 회장 선임 착수… 시험대 오른 장인화",
+      "date": "Tue, 15 Dec 2026 11:16:00 +0900"
+    },
+    {
+      "url": "https://www.mhj21.com/news/articleView.html?idxno=255312",
+      "title": "포스코 , 16일 차기 회장 선임 절차 돌입···장인화 연임 여부 주목",
+      "date": "Tue, 15 Dec 2026 11:08:00 +0900"
+    },
+    {
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681374",
+      "title": "[ 삼보모터스 줌인]② 밑 빠진 멕시코 투자…손실 누적에 '완전자본잠식...",
+      "date": "Tue, 15 Dec 2026 11:24:00 +0900"
+    },
+    {
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=733864",
+      "title": "부동산실명법 위반 혐의 40대 법인 대표 등 2명 불구속 송치",
+      "date": "Tue, 15 Dec 2026 11:58:00 +0900"
+    },
+    {
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564492",
+      "title": "명의는 친척, 권한은 그대로··· 종부세 줄이려던 법인 대표 송치",
+      "date": "Tue, 15 Dec 2026 11:28:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7977,7 +8064,7 @@
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
-    "2026-12-15": 2
+    "2026-12-15": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
