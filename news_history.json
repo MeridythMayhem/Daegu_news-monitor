@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2025838": "2026-12-01T19:09:28.177020+09:00",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=632365": "2026-12-01T19:09:28.177020+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3768828": "2026-12-01T19:09:28.177020+09:00",
-    "http://www.gndomin.com/news/articleView.html?idxno=499235": "2026-12-01T19:09:28.177020+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092774": "2026-12-01T19:09:28.177020+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A": "2026-12-01T20:11:40.330415+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173": "2026-12-01T20:11:40.330415+09:00",
     "http://www.fieldnews.kr/news/articleView.html?idxno=33575": "2026-12-01T21:08:59.910322+09:00",
@@ -838,14 +833,10 @@
     "https://www.news1.kr/local/jeonbuk/6387927": "2026-12-15T18:09:19.664709+09:00",
     "https://www.daejonilbo.com/news/articleView.html?idxno=2320982": "2026-12-15T18:09:19.664709+09:00",
     "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322670": "2026-12-15T18:09:19.664709+09:00",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html": "2026-12-15T19:09:30.998057+09:00"
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html": "2026-12-15T19:09:30.998057+09:00",
+    "https://www.aitimes.kr/news/articleView.html?idxno=43239": "2026-12-15T20:07:12.626572+09:00"
   },
   "titles": {
-    "b1e71613c83e603f8df10e3813fa5e6ba6067a2c37af67b33fdb2088250c789f": "2026-12-01T19:09:28.177020+09:00",
-    "8a686be52d77d5f8a992cba0befe9b73b0d9fbab69814b4320b2a05265fb5bd6": "2026-12-01T19:09:28.177020+09:00",
-    "cc1cb21b07df3896c5e84392026b823023586e0151068c3dc76c69ddc7d146b8": "2026-12-01T19:09:28.177020+09:00",
-    "870faf31328672833cc54fb13d2e6f71ba5a137bd844af7364ad9d52ae3c7efd": "2026-12-01T19:09:28.177020+09:00",
-    "2774d9c2dc4ea9c25974ea2eb3a037710105ad2edfdc504df6421a0825cb080c": "2026-12-01T19:09:28.177020+09:00",
     "1d27e5df53ce907a9307bf877dff9b634ecb26ac4fffb94ed09e098cb620d976": "2026-12-01T20:11:40.330415+09:00",
     "76a18da67e911596ce82fb8d2bf2549c7c878d393f98c96fbdbb57f8d4cc5f85": "2026-12-01T20:11:40.330415+09:00",
     "d6b0b374df52cd3c36647ab66fd1b6d710f93ffaa65455d163fecb0b6f33dff0": "2026-12-01T21:08:59.910322+09:00",
@@ -1679,7 +1670,8 @@
     "2a65aac2b52a0fbb95ccb638fcc7d7b21043fc3245329d9d20e77a776a5702b5": "2026-12-15T18:09:19.664709+09:00",
     "ae4823c8fe77b25d448e62f00b2b5a03c797e8635a06e526a705fbcae7361e79": "2026-12-15T18:09:19.664709+09:00",
     "8fdb1f7a334561f82811037b0bfd33b28e0c047073b80f6b1bfe93fb8ffb78f9": "2026-12-15T18:09:19.664709+09:00",
-    "7d94d78a23a71ebc98bbb9fc59aa088161b6d5190ff7563b9c4739c2e6e2aadc": "2026-12-15T19:09:30.998057+09:00"
+    "7d94d78a23a71ebc98bbb9fc59aa088161b6d5190ff7563b9c4739c2e6e2aadc": "2026-12-15T19:09:30.998057+09:00",
+    "2eaef65db2910cbb3641de35bc7478a0eb5665ffe8fd273321543846f02ab1c5": "2026-12-15T20:07:12.626572+09:00"
   },
   "pending": {},
   "ai": {
@@ -1690,62 +1682,10 @@
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
-    "2026-12-15": 14
+    "2026-12-15": 15
   },
   "cursor": 0,
   "archive": {
-    "https://www.gukjenews.com/news/articleView.html?idxno=3780587": {
-      "title": "안동소방서 김준연 화재조사관, ' 경북 화재 조사학술대회' 최우수상",
-      "summary": "경북 안동소방서가 '2026년 경상북도 화재 조사학술대회'에서 최우수상을 수상하며 내년 국제 화재 감식컨퍼런스 경북 대표 출전 자격을 얻었다. 2026년 경상북도 화재 조사학술대회 경북 소방본부는 12월 10일 영덕...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780587",
-      "date": "Sun, 13 Dec 2026 19:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/13/2026121350103.html": {
-      "title": "포항 대동 고 총동문회 제25대 허정 회장 취임···“모교 발전과 동문 화...",
-      "summary": "뉴데일리 박진호 기자 = 포항 대동 고등학교 총동문회가 제25대 허정(12회) 신임 회장 체제로 새롭게 출발했다.... 행사에는 박용선 포항시장과 김정재 국회의원, 김정규 동인교육재단 이사장, 김준철 대동 고 교장 등 내빈과...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/13/2026121350103.html",
-      "date": "Sun, 13 Dec 2026 19:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://m.sports.naver.com/basketball/article/065/0000306140": {
-      "title": "[화보] 한국가스공사 , 부산에서 폭발적인 에너지 과시하며 KCC에 100-79로...",
-      "summary": "13일 부산사직체육관에서 열린 2026-2027 KCC 프로농구 부산 KCC와 대구 한국가스공사 의 경기, 한국가스공사 가 KCC에 100-79로 승리했다. 한국가스공사 이주영은 팀 내 최다인 23점을 올렸고 케베 알루마가 22점...",
-      "url": "https://m.sports.naver.com/basketball/article/065/0000306140",
-      "date": "Sun, 13 Dec 2026 19:39:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://www.rookie.co.kr/news/articleView.html?idxno=132373": {
-      "title": "'23점 대폭발' 한국가스공사 이주영 \"신인왕보다 팀 승리가 먼저\"",
-      "summary": "\"팀이 이기는 것이 우선이다.\" 대구 한국가스공사 페가수스는 13일 부산 사직체육관에서 열린 2026-2027 KCC 프로농구 정규리그 부산 KCC 이지스와의 경기에서 100-79로 이겼다. 이날 이주영은 23점 5리바운드 3어시스트를...",
-      "url": "http://www.rookie.co.kr/news/articleView.html?idxno=132373",
-      "date": "Sun, 13 Dec 2026 19:11:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.ksmnews.co.kr/news/view.php?idx=633300": {
       "title": "포항 대동 고 총동문회, 제25대 허정 신임 회장 취임… “모교 발전과 동...",
       "summary": "포항 대동 고등학교 총동문회가 제25대 허정(12회) 신임 회장을 필두로 새로운 도약의 닻을 올렸다. 총동문회는... 헌신한 대동 고 출신 인사들의 발자취를 기리며 의미를 더했다. 1981년 출범한 포항 대동 고 총동문회는...",
@@ -4011,6 +3951,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.aitimes.kr/news/articleView.html?idxno=43239": {
+      "title": "제논, 한국가스공사 23억원 규모 에이전틱 AI 사업 수주…'답변하는 AI'...",
+      "summary": "이미지:제논 생성형 인공지능(AI) 솔루션 전문기업 제논(대표 고석태)은 한국가스공사 의 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 약 23억원에 수주하고 이달부터 사업에 착수한다고 15일 밝혔다....",
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43239",
+      "date": "Tue, 15 Dec 2026 19:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4038,16 +3991,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-15",
   "sent_articles": [
-    {
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727312&ref=A",
-      "title": "[뉴스초대석] 국립경국대, 경북 국립의대 신설 확정…의미와 기대 효과...",
-      "date": "Tue, 01 Dec 2026 19:30:00 +0900"
-    },
-    {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173",
-      "title": "AI 반도체 투자 열기 확산…한미반도체·코세스· 이수페타시스 '눈에 띄...",
-      "date": "Tue, 01 Dec 2026 19:18:00 +0900"
-    },
     {
       "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33575",
       "title": "안덕수 신임 국세청 장, 2일 오후 취임식…'안덕수호' 공식 출범",
@@ -8207,6 +8150,11 @@
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html",
       "title": "포스코 , 16일 차기 회장 인선 착수 … 실적 회복한 장인화 연임에 무게",
       "date": "Tue, 15 Dec 2026 18:18:00 +0900"
+    },
+    {
+      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43239",
+      "title": "제논, 한국가스공사 23억원 규모 에이전틱 AI 사업 수주…'답변하는 AI'...",
+      "date": "Tue, 15 Dec 2026 19:10:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8264,7 +8212,7 @@
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
-    "2026-12-15": 9
+    "2026-12-15": 10
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
