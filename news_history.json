@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011508": "2026-12-01T13:09:18.705347+09:00",
     "https://www.bloter.net/news/articleView.html?idxno=680060": "2026-12-01T14:08:45.384626+09:00",
     "https://www.naeil.com/news/read/610742?ref=naver": "2026-12-01T14:08:45.384626+09:00",
     "https://www.ytn.co.kr/_ln/0115_202612011347301117": "2026-12-01T14:08:45.384626+09:00",
@@ -842,10 +841,13 @@
     "https://www.hidomin.com/news/articleView.html?idxno=733864": "2026-12-15T12:08:24.280687+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=564492": "2026-12-15T12:08:24.280687+09:00",
     "https://www.datanet.co.kr/news/articleView.html?idxno=301254": "2026-12-15T13:06:12.869642+09:00",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9599": "2026-12-15T13:06:12.869642+09:00"
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9599": "2026-12-15T13:06:12.869642+09:00",
+    "https://www.newsway.co.kr/news/view?ud=2026121511272492378": "2026-12-15T14:09:46.730465+09:00",
+    "https://www.newsway.co.kr/news/view?ud=2026121511272844863": "2026-12-15T14:09:46.730465+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6387356": "2026-12-15T14:09:46.730465+09:00",
+    "https://news.dealsitetv.com/articles/180045": "2026-12-15T14:09:46.730465+09:00"
   },
   "titles": {
-    "0b7b6c9164700195be64cb10be0ba466169f1246db72c8934630dcc7e133f083": "2026-12-01T13:09:18.705347+09:00",
     "0c4443e1233aee96e86f17958be60192442ef1d1ebb2eff61d5a85e31f9a6f5e": "2026-12-01T14:08:45.384626+09:00",
     "1419bd81fa4689dbf0b01ac8e89b17236719d35f87a63d1e2d2bb9ec717d35d3": "2026-12-01T14:08:45.384626+09:00",
     "a58d6e7016cdd4fea66d89bb9546e0099ff8bb9e074708ddd7a9c8cb20e120b9": "2026-12-01T14:08:45.384626+09:00",
@@ -1687,7 +1689,11 @@
     "01495ebd80bf5f852e93520787497efea71efc4759d3d9482d9bdc309f3fbc41": "2026-12-15T12:08:24.280687+09:00",
     "f085ee6fd2a4aa505d2ccffe2d9d22444a726376d48643d2928f83ff5451dfac": "2026-12-15T12:08:24.280687+09:00",
     "1da4771621ea2f79b056708b0e03f030f9ec9b2233b310cd0f7489f8269b75e8": "2026-12-15T13:06:12.869642+09:00",
-    "864254b1a34b8cf95985273d6a65513c74f242fd4de04ca2f4ddc9423bbdca2a": "2026-12-15T13:06:12.869642+09:00"
+    "864254b1a34b8cf95985273d6a65513c74f242fd4de04ca2f4ddc9423bbdca2a": "2026-12-15T13:06:12.869642+09:00",
+    "737b1678f52252c1f45f88799fc5be8cfc0b7c5c1c645ec78085dce798f45a9b": "2026-12-15T14:09:46.730465+09:00",
+    "8af9064c45d0a48787c5d78851dd6a227cafadfb1fd858ea3fb5a06aa0bd9d3e": "2026-12-15T14:09:46.730465+09:00",
+    "19d1cfd382ea0b16b665267d2754b00443ddc5bb42af29f53471bfa830815c30": "2026-12-15T14:09:46.730465+09:00",
+    "45ccbd188a33a72d4af69458b976dd7daf0bcb45ee4d50a744ecae50aa732eeb": "2026-12-15T14:09:46.730465+09:00"
   },
   "pending": {},
   "ai": {
@@ -1698,49 +1704,10 @@
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
-    "2026-12-15": 5
+    "2026-12-15": 8
   },
   "cursor": 0,
   "archive": {
-    "https://www.imaeil.com/page/view/2026121309561924186": {
-      "title": "경북 수출기업 81곳 '수출의 탑'… 전년보다 32.8%↑",
-      "summary": "㈜에스앤비인터내셔널 박석욱 이사와 ㈜신독 정두현 부사장, ㈜ 에코프로 이노베이션 김윤태 사장은 산업포장을 수상했다. ㈜영도벨벳 이충열 대표이사 등은 대통령표창을 받았다. 수출 진흥 우수 시군에는 상주시와...",
-      "url": "https://www.imaeil.com/page/view/2026121309561924186",
-      "date": "Sun, 13 Dec 2026 13:51:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.m-i.kr/news/articleView.html?idxno=2030352": {
-      "title": "포스코 차기 회장 인선 본격화…투자·인사 방향 시험대",
-      "summary": "매일일보 = 이강민 기자 | 포스코 그룹이 주요 보직 인사를 차기 회장 선출 뒤로 넘기면서 새 경영진의... 13일 재계에 따르면 차기 회장 선출 기구의 출범이 오는 16일 포스코 홀딩스 임시이사회에서 결정될 전망이다....",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030352",
-      "date": "Sun, 13 Dec 2026 13:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBVMktLWExSZUZJVFRpSXNHME9QeGo3V1puX0JuSUVFU21OX004d1ZMc1ByQ1Z1QkhxT2p2WHlKUDZyWXBnRC13cDNCczRmS0RiaWlIVFBZTTNQb1NsMnN2STVvNWVvamwtV3J6QXlqMU40dw?oc=5": {
-      "title": "경북도소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서도 학술대회 최우수상, 국제무대 경북 대표로 - 웹이코노미",
-      "summary": "경북도소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서도 학술대회 최우수상, 국제무대 경북 대표로 웹이코노미",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVMktLWExSZUZJVFRpSXNHME9QeGo3V1puX0JuSUVFU21OX004d1ZMc1ByQ1Z1QkhxT2p2WHlKUDZyWXBnRC13cDNCczRmS0RiaWlIVFBZTTNQb1NsMnN2STVvNWVvamwtV3J6QXlqMU40dw?oc=5",
-      "date": "Sun, 13 Dec 2026 04:19:13 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094490": {
       "title": "문경시, 점촌동에 청년·신혼부부 공공임대주택 48세대 건립",
       "summary": "경북 문경시가 청년과 신혼부부의 주거 안정 및 지역 정착을 지원하기 위한 공공임대주택 건립 사업에 본격 착수했다. 13일 문경시에 따르면 김학홍 시장은 지난 11일 점촌동 일원 지역밀착형 공공임대주택 건립 현장을...",
@@ -3718,6 +3685,84 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=03155366645678848&mediaCodeNo=257": {
+      "title": "경주에 중수로 해체 연구 거점 문 연다…로봇실증센터도 착공",
+      "summary": "경북 경주에 국내 유일의 중수로 해체기술 연구·실증시설이 문을 연다. 방사선 환경에서 원전 해체 로봇의 성능을 검증할 로봇실증센터도 건립 에 들어간다. 경주시는 오는 17일 양남면 나산리에서 ‘중수로해체연구소...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03155366645678848&mediaCodeNo=257",
+      "date": "Tue, 15 Dec 2026 13:49:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.dealsitetv.com/articles/180045": {
+      "title": "[ 포항 민선9기 반년] 가뭄 대응부터 AI 투자협약 까지…민생 먼저 챙겼다",
+      "summary": "국가 투자 예산 1조5637억…AI 데이터센터 2단계 협약 포항 시가 집계한 2027년도 국가 투자 예산은 1조5637억원이다. 신규사업 30건에 404억원, 계속사업 225건에 1조5233억원이 반영됐다. 정부안보다 늘어난 383억원 가운데...",
+      "url": "https://news.dealsitetv.com/articles/180045",
+      "date": "Tue, 15 Dec 2026 13:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6387356": {
+      "title": "대구 수성못 수상공연장 건립 시의회 상임위 통과",
+      "summary": "대구 수성못 수상공연장 건립 사업이 대구 시의회 상임위원회 심사를 통과했다. 대구 시의회 문화복지위원회는 15일 안건 심사를 열고 시가 발의한 '수성못 내 시유지에 대한 영구시설물(수상공연장) 축조 동의안'을 원안...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6387356",
+      "date": "Tue, 15 Dec 2026 13:29:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newsway.co.kr/news/view?ud=2026121511272492378": {
+      "title": "인프라 수주 1년째 '0'... 포스코 이앤씨, 도시정비 호황에도 속앓이",
+      "summary": "포스코 이앤씨의 인프라 수주 공백이 1년을 넘겼다. 잇단 중대재해로 지난해 8월 인프라 신규 수주를 잠정... 15일 업계에 따르면 포스코 이앤씨는 지난해 12월 인프라사업본부를 플랜트사업본부로 통합했다. 포스코 그룹...",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026121511272492378",
+      "date": "Tue, 15 Dec 2026 13:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.newsway.co.kr/news/view?ud=2026121511272844863": {
+      "title": "너도나도 도시정비 수주 '창사 이래 최대'… 포스코 ·DL·롯데 막판 승부...",
+      "summary": "포스코 이앤씨와 DL이앤씨, 롯데건설 역시 기존 최고 기록에 근접하면서 연말 막판 수주전에 관심이... 이미 상당수 대형 건설사가 자체 최대 수주 기록을 경신한 가운데 포스코 이앤씨와 DL이앤씨, 롯데건설도 연내...",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026121511272844863",
+      "date": "Tue, 15 Dec 2026 13:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.newsprime.co.kr/news/article.html?no=759281": {
+      "title": "제논, 한국가스공사 '23억원 규모' AI 사업 수주…업무 수행형 AI 구현",
+      "summary": "생성형 인공지능(AI) 솔루션 전문기업 제논은 한국가스공사 의 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 추가 수주하고, 이달부터 본격적인 사업에 착수한다고 15일 밝혔다. 사업 규모는 약 23억원으로, 업무...",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=759281",
+      "date": "Tue, 15 Dec 2026 13:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3745,46 +3790,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-15",
   "sent_articles": [
-    {
-      "url": "https://www.bloter.net/news/articleView.html?idxno=680060",
-      "title": "[ 대동 줌인]① 농기계 1위의 추락…본업도 신사업도 고전",
-      "date": "Tue, 01 Dec 2026 13:31:00 +0900"
-    },
-    {
-      "url": "https://www.naeil.com/news/read/610742?ref=naver",
-      "title": "한수원, 캐나다 원전부품사 소르번 플렉스 제기 소송서 승소",
-      "date": "Tue, 01 Dec 2026 13:06:00 +0900"
-    },
-    {
-      "url": "https://www.ytn.co.kr/_ln/0115_202612011347301117",
-      "title": "순식간에 '우르르'...천장 붕괴사고 건물주 등 송치",
-      "date": "Tue, 01 Dec 2026 13:47:00 +0900"
-    },
-    {
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161125",
-      "title": "한진, 에코프로 와 배터리 '물류 동맹'···택배 적자 돌파구 찾는다",
-      "date": "Tue, 01 Dec 2026 13:36:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242147",
-      "title": "에코프로 7만5400원 보합권…3분기 영업이익 112억원",
-      "date": "Tue, 01 Dec 2026 13:32:00 +0900"
-    },
-    {
-      "url": "http://www.inews24.com/view/2032344",
-      "title": "포스코 , 위기 속에서도 미래를 향한 도전…광양시도 상생협력에 힘 보태",
-      "date": "Tue, 01 Dec 2026 13:32:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025424",
-      "title": "'철의 도시' 포항, 엔젤 투자 도시로…지역 초기 투자 이끌 GP 60여명 양성",
-      "date": "Tue, 01 Dec 2026 13:22:00 +0900"
-    },
-    {
-      "url": "https://www.imaeil.com/page/view/2026120110400456347",
-      "title": "HS화성, 대구 궁전맨션 재건축 수주 도전…하이엔드 '에크라' 적용",
-      "date": "Tue, 01 Dec 2026 13:06:00 +0900"
-    },
     {
       "url": "https://www.businessplus.kr/news/articleView.html?idxno=120783",
       "title": "한수원, 원전 정비 협력사 품질관리 점검…우수업체 포상",
@@ -7954,6 +7959,26 @@
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9599",
       "title": "[특징주] 아이오케이이엔엠, 이틀째 상한가…CB 53억원에 매각해 운영자...",
       "date": "Tue, 15 Dec 2026 12:18:00 +0900"
+    },
+    {
+      "url": "https://www.newsway.co.kr/news/view?ud=2026121511272492378",
+      "title": "인프라 수주 1년째 '0'... 포스코 이앤씨, 도시정비 호황에도 속앓이",
+      "date": "Tue, 15 Dec 2026 13:48:00 +0900"
+    },
+    {
+      "url": "https://www.newsway.co.kr/news/view?ud=2026121511272844863",
+      "title": "너도나도 도시정비 수주 '창사 이래 최대'… 포스코 ·DL·롯데 막판 승부...",
+      "date": "Tue, 15 Dec 2026 13:44:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6387356",
+      "title": "대구 수성못 수상공연장 건립 시의회 상임위 통과",
+      "date": "Tue, 15 Dec 2026 13:29:00 +0900"
+    },
+    {
+      "url": "https://news.dealsitetv.com/articles/180045",
+      "title": "[ 포항 민선9기 반년] 가뭄 대응부터 AI 투자협약 까지…민생 먼저 챙겼다",
+      "date": "Tue, 15 Dec 2026 13:12:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8011,7 +8036,7 @@
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
-    "2026-12-15": 4
+    "2026-12-15": 5
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
