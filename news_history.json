@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.kukinews.com/article/view/kuk202612010026": "2026-12-01T10:09:34.466840+09:00",
-    "https://news.tf.co.kr/read/national/2395282.htm": "2026-12-01T10:09:34.466840+09:00",
-    "http://www.ttlnews.com/news/articleView.html?idxno=3168053": "2026-12-01T10:09:34.466840+09:00",
-    "https://www.newsis.com/view/NISX20261201_0003889969": "2026-12-01T10:09:34.466840+09:00",
-    "https://www.theguru.co.kr/news/article.html?no=110368": "2026-12-01T10:09:34.466840+09:00",
-    "https://thetracker.co.kr/View.aspx?No=4337051": "2026-12-01T10:09:34.466840+09:00",
     "https://news.google.com/rss/articles/CBMiREFVX3lxTE5MckZlV042QzhLenhzOTdTTzZEbnFiTWpQUzhXLW5VVlRiNlZJWWxtS21GODNTeFktLVdSNU9FY2ZhWUlr?oc=5": "2026-12-01T11:09:26.798787+09:00",
     "https://www.ytn.co.kr/_ln/0115_202612011011341511": "2026-12-01T11:09:26.798787+09:00",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010639333450328": "2026-12-01T11:09:26.798787+09:00",
@@ -840,15 +834,18 @@
     "https://www.segye.com/newsView/20261215504185?OutUrl=naver": "2026-12-15T10:03:31.109628+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6386980": "2026-12-15T10:03:31.109628+09:00",
     "https://www.newsis.com/view/NISX20261215_0003909032": "2026-12-15T10:03:31.109628+09:00",
-    "https://dealsite.co.kr/articles/174646": "2026-12-15T10:03:31.109628+09:00"
+    "https://dealsite.co.kr/articles/174646": "2026-12-15T10:03:31.109628+09:00",
+    "https://www.kbmaeil.com/article/20261215500196": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.m-i.kr/news/articleView.html?idxno=2031130": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.asiatime.co.kr/article/20261215500088": "2026-12-15T11:09:51.723840+09:00",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85aXh5RXNiWklFN2ZLdVhscGhTbVJSQVJzcUJVbjlGemt3QU82UV90blZrSjN1ZDFPNmpvMU9nNDlEZkpkb2QyWjB4NHRsWkMtQUZZ?oc=5": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.yna.co.kr/view/AKR20261215061700053?input=1195m": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.wikitree.co.kr/articles/1183341": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.kbmaeil.com/article/20261215500116": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.khan.co.kr/article/202612151016001": "2026-12-15T11:09:51.723840+09:00",
+    "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12": "2026-12-15T11:09:51.723840+09:00"
   },
   "titles": {
-    "3d2926eab03ed77d7fbfaab11a84b39f65bc4fe1646c11d18620e33557f4fb91": "2026-12-01T10:09:34.466840+09:00",
-    "939d7e4fc9b8d5c93bb2a15346918fcf0cba4010f5f3c5a1d0b2c8f1784d3601": "2026-12-01T10:09:34.466840+09:00",
-    "3227a051095129d5fe5490334fc675e348728443e492e260de0f27508a42c824": "2026-12-01T10:09:34.466840+09:00",
-    "361998b4778ce219239d34f8fc154c8155c7b89b771887dcc50f1b9667019e19": "2026-12-01T10:09:34.466840+09:00",
-    "6ed561269e9398b24cb3fabb58e2bebdfc82e436d610c9b975d7aea6d4908643": "2026-12-01T10:09:34.466840+09:00",
-    "d12c2189f713ea262fe932b4ff78821610209107bdf776472e3fc65fcd4371f0": "2026-12-01T10:09:34.466840+09:00",
     "d7776b6367ea46349c6412afb0dad00afaaf46cc547e4eb34d57dcc7d5c1386d": "2026-12-01T11:09:26.798787+09:00",
     "4a2b8f495fd10d977adfc3b7659969b1aaa1e1f2f6f9461f85dbcbbf8b802d8d": "2026-12-01T11:09:26.798787+09:00",
     "890b1178ca0c45bdfbeeaa4c24fc69f1c75bbbca011c663cf5c1f952ffdd56df": "2026-12-01T11:09:26.798787+09:00",
@@ -1683,7 +1680,16 @@
     "01812e042fd71adc0ea291fa98ab215ce2f9e4453c75f25dc328897cafb74638": "2026-12-15T10:03:31.109628+09:00",
     "9d74e15c54b97c7e890f9d8ee952a66997429d659a1bbf010a87eee90be2b180": "2026-12-15T10:03:31.109628+09:00",
     "80aeec4027d84c67a80913dcdc7a6dc30b0ac37bf8da14dd16cb89fa08357cf2": "2026-12-15T10:03:31.109628+09:00",
-    "501b7d02c71aa8ad5846630243748e82a15b37fe608c5e795cac561856e2616e": "2026-12-15T10:03:31.109628+09:00"
+    "501b7d02c71aa8ad5846630243748e82a15b37fe608c5e795cac561856e2616e": "2026-12-15T10:03:31.109628+09:00",
+    "8f795ba25dc3e5e7c918ef1462e618dd48f6d4425ff8fcec42b529acd201a519": "2026-12-15T11:09:51.723840+09:00",
+    "889bf0205ee7d4d697a0eb750c457e33822862af5a30eceb128de5e416da0143": "2026-12-15T11:09:51.723840+09:00",
+    "9ae9d4fe0a10d1b5c2f4a31c0a38eddcea13f1558f7bf7cbb82fe4ff88e4a660": "2026-12-15T11:09:51.723840+09:00",
+    "bfaaa52de3c6122cbb3dc043df426caabce8c94e3d516a63d7abe4d0e9d45a7e": "2026-12-15T11:09:51.723840+09:00",
+    "90fa5d1b93f5802c6d6f219912c974f5a6866098ca9e0d9ab071292bafb11b6c": "2026-12-15T11:09:51.723840+09:00",
+    "e69743473800df8327489d14acaecacdaddc0848a86ebc90298d65063b12be8e": "2026-12-15T11:09:51.723840+09:00",
+    "89302f33183031819e3345f9c4408e83f614225daa3674ee6242eece6079eac6": "2026-12-15T11:09:51.723840+09:00",
+    "34a5b6ab2f5f6fc9907a489c85994f1ef8bb769c6131e9624f00c4bc56010d22": "2026-12-15T11:09:51.723840+09:00",
+    "9bd01deba29bd1934063d0d0e91510ce593f08b612e51bbc8169fe2e503559b0": "2026-12-15T11:09:51.723840+09:00"
   },
   "pending": {},
   "ai": {
@@ -1694,36 +1700,10 @@
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
-    "2026-12-15": 1
+    "2026-12-15": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261213500057": {
-      "title": "동국제강 포항 CS공장 ‘안전개선명령’ 무색한 화재...한 달 멈춤에 25...",
-      "summary": "고용노동부가 지난해 11월 실시한 포항 공장 산업안전보건 감독 결과에 따르면, 동국제강 포항 공장은 과태료 2936만원 처분과 함께 ‘ 중대재해 발생 및 재해 발생 위험이 현저히 높은 사업장’으로 지정된 바 있다. 올해...",
-      "url": "https://www.kbmaeil.com/article/20261213500057",
-      "date": "Sun, 13 Dec 2026 10:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5": {
-      "title": "경주 e-모빌리티 연구단지, 연구시설 3곳 운영… 미래차 편의안전 연구센터 건립 추진 - 경북매일",
-      "summary": "경주 e-모빌리티 연구단지, 연구시설 3곳 운영… 미래차 편의안전 연구센터 건립 추진 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5",
-      "date": "Sun, 13 Dec 2026 01:48:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.kbmaeil.com/article/20261213500141": {
       "title": "안동시, 풍산 의료폐기물 처리시설 행정소송 항소심도 승소",
       "summary": "이에 불복한 사업자는 행정심판을 청구 했으나 2024년 7월 29일 안동시의 처분이 유지됐다. 이후 대구 지방법원... 여러분께 감사 드린다”며 “앞으로도 환경과 시민의 삶에 영향을 미치는 사안을 신중하게 검토하겠다”고...",
@@ -3583,6 +3563,137 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.wikitree.co.kr/articles/1183341": {
+      "title": "국내 유일 중수로해체연구소 경주에 문 연다…로봇실증센터도 착공",
+      "summary": "연구·실증시설이 경북 경주시에서 문을 연다.또한 원전 해체 로봇의 성능을 검증하기 위한 로봇실증센터의 건립 도 본격화되고 있다. 경주시는 오는 17일 양남면 나산리에서 이 두 시설의 준공식과 착공식을 동시에...",
+      "url": "https://www.wikitree.co.kr/articles/1183341",
+      "date": "Tue, 15 Dec 2026 10:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261215500196": {
+      "title": "종부세 줄이려 아파트 명의신탁… 대구 서 법인 대표 등 2명 송치",
+      "summary": "대구 성서경찰서는 부동산 실권리자명의 등기에 관한 법률(부동산실명법) 위반 혐의 로 법인 대표 A씨와 친인척 B씨 등 2명을 지난달 불구속 송치했다고 15일 밝혔다. A씨는 2022년 5월께 종합부동산세를 줄이기 위해 법인...",
+      "url": "https://www.kbmaeil.com/article/20261215500196",
+      "date": "Tue, 15 Dec 2026 10:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.yna.co.kr/view/AKR20261215061700053?input=1195m": {
+      "title": "종합부동산세 줄이려 친척에게 부동산 명의신탁한 40대 송치",
+      "summary": "대구 성서경찰서는 종합부동산세를 줄이기 위해 법인 소유 부동산 명의를 친인척에게 신탁한 혐의 (부동산실명법 위반)로 법인 대표 A(40대)씨 등 2명을 불구속 송치했다고 15일 밝혔다. A씨는 2022년 5월께 종합부동산세를...",
+      "url": "https://www.yna.co.kr/view/AKR20261215061700053?input=1195m",
+      "date": "Tue, 15 Dec 2026 10:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2031130": {
+      "title": "대구 성서경찰서, 법인 아파트 명의신탁 혐의 대표 등 2명 송치",
+      "summary": "매일 일보 = 이인수 기자 | 대구 성서경찰서는 부동산 범죄 특별단속 과정에서 법인 소유 아파트를 친인척 명의로 이전한 혐의( 부동산 실명법 위반)로 법인 대표 A씨 등 2명을 지난달 불구속 송치했다고 15일 밝혔다. A씨는...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2031130",
+      "date": "Tue, 15 Dec 2026 10:42:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.khan.co.kr/article/202612151016001": {
+      "title": "‘부동산세 줄이려고’···법인 소유 부동산 명의신탁한 대표 등 2명 ...",
+      "summary": "대구 성서경찰서는 법인 소유 부동산을 명의신탁한 혐의 (부동산 실권리자명의 등기에 관한 법률 위반)로 법인 대표 A씨 등 2명을 불구속송치 했다고 15일 밝혔다. 경찰에 따르면 A씨는 2022년 5월 종합부동산세를 줄이기...",
+      "url": "https://www.khan.co.kr/article/202612151016001",
+      "date": "Tue, 15 Dec 2026 10:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12": {
+      "title": "대구 성서경찰서, 종부세 줄이기 위해 법인 부동산 명의신탁한 법인대표...",
+      "summary": "대구 성서경찰서(서장 손영혁)는 부동산 범죄 특별단속을 추진하는 가운데 법인 소유 부동산을 명의신탁한 법인 대표 A씨 등 2명을 지난달 부동산 실권리자명의 등기에 관한 법률 위반 혐의 로 송치(불구속)했다고 15일...",
+      "url": "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12",
+      "date": "Tue, 15 Dec 2026 10:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.newsfarm.co.kr/news/articleView.html?idxno=103276": {
+      "title": "대동 , 대양주 매출 50% 증가…중대형 트랙터 판매 호조",
+      "summary": "한국농업신문, NEWSFARM 대동 (공동대표 김준식·원유현)이 중대형 트랙터 판매 확대에 힘입어 올해 대양주 지역에서 전년 대비 50% 증가한 334억원의 매출을 기록했다. 대동 은 현지 영농환경에 맞춘 제품 공급과 판매...",
+      "url": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103276",
+      "date": "Tue, 15 Dec 2026 10:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.asiatime.co.kr/article/20261215500088": {
+      "title": "포스코 , 16일 차기 회장 선임 절차 돌입…장인화 연임 시험대",
+      "summary": "우선심사제 폐지 후 첫 회장 인선 현직도 내·외부 후보와 같은 출발선 포스코 홀딩스 '안정'과 '변화' 기로 [아시아타임즈=조광현 기자] 포스코 홀딩스가 16일 임시이사회를 열어 독립이사 7명 전원으로 구성한...",
+      "url": "https://www.asiatime.co.kr/article/20261215500088",
+      "date": "Tue, 15 Dec 2026 10:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261215500116": {
+      "title": "美 배터리·양극재 안보조사… 포스코 퓨처엠 기회와 위기",
+      "summary": "둔 포스코 퓨처엠의 북미 시장 전략에 기회와 과제가 동시에 떠올랐다. 중국 중심의 공급망 집중을... 둔 포스코 퓨처엠에 쏠린다. 포스코 퓨처엠은 올해 3분기 누적 기준 전체 매출의 21.1%(약4800억원)를 미국 시장에서 올릴...",
+      "url": "https://www.kbmaeil.com/article/20261215500116",
+      "date": "Tue, 15 Dec 2026 10:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코퓨처엠",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85aXh5RXNiWklFN2ZLdVhscGhTbVJSQVJzcUJVbjlGemt3QU82UV90blZrSjN1ZDFPNmpvMU9nNDlEZkpkb2QyWjB4NHRsWkMtQUZZ?oc=5": {
+      "title": "경주시, 국내 유일 중수로해체연구소 개소! 로봇실증센터 착공! - CBN뉴스",
+      "summary": "경주시, 국내 유일 중수로해체연구소 개소! 로봇실증센터 착공! CBN뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85aXh5RXNiWklFN2ZLdVhscGhTbVJSQVJzcUJVbjlGemt3QU82UV90blZrSjN1ZDFPNmpvMU9nNDlEZkpkb2QyWjB4NHRsWkMtQUZZ?oc=5",
+      "date": "Tue, 15 Dec 2026 01:50:57 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3610,26 +3721,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-15",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5MckZlV042QzhLenhzOTdTTzZEbnFiTWpQUzhXLW5VVlRiNlZJWWxtS21GODNTeFktLVdSNU9FY2ZhWUlr?oc=5",
-      "title": "경북 포항시 자동차 필름ㆍ광택 시공업체 화재… 재산피해 5천만원 - 소방방재신문",
-      "date": "Tue, 01 Dec 2026 01:57:00 GMT"
-    },
-    {
-      "url": "https://www.ytn.co.kr/_ln/0115_202612011011341511",
-      "title": "경북 경산 다용도 공장 에 불...관계자 1명 중상",
-      "date": "Tue, 01 Dec 2026 10:11:00 +0900"
-    },
-    {
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010639333450328",
-      "title": "포항 시, 내년 예산 3조2825억원 편성…민생·미래산업 투자 집중",
-      "date": "Tue, 01 Dec 2026 10:42:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025455",
-      "title": "하중환 대구 시의회 운영위원장, 지방투자촉진보조금 차등 지원 개편 건...",
-      "date": "Tue, 01 Dec 2026 10:16:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93SFFSYXQ2WjdZN0NmY1REV3Y3UlRJSXN0eUVWQmV6bjczaXYzWWZIb1VlTG55YTlBQWY4ejF1LWllQ2QxUS1ZQWpsWkQ1WTVTeTk2bnViMEw2M1U1QnYtWFBzMnNVNEtzVmc?oc=5",
       "title": "영주 주택 화목보일러 화재, 간이 스프링클러가 확산 막아 - www.hidomin.com",
@@ -7784,6 +7875,51 @@
       "url": "https://dealsite.co.kr/articles/174646",
       "title": "포스코 인터, 1.3조 베팅 팜 사업 '제2의 캐시카우'…2030년까지 매출 5배",
       "date": "Tue, 15 Dec 2026 09:02:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261215500196",
+      "title": "종부세 줄이려 아파트 명의신탁… 대구 서 법인 대표 등 2명 송치",
+      "date": "Tue, 15 Dec 2026 10:48:00 +0900"
+    },
+    {
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2031130",
+      "title": "대구 성서경찰서, 법인 아파트 명의신탁 혐의 대표 등 2명 송치",
+      "date": "Tue, 15 Dec 2026 10:42:00 +0900"
+    },
+    {
+      "url": "https://www.asiatime.co.kr/article/20261215500088",
+      "title": "포스코 , 16일 차기 회장 선임 절차 돌입…장인화 연임 시험대",
+      "date": "Tue, 15 Dec 2026 10:36:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85aXh5RXNiWklFN2ZLdVhscGhTbVJSQVJzcUJVbjlGemt3QU82UV90blZrSjN1ZDFPNmpvMU9nNDlEZkpkb2QyWjB4NHRsWkMtQUZZ?oc=5",
+      "title": "경주시, 국내 유일 중수로해체연구소 개소! 로봇실증센터 착공! - CBN뉴스",
+      "date": "Tue, 15 Dec 2026 01:50:57 GMT"
+    },
+    {
+      "url": "https://www.yna.co.kr/view/AKR20261215061700053?input=1195m",
+      "title": "종합부동산세 줄이려 친척에게 부동산 명의신탁한 40대 송치",
+      "date": "Tue, 15 Dec 2026 10:48:00 +0900"
+    },
+    {
+      "url": "https://www.wikitree.co.kr/articles/1183341",
+      "title": "국내 유일 중수로해체연구소 경주에 문 연다…로봇실증센터도 착공",
+      "date": "Tue, 15 Dec 2026 10:46:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261215500116",
+      "title": "美 배터리·양극재 안보조사… 포스코 퓨처엠 기회와 위기",
+      "date": "Tue, 15 Dec 2026 10:18:00 +0900"
+    },
+    {
+      "url": "https://www.khan.co.kr/article/202612151016001",
+      "title": "‘부동산세 줄이려고’···법인 소유 부동산 명의신탁한 대표 등 2명 ...",
+      "date": "Tue, 15 Dec 2026 10:16:00 +0900"
+    },
+    {
+      "url": "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12",
+      "title": "대구 성서경찰서, 종부세 줄이기 위해 법인 부동산 명의신탁한 법인대표...",
+      "date": "Tue, 15 Dec 2026 10:06:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7841,7 +7977,7 @@
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
-    "2026-12-15": 1
+    "2026-12-15": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
