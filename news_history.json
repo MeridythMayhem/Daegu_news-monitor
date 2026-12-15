@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE04aDNBbk9nTFVrNjRZQm1qM0Zxem9NQ1VWSnEwbzFmX0ttTHYydlV2eUloaFRRWUY0ZGN0MUJCbFFnWndyQy1ua1NpSFplYkVBMTBNcmlCS0pNREFsM2czUHkwdDBSWThTQkhYUVp1YmdyQQ?oc=5": "2026-12-01T23:09:36.598425+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUGljMFFXLTFXVE9Oc1dLOXNSdUdxUzR5OUNHRWVVY2Z1NGpVVzNnSmp5RW8zTl90ekJZRVlQeE96SmNsLU9id3pvOFpaVFA1S0wyb0pURTJqLXpiQ3hNVEo5UVh6S3BRUzhJUA?oc=5": "2026-12-02T09:09:05.356238+09:00",
     "https://www.newspim.com/news/view/20261202000063": "2026-12-02T09:09:05.356238+09:00",
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270957114320103225": "2026-12-02T09:09:05.356238+09:00",
@@ -836,7 +835,6 @@
     "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1": "2026-12-15T23:09:29.478946+09:00"
   },
   "titles": {
-    "d18c81f8ef02af595a6224ac773818b883304e612e6a11f8ad9bc02681e727e8": "2026-12-01T23:09:36.598425+09:00",
     "be5597f194d4815d5b6aed7fd6ba3f9a8dc3a31025197fec88c9d8aa39a2f04f": "2026-12-02T09:09:05.356238+09:00",
     "051b815fbd9bcfb7084c1e5a634c08fb715f34c23100aa1ddbce1b78985ada33": "2026-12-02T09:09:05.356238+09:00",
     "e769cd3afa37509acb9257fd7646c96f7ae38bc4d01e2b4065670b6c5b04914e": "2026-12-02T09:09:05.356238+09:00",
@@ -1673,7 +1671,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 5,
     "2026-12-11": 15,
@@ -1684,19 +1681,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.g-enews.com/view.php?ud=2026121320373890472bd56fbc3c_1": {
-      "title": "헝가리 마비르, 데브레첸 400kV 변전소 준공… 에코프로 비엠·CATL 전력 확...",
-      "summary": "에코프로 비엠·CATL 등 배터리 기업 집적 빌라그가즈다샤그는 데브레첸 남부 경제구역의 주요 전력 다소비 기업으로 배터리 셀 제조사 CATL, 한국 양극재 제조사 에코프로 비엠, 배터리 분리막 제조사 셈코프, 음료 설비...",
-      "url": "https://www.g-enews.com/view.php?ud=2026121320373890472bd56fbc3c_1",
-      "date": "Mon, 14 Dec 2026 04:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502": {
       "title": "상주시.의회, 통합신청사 건립 주민투표에 무게 ?",
       "summary": "투자 심사위원회 심의 등의 절차를 거쳐 신청사 건립을 추진할 계획입니다. 2023년 통합신청사 건립 부지를 선정하고도 극심한 갈등으로 건립이 무산된 만큼, 주민들이 이번에는 어떤 선택을 할지 결과가 주목됩니다. TBC ...",
@@ -4001,32 +3985,89 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://sports.donga.com/region/article/all/20261216/135208240/1": {
+      "title": "경산소방서, 겨울철 화재 예방 민·관 협력 강화…안전한 지역사회 조성",
+      "summary": "소방안전협의회 4분기 간담회 개최…사업장 자율안전관리 강화 논의 경북 119특수대응단 현장 견학으로 대형·특수재난 대응체계 이해 높여 경북 경산소방서가 겨울철 화재 위험에 대비해 민·관 협력체계를 강화하고...",
+      "url": "https://sports.donga.com/region/article/all/20261216/135208240/1",
+      "date": "Wed, 16 Dec 2026 06:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.the-today.com/news/articleView.html?idxno=95187": {
+      "title": "[핫이슈] 스포듀민 60% 급락… 포스코 합작 파트너 PLS \"투자는 완주한다...",
+      "summary": "포스코 홀딩스는 PLS와 미네랄리소시스 양쪽에 지분이 걸려 있고, PLS와 세운 광양 합작사는 이미 지난 분기... PLS는 포스코 홀딩스와 세운 포스코 필바라리튬솔루션 광양 공장의 가동률을 지난 분기 낮춰 단일 트레인...",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=95187",
+      "date": "Wed, 16 Dec 2026 05:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.the-today.com/news/articleView.html?idxno=95193": {
+      "title": "[단독] 포스코 아산TST \"올해 18만t 생산\"…수출 7만t은 EU 쿼터 턱밑",
+      "summary": "포스코 · 포스코 인터 70% 대 키바르 30%…파트너와 '이익 귀속' 소송 겹쳐 포스코 아산TST는 2011년 포스코 (지분 60%)와 포스코 인터내셔널(10%), 튀르키예 키바르 홀딩스 (30%)가 합작 설립한 법인이다. 총 3억5000만 달러를 투입해...",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=95193",
+      "date": "Wed, 16 Dec 2026 07:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://sateconomy.co.kr/news/view/1065541954900772": {
+      "title": "포스코 ·현대제철·세아제강, 캐나다 철강 쿼터 확대에도 수출 제약 여...",
+      "summary": "포스코 와 현대제철은 도금강판의 쿼터 확대가 한국산 제품의 추가 수출 기회로 이어질 수 있다.... 동국씨엠과 KG스틸, 포스코 스틸리온은 도금강판과 컬러강판의 쿼터 확대 폭이 다른 점을 고려해야 한다. 캐나다...",
+      "url": "https://sateconomy.co.kr/news/view/1065541954900772",
+      "date": "Wed, 16 Dec 2026 03:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.donga.com/news/Economy/article/all/20261215/135206603/2": {
+      "title": "포스코 차기 회장 선임절차 착수… ‘장인화 연임’ 주목",
+      "summary": "포스코 그룹이 차기 회장 선임 절차를 시작한다. 업계에선 내년 3월 임기 만료를 앞둔 장인화 회장의 연임 가능성에 무게를 두고 있으나 인선 위원회가 쇄신을 택할 가능성 역시 배제하기 어렵다는 분석이 나온다. 포스코 ...",
+      "url": "https://www.donga.com/news/Economy/article/all/20261215/135206603/2",
+      "date": "Wed, 16 Dec 2026 00:31:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://www.vegannews.co.kr/news/article.html?no=422501": "2026-12-15T08:09:10.915289+09:00",
-    "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/": "2026-12-15T08:09:10.915289+09:00",
-    "https://dealsite.co.kr/articles/174573": "2026-12-15T08:09:10.915289+09:00",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5": "2026-12-15T08:09:10.915289+09:00",
-    "https://www.yeongnam.com/web/view.php?key=20261214028346574": "2026-12-15T08:09:10.915289+09:00",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5": "2026-12-15T08:09:10.915289+09:00",
-    "https://www.cstimes.com/news/articleView.html?idxno=731889": "2026-12-15T08:09:10.915289+09:00",
-    "https://www.ajunews.com/view/20261214232617384": "2026-12-15T08:09:10.915289+09:00",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5": "2026-12-15T08:09:10.915289+09:00"
+    "https://www.donga.com/news/Economy/article/all/20261215/135206603/2": "2026-12-16T08:06:11.821440+09:00",
+    "https://www.the-today.com/news/articleView.html?idxno=95193": "2026-12-16T08:06:11.821440+09:00",
+    "https://sports.donga.com/region/article/all/20261216/135208240/1": "2026-12-16T08:06:11.821440+09:00",
+    "https://www.the-today.com/news/articleView.html?idxno=95187": "2026-12-16T08:06:11.821440+09:00",
+    "https://sateconomy.co.kr/news/view/1065541954900772": "2026-12-16T08:06:11.821440+09:00"
   },
   "brief_titles": {
-    "ff6947d2613b6106f17365bd427c93dc6fc1d004211d5689fcf47aaef7a014f2": "2026-12-15T08:09:10.915289+09:00",
-    "8bf02924a2611f1511e2b83dd4b419fa502f5df4cc5a6f22f3163491bb0b7dcb": "2026-12-15T08:09:10.915289+09:00",
-    "7ee6225f626e4f3c19a30028de3a0d9cb9e6c59e47f82983a65998857eff5596": "2026-12-15T08:09:10.915289+09:00",
-    "9cddc0c6cc60e12c2b74be056084572a400a6ffe9a18439dfd83fd9289a91172": "2026-12-15T08:09:10.915289+09:00",
-    "7ee3ae2fc0cf7891dc5546107180b96e3370a6a84d6315adb3092d88c6217342": "2026-12-15T08:09:10.915289+09:00",
-    "a2efe93deecf59bc0271e4d1ee7f23456e574f77658aa4b09d0d4d5ed40bee13": "2026-12-15T08:09:10.915289+09:00",
-    "8cd43d9c182ae81b6e271542a5f301a6e66bace4f658edce5999d8ad229b627a": "2026-12-15T08:09:10.915289+09:00",
-    "24051c42b23e4a3396886e91b903e8a59501304792e1a8d2087279fd48a58f6d": "2026-12-15T08:09:10.915289+09:00",
-    "d63bbf08dc94da2d2b3473463292eb0b3440b20867a8eafa49354030d69302dd": "2026-12-15T08:09:10.915289+09:00"
+    "73abc918c2a15a14af76e865d380d6303846577fc26d724b85f6a7d0d0aa142b": "2026-12-16T08:06:11.821440+09:00",
+    "ba02a2b89166b2aad11852cac7f42bb90b3abd31ce6ecd78cb427ce2bdcc9cfe": "2026-12-16T08:06:11.821440+09:00",
+    "9a3509b629b85fbabbb076d69b600d55d40e08072e8d6a099f9057fc5c80c525": "2026-12-16T08:06:11.821440+09:00",
+    "909ca3d21e8e7fcfed8b3dfa0c8724b381569f663402309b43e3bf869e08172f": "2026-12-16T08:06:11.821440+09:00",
+    "1b1aaeb24c120b0d3fb73df702c2996ba5a2c747a8996500336784c5d458943f": "2026-12-16T08:06:11.821440+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-15",
+  "brief_date": "2026-12-16",
   "sent_articles": [
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUGljMFFXLTFXVE9Oc1dLOXNSdUdxUzR5OUNHRWVVY2Z1NGpVVzNnSmp5RW8zTl90ekJZRVlQeE96SmNsLU9id3pvOFpaVFA1S0wyb0pURTJqLXpiQ3hNVEo5UVh6S3BRUzhJUA?oc=5",
@@ -8196,53 +8237,32 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.vegannews.co.kr/news/article.html?no=422501",
-      "title": "엘앤에프 , 200억원 사모 전환사채 납입 완료",
-      "date": "Tue, 15 Dec 2026 05:56:00 +0900"
+      "url": "https://www.donga.com/news/Economy/article/all/20261215/135206603/2",
+      "title": "포스코 차기 회장 선임절차 착수… ‘장인화 연임’ 주목",
+      "date": "Wed, 16 Dec 2026 00:31:00 +0900"
     },
     {
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/",
-      "title": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스· 에스엘 주목",
-      "date": "Tue, 15 Dec 2026 07:38:00 +0900"
+      "url": "https://www.the-today.com/news/articleView.html?idxno=95193",
+      "title": "[단독] 포스코 아산TST \"올해 18만t 생산\"…수출 7만t은 EU 쿼터 턱밑",
+      "date": "Wed, 16 Dec 2026 07:12:00 +0900"
     },
     {
-      "url": "https://dealsite.co.kr/articles/174573",
-      "title": "[ 대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성",
-      "date": "Tue, 15 Dec 2026 07:04:00 +0900"
+      "url": "https://sports.donga.com/region/article/all/20261216/135208240/1",
+      "title": "경산소방서, 겨울철 화재 예방 민·관 협력 강화…안전한 지역사회 조성",
+      "date": "Wed, 16 Dec 2026 06:30:00 +0900"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5",
-      "title": "경북 소상공인, 투자유치 25억·수출협약 267만 달러 성과 - 헤럴드경제",
-      "date": "Mon, 14 Dec 2026 21:32:53 GMT"
+      "url": "https://www.the-today.com/news/articleView.html?idxno=95187",
+      "title": "[핫이슈] 스포듀민 60% 급락… 포스코 합작 파트너 PLS \"투자는 완주한다...",
+      "date": "Wed, 16 Dec 2026 05:02:00 +0900"
     },
     {
-      "url": "https://www.yeongnam.com/web/view.php?key=20261214028346574",
-      "title": "[사설] 장쑤성과 손잡는 대구 ·경산 새 수출 활로 마련하길",
-      "date": "Tue, 15 Dec 2026 06:00:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5",
-      "title": "경북 소상공인, 투자유치 25억원·수출협약 267만 달러 성과 - 아주경제",
-      "date": "Mon, 14 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=731889",
-      "title": "한수원, 한국 산업안전보건공단과 '안전문화 확산' MOU 체결",
-      "date": "Mon, 14 Dec 2026 23:50:00 +0900"
-    },
-    {
-      "url": "https://www.ajunews.com/view/20261214232617384",
-      "title": "중대형 트랙터 날개 달았다… 대동 , 올해 대양주 매출 50% 급증한 '334억원...",
-      "date": "Mon, 14 Dec 2026 23:32:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5",
-      "title": "포항시, G-토큰 인프라 구축을 위한 업무협약체결 …지역경제 활성화 모색 !! - 내외일보",
-      "date": "Mon, 14 Dec 2026 14:08:27 GMT"
+      "url": "https://sateconomy.co.kr/news/view/1065541954900772",
+      "title": "포스코 ·현대제철·세아제강, 캐나다 철강 쿼터 확대에도 수출 제약 여...",
+      "date": "Wed, 16 Dec 2026 03:00:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-12-08": 3,
     "2026-12-09": 1,
     "2026-12-10": 4,
     "2026-12-11": 11,
