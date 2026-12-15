@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE93SFFSYXQ2WjdZN0NmY1REV3Y3UlRJSXN0eUVWQmV6bjczaXYzWWZIb1VlTG55YTlBQWY4ejF1LWllQ2QxUS1ZQWpsWkQ1WTVTeTk2bnViMEw2M1U1QnYtWFBzMnNVNEtzVmc?oc=5": "2026-12-01T12:09:41.229442+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=562788": "2026-12-01T12:09:41.229442+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQWw3Wm82WGc4TTk5XzJTTlllZ2ZKdVBqYmhwemVVYVRVc3NQQ05mMnlESDFHdG5KS0dndFNVcEZldnFWR2J3S3VBQ0tqOXJ1YVJiaXJnazJiQzlVUzVPaEx0Y1Qwdw?oc=5": "2026-12-01T12:09:41.229442+09:00",
-    "https://ilyo.co.kr/?ac=article_view&entry_id=513870": "2026-12-01T12:09:41.229442+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2025521": "2026-12-01T12:09:41.229442+09:00",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011508": "2026-12-01T13:09:18.705347+09:00",
     "https://www.bloter.net/news/articleView.html?idxno=680060": "2026-12-01T14:08:45.384626+09:00",
     "https://www.naeil.com/news/read/610742?ref=naver": "2026-12-01T14:08:45.384626+09:00",
@@ -845,14 +840,11 @@
     "https://www.mhj21.com/news/articleView.html?idxno=255312": "2026-12-15T12:08:24.280687+09:00",
     "https://www.bloter.net/news/articleView.html?idxno=681374": "2026-12-15T12:08:24.280687+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=733864": "2026-12-15T12:08:24.280687+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=564492": "2026-12-15T12:08:24.280687+09:00"
+    "https://www.dkilbo.com/news/articleView.html?idxno=564492": "2026-12-15T12:08:24.280687+09:00",
+    "https://www.datanet.co.kr/news/articleView.html?idxno=301254": "2026-12-15T13:06:12.869642+09:00",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9599": "2026-12-15T13:06:12.869642+09:00"
   },
   "titles": {
-    "1a4576e78b22a13837efb30d7ad7ecaa158c986e73a15b7bad76155680276fd4": "2026-12-01T12:09:41.229442+09:00",
-    "80f5ccc712072fbf94254d8806dd7ab3b9ac803e7ddd7b98b53a9b86cb7bae60": "2026-12-01T12:09:41.229442+09:00",
-    "52e49f14c938ecdb2b8a1a0bdc302a4d7ec78523c66418f10b6d7278a43e1b63": "2026-12-01T12:09:41.229442+09:00",
-    "2eefee3937920868e50267ca832d2644ec36aab04d05b148d18af3eda31994d5": "2026-12-01T12:09:41.229442+09:00",
-    "a2cba1dd46e1b43ae1c8696104c949ce28e8c22a570b380b6a8d969de36b4ca4": "2026-12-01T12:09:41.229442+09:00",
     "0b7b6c9164700195be64cb10be0ba466169f1246db72c8934630dcc7e133f083": "2026-12-01T13:09:18.705347+09:00",
     "0c4443e1233aee96e86f17958be60192442ef1d1ebb2eff61d5a85e31f9a6f5e": "2026-12-01T14:08:45.384626+09:00",
     "1419bd81fa4689dbf0b01ac8e89b17236719d35f87a63d1e2d2bb9ec717d35d3": "2026-12-01T14:08:45.384626+09:00",
@@ -1693,7 +1685,9 @@
     "c207cfa792926b862bb03dc099e6beb9452a629b5fb80c3d86d5e58e6a680b31": "2026-12-15T12:08:24.280687+09:00",
     "510f342f998a48ae0a8284c589f43addd470cb83857702364c737fd0250b0b52": "2026-12-15T12:08:24.280687+09:00",
     "01495ebd80bf5f852e93520787497efea71efc4759d3d9482d9bdc309f3fbc41": "2026-12-15T12:08:24.280687+09:00",
-    "f085ee6fd2a4aa505d2ccffe2d9d22444a726376d48643d2928f83ff5451dfac": "2026-12-15T12:08:24.280687+09:00"
+    "f085ee6fd2a4aa505d2ccffe2d9d22444a726376d48643d2928f83ff5451dfac": "2026-12-15T12:08:24.280687+09:00",
+    "1da4771621ea2f79b056708b0e03f030f9ec9b2233b310cd0f7489f8269b75e8": "2026-12-15T13:06:12.869642+09:00",
+    "864254b1a34b8cf95985273d6a65513c74f242fd4de04ca2f4ddc9423bbdca2a": "2026-12-15T13:06:12.869642+09:00"
   },
   "pending": {},
   "ai": {
@@ -1704,101 +1698,10 @@
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
-    "2026-12-15": 4
+    "2026-12-15": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.hidomin.com/news/articleView.html?idxno=733490": {
-      "title": "경북 수산기업 매출 20.7% 성장… 경북 도, 창업·투자 지원 효과 가시화",
-      "summary": "다만 상담 실적이 실제 수출계약과 매출로 이어지기 위해서는 후속 협상과 지속적인 거래 처 관리가 중요할... 특히 경북 동해안의 수산자원과 가공 ·유통 기반을 활용해 부가가치를 높이려면 기업의 제품 경쟁력 확보와...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=733490",
-      "date": "Sun, 13 Dec 2026 12:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://sports.donga.com/region/article/all/20261213/135189530/1": {
-      "title": "안동소방서, 경북 화재 조사학술대회 최우수상… 국제무대 오른다",
-      "summary": "김준연 화재 조사관, 전통한옥 지붕 우레탄폼 화재 특성 실증연구 드롭다운 현상에 따른 발화지점 오인 가능성 연구 2027년 국제 화재 감식컨퍼런스 경북 대표로 참가 안동소방서가 ‘2026년 경상북도 화재 조사학술대회’...",
-      "url": "https://sports.donga.com/region/article/all/20261213/135189530/1",
-      "date": "Sun, 13 Dec 2026 12:23:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094407": {
-      "title": "크레텍 최영수 회장, 대구 중구새마을회관 건립 기금 1억원 기탁",
-      "summary": "크레텍이 대구 중구지역 새마을지도자들의 봉사활동 기반 마련을 위해 새마을회관 건립 을 지원한다. 대구 중구는 지난 9일 최영수 크레텍 회장 겸 대구 광역시새마을회장이 중구청을 방문해 대구 중구새마을회에 회관...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094407",
-      "date": "Sun, 13 Dec 2026 12:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.hidomin.com/news/articleView.html?idxno=733494": {
-      "title": "경북 수출기업 81개사 수출의 탑…지역 수출 저력 입증",
-      "summary": "산업포장은 (주)에스앤비인터내셔널 박석욱 이사, (주)신독 정두현 부사장, (주) 에코프로 이노베이션 김윤태 사장이 각각 수상했다. 대통령표창은 (주)영도벨벳 이충열 대표이사 등이 받았다. 경북도지사 표창은 수출...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=733494",
-      "date": "Sun, 13 Dec 2026 12:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.imaeil.com/page/view/2026121111591526431": {
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…리튬자원 공급망 강화 기...",
-      "summary": "포스코 홀딩스가 호주 리튬광산 지분 인수를 성공적으로 마무리했다. 글로벌 리튬자원 공급망이 한층 강화됐다는 평가다. 11일 포스코 홀딩스에 따르면 이날 호주 광산기업 '미네랄리소스'와의 리튬광산 지분 인수...",
-      "url": "https://www.imaeil.com/page/view/2026121111591526431",
-      "date": "Sun, 13 Dec 2026 12:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15bDZtR19kR0RTck9kS2NiYkhuUEJRcTZuSGp0WEMxN0pidG92VjNZQ2EtZXEwQlk2RXFIRVA2TEZhRlNkbUFQdkJPazI3TDdiSG9vR3BLb0w?oc=5": {
-      "title": "경북 수산기업 매출 20.7% 껑충 신규 일자리 439명, 수출상담 440만 5천 달러 - 신경북뉴스",
-      "summary": "경북 수산기업 매출 20.7% 껑충 신규 일자리 439명, 수출상담 440만 5천 달러 신경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15bDZtR19kR0RTck9kS2NiYkhuUEJRcTZuSGp0WEMxN0pidG92VjNZQ2EtZXEwQlk2RXFIRVA2TEZhRlNkbUFQdkJPazI3TDdiSG9vR3BLb0w?oc=5",
-      "date": "Sun, 13 Dec 2026 03:30:14 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10X2w3VmtWZVhpaWNHeWlNakUxdGhNcjVmVzRPNkZkMExoZlVUT0M4TTFESUZIWUZJemlqaFdFNy1pUVV3eHpYWUNVX2pEYmRvcEtIb0VzblRsY3VP?oc=5": {
-      "title": "경북도소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서도 학술대회 최우수상, 국제무대 경북 대표로 - 누리일보",
-      "summary": "경북도소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서도 학술대회 최우수상, 국제무대 경북 대표로 누리일보",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10X2w3VmtWZVhpaWNHeWlNakUxdGhNcjVmVzRPNkZkMExoZlVUT0M4TTFESUZIWUZJemlqaFdFNy1pUVV3eHpYWUNVX2pEYmRvcEtIb0VzblRsY3VP?oc=5",
-      "date": "Sun, 13 Dec 2026 03:31:31 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.imaeil.com/page/view/2026121309561924186": {
       "title": "경북 수출기업 81곳 '수출의 탑'… 전년보다 32.8%↑",
       "summary": "㈜에스앤비인터내셔널 박석욱 이사와 ㈜신독 정두현 부사장, ㈜ 에코프로 이노베이션 김윤태 사장은 산업포장을 수상했다. ㈜영도벨벳 이충열 대표이사 등은 대통령표창을 받았다. 수출 진흥 우수 시군에는 상주시와...",
@@ -3776,6 +3679,45 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9599": {
+      "title": "[특징주] 아이오케이이엔엠, 이틀째 상한가…CB 53억원에 매각해 운영자...",
+      "summary": "아이오케이이엔엠은 지난 14일 제22회차 무기명식 무보증 사모 전환사채 50억원어치를 씨아이에스 투자조합... 매수자인 씨아이에스 투자조합은 신속한 자금조달과 경영상 목적 달성을 위해 투자자의 납입 능력과 투자...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9599",
+      "date": "Tue, 15 Dec 2026 12:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "자본이동",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.datanet.co.kr/news/articleView.html?idxno=301254": {
+      "title": "제논, 한국가스공사 후속사업 수주로 AX 협력 확대",
+      "summary": "생성형 AI 솔루션 전문기업 제논(대표 고석태)은 한국가스공사 의 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 추가 수주하고, 본격적인 사업에 착수한다고 밝혔다. 약 23억원 규모의 이번 사업은 지난해 수주한...",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301254",
+      "date": "Tue, 15 Dec 2026 12:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ZeWdiTUZxbmhmU2hEdk9oa2lIRW9INkk3a0Z1dzZRWVY0YWNpckVRY0tVYWhIcFQzU3lQSTYwRGdJc2FSeXc?oc=5": {
+      "title": "경주, 국내 유일 중수로해체연구소 개소…로봇실증센터도 착공 - 드림저널",
+      "summary": "경주, 국내 유일 중수로해체연구소 개소…로봇실증센터도 착공 드림저널",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ZeWdiTUZxbmhmU2hEdk9oa2lIRW9INkk3a0Z1dzZRWVY0YWNpckVRY0tVYWhIcFQzU3lQSTYwRGdJc2FSeXc?oc=5",
+      "date": "Tue, 15 Dec 2026 03:12:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -3803,11 +3745,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-15",
   "sent_articles": [
-    {
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261130010011508",
-      "title": "[단독] 파업·제재 겪고도…현대건설, 파나마 현장서 한달새 2명 사망",
-      "date": "Tue, 01 Dec 2026 13:00:00 +0900"
-    },
     {
       "url": "https://www.bloter.net/news/articleView.html?idxno=680060",
       "title": "[ 대동 줌인]① 농기계 1위의 추락…본업도 신사업도 고전",
@@ -8007,6 +7944,16 @@
       "url": "https://www.dkilbo.com/news/articleView.html?idxno=564492",
       "title": "명의는 친척, 권한은 그대로··· 종부세 줄이려던 법인 대표 송치",
       "date": "Tue, 15 Dec 2026 11:28:00 +0900"
+    },
+    {
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301254",
+      "title": "제논, 한국가스공사 후속사업 수주로 AX 협력 확대",
+      "date": "Tue, 15 Dec 2026 12:58:00 +0900"
+    },
+    {
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9599",
+      "title": "[특징주] 아이오케이이엔엠, 이틀째 상한가…CB 53억원에 매각해 운영자...",
+      "date": "Tue, 15 Dec 2026 12:18:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8064,7 +8011,7 @@
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
-    "2026-12-15": 3
+    "2026-12-15": 4
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
