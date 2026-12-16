@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.dailian.co.kr/news/view/1722712/?sc=Naver": "2026-12-02T21:09:36.660867+09:00",
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": "2026-12-02T21:09:36.660867+09:00",
     "https://www.cbci.co.kr/news/articleView.html?idxno=632730": "2026-12-02T22:09:15.230321+09:00",
     "https://www.polinews.co.kr/news/articleView.html?idxno=749844": "2026-12-02T22:09:15.230321+09:00",
     "https://www.epnc.co.kr/news/articleView.html?idxno=410651": "2026-12-03T09:09:00.834635+09:00",
@@ -816,11 +814,11 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631": "2026-12-16T20:08:45.051266+09:00",
     "https://www.jasm.co.kr/news/view/328443/?sc=Naver": "2026-12-16T21:10:05.397648+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261216021377076": "2026-12-16T21:10:05.397648+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=734199": "2026-12-16T21:10:05.397648+09:00"
+    "https://www.hidomin.com/news/articleView.html?idxno=734199": "2026-12-16T21:10:05.397648+09:00",
+    "https://www.sentv.co.kr/article/view/sentv202612160215": "2026-12-16T22:06:28.000484+09:00",
+    "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": "2026-12-16T22:06:28.000484+09:00"
   },
   "titles": {
-    "e9daae6faa7e2ec90da73c6919fd3888e0d169be7ef5302b3ceb32934f9c7910": "2026-12-02T21:09:36.660867+09:00",
-    "be1c25a996cd55a9ae934803b1637dd574d8b722011410b319c7e6dc23bb0cd0": "2026-12-02T21:09:36.660867+09:00",
     "1d3b6d1373d44994203c1a2d814d0da25cb8d0f2012908b19ce3256347311484": "2026-12-02T22:09:15.230321+09:00",
     "530b7ee36d909e834ab8e6e1eb07dccf72fb9002c8b8b1408a437a7c47ee7547": "2026-12-02T22:09:15.230321+09:00",
     "309ba195647e2dc2887b2088ce4b9cb7f2c5207a72c4b4bd7b285a0f675f069f": "2026-12-03T09:09:00.834635+09:00",
@@ -1635,7 +1633,9 @@
     "0cc8064bfb1414c5535f857611bbd1bee3ecf2d0b3244930c6c571998788e98d": "2026-12-16T20:08:45.051266+09:00",
     "41ca48c17a16296b88044defe707159efbd2c0727af8b5470be6f4a856aa167d": "2026-12-16T21:10:05.397648+09:00",
     "002f13d3c5a9ecd961cefe1b1635a1b904569c65abdbb3d2277ee156f51fe0e5": "2026-12-16T21:10:05.397648+09:00",
-    "2a0d504f8efcca2dcb4c6ab2c6f8cbbc38e4a46a37c7705c698b759c5ad7f554": "2026-12-16T21:10:05.397648+09:00"
+    "2a0d504f8efcca2dcb4c6ab2c6f8cbbc38e4a46a37c7705c698b759c5ad7f554": "2026-12-16T21:10:05.397648+09:00",
+    "681543e4e18c1edda68a02a0f46b7b239d216fdac4c4f01898a884209e768136": "2026-12-16T22:06:28.000484+09:00",
+    "52236af49d044bd0e8b0a9375296094e6b39d4062657a89f07698be8bc3492f4": "2026-12-16T22:06:28.000484+09:00"
   },
   "pending": {},
   "ai": {
@@ -1650,19 +1650,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": {
-      "title": "밀양시, \" 밀양나노융합국가산단 기업 투자 확대 \"…산업시설용지 계약...",
-      "summary": "기업별 공장 건립 일정과 기반시설 수요를 파악하고 한국토지주택공사(LH), 한국산업단지공단 등... 밀양나노융합국가산단은 대구 ·부산·울산을 연결하는 고속도로망과 KTX·SRT가 정차하는 밀양역을 활용할 수 있는...",
-      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406990",
-      "date": "Mon, 14 Dec 2026 21:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.newscj.com/news/articleView.html?idxno=3457500": {
       "title": "한수원·안전보건공단, 산업현장 안전문화 확산 '맞손'",
       "summary": "한국수력원자력 이 자체 보유한 안전교육 인프라를 중소 협력사와 지역 영세 사업장에 개방하며 산업 현장의 '안전격차' 해소에 나선다. 한수원(사장 김회천)은 14일 본사에서 한국산업안전보건공단과 '안전체험 기반...",
@@ -4721,6 +4708,32 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": {
+      "title": "대동 , 중대형 트랙터 앞세워 대양주 매출 50% 성장…334억 원 기록",
+      "summary": "대동 이 호주와 뉴질랜드의 농장 대형화에 따른 중대형 농기계 수요 증가에 힘입어 대양주 시장에서 매출을... 대동 (공동대표 김준식·원유현)은 올해 대양주 지역 매출이 지난해보다 50% 증가한 334억 원을 기록했다고...",
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72766",
+      "date": "Wed, 16 Dec 2026 21:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.sentv.co.kr/article/view/sentv202612160215": {
+      "title": "포스코 홀딩스, 차기 회장 선임 절차 개시…장인화 현 회장도 동등 조건",
+      "summary": "포스코 홀딩스 이사회는 ‘회장후보추천위원회(회추위)’ 운영 의결을 위한 임시이사회를 개최했다고 16일... 회추위는 개선된 ‘ 포스코 형 신지배구조’에 따른 후보군 발굴 기준과 절차를 적용한다. 후보군 대상은...",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612160215",
+      "date": "Wed, 16 Dec 2026 21:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4740,16 +4753,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-16",
   "sent_articles": [
-    {
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632730",
-      "title": "엘앤에프 , 2667억원 규모 전환사채 발행…전환가액 8만6020원",
-      "date": "Wed, 02 Dec 2026 21:16:00 +0900"
-    },
-    {
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=749844",
-      "title": "포스코 노사, 5개월 진통 끝 '상생의 손' 맞잡았다… \"지역경제에도 온...",
-      "date": "Wed, 02 Dec 2026 21:24:00 +0900"
-    },
     {
       "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410651",
       "title": "엘앤에프 , 해외 CB 발행으로 기존 해외 EB 상환 재원 확보…중장기 재무...",
@@ -8814,6 +8817,16 @@
       "url": "https://www.hidomin.com/news/articleView.html?idxno=734199",
       "title": "군위 제1첨단 산업단지 조성 본격화…기업 입주수요 조사",
       "date": "Wed, 16 Dec 2026 20:08:00 +0900"
+    },
+    {
+      "url": "https://www.sentv.co.kr/article/view/sentv202612160215",
+      "title": "포스코 홀딩스, 차기 회장 선임 절차 개시…장인화 현 회장도 동등 조건",
+      "date": "Wed, 16 Dec 2026 21:46:00 +0900"
+    },
+    {
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72766",
+      "title": "대동 , 중대형 트랙터 앞세워 대양주 매출 50% 성장…334억 원 기록",
+      "date": "Wed, 16 Dec 2026 21:28:00 +0900"
     }
   ],
   "brief_articles": [
