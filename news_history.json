@@ -1637,7 +1637,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-09": 1,
     "2026-12-10": 5,
     "2026-12-11": 15,
     "2026-12-12": 4,
@@ -1648,123 +1647,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.yeongnam.com/web/view.php?key=20261214028346574": {
-      "title": "[사설] 장쑤성과 손잡는 대구 ·경산 새 수출 활로 마련하길",
-      "summary": "이번 만남이 의례적 환대나 보여주기식 업무협약( MOU )에 그치지 않고 실질적 성과로 이어지게 하는 것이 중요하다. 그동안 지자체의 해외 교류 행사가 용두사미에 그친 사례가 적지 않았기 때문이다. 대구 시와 경산시...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261214028346574",
-      "date": "Tue, 15 Dec 2026 06:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://dealsite.co.kr/articles/174573": {
-      "title": "[ 대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성",
-      "summary": "총차입금 1조로 연 437억 이자도 못 버는 본업…김준식 회장 지분가치 낮아 채권단 주도 구조조정 필요 김준식 대동 그룹 회장이 추진하는 대동 경영권 매각을 두고 거래의 실효성에 의문이 제기된다. 1조원을 웃도는...",
-      "url": "https://dealsite.co.kr/articles/174573",
-      "date": "Tue, 15 Dec 2026 07:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ajunews.com/view/20261214232617384": {
-      "title": "중대형 트랙터 날개 달았다… 대동 , 올해 대양주 매출 50% 급증한 '334억원...",
-      "summary": "com 대동 중대형 트랙터 HX시리즈.[사진= 대동 ] 대규모 곡물 농장과 낙농 목장을 겨냥한 현지 맞춤형 전략이 대양주 시장에서 가파른 실적 성장으로 이어지며 글로벌 매출 다변화의 새 축으로 자리 잡았다. 대동 은 중대형...",
-      "url": "https://www.ajunews.com/view/20261214232617384",
-      "date": "Mon, 14 Dec 2026 23:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/": {
-      "title": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스· 에스엘 주목",
-      "summary": "국내 기업 중에서는 현대모비스와 에스엘 이 주목받고 있다. 현대모비스는 보스턴다이내믹스의 아틀라스에 액추에이터와 헤드 모듈을 공급한다. 아틀라스의 본격적인 양산은 2028년으로 예상된다. 에스엘 은 이미 로봇...",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/",
-      "date": "Tue, 15 Dec 2026 07:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에스엘",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.vegannews.co.kr/news/article.html?no=422501": {
-      "title": "엘앤에프 , 200억원 사모 전환사채 납입 완료",
-      "summary": "엘앤에프 (066970)가 제11회와 제12회 사모 전환사채 총 200억원의 납입을 마쳤다. 두 건 모두 발행 예정액 전액이 납입됐다. 엘앤에프 가 14일 제출한 ‘유상증자 또는 주식관련사채 등의 발행결과(자율공시)’에...",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=422501",
-      "date": "Tue, 15 Dec 2026 05:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 18
-    },
-    "https://www.cstimes.com/news/articleView.html?idxno=731889": {
-      "title": "한수원, 한국 산업안전보건공단과 '안전문화 확산' MOU 체결",
-      "summary": "컨슈머타임스=안성렬 기자 | 한국수력원자력 (한수원)이 한국산업안전보건공단과 손잡고 체험 중심의 안전교육을 확대하며 협력사와 지역 소규모 사업장 간의 안전격차 해소에 나선다. 한수원은 14일 한수원 본사에서...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=731889",
-      "date": "Mon, 14 Dec 2026 23:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5": {
-      "title": "포항시, G-토큰 인프라 구축을 위한 업무협약체결 …지역경제 활성화 모색 !! - 내외일보",
-      "summary": "포항시, G-토큰 인프라 구축을 위한 업무협약체결 …지역경제 활성화 모색 !! 내외일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwWU9OVjdsT2tHNUdLbzNJTVJZN0RVSzd4d2tWN19wTXVlSFRqTFprQ3ByeDZ6a29EWVh1a1RLb0JOSzZFWXhCcXFmSl9iQmtlTDBuUHNaUkNMZW5xUFZTbkdLZHRwZjhqZHBxRUxzYw?oc=5",
-      "date": "Mon, 14 Dec 2026 14:08:27 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5": {
-      "title": "경북 소상공인, 투자유치 25억원·수출협약 267만 달러 성과 - 아주경제",
-      "summary": "경북 소상공인, 투자유치 25억원·수출협약 267만 달러 성과 아주경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Q3Z1NURwLS1DMVkzeU53NVFZNVRacHZyWUdvWjRSTVBYTVBPTDZqM1hHVEViMFlhSUNjTm1TUE1mM0o1Ym8wNTR4aHY2OTc1WDcwTXp3a0Nnd9IBWEFVX3lxTFBwajU3UjlXanJXREt6SUQ0ZWVwYnBOcjNQcUk3MkRIRU55dHBrU0h0eGJMQS1qYUxoU0lyUDZmdXViQVlyTFk0ei1JOXJYbktDV1BLQlY3UUM?oc=5",
-      "date": "Mon, 14 Dec 2026 20:00:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5": {
-      "title": "경북 소상공인, 투자유치 25억·수출협약 267만 달러 성과 - 헤럴드경제",
-      "summary": "경북 소상공인, 투자유치 25억·수출협약 267만 달러 성과 헤럴드경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSGpOLWtEdkN2RlYtX2xiekc5UVFtcDFzQTZ6NmdWUHNLQkZUYVlGaV8zUlZ6NFp0VDgzc1BlamdHejctb0w3d0JIcTVoMkxxNS1wMkxB?oc=5",
-      "date": "Mon, 14 Dec 2026 21:32:53 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.agrinet.co.kr/news/articleView.html?idxno=409675": {
       "title": "경북 도, 해양수산 창업·투자 지원사업 매출 늘었다",
       "summary": "경북 도가 올해 추진한 해양수산 창업·투자 지원사업 중 지원기업 매출이 전년 대비 20.7% 늘었다. 신규... 업무협약( MOU )을 체결했다. 경상북도 수산물 공동브랜드 '바다주이소' 인증기업도 늘었다. 신규 인증기업으로...",
@@ -4732,24 +4614,224 @@
       "category": "산재·사업장 사고",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97907": {
+      "title": "불법사금융 근절·금융취약계층 보호 연대 확산…삼성화재, '사람 살리...",
+      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했으며 다음 참여자로 홍원학 삼성생명 사장을 지목해 '사람 살리는 금융'의 가치가 금융권 전역으로 퍼져나가기를 바라는 뜻을...",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97907",
+      "date": "Thu, 17 Dec 2026 07:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3784400": {
+      "title": "\"美 뉴욕·뉴저지 외식시장 공략\"… 경북 가공 식품 수출 시동",
+      "summary": "도내 가공 식품의 미국 외식시장 진출과 신규 수출 판로 확대에 나섰다. 경북 식자재 수출협력 간담회 미국... 수요에 맞는 제품을 발굴하고 지속적인 거래 로 이어지도록 해 가공 식품 수출을 확대하겠다\"고 밝혔다.",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784400",
+      "date": "Wed, 16 Dec 2026 23:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/16/2026121650410.html": {
+      "title": "경북 도, 미국 외식시장 겨냥…‘ 가공 식품 수출’ 판로 다변화",
+      "summary": "뉴데일리 강승탁 기자 = 경북 도가 미국 현지 식당에 식자재를 공급하는 전문 유통업체와 손잡고 지역... 납품이 아닌 꾸준한 거래 로 연결하고 지역 가공 식품의 수출 규모를 키워 나가겠다”고 밝혔다. 뉴데일리 강승탁",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/16/2026121650410.html",
+      "date": "Wed, 16 Dec 2026 23:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261217033416659": {
+      "title": "포항 시, LFP 배터리 재활용 실증센터 착공…연 600t 처리 기반 구축",
+      "summary": "[사진= 포항 시] 경북 포항 시가 리튬인산철(LFP) 배터리 재활용 기술 확보를 위한 실증센터 건립 에 착수했다. 기존 사용후 배터리 회수·평가·재사용 기반에 LFP 재활용 기술을 더해 이차전지 자원순환 산업의 영역을...",
+      "url": "https://www.ajunews.com/view/20261217033416659",
+      "date": "Thu, 17 Dec 2026 05:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.safetimes.co.kr/news/articleView.html?idxno=248483": {
+      "title": "[안전상황실·17일] 남양주 건설현장서 파이프 떨어져 노동자 사망",
+      "summary": "■ 역사속 12월 17일의 안전상황실 ▲ 2003년, 경북 청도 대흥농산 화재 … 12명 사망 = 2003년 12월 17일 오후 4시 53분쯤 경북 청도군 풍각면의 버섯 재배·가공업체 대흥농산 제2농장에서 화재 가 발생했다. 공장 1층에서...",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248483",
+      "date": "Thu, 17 Dec 2026 06:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.vegannews.co.kr/news/article.html?no=423799": {
+      "title": "엘앤에프 , 해외 전환사채 2억달러 발행 완료",
+      "summary": "엘앤에프 (066970)는 제13회 기명식 무보증 해외 전환사채 2억달러의 납입이 지난 15일 완료됐다고 16일... 엘앤에프 가 지난 2일 정정한 발행결정 공시에 따르면 전환가액은 주당 86020원이며, 전환 시 발행할 수 있는...",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=423799",
+      "date": "Thu, 17 Dec 2026 03:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 18
+    },
+    "https://www.ppss.kr/news/articleView.html?idxno=327006": {
+      "title": "포스코 홀딩스, 차기 회장 선임 착수…장인화 '우선심사' 없이 연임 도전",
+      "summary": "장인화 포스코 그룹 회장이 차기 회장 선임 절차에 참여하겠다는 뜻을 밝히며 연임 도전을 공식화했다. 포스코 홀딩스는 16일 임시이사회를 열어 회장후보추천위원회(회추위) 운영을 의결했다. 독립이사 7명 전원으로...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327006",
+      "date": "Thu, 17 Dec 2026 07:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=69684": {
+      "title": "포스코 홀딩스, 차기 회장 선임 절차 돌입… 장인화 연임 도전 공식화",
+      "summary": "포스코 홀딩스가 차기 회장 선임을 위한 회장후보추천위원회(회추위)를 공식 가동하며 장인화 현 회장의 연임... 포스코 홀딩스 이사회는 16일 임시이사회를 열고 회추위 운영 안건을 의결한 뒤 1차 회의를 개최, 내년 3월...",
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69684",
+      "date": "Thu, 17 Dec 2026 07:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315493": {
+      "title": "[ 포스코 인사의 조건] ①정권 교체기마다 '외풍 논란'…회추위 선택은",
+      "summary": "포스코 그룹의 차기 회장 선임은 주요 계열사 사장단과 사업전략의 방향을 정하는 출발점이다. 지배주주가... FETV는 지배구조와 안전, 투자전략을 중심으로 포스코 그룹 인사의 조건을 짚어본다. 포스코 그룹 차기 회장...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315493",
+      "date": "Thu, 17 Dec 2026 07:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602111.html": {
+      "title": "포스코 이앤씨, 임원 인사 올스톱 …'차기 그룹 회장'에 따라 사장 교체...",
+      "summary": "포스코 이앤씨의 정기 임원인사가 해를 넘겨 내년 2월로 미뤄졌다. 포스코 그룹 최고 수장인 차기 회장 선임 절차에 돌입하면서 계열사 고위직 인사가 함께 멈춰선 것이다. 새 회장이 누가 되느냐에 따라 사장단 진용은 물론...",
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602111.html",
+      "date": "Thu, 17 Dec 2026 06:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.sidae.com/article/2026121612514347232": {
+      "title": "\"로봇, 재주보다 현장 견뎌야\" 박재우 포스코 기술투자 리더",
+      "summary": "\"로봇이 아무리 빠르게 움직이고 공중제비를 돌아도 현장의 온도와 분진을 견디지 못하면 쓸 수 없다.\" 포스코 그룹의 기업형 벤처캐피털(CVC)인 포스코 기술투자에서 피지컬AI 기업을 발굴하는 박재우 ○○팀 리더의 말이다....",
+      "url": "https://www.sidae.com/article/2026121612514347232",
+      "date": "Thu, 17 Dec 2026 05:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.nocutnews.co.kr/news/6623006": {
+      "title": "포스코 , 차기 회장 선임 절차 '돌입'…장인화 現 회장 연임 도전",
+      "summary": "포스코 그룹이 회장후보추천위원회를 가동하면서 향후 3년간 그룹을 이끌 차기 회장 선임 절차에 돌입했다.... 포스코 , 회장후보추천위 가동…이번에도 우선심사제 미적용 17일 재계 등에 따르면 포스코 홀딩스는 전날...",
+      "url": "https://www.nocutnews.co.kr/news/6623006",
+      "date": "Thu, 17 Dec 2026 05:01:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.newsbrite.net/news/articleView.html?idxno=202174": {
+      "title": "포스코 그룹, 차기회장 선임 절차 개시... 장인화 회장, 재도전 표명",
+      "summary": "장인화 포스코 그룹 회장 포스코 홀딩스 이사회는 '회장후보 추천위원회(회추위)' 운영 의결을 위한 임시 이사회를 열고 내년 3월 주총과 이사회에서 선임할 차기 회장 인선 절차에 착수한다고 밝혔다. 지난 16일 가진 1차...",
+      "url": "http://www.newsbrite.net/news/articleView.html?idxno=202174",
+      "date": "Thu, 17 Dec 2026 00:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "http://www.paxetv.com/news/articleView.html?idxno=289635": {
+      "title": "포스코 홀딩스, 차기 회장 선임 착수…장인화 회장 연임 도전",
+      "summary": "포스코 홀딩스가 16일 임시이사회를 열고 회장후보추천위원회를 꾸려, 내년 3월 주주총회에서 선임할 차기 대표이사 회장 인선 절차에 들어갔습니다. 위원장은 유진녕 이사회 의장이 맡고, 위원회는 독립이사 7명 전원으로...",
+      "url": "http://www.paxetv.com/news/articleView.html?idxno=289635",
+      "date": "Wed, 16 Dec 2026 23:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://www.donga.com/news/Economy/article/all/20261215/135206603/2": "2026-12-16T08:06:11.821440+09:00",
-    "https://www.the-today.com/news/articleView.html?idxno=95193": "2026-12-16T08:06:11.821440+09:00",
-    "https://sports.donga.com/region/article/all/20261216/135208240/1": "2026-12-16T08:06:11.821440+09:00",
-    "https://www.the-today.com/news/articleView.html?idxno=95187": "2026-12-16T08:06:11.821440+09:00",
-    "https://sateconomy.co.kr/news/view/1065541954900772": "2026-12-16T08:06:11.821440+09:00"
+    "https://www.ppss.kr/news/articleView.html?idxno=327006": "2026-12-17T08:09:41.307403+09:00",
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=69684": "2026-12-17T08:09:41.307403+09:00",
+    "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602111.html": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.nocutnews.co.kr/news/6623006": "2026-12-17T08:09:41.307403+09:00",
+    "http://www.newsbrite.net/news/articleView.html?idxno=202174": "2026-12-17T08:09:41.307403+09:00",
+    "http://www.paxetv.com/news/articleView.html?idxno=289635": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.vegannews.co.kr/news/article.html?no=423799": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97907": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315493": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.safetimes.co.kr/news/articleView.html?idxno=248483": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.sidae.com/article/2026121612514347232": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.ajunews.com/view/20261217033416659": "2026-12-17T08:09:41.307403+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3784400": "2026-12-17T08:09:41.307403+09:00",
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/16/2026121650410.html": "2026-12-17T08:09:41.307403+09:00"
   },
   "brief_titles": {
-    "73abc918c2a15a14af76e865d380d6303846577fc26d724b85f6a7d0d0aa142b": "2026-12-16T08:06:11.821440+09:00",
-    "ba02a2b89166b2aad11852cac7f42bb90b3abd31ce6ecd78cb427ce2bdcc9cfe": "2026-12-16T08:06:11.821440+09:00",
-    "9a3509b629b85fbabbb076d69b600d55d40e08072e8d6a099f9057fc5c80c525": "2026-12-16T08:06:11.821440+09:00",
-    "909ca3d21e8e7fcfed8b3dfa0c8724b381569f663402309b43e3bf869e08172f": "2026-12-16T08:06:11.821440+09:00",
-    "1b1aaeb24c120b0d3fb73df702c2996ba5a2c747a8996500336784c5d458943f": "2026-12-16T08:06:11.821440+09:00"
+    "9e4c6f8fca3005f75c8e548da6cd9477ea038ac60a7d78a742d1801b154d035b": "2026-12-17T08:09:41.307403+09:00",
+    "188a683d493ff51237b608edf9aff86b74bc91e2996396f2fff0c6ebe499e9c0": "2026-12-17T08:09:41.307403+09:00",
+    "f228d0245f531a0d68447445e34f3e6693dde14b222ccf19fd2ea3b11c01150c": "2026-12-17T08:09:41.307403+09:00",
+    "372a58a9322b68a98e03e1971536801025a1fcca367da2c254a522f24239f36e": "2026-12-17T08:09:41.307403+09:00",
+    "2ece2e619af0189883058d0dabb9211caadca1e2b8b6ed42a8367249e444d03e": "2026-12-17T08:09:41.307403+09:00",
+    "46bf6b9b8fecf8d2b1875f5e05fc52182ffaadf71cfd5611e66707233c5d046b": "2026-12-17T08:09:41.307403+09:00",
+    "c1ac5588920ca33d1e0d98e9f499327b7702ed8c0960e2d01f11a90d62a5396a": "2026-12-17T08:09:41.307403+09:00",
+    "601575c9d03c1418eb54939b5e3cbfa8e3fb9059c60d65013ddcee580e2060db": "2026-12-17T08:09:41.307403+09:00",
+    "a34a3b3c3081b44c98ed53dd3efc2de51613bc8f6aec23f8596571cbe0893761": "2026-12-17T08:09:41.307403+09:00",
+    "a25c04ef916375267507ccbf1cc316e326015041bf826661f09d481ee19968e0": "2026-12-17T08:09:41.307403+09:00",
+    "32275ff71d17834eb26f55ccfb84a484c6f96c4c304c8005f640e2389cba3455": "2026-12-17T08:09:41.307403+09:00",
+    "00e594e922b6c8f9a149eeb4b2057a114e97ad27dc8f027100116b66a66b57df": "2026-12-17T08:09:41.307403+09:00",
+    "1253b7b3a922821969b8db0576bba21210a1f940603f615751fb751d01f8ce69": "2026-12-17T08:09:41.307403+09:00",
+    "988f4412630e45cda325431cb82647606b1b6dd1b89fc25914585a916c613085": "2026-12-17T08:09:41.307403+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-16",
+  "brief_date": "2026-12-17",
   "sent_articles": [
     {
       "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410651",
@@ -8834,33 +8916,77 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.donga.com/news/Economy/article/all/20261215/135206603/2",
-      "title": "포스코 차기 회장 선임절차 착수… ‘장인화 연임’ 주목",
-      "date": "Wed, 16 Dec 2026 00:31:00 +0900"
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327006",
+      "title": "포스코 홀딩스, 차기 회장 선임 착수…장인화 '우선심사' 없이 연임 도전",
+      "date": "Thu, 17 Dec 2026 07:40:00 +0900"
     },
     {
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95193",
-      "title": "[단독] 포스코 아산TST \"올해 18만t 생산\"…수출 7만t은 EU 쿼터 턱밑",
-      "date": "Wed, 16 Dec 2026 07:12:00 +0900"
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69684",
+      "title": "포스코 홀딩스, 차기 회장 선임 절차 돌입… 장인화 연임 도전 공식화",
+      "date": "Thu, 17 Dec 2026 07:30:00 +0900"
     },
     {
-      "url": "https://sports.donga.com/region/article/all/20261216/135208240/1",
-      "title": "경산소방서, 겨울철 화재 예방 민·관 협력 강화…안전한 지역사회 조성",
-      "date": "Wed, 16 Dec 2026 06:30:00 +0900"
+      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602111.html",
+      "title": "포스코 이앤씨, 임원 인사 올스톱 …'차기 그룹 회장'에 따라 사장 교체...",
+      "date": "Thu, 17 Dec 2026 06:02:00 +0900"
     },
     {
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95187",
-      "title": "[핫이슈] 스포듀민 60% 급락… 포스코 합작 파트너 PLS \"투자는 완주한다...",
-      "date": "Wed, 16 Dec 2026 05:02:00 +0900"
+      "url": "https://www.nocutnews.co.kr/news/6623006",
+      "title": "포스코 , 차기 회장 선임 절차 '돌입'…장인화 現 회장 연임 도전",
+      "date": "Thu, 17 Dec 2026 05:01:00 +0900"
     },
     {
-      "url": "https://sateconomy.co.kr/news/view/1065541954900772",
-      "title": "포스코 ·현대제철·세아제강, 캐나다 철강 쿼터 확대에도 수출 제약 여...",
-      "date": "Wed, 16 Dec 2026 03:00:00 +0900"
+      "url": "http://www.newsbrite.net/news/articleView.html?idxno=202174",
+      "title": "포스코 그룹, 차기회장 선임 절차 개시... 장인화 회장, 재도전 표명",
+      "date": "Thu, 17 Dec 2026 00:56:00 +0900"
+    },
+    {
+      "url": "http://www.paxetv.com/news/articleView.html?idxno=289635",
+      "title": "포스코 홀딩스, 차기 회장 선임 착수…장인화 회장 연임 도전",
+      "date": "Wed, 16 Dec 2026 23:14:00 +0900"
+    },
+    {
+      "url": "https://www.vegannews.co.kr/news/article.html?no=423799",
+      "title": "엘앤에프 , 해외 전환사채 2억달러 발행 완료",
+      "date": "Thu, 17 Dec 2026 03:46:00 +0900"
+    },
+    {
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97907",
+      "title": "불법사금융 근절·금융취약계층 보호 연대 확산…삼성화재, '사람 살리...",
+      "date": "Thu, 17 Dec 2026 07:22:00 +0900"
+    },
+    {
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315493",
+      "title": "[ 포스코 인사의 조건] ①정권 교체기마다 '외풍 논란'…회추위 선택은",
+      "date": "Thu, 17 Dec 2026 07:00:00 +0900"
+    },
+    {
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248483",
+      "title": "[안전상황실·17일] 남양주 건설현장서 파이프 떨어져 노동자 사망",
+      "date": "Thu, 17 Dec 2026 06:50:00 +0900"
+    },
+    {
+      "url": "https://www.sidae.com/article/2026121612514347232",
+      "title": "\"로봇, 재주보다 현장 견뎌야\" 박재우 포스코 기술투자 리더",
+      "date": "Thu, 17 Dec 2026 05:20:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261217033416659",
+      "title": "포항 시, LFP 배터리 재활용 실증센터 착공…연 600t 처리 기반 구축",
+      "date": "Thu, 17 Dec 2026 05:02:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784400",
+      "title": "\"美 뉴욕·뉴저지 외식시장 공략\"… 경북 가공 식품 수출 시동",
+      "date": "Wed, 16 Dec 2026 23:44:00 +0900"
+    },
+    {
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/16/2026121650410.html",
+      "title": "경북 도, 미국 외식시장 겨냥…‘ 가공 식품 수출’ 판로 다변화",
+      "date": "Wed, 16 Dec 2026 23:08:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-12-09": 1,
     "2026-12-10": 4,
     "2026-12-11": 11,
     "2026-12-12": 3,
