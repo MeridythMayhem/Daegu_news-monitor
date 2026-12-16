@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://m.skyedaily.com/news_view.html?ID=315579": "2026-12-02T13:16:29.906322+09:00",
-    "https://www.mt.co.kr/stock/2026/12/02/2026120212010793322": "2026-12-02T13:16:29.906322+09:00",
-    "https://www.hankyung.com/article/202612024391h": "2026-12-02T13:16:29.906322+09:00",
-    "https://www.the-today.com/news/articleView.html?idxno=94450": "2026-12-02T13:16:29.906322+09:00",
     "https://www.g-enews.com/view.php?ud=202612021056591738f7ba87f45b_1": "2026-12-02T14:09:46.988435+09:00",
     "https://www.naeil.com/news/read/610850?ref=naver": "2026-12-02T14:09:46.988435+09:00",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=905289": "2026-12-02T14:09:46.988435+09:00",
@@ -815,13 +811,12 @@
     "http://www.00news.co.kr/news/articleView.html?idxno=108885": "2026-12-16T12:09:16.499988+09:00",
     "https://www.kbsm.net/news/view.php?idx=546186": "2026-12-16T12:09:16.499988+09:00",
     "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323058": "2026-12-16T12:09:16.499988+09:00",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650138.html": "2026-12-16T12:09:16.499988+09:00"
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650138.html": "2026-12-16T12:09:16.499988+09:00",
+    "https://www.kmib.co.kr/article/20261216500796": "2026-12-16T14:08:47.305228+09:00",
+    "https://www.idaegu.com/news/articleView.html?idxno=667760": "2026-12-16T14:08:47.305228+09:00",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZVJudHA0ZkdrWWpKRDFHc3d2WXAyaTFnbk5hb1l4OGpRYW1MeW1PUG8wdkdyWE1EVEVNY2dMX3VFMVVNdUw0S3ZyWEU1NFZiRnJzX2hIRTUycmFqbXVXRXc4YTBEbWNJSnd5M29n?oc=5": "2026-12-16T14:08:47.305228+09:00"
   },
   "titles": {
-    "517f0e7becc1f8e69b74efd777f4731398c49f93e003a14122fa441087f123e8": "2026-12-02T13:16:29.906322+09:00",
-    "d9b8558750037ec21370535dfac8b1de769b8dabe182f88112e464b0e959f0f0": "2026-12-02T13:16:29.906322+09:00",
-    "d6be0717c2b1fd340d2a905bf3e34a045d40a36c17f53779a8fae60001a22c13": "2026-12-02T13:16:29.906322+09:00",
-    "bdf5b77d0576cf6ac296dd0812892e8e1f693695b7b1e664e74dca6e0a7cb31c": "2026-12-02T13:16:29.906322+09:00",
     "9243ca64ce82af19c90f7df18acca8d283853e0def1c4cf9bc03fb3bd744dc4a": "2026-12-02T14:09:46.988435+09:00",
     "58617082dee700f4848d717124e19d62cbdfc6f5bda029d3b12b9026c13bbfea": "2026-12-02T14:09:46.988435+09:00",
     "99fe024c56b9105b74891f40cf1b61c60569e0c013ccdba387e089c0206f4356": "2026-12-02T14:09:46.988435+09:00",
@@ -1633,7 +1628,10 @@
     "9785caa1782b27ad26489e154e7b6919b5f64f6f878b4fa5114da08bb76f7a20": "2026-12-16T12:09:16.499988+09:00",
     "36a6b9a98f639e20f533904a065bfd693e6fa9e6c218e7c7dda9917abfe8081d": "2026-12-16T12:09:16.499988+09:00",
     "732e0de57b0bdcef4ab2528c02a31bc2e71ca148d935b4cfc4d74aace5a8cf82": "2026-12-16T12:09:16.499988+09:00",
-    "03c24ae49f58bcfc68f21d242545ae047f4a450b7cc08f2786f7a6f5903e726f": "2026-12-16T12:09:16.499988+09:00"
+    "03c24ae49f58bcfc68f21d242545ae047f4a450b7cc08f2786f7a6f5903e726f": "2026-12-16T12:09:16.499988+09:00",
+    "6dae1cd15fccfcd7d2d5e4d68ac85d8d4412af12425b99ba56823ea34b425a69": "2026-12-16T14:08:47.305228+09:00",
+    "06a64859d21c82e7f461ec7d72fba79e779e70853e91e193df4d0cb004ad6887": "2026-12-16T14:08:47.305228+09:00",
+    "c3bf7351d8e6f9b14b94ca0f0895d930a76730a449a7bab94f299a4f0d423042": "2026-12-16T14:08:47.305228+09:00"
   },
   "pending": {},
   "ai": {
@@ -1644,115 +1642,10 @@
     "2026-12-13": 15,
     "2026-12-14": 16,
     "2026-12-15": 16,
-    "2026-12-16": 2
+    "2026-12-16": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.eroun.net/news/articleView.html?idxno=98852": {
-      "title": "경북 도, 고유가 위기 속 수출 368억 달러 기록…일자리 창출 목표 106.8%...",
-      "summary": "지난 11월 5일 안동에서 출범한 '대경권 광역이음 프로젝트'는 올해부터 4년 간 추진하는 대구· 경북 산업... 복합환승센터 건립 설계비 1억원을 국비로 확보했다. 향후 대경선 전동차 2편성(4량)을 추가 구매해 차량...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=98852",
-      "date": "Mon, 14 Dec 2026 13:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbsm.net/news/view.php?idx=545863": {
-      "title": "대구 청년창업센터 입주기업 멜라카, 125만 달러 수출계약",
-      "summary": "한국장학재단 대구 청년창업센터 입주기업인 ㈜멜라카가 올해 125만 달러 규모의 수출계약을 체결했다.... 업무협약( MOU )을 체결했다. 5월부터 유료 서비스를 시작했으며, 현재 중소벤처기업부 '모두의 창업' 공급기업...",
-      "url": "https://www.kbsm.net/news/view.php?idx=545863",
-      "date": "Mon, 14 Dec 2026 13:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094795": {
-      "title": "밀양시, 나노융합국가산단 계약률 56.2% 달성…기업 투자 확대",
-      "summary": "생산시설을 건립 할 예정이다. 착공은 2027년 5월, 준공은 2028년 12월을 목표로 하고 있다. 입주기업의 산업... 대구 ·부산·울산을 연결하는 고속도로망과 KTX·SRT가 정차하는 밀양역이 인접해 있으며 지난해 산업단지 내...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094795",
-      "date": "Mon, 14 Dec 2026 13:18:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.inews24.com/view/2036995": {
-      "title": "대동 , 대양주 매출 50%↑…중대형 트랙터로 북미 의존 낮춘다",
-      "summary": "대동 의 올해 호주·뉴질랜드 등 대양주 매출이 334억원으로 전년보다 50% 늘었다. 트랙터 판매 대수는 14... 대동 은 대양주 최대 시장인 호주 매출이 약 24% 늘고, 중대형 트랙터 ‘HX’ 판매를 본격화한 뉴질랜드에서는...",
-      "url": "http://www.inews24.com/view/2036995",
-      "date": "Mon, 14 Dec 2026 13:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.imaeil.com/page/view/2026121413310042744": {
-      "title": "북미 의존도 낮추는 대동 …호주·뉴질랜드서 매출 50% 껑충",
-      "summary": "대동 이 호주와 뉴질랜드 등 대양주 시장에서 두드러진 성장세를 보이고 있다. 주력 시장인 북미에서... 대동 은 올해 대양주 지역 매출이 전년 대비 50% 증가한 334억원을 기록했다고 14일 밝혔다. 같은 기간 트랙터 판매...",
-      "url": "https://www.imaeil.com/page/view/2026121413310042744",
-      "date": "Mon, 14 Dec 2026 13:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.goodkyung.com/news/articleView.html?idxno=294450": {
-      "title": "대동 , 대양주 중대형 트랙터 334억 매출…북미 부진 넘을 새 돌파구",
-      "summary": "대동 이 올해 오세아니아 시장에서 연간 매출 334억원을 달성하며 북미 의존도를 낮출 새 성장 축을 확보했다. 대동 은 올해 호주와 뉴질랜드 지역 합산 매출이 지난해보다 50% 급증했다고 14일 밝혔다. 주력 무대인 북미...",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294450",
-      "date": "Mon, 14 Dec 2026 13:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etoday.co.kr/news/view/2660517": {
-      "title": "포스코 노조, 회추위 출범 앞두고 “노동자 목소리 반영해야”",
-      "summary": "총 18개 문항으로 구성된 설문에는 포스코홀딩스 의 회장 후보 평가 기준인 경영 역량, 산업 전문성, 글로벌 역량, 리더십, 성실·윤리 등이 반영됐다. 해외 이사회 비용 논란과 경영진 스톡그랜트(자사주 무상 지급), 현장...",
-      "url": "https://www.etoday.co.kr/news/view/2660517",
-      "date": "Mon, 14 Dec 2026 13:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ucjVrUWh3VkNGcy12Uy16VUlzVU5MWktMczZIcVN3WlhBTEVta3o0dExLU0ljVmZ2RmRkQTEzYldVeVlDMUJTMU9B?oc=5": {
-      "title": "경북교육청, 학교급식교육관 건립으로 건강한 식생활 교육 기반 마련 - 미디어투데이",
-      "summary": "경북교육청, 학교급식교육관 건립으로 건강한 식생활 교육 기반 마련 미디어투데이",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ucjVrUWh3VkNGcy12Uy16VUlzVU5MWktMczZIcVN3WlhBTEVta3o0dExLU0ljVmZ2RmRkQTEzYldVeVlDMUJTMU9B?oc=5",
-      "date": "Mon, 14 Dec 2026 04:32:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4124610": {
       "title": "경북 교육청, 상주에 학교급식교육관 건립 추진",
       "summary": "급식종사자 전문교육과 학생·주민 식생활 체험을 아우를 학교급식교육관 건립 사업이 설계 단계에 들어갔습니다. 경북 교육청은 '경상북도교육청 학교급식교육관 건립 중간설계협의회'를 오늘(14일) 본청에서 열었다고...",
@@ -3991,6 +3884,58 @@
       "category": "세무 조사·혐의 관련",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.idaegu.com/news/articleView.html?idxno=667760": {
+      "title": "김승수 \"TK 현안 정부가 외면…대구 돔구장 선정 기준 공개해야\"",
+      "summary": "김승수 국민의힘 대구시당위원장(대구 북구을)이 대구 경북 (TK) 현안이 중앙 정치권의 주요 의제로 다뤄지지... 대구 돔구장 건립 사업에 대해서도 공모 평가 기준이 공개되지 않는 등 선정 과정이 불투명하다며 정부에...",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667760",
+      "date": "Wed, 16 Dec 2026 13:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.womentimes.co.kr/news/articleView.html?idxno=108876": {
+      "title": "한국환경공단, 포항에 'LFP배터리 재활용 실증센터' 착공",
+      "summary": "한국환경공단은 12월 16일, 경북 포항 블루밸리 국가산업단지에서 'LFP배터리 재활용 기술개발 실증센터... 실증센터는 기존 배터리 자원순환 클러스터 인접 부지(9844㎡)에 총사업비 156억원을 투입돼 건립 된다. 전처리동과...",
+      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108876",
+      "date": "Wed, 16 Dec 2026 13:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kmib.co.kr/article/20261216500796": {
+      "title": "대구 보건대 인도네시아 8개 대학과 공동 발전 MOU",
+      "summary": "대구 보건대학교가 인도네시아와 보건의료 협력을 강화한다. 인도네시아 대학들과 교류를 통해 양국의 보건의료 공동 발전에 이바지할 방침이다. 글로컬대학 대구 보건대학교는 최근 인도네시아 자카르타에서 보건부 산하...",
+      "url": "https://www.kmib.co.kr/article/20261216500796",
+      "date": "Wed, 16 Dec 2026 13:41:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZVJudHA0ZkdrWWpKRDFHc3d2WXAyaTFnbk5hb1l4OGpRYW1MeW1PUG8wdkdyWE1EVEVNY2dMX3VFMVVNdUw0S3ZyWEU1NFZiRnJzX2hIRTUycmFqbXVXRXc4YTBEbWNJSnd5M29n?oc=5": {
+      "title": "\"경북 경제혁신 500일의 기적\"…도비 141억으로 1조5천억 투자 유치 - 국제뉴스",
+      "summary": "\"경북 경제혁신 500일의 기적\"…도비 141억으로 1조5천억 투자 유치 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZVJudHA0ZkdrWWpKRDFHc3d2WXAyaTFnbk5hb1l4OGpRYW1MeW1PUG8wdkdyWE1EVEVNY2dMX3VFMVVNdUw0S3ZyWEU1NFZiRnJzX2hIRTUycmFqbXVXRXc4YTBEbWNJSnd5M29n?oc=5",
+      "date": "Wed, 16 Dec 2026 04:07:46 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4010,41 +3955,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-16",
   "sent_articles": [
-    {
-      "url": "https://www.g-enews.com/view.php?ud=202612021056591738f7ba87f45b_1",
-      "title": "25억 횡령 피해 영천 시, 전자대금청구 시범운영...지역 업체 실무교육",
-      "date": "Wed, 02 Dec 2026 13:12:00 +0900"
-    },
-    {
-      "url": "https://www.naeil.com/news/read/610850?ref=naver",
-      "title": "포스코 차기회장 선임 막 오른다",
-      "date": "Wed, 02 Dec 2026 13:02:00 +0900"
-    },
-    {
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905289",
-      "title": "[특징주] 2000억 해외 CB 발행 결정에… 엘앤에프 9%↓",
-      "date": "Wed, 02 Dec 2026 13:34:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242473",
-      "title": "이수페타시스 8만800원…대구 신공장 금액·기간은 검토 중",
-      "date": "Wed, 02 Dec 2026 13:56:00 +0900"
-    },
-    {
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304529",
-      "title": "포스코에 7.6억달러 투자 , 대구 텍 두 차례 방문… 버핏이 주목한 韓 기업...",
-      "date": "Wed, 02 Dec 2026 13:44:00 +0900"
-    },
-    {
-      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55439",
-      "title": "버핏 '대구텍' 투자로 2번 방한…한복 입고 기자회견",
-      "date": "Wed, 02 Dec 2026 13:42:00 +0900"
-    },
-    {
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261202130731pZc",
-      "title": "버핏, 한복 입고 찾았던 대구 인연 재조명…국내기업 투자도",
-      "date": "Wed, 02 Dec 2026 13:08:00 +0900"
-    },
     {
       "url": "http://www.joseilbo.com/news/news_read.php?uid=580932&class=7&grp=",
       "title": "안덕수 국세청 장 보좌관에 '카이스트' 출신 이색 인사",
@@ -8069,6 +7979,21 @@
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650138.html",
       "title": "EU, 한국산 배터리 우대 제외 … 헝가리 선제 투자 에코프로비엠 ‘안도...",
       "date": "Wed, 16 Dec 2026 11:02:00 +0900"
+    },
+    {
+      "url": "https://www.kmib.co.kr/article/20261216500796",
+      "title": "대구 보건대 인도네시아 8개 대학과 공동 발전 MOU",
+      "date": "Wed, 16 Dec 2026 13:41:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667760",
+      "title": "김승수 \"TK 현안 정부가 외면…대구 돔구장 선정 기준 공개해야\"",
+      "date": "Wed, 16 Dec 2026 13:36:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZVJudHA0ZkdrWWpKRDFHc3d2WXAyaTFnbk5hb1l4OGpRYW1MeW1PUG8wdkdyWE1EVEVNY2dMX3VFMVVNdUw0S3ZyWEU1NFZiRnJzX2hIRTUycmFqbXVXRXc4YTBEbWNJSnd5M29n?oc=5",
+      "title": "\"경북 경제혁신 500일의 기적\"…도비 141억으로 1조5천억 투자 유치 - 국제뉴스",
+      "date": "Wed, 16 Dec 2026 04:07:46 GMT"
     }
   ],
   "brief_articles": [
@@ -8106,7 +8031,7 @@
     "2026-12-13": 8,
     "2026-12-14": 10,
     "2026-12-15": 11,
-    "2026-12-16": 2
+    "2026-12-16": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
