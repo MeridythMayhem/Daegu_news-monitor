@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSGZfM0VfdUhXNm5oRVh6aXljVW1mSEJSQUFXYlVWREpycFFUb1FRWjRZNWsyWUJTcV9uWVk5SnlNTEdwR21CRVlRaDZnSGJodGRoRnFwd2hhaGc?oc=5": "2026-12-02T20:09:37.874020+09:00",
-    "https://biz.heraldcorp.com/article/10957246?ref=naver": "2026-12-02T20:09:37.874020+09:00",
-    "https://www.donga.com/news/Economy/article/all/20261202/135133509/1": "2026-12-02T20:09:37.874020+09:00",
-    "https://www.sentv.co.kr/article/view/sentv202612020233": "2026-12-02T20:09:37.874020+09:00",
-    "https://www.segye.com/newsView/20261202519243?OutUrl=naver": "2026-12-02T20:09:37.874020+09:00",
     "https://www.dailian.co.kr/news/view/1722712/?sc=Naver": "2026-12-02T21:09:36.660867+09:00",
     "https://www.newsworker.co.kr/news/articleView.html?idxno=517598": "2026-12-02T21:09:36.660867+09:00",
     "https://www.cbci.co.kr/news/articleView.html?idxno=632730": "2026-12-02T22:09:15.230321+09:00",
@@ -818,14 +813,12 @@
     "https://www.wikitree.co.kr/articles/1183858": "2026-12-16T20:08:45.051266+09:00",
     "https://www.thelec.kr/news/articleView.html?idxno=66954": "2026-12-16T20:08:45.051266+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094632": "2026-12-16T20:08:45.051266+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631": "2026-12-16T20:08:45.051266+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631": "2026-12-16T20:08:45.051266+09:00",
+    "https://www.jasm.co.kr/news/view/328443/?sc=Naver": "2026-12-16T21:10:05.397648+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261216021377076": "2026-12-16T21:10:05.397648+09:00",
+    "https://www.hidomin.com/news/articleView.html?idxno=734199": "2026-12-16T21:10:05.397648+09:00"
   },
   "titles": {
-    "4786763e75b62e0e7b99f56c555aa9c0b9ea8464c085da910ab6f23ed8dee2c6": "2026-12-02T20:09:37.874020+09:00",
-    "d40ae3bf669f8ce0014b42a42c4a15f674b2482326a8102d22be703f7379cea6": "2026-12-02T20:09:37.874020+09:00",
-    "60b65f48f3f32a592671fb01300b4ec902f569d28a672dae45c89d68df0031ca": "2026-12-02T20:09:37.874020+09:00",
-    "de3c050886c0b78120f7c5bb1c5d78d4a0866a991799839437a16db6c8733a63": "2026-12-02T20:09:37.874020+09:00",
-    "232d9031da0469ae8a4022f0dbfe4b0d5f79506976d7c03951e38b8fa74435c4": "2026-12-02T20:09:37.874020+09:00",
     "e9daae6faa7e2ec90da73c6919fd3888e0d169be7ef5302b3ceb32934f9c7910": "2026-12-02T21:09:36.660867+09:00",
     "be1c25a996cd55a9ae934803b1637dd574d8b722011410b319c7e6dc23bb0cd0": "2026-12-02T21:09:36.660867+09:00",
     "1d3b6d1373d44994203c1a2d814d0da25cb8d0f2012908b19ce3256347311484": "2026-12-02T22:09:15.230321+09:00",
@@ -1639,7 +1632,10 @@
     "89ccc835e2000a58f667a6dcf6651e5f96e1454a1b971abab77828079e0c219e": "2026-12-16T20:08:45.051266+09:00",
     "1d52f39c6add32bdbd2f6d7d60608cbe255f97a7434f707dea952569f4b1001b": "2026-12-16T20:08:45.051266+09:00",
     "49970662b8b72d3d307a53496cdcc2ec2087400e578399a1dd01d73d743d61fc": "2026-12-16T20:08:45.051266+09:00",
-    "0cc8064bfb1414c5535f857611bbd1bee3ecf2d0b3244930c6c571998788e98d": "2026-12-16T20:08:45.051266+09:00"
+    "0cc8064bfb1414c5535f857611bbd1bee3ecf2d0b3244930c6c571998788e98d": "2026-12-16T20:08:45.051266+09:00",
+    "41ca48c17a16296b88044defe707159efbd2c0727af8b5470be6f4a856aa167d": "2026-12-16T21:10:05.397648+09:00",
+    "002f13d3c5a9ecd961cefe1b1635a1b904569c65abdbb3d2277ee156f51fe0e5": "2026-12-16T21:10:05.397648+09:00",
+    "2a0d504f8efcca2dcb4c6ab2c6f8cbbc38e4a46a37c7705c698b759c5ad7f554": "2026-12-16T21:10:05.397648+09:00"
   },
   "pending": {},
   "ai": {
@@ -1650,7 +1646,7 @@
     "2026-12-13": 15,
     "2026-12-14": 16,
     "2026-12-15": 16,
-    "2026-12-16": 17
+    "2026-12-16": 18
   },
   "cursor": 0,
   "archive": {
@@ -4672,6 +4668,59 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.ksmnews.co.kr/news/view.php?idx=633835": {
+      "title": "포항 시, 사용후 LFP 배터리 재활용 실증센터 착공",
+      "summary": "포항 시가 사용후 리튬인산철(LFP) 배터리 재활용 상용화를 겨냥한 실증센터 건립 에 돌입했다. 16일 착공식을 열고 본격 조성에 나선 이 시설은 전기차·ESS 확산에 따른 LFP 폐배터리 증가와 재활용 수익성 확보라는...",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=633835",
+      "date": "Wed, 16 Dec 2026 20:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261216021377076": {
+      "title": "경산~울산, 영덕~울진, 경주~포항 잇는 고속도로 신설된다",
+      "summary": "영남 일보 DB 경북 경산~울산, 경주~포항, 영덕~울진을 잇는 고속도로가 신설되고, 경부·중부내륙·중앙... 대구 경북 일부 혼잡구간이 확장된다. 광역 교통망 확충에 따른 경제 활성화는 물론, 상습 정체구간 해소 등...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261216021377076",
+      "date": "Wed, 16 Dec 2026 20:30:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=734199": {
+      "title": "군위 제1첨단 산업단지 조성 본격화…기업 입주수요 조사",
+      "summary": "특히 최근 ' 대구 - 경북 광역철도'와 '구미-군위 고속도로'가 예비타당성조사를 통과하면서 산업단지 의 교통·물류 여건 개선에 대한 기대도 커지고 있다. 광역 교통망 확충을 통해 기업의 인력 수급과 물류 이동 여건이...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734199",
+      "date": "Wed, 16 Dec 2026 20:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.jasm.co.kr/news/view/328443/?sc=Naver": {
+      "title": "포스코 , 차기 회장 선임 절차 착수…장인화 현 회장 연임 도전",
+      "summary": "포스코 홀딩스가 16일 회장후보추천위원회(회추위)를 가동하며 차기 회장 선임 절차에 본격 착수했다. 장인화 현 회장이 연임 도전을 공식화한 가운데 계열사 대표들을 비롯한 내외부 후보들과 경쟁에 나선다. 포스코 홀딩...",
+      "url": "https://www.jasm.co.kr/news/view/328443/?sc=Naver",
+      "date": "Wed, 16 Dec 2026 20:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4691,16 +4740,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-16",
   "sent_articles": [
-    {
-      "url": "https://www.dailian.co.kr/news/view/1722712/?sc=Naver",
-      "title": "안덕수 국세청 장 취임…“악의적 고액·상습 체납 끝까지 추적”",
-      "date": "Wed, 02 Dec 2026 20:09:00 +0900"
-    },
-    {
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517598",
-      "title": "포스코 노사, '상생과 화합으로 철강 위기 돌파'... 단체교섭 조인식 성...",
-      "date": "Wed, 02 Dec 2026 20:20:00 +0900"
-    },
     {
       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632730",
       "title": "엘앤에프 , 2667억원 규모 전환사채 발행…전환가액 8만6020원",
@@ -8760,6 +8799,21 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631",
       "title": "포항 서 폐배터리 리튬 회수할 LFP 재활용 실증센터 착공",
       "date": "Wed, 16 Dec 2026 19:24:00 +0900"
+    },
+    {
+      "url": "https://www.jasm.co.kr/news/view/328443/?sc=Naver",
+      "title": "포스코 , 차기 회장 선임 절차 착수…장인화 현 회장 연임 도전",
+      "date": "Wed, 16 Dec 2026 20:56:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261216021377076",
+      "title": "경산~울산, 영덕~울진, 경주~포항 잇는 고속도로 신설된다",
+      "date": "Wed, 16 Dec 2026 20:30:00 +0900"
+    },
+    {
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734199",
+      "title": "군위 제1첨단 산업단지 조성 본격화…기업 입주수요 조사",
+      "date": "Wed, 16 Dec 2026 20:08:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8797,7 +8851,7 @@
     "2026-12-13": 8,
     "2026-12-14": 10,
     "2026-12-15": 11,
-    "2026-12-16": 9
+    "2026-12-16": 10
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
