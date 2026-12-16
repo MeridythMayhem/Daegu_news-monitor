@@ -1,12 +1,5 @@
 {
   "sent": {
-    "https://www.etnews.com/20261202000185": "2026-12-02T12:08:46.490983+09:00",
-    "https://www.hankyung.com/article/2026120241456": "2026-12-02T12:08:46.490983+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=667454": "2026-12-02T12:08:46.490983+09:00",
-    "https://www.1conomynews.co.kr/news/articleView.html?idxno=51763": "2026-12-02T12:08:46.490983+09:00",
-    "https://www.todayenergy.kr/news/articleView.html?idxno=306366": "2026-12-02T12:08:46.490983+09:00",
-    "https://www.yna.co.kr/view/AKR20261202087800008?input=1195m": "2026-12-02T12:08:46.490983+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2026075": "2026-12-02T12:08:46.490983+09:00",
     "https://m.skyedaily.com/news_view.html?ID=315579": "2026-12-02T13:16:29.906322+09:00",
     "https://www.mt.co.kr/stock/2026/12/02/2026120212010793322": "2026-12-02T13:16:29.906322+09:00",
     "https://www.hankyung.com/article/202612024391h": "2026-12-02T13:16:29.906322+09:00",
@@ -825,13 +818,6 @@
     "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650138.html": "2026-12-16T12:09:16.499988+09:00"
   },
   "titles": {
-    "a25ceaf51e9c23a4d2fe18fc755a8dff613499afbfbca5f7ee2d5560972cca4d": "2026-12-02T12:08:46.490983+09:00",
-    "6a7f2d3efd713e29ebf3e7803345b20166b40ff1808a59a3302496b18ac25793": "2026-12-02T12:08:46.490983+09:00",
-    "b2dcca9e92781745270a1603cd302302dad0366f77c86c00e81dcb86aae06141": "2026-12-02T12:08:46.490983+09:00",
-    "3bfb64c52b1562f232bd47de3f2d12d3461dc4022441735f9db5d687d829b540": "2026-12-02T12:08:46.490983+09:00",
-    "f327c7ea68ad9515b8d5d0bca7cf9a11c8d65cb16f87f0b2628938938c8e1acd": "2026-12-02T12:08:46.490983+09:00",
-    "cbcbf87ead759dc87c343e3ddd5e497f45711c7812447f75408a50cc63c20c2d": "2026-12-02T12:08:46.490983+09:00",
-    "c1687d287309129d1ba5cfcaaaf4e435d4656dc14e6b10645663f1e798afc4cc": "2026-12-02T12:08:46.490983+09:00",
     "517f0e7becc1f8e69b74efd777f4731398c49f93e003a14122fa441087f123e8": "2026-12-02T13:16:29.906322+09:00",
     "d9b8558750037ec21370535dfac8b1de769b8dabe182f88112e464b0e959f0f0": "2026-12-02T13:16:29.906322+09:00",
     "d6be0717c2b1fd340d2a905bf3e34a045d40a36c17f53779a8fae60001a22c13": "2026-12-02T13:16:29.906322+09:00",
@@ -4024,26 +4010,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-16",
   "sent_articles": [
-    {
-      "url": "https://m.skyedaily.com/news_view.html?ID=315579",
-      "title": "현대제철·한수원 MOU… 이산화탄소 표집 기술 공동 개발",
-      "date": "Wed, 02 Dec 2026 12:34:00 +0900"
-    },
-    {
-      "url": "https://www.mt.co.kr/stock/2026/12/02/2026120212010793322",
-      "title": "포스코·대한제분·삼성전자까지…버핏이 투자했던 한국 기업은?",
-      "date": "Wed, 02 Dec 2026 12:24:00 +0900"
-    },
-    {
-      "url": "https://www.hankyung.com/article/202612024391h",
-      "title": "HS화성, 대구 대표 랜드마크 ‘궁전맨션 재건축’ 수주 나선다",
-      "date": "Wed, 02 Dec 2026 12:14:00 +0900"
-    },
-    {
-      "url": "https://www.the-today.com/news/articleView.html?idxno=94450",
-      "title": "[속보] 현대제철· 포스코 美 제철소 부두채권, 소송 두 번 모두 각하",
-      "date": "Wed, 02 Dec 2026 12:12:00 +0900"
-    },
     {
       "url": "https://www.g-enews.com/view.php?ud=202612021056591738f7ba87f45b_1",
       "title": "25억 횡령 피해 영천 시, 전자대금청구 시범운영...지역 업체 실무교육",
