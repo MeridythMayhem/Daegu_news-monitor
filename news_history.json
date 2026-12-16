@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.cbci.co.kr/news/articleView.html?idxno=632730": "2026-12-02T22:09:15.230321+09:00",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=749844": "2026-12-02T22:09:15.230321+09:00",
     "https://www.epnc.co.kr/news/articleView.html?idxno=410651": "2026-12-03T09:09:00.834635+09:00",
     "https://zdnet.co.kr/view/?no=20261203083927": "2026-12-03T09:09:00.834635+09:00",
     "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941": "2026-12-03T09:09:00.834635+09:00",
@@ -816,11 +814,10 @@
     "https://www.yeongnam.com/web/view.php?key=20261216021377076": "2026-12-16T21:10:05.397648+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=734199": "2026-12-16T21:10:05.397648+09:00",
     "https://www.sentv.co.kr/article/view/sentv202612160215": "2026-12-16T22:06:28.000484+09:00",
-    "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": "2026-12-16T22:06:28.000484+09:00"
+    "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": "2026-12-16T22:06:28.000484+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3784445": "2026-12-16T23:08:52.254556+09:00"
   },
   "titles": {
-    "1d3b6d1373d44994203c1a2d814d0da25cb8d0f2012908b19ce3256347311484": "2026-12-02T22:09:15.230321+09:00",
-    "530b7ee36d909e834ab8e6e1eb07dccf72fb9002c8b8b1408a437a7c47ee7547": "2026-12-02T22:09:15.230321+09:00",
     "309ba195647e2dc2887b2088ce4b9cb7f2c5207a72c4b4bd7b285a0f675f069f": "2026-12-03T09:09:00.834635+09:00",
     "4c540d6e4f8e4e3c7ed5d5e8f21fe12fb2344af8f728a1efecd4aafd41b7244e": "2026-12-03T09:09:00.834635+09:00",
     "91514c22d50bf26e4726e65c70aa14d9be8660ff659e58cf9008741bb2ec148b": "2026-12-03T09:09:00.834635+09:00",
@@ -1635,7 +1632,8 @@
     "002f13d3c5a9ecd961cefe1b1635a1b904569c65abdbb3d2277ee156f51fe0e5": "2026-12-16T21:10:05.397648+09:00",
     "2a0d504f8efcca2dcb4c6ab2c6f8cbbc38e4a46a37c7705c698b759c5ad7f554": "2026-12-16T21:10:05.397648+09:00",
     "681543e4e18c1edda68a02a0f46b7b239d216fdac4c4f01898a884209e768136": "2026-12-16T22:06:28.000484+09:00",
-    "52236af49d044bd0e8b0a9375296094e6b39d4062657a89f07698be8bc3492f4": "2026-12-16T22:06:28.000484+09:00"
+    "52236af49d044bd0e8b0a9375296094e6b39d4062657a89f07698be8bc3492f4": "2026-12-16T22:06:28.000484+09:00",
+    "67b66a0309b5f9c8df5f986b4750231cb4aa68b6577a04dcae8d5c547a796a19": "2026-12-16T23:08:52.254556+09:00"
   },
   "pending": {},
   "ai": {
@@ -1650,19 +1648,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.newscj.com/news/articleView.html?idxno=3457500": {
-      "title": "한수원·안전보건공단, 산업현장 안전문화 확산 '맞손'",
-      "summary": "한국수력원자력 이 자체 보유한 안전교육 인프라를 중소 협력사와 지역 영세 사업장에 개방하며 산업 현장의 '안전격차' 해소에 나선다. 한수원(사장 김회천)은 14일 본사에서 한국산업안전보건공단과 '안전체험 기반...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3457500",
-      "date": "Mon, 14 Dec 2026 22:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.yeongnam.com/web/view.php?key=20261214028346574": {
       "title": "[사설] 장쑤성과 손잡는 대구 ·경산 새 수출 활로 마련하길",
       "summary": "이번 만남이 의례적 환대나 보여주기식 업무협약( MOU )에 그치지 않고 실질적 성과로 이어지게 하는 것이 중요하다. 그동안 지자체의 해외 교류 행사가 용두사미에 그친 사례가 적지 않았기 때문이다. 대구 시와 경산시...",
@@ -4733,6 +4718,19 @@
       "basis": "관심기업: 포스코홀딩스",
       "category": "주요인물·기관 인사",
       "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3784445": {
+      "title": "영주지청 관내 중대재해 전년 동기 대비 50% 감소…올해 4건",
+      "summary": "영주고용노동지청, 중대재해 50% 감소(영주고용노동지청 제공) 백성호 기자 = 대구 고용노동청영주지청... 사고 는 끼임 ․추락 등 재래형에 해당하는 것으로 분석된다. 감소 배경으로는 사업장 스스로 추진한 안전관리와...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784445",
+      "date": "Wed, 16 Dec 2026 22:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
       "filter_version": 18
     }
   },
@@ -8827,6 +8825,11 @@
       "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72766",
       "title": "대동 , 중대형 트랙터 앞세워 대양주 매출 50% 성장…334억 원 기록",
       "date": "Wed, 16 Dec 2026 21:28:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784445",
+      "title": "영주지청 관내 중대재해 전년 동기 대비 50% 감소…올해 4건",
+      "date": "Wed, 16 Dec 2026 22:20:00 +0900"
     }
   ],
   "brief_articles": [
