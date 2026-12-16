@@ -832,7 +832,8 @@
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A": "2026-12-15T21:09:23.262521+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6388029": "2026-12-15T21:09:23.262521+09:00",
     "http://www.breaknews.com/1260485": "2026-12-15T22:06:08.204944+09:00",
-    "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1": "2026-12-15T23:09:29.478946+09:00"
+    "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1": "2026-12-15T23:09:29.478946+09:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5": "2026-12-16T09:09:09.816154+09:00"
   },
   "titles": {
     "be5597f194d4815d5b6aed7fd6ba3f9a8dc3a31025197fec88c9d8aa39a2f04f": "2026-12-02T09:09:05.356238+09:00",
@@ -1667,7 +1668,8 @@
     "19966a36c78109014ece5ed9273e15d6f031f436652117efe6ddea9706dd7dbf": "2026-12-15T21:09:23.262521+09:00",
     "ea4d288c2a9825db90fd4a29099a04fbf8d5665a0a68313414f6ac6d8061ae07": "2026-12-15T21:09:23.262521+09:00",
     "1f1072c80970bc888057266e40aa3364ca3664b5830a89cdf4e33562b387ad24": "2026-12-15T22:06:08.204944+09:00",
-    "001817d9b711c47be35c12caa52e30605ccd6e730f14852850055bccd123efa4": "2026-12-15T23:09:29.478946+09:00"
+    "001817d9b711c47be35c12caa52e30605ccd6e730f14852850055bccd123efa4": "2026-12-15T23:09:29.478946+09:00",
+    "392c8d89aeff1b64382f9ed0767ead39a3d73820afcdc31b353ca66ee627a6a1": "2026-12-16T09:09:09.816154+09:00"
   },
   "pending": {},
   "ai": {
@@ -1677,62 +1679,11 @@
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
-    "2026-12-15": 16
+    "2026-12-15": 16,
+    "2026-12-16": 1
   },
   "cursor": 0,
   "archive": {
-    "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502": {
-      "title": "상주시.의회, 통합신청사 건립 주민투표에 무게 ?",
-      "summary": "투자 심사위원회 심의 등의 절차를 거쳐 신청사 건립을 추진할 계획입니다. 2023년 통합신청사 건립 부지를 선정하고도 극심한 갈등으로 건립이 무산된 만큼, 주민들이 이번에는 어떤 선택을 할지 결과가 주목됩니다. TBC ...",
-      "url": "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502",
-      "date": "Mon, 14 Dec 2026 08:58:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etoday.co.kr/news/view/2660301": {
-      "title": "구미시, 기업투자 규제 개선‘ 산업 통상부장관’ 표창",
-      "summary": "이투데이= 대구경북 취재본부 이종팔 기자 | 폐배터리ㆍ폐웨이퍼 등 핵심광물 재자원화 투자 해소 7월 ‘ 산업 ... 구미시는 산업 현장의 투자 애로사항을 발굴하고 관계부처와 지속적 협의를 통해 국가 산업단지 입주 규제...",
-      "url": "https://www.etoday.co.kr/news/view/2660301",
-      "date": "Mon, 14 Dec 2026 08:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.g-enews.com/view.php?ud=202612111713412126de70f162d1_1": {
-      "title": "포항시, 청암 박태준 명예회장 서거 15주기 헌화…\"철강 위기, 도전정신...",
-      "summary": "포항시는 11일 고(故) 청암 박태준 포스코 명예회장 서거 15주기를 맞아 포스텍(POSTECH) 노벨동산에서 헌화하고... 도약과 지속가능한 발전을 이끌어 나가겠다\"고 말했다. # 포스코 , #포항시, #박태준 조성출 글로벌이코노믹 기자",
-      "url": "https://www.g-enews.com/view.php?ud=202612111713412126de70f162d1_1",
-      "date": "Mon, 14 Dec 2026 08:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.youthdaily.co.kr/news/article.html?no=230609": {
-      "title": "수주잔고 53조 쌓아놨지만... 포스코 이앤씨, 해외시장 등 신규수주 일감...",
-      "summary": "6% 급감 도시정비 하반기 만회…해외 수주 회복·수익성 관리 과제 【 청년일보 】 포스코 이앤씨가 53조원을... ◆ 9월 말 수주잔고 53조원…1년 새 14.7% 증가 14일 금융감독원 전자공시시스템에 따르면 포스코 이앤씨의...",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=230609",
-      "date": "Mon, 14 Dec 2026 08:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.tf.co.kr/read/national/2400453.htm": {
       "title": "경주시의회 '한수원 일부 부서 도심 이전' 촉구에 동경주 민심 폭발",
       "summary": "주민 동의 없는 추진에 '사전 교감설' 의혹 제기돼...3개 읍·면 반발 경북 경주시의회에서 ' 한국수력원자력 (한수원) 본사 일부 부서 도심 이전' 주장이 다시 고개를 들면서 동경주 지역 민심이 들끓고 있다. 지난해 7월 주민...",
@@ -4050,6 +4001,32 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.epnc.co.kr/news/articleView.html?idxno=411264": {
+      "title": "제논, 한국가스공사 AI 고도화 사업 수주…에이전트 기반 AX 넓힌다",
+      "summary": "제논이 한국가스공사 의 23억원 규모 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 수주하고 이달부터 본격적인 사업에 착수한다고 밝혔다. 이번 사업은 지난해 제논이 수주한 한국가스공사 의 '사내 전용...",
+      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411264",
+      "date": "Wed, 16 Dec 2026 08:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5": {
+      "title": "[세리포트] 국세청 세무조사에서 사라진 ‘역외탈세’…‘장바구니 경제’에 화력 집중 - 세정일보",
+      "summary": "[세리포트] 국세청 세무조사에서 사라진 ‘역외탈세’…‘장바구니 경제’에 화력 집중 세정일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5",
+      "date": "Tue, 15 Dec 2026 23:21:14 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4069,51 +4046,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-16",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhUGljMFFXLTFXVE9Oc1dLOXNSdUdxUzR5OUNHRWVVY2Z1NGpVVzNnSmp5RW8zTl90ekJZRVlQeE96SmNsLU9id3pvOFpaVFA1S0wyb0pURTJqLXpiQ3hNVEo5UVh6S3BRUzhJUA?oc=5",
-      "title": "안덕수 국세청장, 최측근 정책보좌관에 ‘전진 서울국세청 조사4국2과장’ 임명 - 세정일보",
-      "date": "Tue, 01 Dec 2026 23:57:15 GMT"
-    },
-    {
-      "url": "https://www.newspim.com/news/view/20261202000063",
-      "title": "상주 초산동 공장서 화재 1시간40분만에 진화...인명피해 없어",
-      "date": "Wed, 02 Dec 2026 08:09:00 +0900"
-    },
-    {
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611270957114320103225",
-      "title": "[더벨]EB 상환 우려에도… 엘앤에프 CB 투자자들 셈법은",
-      "date": "Wed, 02 Dec 2026 08:22:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090211",
-      "title": "경북 도·나라셀라 투자 협력 3년 만에 안동소주 신제품 출시",
-      "date": "Wed, 02 Dec 2026 08:42:00 +0900"
-    },
-    {
-      "url": "https://www.tbc.co.kr/news/view?pno=20261201163030AE09418&id=214030",
-      "title": "포항 광명산단에 3조 2천억 AI 데이터센터 건립",
-      "date": "Wed, 02 Dec 2026 08:30:00 +0900"
-    },
-    {
-      "url": "https://kpenews.com/View.aspx?No=4339111",
-      "title": "체코 원전 재입찰 앞둔 한수원..'10년 실적' 기준 유지 땐 선택지 축소",
-      "date": "Wed, 02 Dec 2026 08:16:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzA4MkdhUDNuUlhTd3NNTjlNLVZydW1nY0RTZWxsNDNFSFBPd3ZhYW15YS1RUjBhcDNJTWVSaVNycnBxU3dzU3Qxby00Vk0wLWxtRE1reWxyWnktc1o0TXBtRGlLcE0yRUxlT1I2RWxoUGxZLUpGX1N3NU9tQWNtSg?oc=5",
-      "title": "경상북도. 나라셀라, 안동소주 세계화 투자 협력 3년의 결실! 안동소주 ‘NARA 25’ 출시 - CBN뉴스",
-      "date": "Tue, 01 Dec 2026 23:08:47 GMT"
-    },
-    {
-      "url": "https://www.etoday.co.kr/news/view/2655565",
-      "title": "[전일 주요공시] 유진투자증권ㆍ크래프톤ㆍ삼성중공업ㆍ 포스코 홀딩스 ...",
-      "date": "Wed, 02 Dec 2026 08:02:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEtyVVFXQnAwRDhtMlUydHFHaElPSDJraUtfVUF2dkJtN2xMYWZrZGlSWmwtT1pVVWdFWDdTU1YyS3VQTHEzRHVkSEhfSTdNYkJoVE81TjYyOEc0dGR5cllhOHhSLVUtTUVqV1hSWjYtOG5DMUQ2azNhWHNsQTNoVkl0bGFUOVNjbjE3eWtWZU5xT2dvRDY4SkJRdGVwb1pYYUQ5dHlnMkxQY2REZFhrck5pYkE4YnZMX0E?oc=5",
-      "title": "ISU Petasys stock: Daegu Factory 7 terms remain under review - ad-hoc-news.de",
-      "date": "Tue, 01 Dec 2026 23:44:00 GMT"
-    },
     {
       "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889360",
       "title": "엘앤에프 , 2000억 규모 해외 CB 발행…재무구조 개선",
@@ -8233,6 +8165,11 @@
       "url": "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1",
       "title": "한국 기업, 체코 신규 투자서 독일 3배 넘어…현대차·한수원 동시 부상",
       "date": "Tue, 15 Dec 2026 22:38:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5",
+      "title": "[세리포트] 국세청 세무조사에서 사라진 ‘역외탈세’…‘장바구니 경제’에 화력 집중 - 세정일보",
+      "date": "Tue, 15 Dec 2026 23:21:14 GMT"
     }
   ],
   "brief_articles": [
@@ -8269,7 +8206,8 @@
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
-    "2026-12-15": 11
+    "2026-12-15": 11,
+    "2026-12-16": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
