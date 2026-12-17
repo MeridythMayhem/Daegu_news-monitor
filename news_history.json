@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.newsis.com/view/NISX20261203_0003895117": "2026-12-03T20:06:18.301975+09:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzUnduQnluaDVtSGpSRUJqcWkwRlVFaFVEQ2VkTThmeHpheVBFZFU1YkdWYUUwNWdQT0Z0cjg0Y1BrWEVMX1J1aWJWbjdGbkhNTE5WNkt0Z1FfS0ZGYUdtMg?oc=5": "2026-12-03T20:06:18.301975+09:00",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVSER0RnZBYzd5RUtwSzBsa1BNTE10TU5VcmdkdWVWc3c5S2FlQm01TlJ0ak1yU2hoaFhjeUIwaFdseXNCTUVRM1NQWDVuOW5XT09rakFpRzFyak95MTNMUw?oc=5": "2026-12-03T20:06:18.301975+09:00",
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/03/2026120350409.html": "2026-12-03T20:06:18.301975+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093118": "2026-12-03T20:06:18.301975+09:00",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUHkxdktmTV9VUHpYQktCZ08xWGI4QU1GazdaRDhYb1ZrUnBldU52ck1lVGRsbE5jTjlQdVJYWWtzeFFNLU9VdWgyZjRWcHltZXZCY0QzZkwyRGdwN0lETU9ZQ2JrOVhfN1dlSmdEY3ZmS3M5QzU3NDNJNWYwT01JeV9KWkpUdw?oc=5": "2026-12-03T21:09:05.633087+09:00",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oZ3lkUHlhUUZtSEprVDBRMWtRbk9vTHpEdjJjZ1BUbWZzdHpCNmVsbjJLS3hWU2tQSmE4ZGtxaUh2eTZTd3ZpZWVtYw?oc=5": "2026-12-03T21:09:05.633087+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=632208": "2026-12-03T21:09:05.633087+09:00",
@@ -805,14 +800,12 @@
     "https://www.betanews.net/article/view/beta202612170149": "2026-12-17T19:09:18.649113+09:00",
     "https://www.hankyung.com/article/2026121770571": "2026-12-17T19:09:18.649113+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=99440": "2026-12-17T19:09:18.649113+09:00",
-    "http://www.newstown.co.kr/news/articleView.html?idxno=725987": "2026-12-17T20:09:03.445759+09:00"
+    "http://www.newstown.co.kr/news/articleView.html?idxno=725987": "2026-12-17T20:09:03.445759+09:00",
+    "https://vop.co.kr/A00001698141.html": "2026-12-17T21:09:02.507745+09:00",
+    "https://www.ksmnews.co.kr/news/view.php?idx=633988": "2026-12-17T21:09:02.507745+09:00",
+    "https://www.safetimes.co.kr/news/articleView.html?idxno=248721": "2026-12-17T21:09:02.507745+09:00"
   },
   "titles": {
-    "98cb97487a5a748654751af0b6616fbec4a1058d7d2da6197d8d14112ef27cbc": "2026-12-03T20:06:18.301975+09:00",
-    "b390de424842fc4ab1ceb59e090c22a81bf831fc23d7555050a1134dd8402b98": "2026-12-03T20:06:18.301975+09:00",
-    "43711196176c75ec0aa2797c3ecbe1a1152cb88e72f26f28b464e7e996f27805": "2026-12-03T20:06:18.301975+09:00",
-    "7645c12168a1cff27515df77fc6199920a1cd676b63705a684fd7b80e14632a0": "2026-12-03T20:06:18.301975+09:00",
-    "e953c77cf6a202708b19b39c3750d0871e189e7c36da4ee8de4beb01679f0284": "2026-12-03T20:06:18.301975+09:00",
     "7066bd687aeec4149ea8d5ecd757f74a9b992f9377f5ed5d2e51142e7e43f060": "2026-12-03T21:09:05.633087+09:00",
     "2f580afe8edf94467ee6c3b0d4a0d59603a979bf585300929ea14b23d83fd280": "2026-12-03T21:09:05.633087+09:00",
     "a55a37d3730ccae1424b2f032fa5a3f7e1464434384ebce693d852dbce4db4e6": "2026-12-03T21:09:05.633087+09:00",
@@ -1613,7 +1606,10 @@
     "66c9d98e7ab8a59f2d8c52fba9ec2f34a4a5065133e251ace4c512025289b118": "2026-12-17T19:09:18.649113+09:00",
     "53b99dc84c88e57114ac3dffd5e7869992786cc9411e550b4923997263f5ca15": "2026-12-17T19:09:18.649113+09:00",
     "1c77528bc7ef253a09e16bf52270370826e2cd0a27360d22592e7aa301b50386": "2026-12-17T19:09:18.649113+09:00",
-    "29ba45fa8c34c9020f8d0c4594110c4a1ab85823c2197548dc855907942f208a": "2026-12-17T20:09:03.445759+09:00"
+    "29ba45fa8c34c9020f8d0c4594110c4a1ab85823c2197548dc855907942f208a": "2026-12-17T20:09:03.445759+09:00",
+    "edabb705c217d40a5b9275529cc459cf73ed24fef7af4b5691c2afa86f9d6b85": "2026-12-17T21:09:02.507745+09:00",
+    "b289dcc08c789d1ef06ad3fa248f08614ba2665442e056294650f4f3dfe2ae2d": "2026-12-17T21:09:02.507745+09:00",
+    "bfab2a544816e8fbba6966e1edbd5c28f11f90b4b1549fa3b6c836b75e76826d": "2026-12-17T21:09:02.507745+09:00"
   },
   "pending": {},
   "ai": {
@@ -1628,32 +1624,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A": {
-      "title": "“김천버스 새 의혹 ·시 묵인 수사 촉구”",
-      "summary": "KBS가 지난주 보도한 김천버스 대표 일가의 고액 급여와 구내식당 식자재 대금 부풀리기 의혹 과 관련해 경북 ... 이에 경찰이 새로 불거진 의혹 을 기존 사건과 함께 수사하는 한편 보조금 지급 과정에서 김천시 관계자가...",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A",
-      "date": "Tue, 15 Dec 2026 20:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6388029": {
-      "title": "'위기의 대동 '…경영권 이어 서울 서초 사옥도 매물로",
-      "summary": "대구에 본사를 둔 국내 1위 농기계 기업 대동 이 유동성 확보를 위해 서울 서초구 사옥을 매물로 내놨다. 대동 은 15일 서울 서초 남부순환로에 위치한 지하 1층~지상 5층의 연면적 4014㎡ 규모의 사옥을 매각하기로...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6388029",
-      "date": "Tue, 15 Dec 2026 20:21:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.breaknews.com/1260485": {
       "title": "대명동 주요 고층단지 7천 세대…권오섭, 대구시에 남부소방서 신설 지...",
       "summary": "said plans for a southern fire station, discussed since 2022, had stalled over land acquisition. He asked the city to disclose its findings and the obstacles to construction. 원본 기사 보기:브레이크뉴스 대구 경북",
@@ -5179,6 +5149,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.safetimes.co.kr/news/articleView.html?idxno=248721": {
+      "title": "고속도로 청소 노동자 , 후진 작업차에 치여 ' 사망 '",
+      "summary": "경북 상주시 중부내륙고속도로에서 도로 청소를 하던 60대 노동자 가 작업차에 치여 숨졌다. 17일 오후 1시 3분쯤 상주시 사벌국면 중부내륙고속도로 양평 방향 상주IC 인근에서 A씨가 후진하던 2.5t 청소 작업차에 치였다....",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248721",
+      "date": "Thu, 17 Dec 2026 20:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://vop.co.kr/A00001698141.html": {
+      "title": "‘트리플코어’ 내건 장인화 포스코 회장, 연임 도전 잇따른 중대재해 ...",
+      "summary": "경남 김해 아파트 신축현장 추락 사고 , 경기 광명 신안산선 공사현장 붕괴 사고 , 대구 주상복합 신축현장 추락 사고 , 경남 의령 고속도로 공사현장 끼임사고 , 서울 여의도 신안산선 공사현장 철근 낙하 사고 등으로 노동자...",
+      "url": "https://vop.co.kr/A00001698141.html",
+      "date": "Thu, 17 Dec 2026 21:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.ksmnews.co.kr/news/view.php?idx=633988": {
+      "title": "박동균 대구 한의대 교수, 해양 경찰청 인권위원장 취임",
+      "summary": "대구 한의대학교 경찰행정학과 박동균 교수가 해양 경찰청 인권위원장직을 맡았다.하만식 해양 경찰청 장은 지난 16일 각계 전문가들과 ‘2026년 인권위원회 정기회의’를 열고 박 교수를 신임 위원장으로 뽑았으며, 법조...",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=633988",
+      "date": "Thu, 17 Dec 2026 20:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5216,41 +5225,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-17",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUHkxdktmTV9VUHpYQktCZ08xWGI4QU1GazdaRDhYb1ZrUnBldU52ck1lVGRsbE5jTjlQdVJYWWtzeFFNLU9VdWgyZjRWcHltZXZCY0QzZkwyRGdwN0lETU9ZQ2JrOVhfN1dlSmdEY3ZmS3M5QzU3NDNJNWYwT01JeV9KWkpUdw?oc=5",
-      "title": "구미 지역주택조합 자금 120억 빼돌린 업무대행사 대표, 조합장 등 7명 기소 - 조선일보",
-      "date": "Thu, 03 Dec 2026 11:49:00 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oZ3lkUHlhUUZtSEprVDBRMWtRbk9vTHpEdjJjZ1BUbWZzdHpCNmVsbjJLS3hWU2tQSmE4ZGtxaUh2eTZTd3ZpZWVtYw?oc=5",
-      "title": "구미 지역주택조합 120억 빼돌린 대행사 대표 등 기소 : 사회 - 재경일보",
-      "date": "Thu, 03 Dec 2026 11:18:06 GMT"
-    },
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=632208",
-      "title": "투자유치 평가 ‘우수’ 네 번째…대구, 광역시 중 처음",
-      "date": "Thu, 03 Dec 2026 20:52:00 +0900"
-    },
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=632169",
-      "title": "포스코 노사 교섭 타결…철강위기 극복·지역경제 회복 기대",
-      "date": "Thu, 03 Dec 2026 20:44:00 +0900"
-    },
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=632172",
-      "title": "포스코 노사 “상생과 화합으로 철강위기 극복”",
-      "date": "Thu, 03 Dec 2026 20:44:00 +0900"
-    },
-    {
-      "url": "https://www.sentv.co.kr/article/view/sentv202612030276",
-      "title": "대구시, 지방투자촉진 평가 ‘우수’…광역시 첫 4회 선정",
-      "date": "Thu, 03 Dec 2026 20:10:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771805",
-      "title": "문경시, 머큐리광통신서 130억 투자 유치…광케이블 공장 이전",
-      "date": "Thu, 03 Dec 2026 20:06:00 +0900"
-    },
     {
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567293",
       "title": "엘앤에프 , 해외 CB 통해 재무안정성 강화",
@@ -9220,6 +9194,21 @@
       "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725987",
       "title": "포항 시민이 뽑은 올해 시정 뉴스 1위 '글로벌 AI 데이터센터 착공'",
       "date": "Thu, 17 Dec 2026 19:33:00 +0900"
+    },
+    {
+      "url": "https://vop.co.kr/A00001698141.html",
+      "title": "‘트리플코어’ 내건 장인화 포스코 회장, 연임 도전 잇따른 중대재해 ...",
+      "date": "Thu, 17 Dec 2026 21:00:00 +0900"
+    },
+    {
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=633988",
+      "title": "박동균 대구 한의대 교수, 해양 경찰청 인권위원장 취임",
+      "date": "Thu, 17 Dec 2026 20:02:00 +0900"
+    },
+    {
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248721",
+      "title": "고속도로 청소 노동자 , 후진 작업차에 치여 ' 사망 '",
+      "date": "Thu, 17 Dec 2026 20:04:00 +0900"
     }
   ],
   "brief_articles": [
