@@ -815,7 +815,17 @@
     "https://www.hidomin.com/news/articleView.html?idxno=734199": "2026-12-16T21:10:05.397648+09:00",
     "https://www.sentv.co.kr/article/view/sentv202612160215": "2026-12-16T22:06:28.000484+09:00",
     "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": "2026-12-16T22:06:28.000484+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3784445": "2026-12-16T23:08:52.254556+09:00"
+    "https://www.gukjenews.com/news/articleView.html?idxno=3784445": "2026-12-16T23:08:52.254556+09:00",
+    "https://www.joongangenews.com/news/articleView.html?idxno=571637": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154": "2026-12-17T09:09:20.822938+09:00",
+    "https://biz.heraldcorp.com/article/10972084?ref=naver": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.fnnews.com/news/202612170830524696": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.press9.kr/news/articleView.html?idxno=90322": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.press9.kr/news/articleView.html?idxno=90316": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6389579": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.betanews.net/article/view/beta202612170009": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.socialvalue.kr/news/view/1065568636675216": "2026-12-17T09:09:20.822938+09:00",
+    "https://www.ajunews.com/view/20261217081321870": "2026-12-17T09:09:20.822938+09:00"
   },
   "titles": {
     "309ba195647e2dc2887b2088ce4b9cb7f2c5207a72c4b4bd7b285a0f675f069f": "2026-12-03T09:09:00.834635+09:00",
@@ -1633,7 +1643,17 @@
     "2a0d504f8efcca2dcb4c6ab2c6f8cbbc38e4a46a37c7705c698b759c5ad7f554": "2026-12-16T21:10:05.397648+09:00",
     "681543e4e18c1edda68a02a0f46b7b239d216fdac4c4f01898a884209e768136": "2026-12-16T22:06:28.000484+09:00",
     "52236af49d044bd0e8b0a9375296094e6b39d4062657a89f07698be8bc3492f4": "2026-12-16T22:06:28.000484+09:00",
-    "67b66a0309b5f9c8df5f986b4750231cb4aa68b6577a04dcae8d5c547a796a19": "2026-12-16T23:08:52.254556+09:00"
+    "67b66a0309b5f9c8df5f986b4750231cb4aa68b6577a04dcae8d5c547a796a19": "2026-12-16T23:08:52.254556+09:00",
+    "5f4be8d97b3400b5dfe92cfb6003905e7336400d9b66e3446c8c7987987cc3d7": "2026-12-17T09:09:20.822938+09:00",
+    "910da7e91143ede8d55324e551abc8a8e5b17b521ebda1ad895465af4dd61930": "2026-12-17T09:09:20.822938+09:00",
+    "cffcf4b63ea9572074afbf7e0145aca0c358ee0b3fe351f155fa467d7c8c4387": "2026-12-17T09:09:20.822938+09:00",
+    "6f5b639195b6fb09cb23d92837b265725179c30cc35e023656a88bed9f0c400a": "2026-12-17T09:09:20.822938+09:00",
+    "89867f5007cbd8ca0c26cb40242f99baceb4ecc48a3852155d36983e184b3c9d": "2026-12-17T09:09:20.822938+09:00",
+    "1fa0f9e9372e4cc190f8c0afe65e612e91d54db54880d123db88abede678cd13": "2026-12-17T09:09:20.822938+09:00",
+    "d2f36554b0556b311a37e48262feae0cafdfc98776a2b71bb34c2aeeb702c88a": "2026-12-17T09:09:20.822938+09:00",
+    "c70565360bcc9a62c659cafd952e7d335a3505d18bede93f5b5e94a4b7e0b858": "2026-12-17T09:09:20.822938+09:00",
+    "4f51a31457ee7a356844a1d6b751293a0ae7ff3f2672488fc3574b76b1885f62": "2026-12-17T09:09:20.822938+09:00",
+    "53e43ec70b7574d94c0a0279796f33b8f97c2ff7fc530e819c61026e0040728f": "2026-12-17T09:09:20.822938+09:00"
   },
   "pending": {},
   "ai": {
@@ -1643,62 +1663,11 @@
     "2026-12-13": 15,
     "2026-12-14": 16,
     "2026-12-15": 16,
-    "2026-12-16": 18
+    "2026-12-16": 18,
+    "2026-12-17": 1
   },
   "cursor": 0,
   "archive": {
-    "https://www.agrinet.co.kr/news/articleView.html?idxno=409675": {
-      "title": "경북 도, 해양수산 창업·투자 지원사업 매출 늘었다",
-      "summary": "경북 도가 올해 추진한 해양수산 창업·투자 지원사업 중 지원기업 매출이 전년 대비 20.7% 늘었다. 신규... 업무협약( MOU )을 체결했다. 경상북도 수산물 공동브랜드 '바다주이소' 인증기업도 늘었다. 신규 인증기업으로...",
-      "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409675",
-      "date": "Tue, 15 Dec 2026 08:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261": {
-      "title": "밀양시, 밀양나노융합국가산단 기업 투자 확대…계약률 56.2%",
-      "summary": "한국카본 500억 원 투자 등 신규 입주 잇따라…공장 건립 ·일자리 창출 기대 밀양나노융합국가산업단지가... 교통망·특구·연구시설 연계… 기업 성장 여건 확충 국가산단은 대구 ·부산·울산을 연결하는 고속도로망과...",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261",
-      "date": "Tue, 15 Dec 2026 08:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.dealsitetv.com/articles/179979": {
-      "title": "[핀포인트] [포스코이앤씨] 새 일감 85%가 건축…플랜트와 수주 격차 5....",
-      "summary": "수주 가 맞물리면서 플랜트·인프라 수주 비중이 2024년 12.2%에서 28.0%로 높아졌다. 올해도 그룹의 대규모 ... 지난해에는 포항 발전소가 플랜트 수주 에 보탬이 됐다면 올해는 그룹의 업무시설 투자가 건축 실적으로...",
-      "url": "https://news.dealsitetv.com/articles/179979",
-      "date": "Tue, 15 Dec 2026 08:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSHVXWGoyX0tCdXNyVzhJand5TGNNVVNGNHpWQkZhQWZ2UGxuN28waHdBUWVzMktkR3NBRngxSWwyYmp6LXdib05BU1VvNDd2d2IwNnV3NkJOOHJCRmVjbkZVaG5aMVZ0RlAxTkVUNzZDQW1DZGhBT1ZpRWlJSUVFT3hEaEV1cGR3eWxWZWJBeml3d2d2OHNTb1A1NXRqeHBjdGxEdTk0WV84SXBsX002UVhoLWlPd2lOQ2RXUDg1Mlh3QlR6VE5qM3R2V25jMFd3S2hJZE1IdENiQW81S1MtWlpVY2hWUQ?oc=5": {
-      "title": "Anson Resources Receives A$3 Million Second Tranche Payment from POSCO Under DLE Demonstration Plant Agreement - Kalkine",
-      "summary": "Anson Resources Receives A$3 Million Second Tranche Payment from POSCO Under DLE Demonstration Plant Agreement Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSHVXWGoyX0tCdXNyVzhJand5TGNNVVNGNHpWQkZhQWZ2UGxuN28waHdBUWVzMktkR3NBRngxSWwyYmp6LXdib05BU1VvNDd2d2IwNnV3NkJOOHJCRmVjbkZVaG5aMVZ0RlAxTkVUNzZDQW1DZGhBT1ZpRWlJSUVFT3hEaEV1cGR3eWxWZWJBeml3d2d2OHNTb1A1NXRqeHBjdGxEdTk0WV84SXBsX002UVhoLWlPd2lOQ2RXUDg1Mlh3QlR6VE5qM3R2V25jMFd3S2hJZE1IdENiQW81S1MtWlpVY2hWUQ?oc=5",
-      "date": "Mon, 14 Dec 2026 23:15:01 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
     "https://www.sejungilbo.com/news/articleView.html?idxno=61566": {
       "title": "[세미콜론] 안덕수號 첫 고위직 인사…비고시 출신 지방국세청 장 나올까",
       "summary": "출신 지방국세청 장이 탄생할지 주목된다. 현재 국세청 은 안 청장의 취임으로 공석이 된 서울 국세청 장... 인천 국세청 장이 행시 42회, 오상훈 부산 국세청 장이 행시 43회이며, 양철호 광주 국세청 장(43회)과 박정열 대구 국세청 ...",
@@ -4796,6 +4765,149 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.joongangenews.com/news/articleView.html?idxno=571637": {
+      "title": "삼성화재, 불법사금융 근절 릴레이… iM뱅크 이어 삼성생명 지목",
+      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 나섰다. 다음 주자로는 홍원학 삼성생명 사장을 지목해 '사람 살리는 금융'의 가치가 금융권 전반으로 퍼지기를 바라는 뜻을 밝혔다....",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571637",
+      "date": "Thu, 17 Dec 2026 08:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://biz.heraldcorp.com/article/10972084?ref=naver": {
+      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "summary": "이문화 삼성화재 사장이 강정훈 iM뱅크 은행장의 지목을 받아 캠페인에 참여했으며, 다음 참여자로는 홍원학 삼성생명 사장을 지목했다. 사람 살리는 금융 캠페인은 서민금융진흥원 주관으로, 불법사금융 피해를 예방하고...",
+      "url": "https://biz.heraldcorp.com/article/10972084?ref=naver",
+      "date": "Thu, 17 Dec 2026 08:49:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.press9.kr/news/articleView.html?idxno=90316": {
+      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 동참",
+      "summary": "강정훈 iM뱅크 은행장의 추천을 받은 이문화 삼성화재 사장은 임직원들과 함께 캠페인에 참여했다. 다음 주자로는 홍원학 삼성생명 사장을 지목했다. 서민금융진흥원이 주관하는 이번 캠페인은 금융권 참여 기관들이...",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90316",
+      "date": "Thu, 17 Dec 2026 08:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.betanews.net/article/view/beta202612170009": {
+      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 동참…다음 주자 홍원학 ...",
+      "summary": "17일 삼성화재에 따르면 이문화 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 ‘사람 살리는 금융 릴레이 캠페인’에 참여했다. 다음 주자로는 홍원학 삼성생명 사장을 지목했다. 서민금융진흥원이...",
+      "url": "https://www.betanews.net/article/view/beta202612170009",
+      "date": "Thu, 17 Dec 2026 08:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.socialvalue.kr/news/view/1065568636675216": {
+      "title": "“불법사금융 막는다” 삼성화재, ‘사람 살리는 금융’ 릴레이 합류",
+      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했으며 다음 주자로 홍원학 삼성생명 사장을 지목했다. ▲ 이문화 삼성화재 사장이 임직원들과 함께 불법사금융 피해 예방을...",
+      "url": "https://www.socialvalue.kr/news/view/1065568636675216",
+      "date": "Thu, 17 Dec 2026 08:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ajunews.com/view/20261217081321870": {
+      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
+      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했다. 다음 주자로는 홍원학 삼성생명 사장을 지목했다. 삼성화재는 삼성미소금융재단을 통해 저소득·저신용...",
+      "url": "https://www.ajunews.com/view/20261217081321870",
+      "date": "Thu, 17 Dec 2026 08:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.newsprime.co.kr/news/article.html?no=759592": {
+      "title": "포항 시, 175억원 투입해 폐배터리 재활용 기술개발 실증센터 착공",
+      "summary": "정부가 156억원을 지원해 시설과 장비를 마련하고, 포항 시는 19억1300만원을 들여 부지를 확보했다. 건립 장소는 국가배터리순환클러스터 인근 9844㎡ 규모의 부지로, 전처리 시설과 후처리 시설, 외부 설비 등을 갖춘 3개...",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=759592",
+      "date": "Thu, 17 Dec 2026 08:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154": {
+      "title": "군위군, 동부~용대 간 도로 확장공사 준공…245억원 투입",
+      "summary": "경제 활성화에도 도움이 될 전망이다. 추경호 시장은 축사를 통해 군위의 숙원사업 해결을 축하하고 대구 경... 대비한 교통망을 갖춰 군위의 새로운 도약과 지역 균형발전을 이끌어 나가겠다\"고 말했다. [신아 일보 ] 군위",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154",
+      "date": "Thu, 17 Dec 2026 08:56:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6389579": {
+      "title": "권영진 \" 대구 시 신청사 건립 예산 301억 확보\"…사업 속도 전망",
+      "summary": "국회에서 대구 시 신청사 건립 예산 일부가 확보돼 사업 추진에 속도가 붙을 것으로 보인다. 17일 권영진 국민의힘 국회의원( 대구 달서구병)에 따르면 내년도 대구 시 국비 예산에 신청사 건립 예산 301억 2466만 원 등...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6389579",
+      "date": "Thu, 17 Dec 2026 08:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.fnnews.com/news/202612170830524696": {
+      "title": "포스코홀딩스 , 내수 지켜도 수출길 막혔다…리튬도 가격 부담",
+      "summary": "LS증권은 17일 포스코홀딩스 에 대해 국내 반덤핑 조치에 따른 실적 개선 효과가 주요국의 수입 규제로 상쇄될 수 있다고 분석했다. 투자의견은 '보유(Hold)', 목표주가는 31만원을 제시했다. 이재광 LS증권 연구원은 \"철강...",
+      "url": "https://www.fnnews.com/news/202612170830524696",
+      "date": "Thu, 17 Dec 2026 08:41:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.press9.kr/news/articleView.html?idxno=90322": {
+      "title": "포스코 홀딩스, 철강·리튬 업황 회복 필요…투자의견 '중립'-LS證",
+      "summary": "LS증권은 17일 포스코 홀딩스에 대해 철강 공급과잉과 리튬 가격 부진으로 주가 상승세가 지속되기 어려울 것으로 전망했다. 목표주가 31만원과 투자의견 '중립(Hold)'을 신규 제시했다. 철강 업황 개선을 위해서는 중국의...",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90322",
+      "date": "Thu, 17 Dec 2026 08:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -4833,41 +4945,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-17",
   "sent_articles": [
-    {
-      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410651",
-      "title": "엘앤에프 , 해외 CB 발행으로 기존 해외 EB 상환 재원 확보…중장기 재무...",
-      "date": "Thu, 03 Dec 2026 09:00:00 +0900"
-    },
-    {
-      "url": "https://zdnet.co.kr/view/?no=20261203083927",
-      "title": "엘앤에프 , 해외 전환사채 발행 추진…교환사채 상환 재원 확보",
-      "date": "Thu, 03 Dec 2026 08:40:00 +0900"
-    },
-    {
-      "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525941",
-      "title": "포스코 노사, 5개월 교섭 끝 타결…철강위기 극복 위한 상생 협약",
-      "date": "Thu, 03 Dec 2026 08:58:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SSS1rWTJjQWROaktMeUl0ZkUwSS03Sk1Ba1BQdHROZUpyMW9rbjRLVWhFQ1V4UW1HLS1CcHdVTmlHd3p1RkZHaTVIdVRmTnk5Z2U4?oc=5",
-      "title": "경상북도, 141억 원 출자로 1조 5,453억 원 지역 투자 이끌어 - CBN뉴스",
-      "date": "Wed, 02 Dec 2026 23:45:51 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqYnA3S202Rkd4Um4wOFIzTXhDNEdMTk82Rm1ZRy1kci1HTlBGcnpoSHExTV9zMTY5cHZDczJzdUhzM0pTdmhyb2gwdXpLNHBtMnNXRjBqWUNvYUktbjlJMWVzNUUyZw?oc=5",
-      "title": "경북교육청, 구미 강동지역의 새로운 배움터 해마루고등학교 건립 본격화 - 데일리대구경북뉴스",
-      "date": "Wed, 02 Dec 2026 23:45:00 GMT"
-    },
-    {
-      "url": "https://kpenews.com/View.aspx?No=4341033",
-      "title": "\"상생과 화합으로 철강위기 돌파\" 포스코 노사, 2026년 단체교섭 조인식...",
-      "date": "Thu, 03 Dec 2026 08:34:00 +0900"
-    },
-    {
-      "url": "http://www.metroseoul.co.kr/article/20261203500044",
-      "title": "경북 교육청, 구미 해마루고(가칭) 건립 에 281억 원 투입…2028년 3월 개교...",
-      "date": "Thu, 03 Dec 2026 08:30:00 +0900"
-    },
     {
       "url": "https://www.goodkyung.com/news/articleView.html?idxno=294133",
       "title": "엘앤에프 , 2000억원 규모 CB 발행 결정… 급증하는 연계 파생상품 부채...",
@@ -8912,6 +8989,56 @@
       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784445",
       "title": "영주지청 관내 중대재해 전년 동기 대비 50% 감소…올해 4건",
       "date": "Wed, 16 Dec 2026 22:20:00 +0900"
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571637",
+      "title": "삼성화재, 불법사금융 근절 릴레이… iM뱅크 이어 삼성생명 지목",
+      "date": "Thu, 17 Dec 2026 08:58:00 +0900"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154",
+      "title": "군위군, 동부~용대 간 도로 확장공사 준공…245억원 투입",
+      "date": "Thu, 17 Dec 2026 08:56:00 +0900"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10972084?ref=naver",
+      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "date": "Thu, 17 Dec 2026 08:49:00 +0900"
+    },
+    {
+      "url": "https://www.fnnews.com/news/202612170830524696",
+      "title": "포스코홀딩스 , 내수 지켜도 수출길 막혔다…리튬도 가격 부담",
+      "date": "Thu, 17 Dec 2026 08:41:00 +0900"
+    },
+    {
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90322",
+      "title": "포스코 홀딩스, 철강·리튬 업황 회복 필요…투자의견 '중립'-LS證",
+      "date": "Thu, 17 Dec 2026 08:36:00 +0900"
+    },
+    {
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90316",
+      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 동참",
+      "date": "Thu, 17 Dec 2026 08:32:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6389579",
+      "title": "권영진 \" 대구 시 신청사 건립 예산 301억 확보\"…사업 속도 전망",
+      "date": "Thu, 17 Dec 2026 08:26:00 +0900"
+    },
+    {
+      "url": "https://www.betanews.net/article/view/beta202612170009",
+      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 동참…다음 주자 홍원학 ...",
+      "date": "Thu, 17 Dec 2026 08:22:00 +0900"
+    },
+    {
+      "url": "https://www.socialvalue.kr/news/view/1065568636675216",
+      "title": "“불법사금융 막는다” 삼성화재, ‘사람 살리는 금융’ 릴레이 합류",
+      "date": "Thu, 17 Dec 2026 08:20:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261217081321870",
+      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
+      "date": "Thu, 17 Dec 2026 08:18:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8993,7 +9120,8 @@
     "2026-12-13": 8,
     "2026-12-14": 10,
     "2026-12-15": 11,
-    "2026-12-16": 10
+    "2026-12-16": 10,
+    "2026-12-17": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
