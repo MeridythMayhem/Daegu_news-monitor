@@ -1601,82 +1601,17 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-10": 5,
     "2026-12-11": 15,
     "2026-12-12": 4,
     "2026-12-13": 15,
     "2026-12-14": 16,
     "2026-12-15": 16,
     "2026-12-16": 18,
-    "2026-12-17": 14
+    "2026-12-17": 14,
+    "2026-12-18": 1
   },
   "cursor": 0,
   "archive": {
-    "https://sports.donga.com/region/article/all/20261216/135208240/1": {
-      "title": "경산소방서, 겨울철 화재 예방 민·관 협력 강화…안전한 지역사회 조성",
-      "summary": "소방안전협의회 4분기 간담회 개최…사업장 자율안전관리 강화 논의 경북 119특수대응단 현장 견학으로 대형·특수재난 대응체계 이해 높여 경북 경산소방서가 겨울철 화재 위험에 대비해 민·관 협력체계를 강화하고...",
-      "url": "https://sports.donga.com/region/article/all/20261216/135208240/1",
-      "date": "Wed, 16 Dec 2026 06:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.the-today.com/news/articleView.html?idxno=95187": {
-      "title": "[핫이슈] 스포듀민 60% 급락… 포스코 합작 파트너 PLS \"투자는 완주한다...",
-      "summary": "포스코 홀딩스는 PLS와 미네랄리소시스 양쪽에 지분이 걸려 있고, PLS와 세운 광양 합작사는 이미 지난 분기... PLS는 포스코 홀딩스와 세운 포스코 필바라리튬솔루션 광양 공장의 가동률을 지난 분기 낮춰 단일 트레인...",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95187",
-      "date": "Wed, 16 Dec 2026 05:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.the-today.com/news/articleView.html?idxno=95193": {
-      "title": "[단독] 포스코 아산TST \"올해 18만t 생산\"…수출 7만t은 EU 쿼터 턱밑",
-      "summary": "포스코 · 포스코 인터 70% 대 키바르 30%…파트너와 '이익 귀속' 소송 겹쳐 포스코 아산TST는 2011년 포스코 (지분 60%)와 포스코 인터내셔널(10%), 튀르키예 키바르 홀딩스 (30%)가 합작 설립한 법인이다. 총 3억5000만 달러를 투입해...",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95193",
-      "date": "Wed, 16 Dec 2026 07:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://sateconomy.co.kr/news/view/1065541954900772": {
-      "title": "포스코 ·현대제철·세아제강, 캐나다 철강 쿼터 확대에도 수출 제약 여...",
-      "summary": "포스코 와 현대제철은 도금강판의 쿼터 확대가 한국산 제품의 추가 수출 기회로 이어질 수 있다.... 동국씨엠과 KG스틸, 포스코 스틸리온은 도금강판과 컬러강판의 쿼터 확대 폭이 다른 점을 고려해야 한다. 캐나다...",
-      "url": "https://sateconomy.co.kr/news/view/1065541954900772",
-      "date": "Wed, 16 Dec 2026 03:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.donga.com/news/Economy/article/all/20261215/135206603/2": {
-      "title": "포스코 차기 회장 선임절차 착수… ‘장인화 연임’ 주목",
-      "summary": "포스코 그룹이 차기 회장 선임 절차를 시작한다. 업계에선 내년 3월 임기 만료를 앞둔 장인화 회장의 연임 가능성에 무게를 두고 있으나 인선 위원회가 쇄신을 택할 가능성 역시 배제하기 어렵다는 분석이 나온다. 포스코 ...",
-      "url": "https://www.donga.com/news/Economy/article/all/20261215/135206603/2",
-      "date": "Wed, 16 Dec 2026 00:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.epnc.co.kr/news/articleView.html?idxno=411264": {
       "title": "제논, 한국가스공사 AI 고도화 사업 수주…에이전트 기반 AX 넓힌다",
       "summary": "제논이 한국가스공사 의 23억원 규모 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 수주하고 이달부터 본격적인 사업에 착수한다고 밝혔다. 이번 사업은 지난해 제논이 수주한 한국가스공사 의 '사내 전용...",
@@ -5241,42 +5176,147 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "http://www.biztribune.co.kr/news/articleView.html?idxno=364640": {
+      "title": "삼성화재, 불법사금융 근절 위한 '사람 살리는 금융' 캠페인 동참",
+      "summary": "강정훈 iM뱅크 행장 지목을 받은 이문화 삼성화재 사장은 임직원과 함께 캠페인에 참여했다. 이 사장은 다음 주자로 홍원학 삼성생명 사장을 지목했다. 해당 캠페인은 서민금융진흥원이 주관하며, 참여 기관이 릴레이...",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364640",
+      "date": "Thu, 17 Dec 2026 23:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/17/2026121750362.html": {
+      "title": "경주시, 중수로해체연구소 개소···원전 해체 로봇실증센터도 착공",
+      "summary": "최영숙 경북 도 환동해지역본부장, 임활 경주시의회 의장, 이승재 한국에너지기술평가원장 등 정부·지자체... 경주시는 연구소 개소와 실증센터 건립 을 발판으로 원전 해체 관련 기업 유치와 산·학·연·관 협력을 확대해...",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/17/2026121750362.html",
+      "date": "Fri, 18 Dec 2026 07:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://biz.heraldcorp.com/article/10973334?ref=naver": {
+      "title": "경주 중수로해체연구소 개소…원전 해체 로봇실증센터도 착공",
+      "summary": "경북 경주시는 지난 17일 양남면 나산리 중수로해체연구소 목업시험동에서 ‘중수로해체연구소 개소 및... 경주시는 연구소 개소와 로봇실증센터 건립 을 계기로 원전 해체 관련 기업 유치와 산·학·연·관 협력을 확대할...",
+      "url": "https://biz.heraldcorp.com/article/10973334?ref=naver",
+      "date": "Fri, 18 Dec 2026 05:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=99414": {
+      "title": "경북 교육청, 180억원 규모 경북 교육역사관 준공 앞두고 민간 합동검사",
+      "summary": "(가칭) 경북 교육역사관 건립 공사의 안전성과 시공 품질을 확보하기 위해 외부 전문가와 시설 사용자 등 12명이 참여하는 민간참여 예비준공검사단을 운영했다고 밝혔다. 경북 교육역사관은 지역 교육유산을 체계적으로...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=99414",
+      "date": "Thu, 17 Dec 2026 23:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.job-post.co.kr/news/articleView.html?idxno=246275": {
+      "title": "[산업진단] 포스코 퓨처엠① '73조 수주 신화' 흔들… 3년 반 지나 공급액...",
+      "summary": "포스코 퓨처엠이 글로벌 배터리·완성차 업체들로부터 수십조원 규모의 공급계약을 잇따라 확보하며... 대규모 수주를 기반으로 공격적인 사업 확장에 나섰던 포스코 퓨처엠의 장기 성장 전략과 계약 실효성을 검증할...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246275",
+      "date": "Fri, 18 Dec 2026 05:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코퓨처엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://sateconomy.co.kr/news/view/1065540874685621": {
+      "title": "美, 한국산 냉연 쓴 태국 도금강판 우회수출 예비판정… 포스코 ·KG스틸 ...",
+      "summary": "결과 포스코 와 KG스틸의 태국법인 등이 의무조사 대상으로 선정됐다. 상무부는 이번 판정을 태국 전역에 적용할 방침이다. 상무부는 지난 4월 29일 포스코 태국법인(POSCO Coated Steel Thailand)과 신스틸 태국법인(Shin...",
+      "url": "https://sateconomy.co.kr/news/view/1065540874685621",
+      "date": "Fri, 18 Dec 2026 00:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQ1A3RGxIUUxXQ0JQTlFRcG55T29kQ09wQnhRQ25obUlkNnRHbXd2bFVyenlEUVBnUkZBUFQzUmNxMzR1TnhzS0hEMDl0R0dKZjF5YnlncWdxdGpsbS1qYTVjODc2U2s?oc=5": {
+      "title": "ISU Petasys Loses Lawsuit Over Failed JEIO Acquisition - www.thelec.net",
+      "summary": "ISU Petasys Loses Lawsuit Over Failed JEIO Acquisition www.thelec.net",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQ1A3RGxIUUxXQ0JQTlFRcG55T29kQ09wQnhRQ25obUlkNnRHbXd2bFVyenlEUVBnUkZBUFQzUmNxMzR1TnhzS0hEMDl0R0dKZjF5YnlncWdxdGpsbS1qYTVjODc2U2s?oc=5",
+      "date": "Thu, 17 Dec 2026 22:50:56 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHbDVJS1NuT3hlZUFHRmxlNjJXRUlacnl0Z3lTQUZzLTI4MjZOdzdVWS12aGVaa2ZITTN0eHZlT2dCanR2RHBsX1VNM1phVkxYMmQyLWdYZUlIYS1oeWJkWkF4d0V2RG5XOFRF?oc=5": {
+      "title": "경북도·경주시, 723억 원 투입 세계 최초 '중수로해체연구소' 준공...원전해체 산업 육성 - 웹플러스뉴스",
+      "summary": "경북도·경주시, 723억 원 투입 세계 최초 '중수로해체연구소' 준공...원전해체 산업 육성 웹플러스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHbDVJS1NuT3hlZUFHRmxlNjJXRUlacnl0Z3lTQUZzLTI4MjZOdzdVWS12aGVaa2ZITTN0eHZlT2dCanR2RHBsX1VNM1phVkxYMmQyLWdYZUlIYS1oeWJkWkF4d0V2RG5XOFRF?oc=5",
+      "date": "Thu, 17 Dec 2026 22:33:30 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HUkR6dlNua3p1TnVSYlVlTU5fZ21TaVBFVEFNRjItUm5wLTJHeXBRWGtncGFMdV9XU3NObmJDVHpJMEJGOFlVVEFn?oc=5": {
+      "title": "울산 온산국가산단, 위험물 화재 예방 강화…소방·기업 협력 간담회 - 뉴스N연합",
+      "summary": "울산 온산국가산단, 위험물 화재 예방 강화…소방·기업 협력 간담회 뉴스N연합",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HUkR6dlNua3p1TnVSYlVlTU5fZ21TaVBFVEFNRjItUm5wLTJHeXBRWGtncGFMdV9XU3NObmJDVHpJMEJGOFlVVEFn?oc=5",
+      "date": "Thu, 17 Dec 2026 14:47:56 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
-    "https://www.ppss.kr/news/articleView.html?idxno=327006": "2026-12-17T08:09:41.307403+09:00",
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=69684": "2026-12-17T08:09:41.307403+09:00",
-    "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602111.html": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.nocutnews.co.kr/news/6623006": "2026-12-17T08:09:41.307403+09:00",
-    "http://www.newsbrite.net/news/articleView.html?idxno=202174": "2026-12-17T08:09:41.307403+09:00",
-    "http://www.paxetv.com/news/articleView.html?idxno=289635": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.vegannews.co.kr/news/article.html?no=423799": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97907": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.fetv.co.kr/news/articleView.html?idxno=315493": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.safetimes.co.kr/news/articleView.html?idxno=248483": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.sidae.com/article/2026121612514347232": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.ajunews.com/view/20261217033416659": "2026-12-17T08:09:41.307403+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3784400": "2026-12-17T08:09:41.307403+09:00",
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/16/2026121650410.html": "2026-12-17T08:09:41.307403+09:00"
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/17/2026121750362.html": "2026-12-18T08:10:17.254737+09:00",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHbDVJS1NuT3hlZUFHRmxlNjJXRUlacnl0Z3lTQUZzLTI4MjZOdzdVWS12aGVaa2ZITTN0eHZlT2dCanR2RHBsX1VNM1phVkxYMmQyLWdYZUlIYS1oeWJkWkF4d0V2RG5XOFRF?oc=5": "2026-12-18T08:10:17.254737+09:00",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=246275": "2026-12-18T08:10:17.254737+09:00",
+    "https://sateconomy.co.kr/news/view/1065540874685621": "2026-12-18T08:10:17.254737+09:00",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HUkR6dlNua3p1TnVSYlVlTU5fZ21TaVBFVEFNRjItUm5wLTJHeXBRWGtncGFMdV9XU3NObmJDVHpJMEJGOFlVVEFn?oc=5": "2026-12-18T08:10:17.254737+09:00",
+    "https://www.eroun.net/news/articleView.html?idxno=99414": "2026-12-18T08:10:17.254737+09:00",
+    "http://www.biztribune.co.kr/news/articleView.html?idxno=364640": "2026-12-18T08:10:17.254737+09:00",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQ1A3RGxIUUxXQ0JQTlFRcG55T29kQ09wQnhRQ25obUlkNnRHbXd2bFVyenlEUVBnUkZBUFQzUmNxMzR1TnhzS0hEMDl0R0dKZjF5YnlncWdxdGpsbS1qYTVjODc2U2s?oc=5": "2026-12-18T08:10:17.254737+09:00"
   },
   "brief_titles": {
-    "9e4c6f8fca3005f75c8e548da6cd9477ea038ac60a7d78a742d1801b154d035b": "2026-12-17T08:09:41.307403+09:00",
-    "188a683d493ff51237b608edf9aff86b74bc91e2996396f2fff0c6ebe499e9c0": "2026-12-17T08:09:41.307403+09:00",
-    "f228d0245f531a0d68447445e34f3e6693dde14b222ccf19fd2ea3b11c01150c": "2026-12-17T08:09:41.307403+09:00",
-    "372a58a9322b68a98e03e1971536801025a1fcca367da2c254a522f24239f36e": "2026-12-17T08:09:41.307403+09:00",
-    "2ece2e619af0189883058d0dabb9211caadca1e2b8b6ed42a8367249e444d03e": "2026-12-17T08:09:41.307403+09:00",
-    "46bf6b9b8fecf8d2b1875f5e05fc52182ffaadf71cfd5611e66707233c5d046b": "2026-12-17T08:09:41.307403+09:00",
-    "c1ac5588920ca33d1e0d98e9f499327b7702ed8c0960e2d01f11a90d62a5396a": "2026-12-17T08:09:41.307403+09:00",
-    "601575c9d03c1418eb54939b5e3cbfa8e3fb9059c60d65013ddcee580e2060db": "2026-12-17T08:09:41.307403+09:00",
-    "a34a3b3c3081b44c98ed53dd3efc2de51613bc8f6aec23f8596571cbe0893761": "2026-12-17T08:09:41.307403+09:00",
-    "a25c04ef916375267507ccbf1cc316e326015041bf826661f09d481ee19968e0": "2026-12-17T08:09:41.307403+09:00",
-    "32275ff71d17834eb26f55ccfb84a484c6f96c4c304c8005f640e2389cba3455": "2026-12-17T08:09:41.307403+09:00",
-    "00e594e922b6c8f9a149eeb4b2057a114e97ad27dc8f027100116b66a66b57df": "2026-12-17T08:09:41.307403+09:00",
-    "1253b7b3a922821969b8db0576bba21210a1f940603f615751fb751d01f8ce69": "2026-12-17T08:09:41.307403+09:00",
-    "988f4412630e45cda325431cb82647606b1b6dd1b89fc25914585a916c613085": "2026-12-17T08:09:41.307403+09:00"
+    "3dc5813189cdb5b346e8d01e932410bdbc9349e10a0cf38659e64ef0c0433af4": "2026-12-18T08:10:17.254737+09:00",
+    "80ff09880d3b1e1b366846a7b24cb478c4d287bd3bd855372ec895962854dbed": "2026-12-18T08:10:17.254737+09:00",
+    "7c0824c4b03abec5ee2fc34f0014c44845e9c63f7125e48bca8c50ff3dc59acf": "2026-12-18T08:10:17.254737+09:00",
+    "9c8fa1a77539a3042aad1935ce5d0af976de13c1b0583bf0eafd432a3fff51d0": "2026-12-18T08:10:17.254737+09:00",
+    "4e3cb29ef2604bb32011c148911f59139cd1487471ae5ded4fa037736224bb44": "2026-12-18T08:10:17.254737+09:00",
+    "304b68ac5343086f6a74f839d12b648f250987ae849b083aadf2dba6db2d12cd": "2026-12-18T08:10:17.254737+09:00",
+    "ab2a2146c9b48dcd0a6c484b7a2207c8f0b1f4dacadad83217298405eac40c08": "2026-12-18T08:10:17.254737+09:00",
+    "fd2913e97fa2e805803f0fbef9b61c33ca8941d3525bcb2d826267114e961f44": "2026-12-18T08:10:17.254737+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-17",
+  "brief_date": "2026-12-18",
   "sent_articles": [
     {
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091207",
@@ -9271,85 +9311,55 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=327006",
-      "title": "포스코 홀딩스, 차기 회장 선임 착수…장인화 '우선심사' 없이 연임 도전",
-      "date": "Thu, 17 Dec 2026 07:40:00 +0900"
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/17/2026121750362.html",
+      "title": "경주시, 중수로해체연구소 개소···원전 해체 로봇실증센터도 착공",
+      "date": "Fri, 18 Dec 2026 07:54:00 +0900"
     },
     {
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69684",
-      "title": "포스코 홀딩스, 차기 회장 선임 절차 돌입… 장인화 연임 도전 공식화",
-      "date": "Thu, 17 Dec 2026 07:30:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHbDVJS1NuT3hlZUFHRmxlNjJXRUlacnl0Z3lTQUZzLTI4MjZOdzdVWS12aGVaa2ZITTN0eHZlT2dCanR2RHBsX1VNM1phVkxYMmQyLWdYZUlIYS1oeWJkWkF4d0V2RG5XOFRF?oc=5",
+      "title": "경북도·경주시, 723억 원 투입 세계 최초 '중수로해체연구소' 준공...원전해체 산업 육성 - 웹플러스뉴스",
+      "date": "Thu, 17 Dec 2026 22:33:30 GMT"
     },
     {
-      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/16/2026121602111.html",
-      "title": "포스코 이앤씨, 임원 인사 올스톱 …'차기 그룹 회장'에 따라 사장 교체...",
-      "date": "Thu, 17 Dec 2026 06:02:00 +0900"
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246275",
+      "title": "[산업진단] 포스코 퓨처엠① '73조 수주 신화' 흔들… 3년 반 지나 공급액...",
+      "date": "Fri, 18 Dec 2026 05:38:00 +0900"
     },
     {
-      "url": "https://www.nocutnews.co.kr/news/6623006",
-      "title": "포스코 , 차기 회장 선임 절차 '돌입'…장인화 現 회장 연임 도전",
-      "date": "Thu, 17 Dec 2026 05:01:00 +0900"
+      "url": "https://sateconomy.co.kr/news/view/1065540874685621",
+      "title": "美, 한국산 냉연 쓴 태국 도금강판 우회수출 예비판정… 포스코 ·KG스틸 ...",
+      "date": "Fri, 18 Dec 2026 00:40:00 +0900"
     },
     {
-      "url": "http://www.newsbrite.net/news/articleView.html?idxno=202174",
-      "title": "포스코 그룹, 차기회장 선임 절차 개시... 장인화 회장, 재도전 표명",
-      "date": "Thu, 17 Dec 2026 00:56:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5HUkR6dlNua3p1TnVSYlVlTU5fZ21TaVBFVEFNRjItUm5wLTJHeXBRWGtncGFMdV9XU3NObmJDVHpJMEJGOFlVVEFn?oc=5",
+      "title": "울산 온산국가산단, 위험물 화재 예방 강화…소방·기업 협력 간담회 - 뉴스N연합",
+      "date": "Thu, 17 Dec 2026 14:47:56 GMT"
     },
     {
-      "url": "http://www.paxetv.com/news/articleView.html?idxno=289635",
-      "title": "포스코 홀딩스, 차기 회장 선임 착수…장인화 회장 연임 도전",
-      "date": "Wed, 16 Dec 2026 23:14:00 +0900"
+      "url": "https://www.eroun.net/news/articleView.html?idxno=99414",
+      "title": "경북 교육청, 180억원 규모 경북 교육역사관 준공 앞두고 민간 합동검사",
+      "date": "Thu, 17 Dec 2026 23:36:00 +0900"
     },
     {
-      "url": "https://www.vegannews.co.kr/news/article.html?no=423799",
-      "title": "엘앤에프 , 해외 전환사채 2억달러 발행 완료",
-      "date": "Thu, 17 Dec 2026 03:46:00 +0900"
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364640",
+      "title": "삼성화재, 불법사금융 근절 위한 '사람 살리는 금융' 캠페인 동참",
+      "date": "Thu, 17 Dec 2026 23:12:00 +0900"
     },
     {
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97907",
-      "title": "불법사금융 근절·금융취약계층 보호 연대 확산…삼성화재, '사람 살리...",
-      "date": "Thu, 17 Dec 2026 07:22:00 +0900"
-    },
-    {
-      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315493",
-      "title": "[ 포스코 인사의 조건] ①정권 교체기마다 '외풍 논란'…회추위 선택은",
-      "date": "Thu, 17 Dec 2026 07:00:00 +0900"
-    },
-    {
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248483",
-      "title": "[안전상황실·17일] 남양주 건설현장서 파이프 떨어져 노동자 사망",
-      "date": "Thu, 17 Dec 2026 06:50:00 +0900"
-    },
-    {
-      "url": "https://www.sidae.com/article/2026121612514347232",
-      "title": "\"로봇, 재주보다 현장 견뎌야\" 박재우 포스코 기술투자 리더",
-      "date": "Thu, 17 Dec 2026 05:20:00 +0900"
-    },
-    {
-      "url": "https://www.ajunews.com/view/20261217033416659",
-      "title": "포항 시, LFP 배터리 재활용 실증센터 착공…연 600t 처리 기반 구축",
-      "date": "Thu, 17 Dec 2026 05:02:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784400",
-      "title": "\"美 뉴욕·뉴저지 외식시장 공략\"… 경북 가공 식품 수출 시동",
-      "date": "Wed, 16 Dec 2026 23:44:00 +0900"
-    },
-    {
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/16/2026121650410.html",
-      "title": "경북 도, 미국 외식시장 겨냥…‘ 가공 식품 수출’ 판로 다변화",
-      "date": "Wed, 16 Dec 2026 23:08:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XQ1A3RGxIUUxXQ0JQTlFRcG55T29kQ09wQnhRQ25obUlkNnRHbXd2bFVyenlEUVBnUkZBUFQzUmNxMzR1TnhzS0hEMDl0R0dKZjF5YnlncWdxdGpsbS1qYTVjODc2U2s?oc=5",
+      "title": "ISU Petasys Loses Lawsuit Over Failed JEIO Acquisition - www.thelec.net",
+      "date": "Thu, 17 Dec 2026 22:50:56 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-12-10": 4,
     "2026-12-11": 11,
     "2026-12-12": 3,
     "2026-12-13": 8,
     "2026-12-14": 10,
     "2026-12-15": 11,
     "2026-12-16": 10,
-    "2026-12-17": 10
+    "2026-12-17": 10,
+    "2026-12-18": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
