@@ -1,15 +1,5 @@
 {
   "sent": {
-    "https://www.news2day.co.kr/article/20261203500285": "2026-12-03T16:09:06.244476+09:00",
-    "http://www.newsprime.co.kr/news/article.html?no=757713": "2026-12-03T16:09:06.244476+09:00",
-    "https://www.etoday.co.kr/news/view/2656574": "2026-12-03T16:09:06.244476+09:00",
-    "https://www.kmib.co.kr/article/20261203501181": "2026-12-03T16:09:06.244476+09:00",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ic0NXTE9NT081dkZCLWxCR0dlYS1KNktGTENSYjdIdXFWWmRKUktONjgwN1A3T2s2U21uZFluQVc0eWk4eGpIS0dfR2xNT1pOaGpzeVU2alFWUQ?oc=5": "2026-12-03T16:09:06.244476+09:00",
-    "https://www.kbsm.net/news/view.php?idx=544542": "2026-12-03T16:09:06.244476+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=732226": "2026-12-03T16:09:06.244476+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3771420": "2026-12-03T16:09:06.244476+09:00",
-    "https://www.hankyung.com/article/202612037639h": "2026-12-03T16:09:06.244476+09:00",
-    "https://www.imaeil.com/page/view/2026120309282904859": "2026-12-03T16:09:06.244476+09:00",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453636": "2026-12-03T17:09:17.320753+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093014": "2026-12-03T17:09:17.320753+09:00",
     "https://www.mk.co.kr/article/12225328": "2026-12-03T17:09:17.320753+09:00",
@@ -822,19 +812,19 @@
     "http://www.areyou.co.kr/news/articleView.html?idxno=100332": "2026-12-17T16:09:40.879241+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=734303": "2026-12-17T16:09:40.879241+09:00",
     "http://www.paxetv.com/news/articleView.html?idxno=289706": "2026-12-17T16:09:40.879241+09:00",
-    "https://www.newsis.com/view/NISX20261217_0003913494": "2026-12-17T16:09:40.879241+09:00"
+    "https://www.newsis.com/view/NISX20261217_0003913494": "2026-12-17T16:09:40.879241+09:00",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751019": "2026-12-17T17:04:19.114988+09:00",
+    "https://futurechosun.com/?p=169925": "2026-12-17T17:04:19.114988+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568699": "2026-12-17T17:04:19.114988+09:00",
+    "https://www.viva100.com/article/20261217501297": "2026-12-17T17:04:19.114988+09:00",
+    "https://www.ziksir.com/news/articleView.html?idxno=157377": "2026-12-17T17:04:19.114988+09:00",
+    "https://www.greened.kr/news/articleView.html?idxno=357854": "2026-12-17T17:04:19.114988+09:00",
+    "https://www.thelec.kr/news/articleView.html?idxno=66997": "2026-12-17T17:04:19.114988+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568694": "2026-12-17T17:04:19.114988+09:00",
+    "https://www.dkilbo.com/news/articleView.html?idxno=564964": "2026-12-17T17:04:19.114988+09:00",
+    "http://www.paxetv.com/news/articleView.html?idxno=289714": "2026-12-17T17:04:19.114988+09:00"
   },
   "titles": {
-    "3703122fad5bf3fef5eb20e92de030941dc2b3202b7e6aca4879ed9017b78652": "2026-12-03T16:09:06.244476+09:00",
-    "7f62157375f174f18b8446a75aa442a32290cad76516c95fce4e325e5fc083aa": "2026-12-03T16:09:06.244476+09:00",
-    "2fbbfae6640d6cc60c3f7e5aaf4784f8afe5a0faa239ae12f371820c54dcf81a": "2026-12-03T16:09:06.244476+09:00",
-    "44da9435871c613654319d924edfa6bded1fe507c50cdf4d441f68609244c7da": "2026-12-03T16:09:06.244476+09:00",
-    "f58952115326d77cd6c5ae533b86d8eaa751387ff598389f68ab0bbf26c35e5c": "2026-12-03T16:09:06.244476+09:00",
-    "06d163e96460217ec9020773de5f0270fe11b1891e692da8e5359ede31fb1cd3": "2026-12-03T16:09:06.244476+09:00",
-    "b5e13aea3053514f7b159d63a665582392fb0280468221227d4aef357e8766fd": "2026-12-03T16:09:06.244476+09:00",
-    "7d5065fcdb37911e117e1b3bef3cee5dc2e72b147d0e5aa990cdcd2b4648278e": "2026-12-03T16:09:06.244476+09:00",
-    "35cdb57ef089261467e5091057edd072a83ea047244231e543cacd68750088af": "2026-12-03T16:09:06.244476+09:00",
-    "c7bc6c5f8fbed6b2c6dc2b5762a31306066fd5b32dc6c620f1e3aebd4a1579bb": "2026-12-03T16:09:06.244476+09:00",
     "0dc43e9b39eed9a166a998d1e4ed075a9dde0b7518a343a979559443d59eed1a": "2026-12-03T17:09:17.320753+09:00",
     "29a3ccb1622134421dc05ec5e58c0313d018174f245c3c089495f98c3c8c1623": "2026-12-03T17:09:17.320753+09:00",
     "28a0dd7aaf63469f028c87273c09c6a639ca7b13f95fe7f8dadb27df583cdebe": "2026-12-03T17:09:17.320753+09:00",
@@ -1647,9 +1637,98 @@
     "8d224d084fdbd78508f4036ec65465fcb1d357044210bba3885de283cb612514": "2026-12-17T16:09:40.879241+09:00",
     "a523b9165bdf5555bdea76f6ede6c5981290023ed288a5a38b3da352b761f67d": "2026-12-17T16:09:40.879241+09:00",
     "40b6cb4f251df7a4439f0247d9d4b2226db7af6680b9ac39be55157bfb745020": "2026-12-17T16:09:40.879241+09:00",
-    "97d62fb472765ebcb432bad4a0973eecc8407deb1571e3ed0197b8dd1a291584": "2026-12-17T16:09:40.879241+09:00"
+    "97d62fb472765ebcb432bad4a0973eecc8407deb1571e3ed0197b8dd1a291584": "2026-12-17T16:09:40.879241+09:00",
+    "81bc707f978a18c0c40418af7630a3c02f3dcdce33e273a2bef5b9b1ec2bdbb3": "2026-12-17T17:04:19.114988+09:00",
+    "a11ff3ac99e3cb9700bd0f8f222a12a2b6248479f39dab82275885fefb6ca915": "2026-12-17T17:04:19.114988+09:00",
+    "539dbd92f1397d14f4ae921e31f27568563a55688eecef0f92d7f7790ab3d3d5": "2026-12-17T17:04:19.114988+09:00",
+    "b6b695f7bde653d93c1cf25ce5b6299794805b521baa4ce7ca224820ad32487e": "2026-12-17T17:04:19.114988+09:00",
+    "a8209752396832dd8c7fbb88ddc2945410178515d083a3ff244e4b6f9a5b55cf": "2026-12-17T17:04:19.114988+09:00",
+    "4c8e3138f2d6910d9da7065f8a23c7f0009b96753619221e21d340fd4930476c": "2026-12-17T17:04:19.114988+09:00",
+    "d9da7d6d582be0fab5ac6fbc1d0fcb0b165b28acef9263c13e7a35a2265c79a0": "2026-12-17T17:04:19.114988+09:00",
+    "2b3ee219d1637638471945bd85fb3296cf6bff5f932748f0dfc7bf2028470dbc": "2026-12-17T17:04:19.114988+09:00",
+    "dd3b6a35f684429a8eb3a34547a87b6bae71089f5d347e54df14f55581de5e31": "2026-12-17T17:04:19.114988+09:00",
+    "3d842e0ef88017dfed1ee703236dad48925abf0b996fba26312e3e6d43fdb77c": "2026-12-17T17:04:19.114988+09:00"
   },
-  "pending": {},
+  "pending": {
+    "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92391": {
+      "title": "[금융 브리핑] 현대해상·삼성화재·농협손해보험·손해보험협회",
+      "summary": "한편, 이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 이번 캠페인에 참여했다. 다음 참여자로는 홍원학 삼성생명 사장을 지목하며 '사람 살리는 금융'의 가치가 금융권 전반으로...",
+      "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92391",
+      "date": "Thu, 17 Dec 2026 16:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.sisacast.kr/news/articleView.html?idxno=103281": {
+      "title": "삼성화재, '사람 살리는 금융' 릴레이 캠페인 참여...금융권 전반 확산...",
+      "summary": "한편, 이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 이번 캠페인에 참여했다. 다음 참여자로는 홍원학 삼성생명 사장을 지목하며 '사람 살리는 금융'의 가치가 금융권 전반으로 확산되기를...",
+      "url": "http://www.sisacast.kr/news/articleView.html?idxno=103281",
+      "date": "Thu, 17 Dec 2026 16:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.yna.co.kr/view/AKR20261217152600053?input=1195m": {
+      "title": "[ 경북 소식] 국민체육센터 3곳 건립 …생활체육시설 25곳 개보수",
+      "summary": "▲ 국민체육센터 3곳 건립 …생활체육시설 25곳 개보수 = 경북 도는 문화체육관광부의 '2027년 생활체육시설 확충지원' 공모에서 28개 사업이 선정돼 국비 217억원을 확보했다고 17일 밝혔다. 선정된 사업은 국민체육센터...",
+      "url": "https://www.yna.co.kr/view/AKR20261217152600053?input=1195m",
+      "date": "Thu, 17 Dec 2026 16:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094673": {
+      "title": "안동시, 4개 기업과 4539억 원 투자협약…바이오생명 국가산단 예타 통...",
+      "summary": "포스트 APEC 경북 투자포럼과 연계한 중국 4개 도시 한중 산업협력 포럼, 미래 전략산업 혁신 투자포럼, 주한... 5%를 적용해 154개 기업에 융자를 추천했으며, 강소기업·에이스기업 육성과 물류비 및 화재 보험료 지원 등을...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094673",
+      "date": "Thu, 17 Dec 2026 16:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.cstimes.com/news/articleView.html?idxno=732407": {
+      "title": "제이오, 이수페타시스 매각 무산 소송 1심 승소",
+      "summary": "컨슈머타임스=김지훈 기자 | 제이오(대표이사 강득주)가 이수페타시스 와 지난해 인수 계약 무산 이후 관련한 소송을 진행중인 가운데 1심 판결에서 법원이 제이오 측의 손을 들어줬다. 17일 관련업계에 따르면...",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=732407",
+      "date": "Thu, 17 Dec 2026 16:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.businessplus.kr/news/articleView.html?idxno=121636": {
+      "title": "[뉴스+]장인화 연임도전… 포스코 의 투자 시계는 3년보다 길다",
+      "summary": "장인화 포스코 그룹 회장이 '2026 CEO공감토크'에서 임직원들과 함께 의견을 나누고 있다. /사진= 포스코 포스코 그룹이 차기 회장 선임 절차에 돌입한 가운데 장인화 현 회장의 연임 여부에 재계의 관심이 쏠린다. 철강과...",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121636",
+      "date": "Thu, 17 Dec 2026 16:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    }
+  },
   "ai": {
     "2026-12-10": 5,
     "2026-12-11": 15,
@@ -1658,179 +1737,10 @@
     "2026-12-14": 16,
     "2026-12-15": 16,
     "2026-12-16": 18,
-    "2026-12-17": 6
+    "2026-12-17": 9
   },
   "cursor": 0,
   "archive": {
-    "https://www.viva100.com/article/20261215501211": {
-      "title": "경북 경주시, 중수로해체연구소ㆍ로봇실증센터 착공",
-      "summary": "원전 해체 로봇의 성능을 검증할 로봇실증센터도 건립 에 들어간다. 경북 경주시는 오는 17일 양남면 나산리에서 ‘중수로해체연구소 개소 및 로봇실증센터 착공식’을 개최한다. 중수로해체연구소는 정부와 경북 도...",
-      "url": "https://www.viva100.com/article/20261215501211",
-      "date": "Tue, 15 Dec 2026 16:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.sisafocus.co.kr/news/articleView.html?idxno=369015": {
-      "title": "경주 중수로해체연구소 17일 개소…로봇실증센터 착공",
-      "summary": "원전 해체 로봇의 성능을 검증할 로봇실증센터도 건립 에 착수한다. 경주시는 오는 17일 양남면 나산리에서 중수로해체연구소 개소식과 로봇실증센터 착공식을 개최한다고 15일 밝혔다. 중수로해체연구소는 정부와 경북 ...",
-      "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369015",
-      "date": "Tue, 15 Dec 2026 16:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.viva100.com/article/20261215501237": {
-      "title": "군위군 재정 5000억 돌파, 지역 경제에 미칠 영향은?",
-      "summary": "대구 군위군의회가 2027년도 본예산을 5005억 원으로 확정하며 군위군 재정이 사상 처음으로 5000억 원을... 신규 공공시설물 건립 시에는 조성 단계의 투자비뿐 아니라 향후 운영비와 유지관리비까지 종합적으로 고려해...",
-      "url": "https://www.viva100.com/article/20261215501237",
-      "date": "Tue, 15 Dec 2026 17:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454509": {
-      "title": "엘앤에프 줄어든 자금여력에 LFP 투자방식 바뀌나, 허제홍 자회사 독자...",
-      "summary": "15일 엘앤에프 안팎의 취재를 종합하면 엘앤에프가 최근 대규모 자금을 조달하고 있지만, LFP 양극재... 엘앤에프의 자금 여력이 감소했지만, LFP 양극재 수주 가 이어지면서 추가 증설의 필요성은 커지고 있다....",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454509",
-      "date": "Tue, 15 Dec 2026 16:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.yonhapnewstv.co.kr/news/AKR20261215165230DJw": {
-      "title": "종부세 줄이려 친인척에게 아파트 명의신탁 꼼수…법인대표 등 적발",
-      "summary": "대구 성서경찰서는 종합부동산세를 줄이려고 법인 소유 부동산 명의를 친인척에게 신탁한 혐의 로 법인 대표 40대 A씨 등 2명을 불구속 송치했다고 오늘(15일) 밝혔습니다. A씨는 2022년 5월쯤 자신이 대표로 있는 법인 소유...",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261215165230DJw",
-      "date": "Tue, 15 Dec 2026 16:53:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kpinews.kr/newsView/1065594686365608": {
-      "title": "한층 세진 재건축 담합 조사…건설사 '수주 취소' 첫 타깃 될까 초긴장",
-      "summary": "2005~2012년 한국가스공사 가 발주한 액화천연가스(LNG) 저장탱크 건설공사 12건(총 계약금액 3조2269억원·부가세 제외) 입찰 담합이 적발됐다. 당시 공정위는 13개 건설사에 시정명령과 총 3516억원의 과징금을 부과하고...",
-      "url": "https://www.kpinews.kr/newsView/1065594686365608",
-      "date": "Tue, 15 Dec 2026 16:51:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.donga.com/news/Economy/article/all/20261215/135204031/1": {
-      "title": "포스코 장인화 회장 연임 도전…변수는 중대재해 사고",
-      "summary": "포스코 그룹이 차기 회장 선임 절차를 시작한다. 업계에선 내년 3월 임기 만료를 앞둔 장인화 회장의 연임 가능성에 무게를 두고 있으나 지난해부터 잇따랐던 중대재해는 변수로 꼽힌다. 포스코 홀딩스는 16일 임시이사회를...",
-      "url": "https://www.donga.com/news/Economy/article/all/20261215/135204031/1",
-      "date": "Tue, 15 Dec 2026 16:43:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.pointe.co.kr/news/articleView.html?idxno=89369": {
-      "title": "'장인화 체제' 첫 시험대… 포스코 내부 '전략·현장통' 경합에 노조 평...",
-      "summary": "지난 13일 재계에 따르면 포스코홀딩스 는 오는 16일 임시이사회를 열고 독립이사 7명으로 구성되는 회장후보추천위원회(회추위) 가동을 의결한다. 장인화 회장의 임기 만료 시점인 내년 3월을 석 달 앞두고 본격적인 승계...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89369",
-      "date": "Tue, 15 Dec 2026 16:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.inews24.com/view/2037698": {
-      "title": "제논, 한국가스공사 AI 고도화 사업 23억원 수주",
-      "summary": "제논이 한국가스공사 의 '에이전틱 인공지능(AI) 기반 구축 및 생성형 AI 고도화 사업'을 추가 수주했다고 15일 밝혔다. 사업 규모는 약 23억원으로, 지난해 구축한 사내 생성형 AI 플랫폼을 업무 수행형 AI 에이전트...",
-      "url": "http://www.inews24.com/view/2037698",
-      "date": "Tue, 15 Dec 2026 16:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://zdnet.co.kr/view/?no=20261215100426": {
-      "title": "[ZD SW 투데이] 제논, 한국가스공사 23억원 규모 AI 고도화 사업 수주",
-      "summary": "[편집자주] ◆제논, 한국가스공사 23억원 규모 AI 고도화 사업 수주 제논이 한국가스공사 의 약 23억원 규모 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 수주하고 이달부터 사업에 착수한다. 지난해 수주한 사내...",
-      "url": "https://zdnet.co.kr/view/?no=20261215100426",
-      "date": "Tue, 15 Dec 2026 16:29:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ddaily.co.kr/page/view/2026121516172007619": {
-      "title": "제논, 한국가스공사 23억원 규모 AI 후속사업 수주",
-      "summary": "제논이 한국가스공사 의 약 23억원 규모 ‘에이전틱 인공지능(AI) 기반 구축 및 생성형 AI 고도화 사업’을 수주했다고 15일 밝혔다. 사내 자료를 검색하고 질문에 답하던 기존 인공지능(AI) 시스템에 업무를 계획하고...",
-      "url": "https://www.ddaily.co.kr/page/view/2026121516172007619",
-      "date": "Tue, 15 Dec 2026 16:23:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.aitimes.com/news/articleView.html?idxno=218476": {
-      "title": "제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주",
-      "summary": "제논(대표 고석태)은 한국가스공사 의 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 추가로 수주했다고 15일 밝혔다. 약 23억원 규모의 이번 사업은 제논이 지난해 수주한 한국가스공사 '사내 전용 생성형 AI...",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218476",
-      "date": "Tue, 15 Dec 2026 16:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVbkFxVTVCZFgyNG40R3l6ZGRvLU01VkNpUG1ROFRsdUtSRDZvNTNoeF9vWGdBMG5UZXJQcUpkNHYzWjgyRk5McXJiSkdkd0xieHBIRWNRZXFtNHM0SVRMbFMxalBGZUl2cXRB?oc=5": {
-      "title": "경주 중수로해체연구소 착공 3년만에 17일 개소 - 프레시안",
-      "summary": "경주 중수로해체연구소 착공 3년만에 17일 개소 프레시안",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVbkFxVTVCZFgyNG40R3l6ZGRvLU01VkNpUG1ROFRsdUtSRDZvNTNoeF9vWGdBMG5UZXJQcUpkNHYzWjgyRk5McXJiSkdkd0xieHBIRWNRZXFtNHM0SVRMbFMxalBGZUl2cXRB?oc=5",
-      "date": "Tue, 15 Dec 2026 07:51:12 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.dkilbo.com/news/articleView.html?idxno=564574": {
       "title": "대구 남구 소방 공백 우려…\"남부소방서 신설·부지 확보 서둘러야\"",
       "summary": "▲ 권오섭 의원 대구 시의회 권오섭(남구1) 의원이 대구 남구 지역의 소방력 공백 문제를 짚으며 남부소방서 신설을 위한 건립 부지 확보에 시가 적극적으로 나설 것을 주문했다. 권 의원은 15일 서면 시정질문을 통해 인구...",
@@ -5070,6 +4980,279 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 18
+    },
+    "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92391": {
+      "title": "[금융 브리핑] 현대해상·삼성화재·농협손해보험·손해보험협회",
+      "summary": "한편, 이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 이번 캠페인에 참여했다. 다음 참여자로는 홍원학 삼성생명 사장을 지목하며 '사람 살리는 금융'의 가치가 금융권 전반으로...",
+      "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92391",
+      "date": "Thu, 17 Dec 2026 16:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.sisacast.kr/news/articleView.html?idxno=103281": {
+      "title": "삼성화재, '사람 살리는 금융' 릴레이 캠페인 참여...금융권 전반 확산...",
+      "summary": "한편, 이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 이번 캠페인에 참여했다. 다음 참여자로는 홍원학 삼성생명 사장을 지목하며 '사람 살리는 금융'의 가치가 금융권 전반으로 확산되기를...",
+      "url": "http://www.sisacast.kr/news/articleView.html?idxno=103281",
+      "date": "Thu, 17 Dec 2026 16:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.viva100.com/article/20261217501297": {
+      "title": "경북 칠곡군-쿠팡풀필먼트서비스, MOU 체결",
+      "summary": "경북 칠곡군은 17일 쿠팡풀필먼트서비스(CFS)와 지역고용 활성화 및 지역인재 양성을 위한 ‘지역산업 맞춤형 일자리창출 업무협약’을 체결했다. 협약에 따라 양측은 △칠곡군 지역주민 우선채용 △취업박람회 장소 지원...",
+      "url": "https://www.viva100.com/article/20261217501297",
+      "date": "Thu, 17 Dec 2026 16:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568699": {
+      "title": "대구 군위소방서 신설 본격화…2031년 5월 개서 목표",
+      "summary": "지난해 6월 건립 기본계획을 세운 후 같은 해 12월 대구 소방본부와 군위군이 업무협약을 체결했다. 이후 이달까지 행정절차가 진행 중이다. 대구 소방본부는 내년 1월부터 오는 2028년 12월까지 설계에 돌입할 계획이다....",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568699",
+      "date": "Thu, 17 Dec 2026 16:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=734322": {
+      "title": "경주, 원전 해체산업 거점 구축…연구소 개소·로봇센터 착공",
+      "summary": "실증시설 건립 도 본격화되면서 경주가 원전 해체산업의 중심지로 도약할지 주목된다. 경주시는 17일 양남면... 최영숙 경북 도 환동해지역본부장, 임활 경주시의회 의장, 이승재 한국에너지기술평가원장 등 에너지...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734322",
+      "date": "Thu, 17 Dec 2026 16:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.imaeil.com/page/view/2026121714280938032": {
+      "title": "올해 포항 10대 뉴스 1위 '인공지능 데이터센터 착공'",
+      "summary": "경북 포항 시민 4천여 명이 올해 가장 주목한 시정 소식으로 '글로벌 인공지능(AI) 데이터센터 착공'을 꼽았다.... 특급호텔 건립 추진은 체류형 해양관광도시 조성에 속도를 붙였다. 2028년 아시아·태평양 도시서미트...",
+      "url": "https://www.imaeil.com/page/view/2026121714280938032",
+      "date": "Thu, 17 Dec 2026 16:35:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.cnbnews.com/news/articleView.html?idxno=1028975": {
+      "title": "포항시 10대 뉴스 발표···AI 데이터센터 착공 '최대 관심'",
+      "summary": "경북 포항시가 올해 시민들의 관심을 가장 많이 받은 '2026년 포항시정 10대 뉴스'를 17일 발표했다. 시는... 특급호텔 건립 추진 ▲유네스코 미식 분야 국내 추천도시 선정과 푸드테크 연구지원센터 준공이 포함됐다....",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028975",
+      "date": "Thu, 17 Dec 2026 16:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.yna.co.kr/view/AKR20261217152600053?input=1195m": {
+      "title": "[ 경북 소식] 국민체육센터 3곳 건립 …생활체육시설 25곳 개보수",
+      "summary": "▲ 국민체육센터 3곳 건립 …생활체육시설 25곳 개보수 = 경북 도는 문화체육관광부의 '2027년 생활체육시설 확충지원' 공모에서 28개 사업이 선정돼 국비 217억원을 확보했다고 17일 밝혔다. 선정된 사업은 국민체육센터...",
+      "url": "https://www.yna.co.kr/view/AKR20261217152600053?input=1195m",
+      "date": "Thu, 17 Dec 2026 16:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094673": {
+      "title": "안동시, 4개 기업과 4539억 원 투자협약…바이오생명 국가산단 예타 통...",
+      "summary": "포스트 APEC 경북 투자포럼과 연계한 중국 4개 도시 한중 산업협력 포럼, 미래 전략산업 혁신 투자포럼, 주한... 5%를 적용해 154개 기업에 융자를 추천했으며, 강소기업·에이스기업 육성과 물류비 및 화재 보험료 지원 등을...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094673",
+      "date": "Thu, 17 Dec 2026 16:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.sisafocus.co.kr/news/articleView.html?idxno=369155": {
+      "title": "경주 중수로해체연구소 개소… 원전 로봇실증센터 착공",
+      "summary": "사진/경주시 경북 경주에 국내 유일의 중수로 해체기술 연구·실증시설이 문을 열고 원전 해체 로봇의 성능을 검증할 로봇실증센터 건립 도 시작됐다. 경주시는 17일 양남면 나산리 중수로해체연구소 목업시험동에서...",
+      "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369155",
+      "date": "Thu, 17 Dec 2026 16:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.breaknews.com/1261250": {
+      "title": "경주 중수로해체연구소 문 열어…원전 해체 로봇실증센터도 착공",
+      "summary": "원전 해체 과정에 활용될 로봇과 장비의 성능을 검증하는 실증센터 건립 도... and demonstration in nuclear decommissioning technology.\" 원본 기사 보기:브레이크뉴스 대구 경북",
+      "url": "http://www.breaknews.com/1261250",
+      "date": "Thu, 17 Dec 2026 16:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568694": {
+      "title": "정비공사 안전조치 의무 소홀로 근로자 숨져…건설사 대표, 현장소장 징...",
+      "summary": "대구 지법 형사11단독(전명환 판사)은 업무상 과실치사, 중대재해 처벌 등에 관한 법률 위반(산업 재해 치사) 등 혐의로 기소된 경북 칠곡군 소재 건설업체 대표이사 60대 A씨에게 징역 1년 2개월을 선고했다고 17일 밝혔다....",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568694",
+      "date": "Thu, 17 Dec 2026 16:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.dkilbo.com/news/articleView.html?idxno=564964": {
+      "title": "예천소방서, 산림인접마을에 공동소화기함 기증하며 화재 예방 강화",
+      "summary": "이날 행사에는 김재환 경북 도의원, 안영호 예천소방서장, 김상영 소방안전협의회장과 소방 관계자, 지역 주민 등 80여 명이 참석해 지역 화재 안전 환경 조성에 뜻을 모았다. 이번 사업은 겨울철 화재 예방 특수시책으로...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564964",
+      "date": "Thu, 17 Dec 2026 16:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.ziksir.com/news/articleView.html?idxno=157377": {
+      "title": "[현장 직썰] 신안 비금도 수상태양광 논란··· 대동 염전 주민 \"위법 인...",
+      "summary": "비금 대동 염전조합원과 지역민 100여명은 16일 신안군청앞에 모여 '신안군은 위법한 인허가를 규명하고 대동 염전 저수지 수상태양광 발전사업의 공사를 즉각 중지시키라'는 제하 성명서를 발표하고 있다. [윤시현 기자]...",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=157377",
+      "date": "Thu, 17 Dec 2026 16:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.greened.kr/news/articleView.html?idxno=357854": {
+      "title": "드림 씨아이에스 , 신규 수주 23.1% 감소…잔고도 3개월 새 5.2%↓",
+      "summary": "드림 씨아이에스 매출과 신규 수주 비교. 지난해와 달리 올해 1~9월 신규 수주는 447억원으로 매출 549억원에... 드림 씨아이에스 의 수주잔고가 감소하고, 신규 수주는 매출에 미치지 못한 것으로 나타났다. 17일 업계와...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357854",
+      "date": "Thu, 17 Dec 2026 16:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 씨아이에스",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "http://www.paxetv.com/news/articleView.html?idxno=289714": {
+      "title": "최상운의 에코프로 \"연구 성과 수주로 잇는다\"…내년 5대 사업화 기술 ...",
+      "summary": "에코프로 임직원들이 에코프로 포항 캠퍼스에서 열린 R&D 보고·토론회에서 내년 R&D 방향을 구체화하고 있다.... 에코프로는 기술별 전담팀을 꾸려 계열사 간 공동 개발을 추진하고, 부족한 기술은 인수합병 등으로 확보할...",
+      "url": "http://www.paxetv.com/news/articleView.html?idxno=289714",
+      "date": "Thu, 17 Dec 2026 16:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.thelec.kr/news/articleView.html?idxno=66997": {
+      "title": "이수페타시스 , 제이오 인수 무산 소송 1심 패소…\"계약금 158억 반환 의...",
+      "summary": "이수페타시스 가 제이오 인수 무산에 따른 계약금 반환 관련 소송에서 1심 패소했다. 법원은 강득주 제이오 대표가 이수페타시스 에 계약금 158억원을 반환할 의무가 없다고 판단했다. 지난해 1월 이수페타시스 가 제이오...",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66997",
+      "date": "Thu, 17 Dec 2026 16:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.cstimes.com/news/articleView.html?idxno=732407": {
+      "title": "제이오, 이수페타시스 매각 무산 소송 1심 승소",
+      "summary": "컨슈머타임스=김지훈 기자 | 제이오(대표이사 강득주)가 이수페타시스 와 지난해 인수 계약 무산 이후 관련한 소송을 진행중인 가운데 1심 판결에서 법원이 제이오 측의 손을 들어줬다. 17일 관련업계에 따르면...",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=732407",
+      "date": "Thu, 17 Dec 2026 16:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751019": {
+      "title": "포스코 홀딩스, 차기 회장 선임 돌입···철강·이차전지 투자전략 연속...",
+      "summary": "포스코 홀딩스가 차기 대표이사 회장 선임 절차에 들어가면서 그룹의 중장기 사업전략에도 관심이 쏠리고... 포스코 홀딩스는 지난 16일 임시이사회를 열고 회장후보추천위원회 운영을 의결했다. 회추위는 독립이사 7명...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751019",
+      "date": "Thu, 17 Dec 2026 16:45:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://futurechosun.com/?p=169925": {
+      "title": "포스코 홀딩스 차기 회장 선임 절차 착수...장인화 연임 도전",
+      "summary": "포스코 홀딩스가 16일 회장후보추천위원회(회추위)를 가동하며 차기 회장 선임 절차에 돌입했다. 서울 강남구 포스코 센터 전경. / 포스코 그룹 포스코 홀딩스 이사회는 16일 오후 서울 강남구 포스코 센터에서 회추위 운영...",
+      "url": "https://futurechosun.com/?p=169925",
+      "date": "Thu, 17 Dec 2026 16:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 18
+    },
+    "https://www.businessplus.kr/news/articleView.html?idxno=121636": {
+      "title": "[뉴스+]장인화 연임도전… 포스코 의 투자 시계는 3년보다 길다",
+      "summary": "장인화 포스코 그룹 회장이 '2026 CEO공감토크'에서 임직원들과 함께 의견을 나누고 있다. /사진= 포스코 포스코 그룹이 차기 회장 선임 절차에 돌입한 가운데 장인화 현 회장의 연임 여부에 재계의 관심이 쏠린다. 철강과...",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121636",
+      "date": "Thu, 17 Dec 2026 16:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5107,56 +5290,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-17",
   "sent_articles": [
-    {
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453636",
-      "title": "엘앤에프 유동성 부족에 국내외 4400억 CB 발행, 허제홍 내년 원통·LFP ...",
-      "date": "Thu, 03 Dec 2026 16:36:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093014",
-      "title": "대구 시, 지방 투자 촉진보조사업 평가 '우수'…광역시 최다 4회",
-      "date": "Thu, 03 Dec 2026 16:56:00 +0900"
-    },
-    {
-      "url": "https://www.mk.co.kr/article/12225328",
-      "title": "대구 시, 지방 투자 촉진보조사업 평가 ‘우수’…광역시 최초 4회 수상",
-      "date": "Thu, 03 Dec 2026 16:55:00 +0900"
-    },
-    {
-      "url": "http://www.queen.co.kr/news/articleView.html?idxno=467358",
-      "title": "iM뱅크 , '사랑의 급식차' 첫 공개…결식위기 아동 도시락 지원도",
-      "date": "Thu, 03 Dec 2026 16:50:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771576",
-      "title": "포항 시, 2027년 국가투자예산 1조 5,637억 확보…정부안보다 383억 늘어",
-      "date": "Thu, 03 Dec 2026 16:48:00 +0900"
-    },
-    {
-      "url": "https://www.seoul.co.kr/news/society/2026/12/03/20261203500243?wlog_tag3=naver",
-      "title": "경북 도, 지역활성화투자펀드로 1.5조원대 사업 유치…내년 ‘4대 파운드...",
-      "date": "Thu, 03 Dec 2026 16:47:00 +0900"
-    },
-    {
-      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771537",
-      "title": "생명의 씨앗, 경북 의 미래를 열다....국립의대 신설 축하 도민 보고회 개...",
-      "date": "Thu, 03 Dec 2026 16:46:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BRWlSMWVGV0FhVjBmWjhzSHdRWnFBWWstcEJhYXhCdTZpa3N6eXpfUmtUbGJmcTd2MTVvTDdFc0ZGRkdSaVQydmY1V3NJdTFBbVBXVmxaeHFHd1I2ZzlYNnhtUGZ3Zk03?oc=5",
-      "title": "iM뱅크, ‘사랑의 급식차’ 첫 공개…결식위기 아동 도시락 지원도 - Queen 이코노미퀸",
-      "date": "Thu, 03 Dec 2026 07:45:44 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ndmF6b1dLdmFWOWFHallucXJwLTk2eklsT3czM080N0hMNk5zRFJsbEF3aTRKc2hUNDRZVjFfSDRrQ1A5RTRzUjc1YVg3dUJiLWxMaEt6aWp2X0FxV19YUE5neDhvMWJiSDBPVHZn?oc=5",
-      "title": "iM뱅크, 연말 경관조명 비용으로 결식위기 아동 지원 나서 - 아시아투데이",
-      "date": "Thu, 03 Dec 2026 07:45:31 GMT"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563171",
-      "title": "iM뱅크 , 결식위기 아동에 도시락 지원…'사랑의 급식차'도 선보여",
-      "date": "Thu, 03 Dec 2026 16:40:00 +0900"
-    },
     {
       "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889484",
       "title": "영천시, '영천역 환승센터' 건립 본궤도...내년도 설계비 국비 확보",
@@ -9171,6 +9304,56 @@
       "url": "https://www.newsis.com/view/NISX20261217_0003913494",
       "title": "한국로봇융합硏 본원, 포항 펜타시티에 신규 건립 …업무 협약",
       "date": "Thu, 17 Dec 2026 15:13:00 +0900"
+    },
+    {
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751019",
+      "title": "포스코 홀딩스, 차기 회장 선임 돌입···철강·이차전지 투자전략 연속...",
+      "date": "Thu, 17 Dec 2026 16:45:00 +0900"
+    },
+    {
+      "url": "https://futurechosun.com/?p=169925",
+      "title": "포스코 홀딩스 차기 회장 선임 절차 착수...장인화 연임 도전",
+      "date": "Thu, 17 Dec 2026 16:38:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568699",
+      "title": "대구 군위소방서 신설 본격화…2031년 5월 개서 목표",
+      "date": "Thu, 17 Dec 2026 16:54:00 +0900"
+    },
+    {
+      "url": "https://www.viva100.com/article/20261217501297",
+      "title": "경북 칠곡군-쿠팡풀필먼트서비스, MOU 체결",
+      "date": "Thu, 17 Dec 2026 16:50:00 +0900"
+    },
+    {
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=157377",
+      "title": "[현장 직썰] 신안 비금도 수상태양광 논란··· 대동 염전 주민 \"위법 인...",
+      "date": "Thu, 17 Dec 2026 16:48:00 +0900"
+    },
+    {
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357854",
+      "title": "드림 씨아이에스 , 신규 수주 23.1% 감소…잔고도 3개월 새 5.2%↓",
+      "date": "Thu, 17 Dec 2026 16:48:00 +0900"
+    },
+    {
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=66997",
+      "title": "이수페타시스 , 제이오 인수 무산 소송 1심 패소…\"계약금 158억 반환 의...",
+      "date": "Thu, 17 Dec 2026 16:48:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568694",
+      "title": "정비공사 안전조치 의무 소홀로 근로자 숨져…건설사 대표, 현장소장 징...",
+      "date": "Thu, 17 Dec 2026 16:44:00 +0900"
+    },
+    {
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564964",
+      "title": "예천소방서, 산림인접마을에 공동소화기함 기증하며 화재 예방 강화",
+      "date": "Thu, 17 Dec 2026 16:40:00 +0900"
+    },
+    {
+      "url": "http://www.paxetv.com/news/articleView.html?idxno=289714",
+      "title": "최상운의 에코프로 \"연구 성과 수주로 잇는다\"…내년 5대 사업화 기술 ...",
+      "date": "Thu, 17 Dec 2026 16:30:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9253,7 +9436,7 @@
     "2026-12-14": 10,
     "2026-12-15": 11,
     "2026-12-16": 10,
-    "2026-12-17": 5
+    "2026-12-17": 6
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
