@@ -1,13 +1,5 @@
 {
   "sent": {
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091207": "2026-12-04T09:09:28.958888+09:00",
-    "http://www.newsprime.co.kr/news/article.html?no=757771": "2026-12-04T09:09:28.958888+09:00",
-    "http://www.lkp.news/news/articleView.html?idxno=86768": "2026-12-04T09:09:28.958888+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdUlSanRKNHJQYlg1cG03azZYUXZLOGxKYkFrVDhGLUNoMzRfZTZ1WmU0SjFDVmItUWdjcERaRE5aR0ZEZHhSTUsxQ2pabUxkS3FaRjFrSFBGSFIzNDhhdnc0cGlhZw?oc=5": "2026-12-04T09:09:28.958888+09:00",
-    "https://www.sidae.com/article/2026120320391334694": "2026-12-04T09:09:28.958888+09:00",
-    "https://biz.heraldcorp.com/article/10958776?ref=naver": "2026-12-04T09:09:28.958888+09:00",
-    "http://www.metroseoul.co.kr/article/20261203500585": "2026-12-04T09:09:28.958888+09:00",
-    "http://www.metroseoul.co.kr/article/20261203500577": "2026-12-04T09:09:28.958888+09:00",
     "https://www.khan.co.kr/article/202612040929001": "2026-12-04T10:22:30.114529+09:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85bG5DRXl4VG1iOVZLdFRxbTZJRDBkNS1uaGZDdnJpUmJ5cFpsejRMVm5xMEE0cHNmRHlIdGxiXzdJeHVVWTM4WE5WZi1JMHdfTkU3U3N0SmQ3QdIBX0FVX3lxTE1NOU1OUnBrV2V0MlNUazRPZ2xIUC1uYWQ2RmpFVW1INHBzOUE4NzhfaHB0UnR1aTh4OENDMjc0X0RWZ0RfRHpRUFozVUhMc3hNVHF1NFFnQ3RjVUw5X19n?oc=5": "2026-12-04T10:22:30.114529+09:00",
     "https://www.hankookilbo.com/news/article/A2026120409050003095?did=NA": "2026-12-04T10:22:30.114529+09:00",
@@ -801,17 +793,15 @@
     "https://www.fnnews.com/news/202612180732481326": "2026-12-18T09:08:32.807228+09:00",
     "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver": "2026-12-18T09:08:32.807228+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2032348": "2026-12-18T09:08:32.807228+09:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5": "2026-12-18T09:08:32.807228+09:00"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5": "2026-12-18T09:08:32.807228+09:00",
+    "https://www.etnews.com/20261218000146": "2026-12-18T10:09:13.643323+09:00",
+    "https://www.intn.co.kr/news/articleView.html?idxno=3001086": "2026-12-18T10:09:13.643323+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6391160": "2026-12-18T10:09:13.643323+09:00",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5pY29NMDBMYUdlRXI2RnBydW5jeEYxdXNHX1BHdFoxTGFXQ0o0ZEhYWjdscGpCMzJZenFIYlFxUTZzb20tWVlYZkFNUS1nbnlEQlJuWFRZMlFRODhsVVlTSk5qdUpwRkJnbzNwa29DcnBtUQ?oc=5": "2026-12-18T10:09:13.643323+09:00",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891": "2026-12-18T10:09:13.643323+09:00",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzFXZkdtZ0RFTjlQZ0U3VWp3TzdCYnltSUUzMUJYVEVwaVd3d3FKSGowUHcwZDVFb2pUNUsxSWw1VE1nMGZuNVhMMTRrZzNmX3BPMEk4V2dwQnotNngycW43SjA3R29FMFgwMnZ4WEJOMGluUklpcndMNEZRQ2JrVdIBlAFBVV95cUxQMnk4NV9pdVB4QzA1U0pnbWlMQ2VFaUFjQ1E0ZnVJUXNmR0xJNUtELXg1MGdQLS1qenF5Y0Y5aGVST1RDcVIya0FfbXJyUDA2X05CYWotMk1iZ1hrVG1xSWNSenE0S2lfRTRjeWxiN1U1ZHh5ckVBRm9jb1lJZDlKUXNWMnkyUzhrSi1CYjE3S3pscHI3?oc=5": "2026-12-18T10:09:13.643323+09:00"
   },
   "titles": {
-    "12a285642c864b25a708dd2a39d8f72a835fac407be0d5f34687fd428518fb8b": "2026-12-04T09:09:28.958888+09:00",
-    "03da007687fd622db9f57e4beee35db4fc24b3e44e9928061399633056510616": "2026-12-04T09:09:28.958888+09:00",
-    "0998c81a777a4b7008f82caf9c33b7608b1b611c39b4a591f71b0d64f1528595": "2026-12-04T09:09:28.958888+09:00",
-    "5001dbca32fc21995c4f2ef11b310e493141b2114613e5cb12a1b196d57452d1": "2026-12-04T09:09:28.958888+09:00",
-    "4c2c5e97c8db00fb206bdd55d70373f77edbff450859a00f1532d2b38383aac5": "2026-12-04T09:09:28.958888+09:00",
-    "9cb6760a54bfe599cb28dadcf9720dc446ff2d62795d01069e415129c64e1b02": "2026-12-04T09:09:28.958888+09:00",
-    "b2a2dd2e21466b8324e0860b690082c76372c8c05b666ebcb80193595076aabf": "2026-12-04T09:09:28.958888+09:00",
-    "c9236a91a9db6013327ebbe3a900a128ff7304e4a21a97d83fa2104f22857ed7": "2026-12-04T09:09:28.958888+09:00",
     "ce2a09e56d6900500a6b64dbbefa20367c0e0e59176f8b787e80108543e95ab9": "2026-12-04T10:22:30.114529+09:00",
     "9753a7f9b0e92dcca7b2ce0cb45f940ef80abc61b463ec0a17a6679880be0bfd": "2026-12-04T10:22:30.114529+09:00",
     "a7ac83f0b8297054882a4ecc11877084308d2d1a36c12ddd542e5c6e459e8505": "2026-12-04T10:22:30.114529+09:00",
@@ -1605,7 +1595,13 @@
     "30c660268829716d20f97f436290fbb7307dd840a03ed97fa0131dbc59699a20": "2026-12-18T09:08:32.807228+09:00",
     "a55e05263f17c73c8df5c6ae8b0b87dc9433209cb5a7a6379e38060567d23985": "2026-12-18T09:08:32.807228+09:00",
     "f271e5d4ea03af64f38f2727458fd29a11ff0e396b07754d0a9716012cbe8841": "2026-12-18T09:08:32.807228+09:00",
-    "20433b3a6ac76330250dce1593dcab616487efb1eac82f60b2038b10c7b9164c": "2026-12-18T09:08:32.807228+09:00"
+    "20433b3a6ac76330250dce1593dcab616487efb1eac82f60b2038b10c7b9164c": "2026-12-18T09:08:32.807228+09:00",
+    "81b007d60f2981d89b7082e7eb5d26616e19c6020a5ed648135027971d0334f3": "2026-12-18T10:09:13.643323+09:00",
+    "ec733bc92d3e53d782c803b0b3e30a6c6c254e5837fcb9011ebb88e0121885d1": "2026-12-18T10:09:13.643323+09:00",
+    "e91d4da7c95e3ded32c4ce916a9024316b156c93a240d089e7ccbbf78c441f66": "2026-12-18T10:09:13.643323+09:00",
+    "fa47edb27771b065cb1cb0ce4376c1c42d9a4787f88e8b15e7d5722a03215ab8": "2026-12-18T10:09:13.643323+09:00",
+    "75e5e8ac127b5dd228348b9b478ab0bd3be719644bd110f275990b4b7a0089ab": "2026-12-18T10:09:13.643323+09:00",
+    "5cbfd307ce95541f79d6a38367b3b98616454bdc816b9a423b55e984ce5d7f0e": "2026-12-18T10:09:13.643323+09:00"
   },
   "pending": {},
   "ai": {
@@ -1620,123 +1616,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.press9.kr/news/articleView.html?idxno=90247": {
-      "title": "DB손보, 경산시와 딥테크 스타트업 육성 MOU",
-      "summary": "DB손해보험이 경북 경산시와 지역 딥테크(첨단기술) 스타트업 육성을 위한 업무협약을 체결했다. 양측은 내년 문을 여는 경산시 창업 지원시설 '임당유니콘파크'와 DB손보의 스타트업 투자·육성 프로그램을 연계한다....",
-      "url": "https://www.press9.kr/news/articleView.html?idxno=90247",
-      "date": "Wed, 16 Dec 2026 09:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.tf.co.kr/read/national/2401570.htm": {
-      "title": "안동·예천·봉화서 잇단 사고 …광산 낙반·작업장 추락 ·교통 사고",
-      "summary": "안동 광산 갱도 낙반으로 60대 작업자 중상…예천 3m 추락 ·봉화 차량 충돌로 3명 경상 경북 북부지역에서 광산 낙반 사고 와 작업장 추락사고 , 차량 충돌 사고 가 잇따라 발생해 모두 5명이 다쳤다. 16일 소방당국 등에...",
-      "url": "https://news.tf.co.kr/read/national/2401570.htm",
-      "date": "Wed, 16 Dec 2026 09:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.the-today.com/news/articleView.html?idxno=95199": {
-      "title": "장인화 연임 앞둔 포스코 ···실적 반등에도 안전·노사·지배구조 '삼...",
-      "summary": "장인화 포스코 그룹 회장의 연임 전선이 '5부 능선'을 넘은 가운데, 경영 성과와 조직 관리 능력을 동시에... 16일 재계에 따르면 포스코 홀딩스는 이날 임시이사회를 열고 독립이사 7명으로 구성된 회장후보추천위원회...",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95199",
-      "date": "Wed, 16 Dec 2026 09:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.yna.co.kr/view/AKR20261216057100008?input=1195m": {
-      "title": "[특징주] 건설주, 공정위 담합·리베이트 의혹 조사에 약세",
-      "summary": "공정위는 지난 14일 현대건설, 아이파크현대산업개발, 현대엔지니어링, GS건설, 롯데건설, 포스코 이앤씨, 대우건설, 코오롱글로벌, DL이앤씨 등 9곳 본사에 입찰 담합과 리베이트 의혹을 조사하기 위한 조사관을...",
-      "url": "https://www.yna.co.kr/view/AKR20261216057100008?input=1195m",
-      "date": "Wed, 16 Dec 2026 09:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.upkoreanews.kr/news/articleView.html?idxno=101695": {
-      "title": "포스코 장인화 연임가도, 설비 투자는 줄이고 경영진 보상만 챙겼나…포...",
-      "summary": "포스코 홀딩스가 현직 회장의 연임 우선심사제를 폐지하고 독립이사 중심의 상설 경영승계 시스템을 도입한 이후 처음으로 현직 회장의 연임 여부를 검증하는 절차를 앞두고 있다. 장인화 포스코 그룹 회장의 임기 만료...",
-      "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101695",
-      "date": "Wed, 16 Dec 2026 09:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.press9.kr/news/articleView.html?idxno=90251": {
-      "title": "포스코 차기 회장 선임…장인화 연임 기로",
-      "summary": "재계에 따르면 포스코홀딩스 는 16일 임시이사회를 열고 회장후보추천위원회(회추위) 가동을 의결할 예정이다. 2024년 3월 취임한 장 회장의 임기가 내년 3월 만료되는 데 따른 것이다. 회추위는 독립이사 7명 전원으로...",
-      "url": "https://www.press9.kr/news/articleView.html?idxno=90251",
-      "date": "Wed, 16 Dec 2026 09:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.kbmaeil.com/article/20261216500113": {
-      "title": "2246억 투입 포항 포엑스 준공 6개월 순연…시 “8월 개관 차질 없어”",
-      "summary": "포항 국제전시컨벤션센터(포엑스) 건립 공사의 행정 고시상 준공예정일이 당초 올해 연말에서 내년 6월 말로 늦춰졌다. 포항 시는 16일 ‘ 포항 도시계획시설(문화시설: 포항 국제전시컨벤션센터) 사업 실시계획(변경)...",
-      "url": "https://www.kbmaeil.com/article/20261216500113",
-      "date": "Wed, 16 Dec 2026 09:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJUnluNm5IazN0QXpaY080djltcHdnQzhGbWFkWlg5eHlTMEVwZDlpSExBbDJ5VG5JUjA2V1lqQjNpTnBzWlZZUzA4cmZSLUJCek1WMlhoX2hlbTlnSUozTldKUENKOXluaVZmWDdiRQ?oc=5": {
-      "title": "경북 경제혁신 500일…1조5453억 투자사업 확보·첨단산업 기반 확대 - 경북일보",
-      "summary": "경북 경제혁신 500일…1조5453억 투자사업 확보·첨단산업 기반 확대 경북일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJUnluNm5IazN0QXpaY080djltcHdnQzhGbWFkWlg5eHlTMEVwZDlpSExBbDJ5VG5JUjA2V1lqQjNpTnBzWlZZUzA4cmZSLUJCek1WMlhoX2hlbTlnSUozTldKUENKOXluaVZmWDdiRQ?oc=5",
-      "date": "Wed, 16 Dec 2026 00:41:43 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Y3RUbElKRzZraml3RkdpVWFhY2RwSm5xbEJjZm5pN2NlVUwyUmY2WXFXZG1KSkZpVXVKQTNSazYwQW5fdzFPSFozTGNTTjlrUmdMQW1Md2RVdjRiT1FhUmJUZDA3MDQ?oc=5": {
-      "title": "구미시, 경제자유구역 지정에 승부수... 삼성 19조 투자와 연계해 글로벌 투자도시 도약하나 - 경상투데이",
-      "summary": "구미시, 경제자유구역 지정에 승부수... 삼성 19조 투자와 연계해 글로벌 투자도시 도약하나 경상투데이",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Y3RUbElKRzZraml3RkdpVWFhY2RwSm5xbEJjZm5pN2NlVUwyUmY2WXFXZG1KSkZpVXVKQTNSazYwQW5fdzFPSFozTGNTTjlrUmdMQW1Md2RVdjRiT1FhUmJUZDA3MDQ?oc=5",
-      "date": "Wed, 16 Dec 2026 00:51:33 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.queen.co.kr/news/articleView.html?idxno=468034": {
       "title": "한국환경공단, 포항에 'LFP배터리 재활용 기술개발 실증센터' 착공…핵...",
       "summary": "기후에너지환경부 산하 한국환경공단은 16일 경북 포항 블루밸리 국가산업단지에서 'LFP배터리 재활용... 이후 올해 5월 기본 및 실시설계를 완료했으며, 이달부터 실증센터 건립 공사에 본격 착수한다. 실증센터는 국가...",
@@ -5327,6 +5206,84 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891": {
+      "title": "경북 도, 올해 투자유치 12조9656억원…실제 투자 성과",
+      "summary": "삼성에스디에스는 구미에 60MW급 AI 인프라센터를 건립 하기 위해 지난 11월 착공했다. 베어링아트는 영주에... 공무원 부문 대상은 구미시 최진주·포항시 정성민 주무관, 우수상은 경주시 이태호· 경북 도 정형근 주무관...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891",
+      "date": "Fri, 18 Dec 2026 09:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6391160": {
+      "title": "경북 도, 올해 투자 유치 12.9조…반도체·방산·수소 등으로 확대",
+      "summary": "경북 도는 18일 올해 12조 9656억 원의 투자 를 유치했다고 밝혔다. 반도체와 방위산업, 수소, 첨단소재 등... 카펙발레오는 1600억 원 규모의 투자협약 을 맺고 지난 1월 영천에 배터리 시스템 생산공장을 짓고있다. 삼성SDS는...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391160",
+      "date": "Fri, 18 Dec 2026 09:25:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.etnews.com/20261218000146": {
+      "title": "대구 TP '글로벌 비상 프로젝트', 베트남서 수출계약· MOU 14건 등 괄목 성...",
+      "summary": "대구 테크노파크(원장 송규호)는 최근 지역 미래신산업 분야 혁신기업 8개사와 함께 베트남(호치민)에서... 업무협약( MOU ) 14건 등 다수의 사업 협력 제안이 들어와 추가 성과가 기대되고 있다. 인트인은 올해 초 글로벌...",
+      "url": "https://www.etnews.com/20261218000146",
+      "date": "Fri, 18 Dec 2026 09:59:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.intn.co.kr/news/articleView.html?idxno=3001086": {
+      "title": "화우, 이수페타시스 제이오 인수 무산 158억원 계약금 소송 1심 승소 이...",
+      "summary": "법무법인(유한) 화우(대표변호사 이명수)는 주식회사 이수페타시스 의 주식회사 제이오 인수 무산을 둘러싸고 약 158억원의 계약금 귀속 등이 문제된 소송(이하 '이 사건 소송')에서 제이오의 강득주 대표이사와 제이오...",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001086",
+      "date": "Fri, 18 Dec 2026 09:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzFXZkdtZ0RFTjlQZ0U3VWp3TzdCYnltSUUzMUJYVEVwaVd3d3FKSGowUHcwZDVFb2pUNUsxSWw1VE1nMGZuNVhMMTRrZzNmX3BPMEk4V2dwQnotNngycW43SjA3R29FMFgwMnZ4WEJOMGluUklpcndMNEZRQ2JrVdIBlAFBVV95cUxQMnk4NV9pdVB4QzA1U0pnbWlMQ2VFaUFjQ1E0ZnVJUXNmR0xJNUtELXg1MGdQLS1qenF5Y0Y5aGVST1RDcVIya0FfbXJyUDA2X05CYWotMk1iZ1hrVG1xSWNSenE0S2lfRTRjeWxiN1U1ZHh5ckVBRm9jb1lJZDlKUXNWMnkyUzhrSi1CYjE3S3pscHI3?oc=5": {
+      "title": "ISU Petasys loses deposit lawsuit over failed JEIO acquisition - Chosunbiz",
+      "summary": "ISU Petasys loses deposit lawsuit over failed JEIO acquisition Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzFXZkdtZ0RFTjlQZ0U3VWp3TzdCYnltSUUzMUJYVEVwaVd3d3FKSGowUHcwZDVFb2pUNUsxSWw1VE1nMGZuNVhMMTRrZzNmX3BPMEk4V2dwQnotNngycW43SjA3R29FMFgwMnZ4WEJOMGluUklpcndMNEZRQ2JrVdIBlAFBVV95cUxQMnk4NV9pdVB4QzA1U0pnbWlMQ2VFaUFjQ1E0ZnVJUXNmR0xJNUtELXg1MGdQLS1qenF5Y0Y5aGVST1RDcVIya0FfbXJyUDA2X05CYWotMk1iZ1hrVG1xSWNSenE0S2lfRTRjeWxiN1U1ZHh5ckVBRm9jb1lJZDlKUXNWMnkyUzhrSi1CYjE3S3pscHI3?oc=5",
+      "date": "Fri, 18 Dec 2026 00:44:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5pY29NMDBMYUdlRXI2RnBydW5jeEYxdXNHX1BHdFoxTGFXQ0o0ZEhYWjdscGpCMzJZenFIYlFxUTZzb20tWVlYZkFNUS1nbnlEQlJuWFRZMlFRODhsVVlTSk5qdUpwRkJnbzNwa29DcnBtUQ?oc=5": {
+      "title": "경북에 몰린 투자 12조 9,656억 원…기업들이 실제 공장 짓기 시작했다 - http://www.reporternside.com/",
+      "summary": "경북에 몰린 투자 12조 9,656억 원…기업들이 실제 공장 짓기 시작했다 http://www.reporternside.com/",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pY29NMDBMYUdlRXI2RnBydW5jeEYxdXNHX1BHdFoxTGFXQ0o0ZEhYWjdscGpCMzJZenFIYlFxUTZzb20tWVlYZkFNUS1nbnlEQlJuWFRZMlFRODhsVVlTSk5qdUpwRkJnbzNwa29DcnBtUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 00:24:03 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5353,44 +5310,9 @@
   "brief_date": "2026-12-18",
   "sent_articles": [
     {
-      "url": "https://www.khan.co.kr/article/202612040929001",
-      "title": "구미 지역주택조합 자금 120억원 빼돌린 혐의 ···업무대행사 대표 등 ...",
-      "date": "Fri, 04 Dec 2026 09:29:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85bG5DRXl4VG1iOVZLdFRxbTZJRDBkNS1uaGZDdnJpUmJ5cFpsejRMVm5xMEE0cHNmRHlIdGxiXzdJeHVVWTM4WE5WZi1JMHdfTkU3U3N0SmQ3QdIBX0FVX3lxTE1NOU1OUnBrV2V0MlNUazRPZ2xIUC1uYWQ2RmpFVW1INHBzOUE4NzhfaHB0UnR1aTh4OENDMjc0X0RWZ0RfRHpRUFozVUhMc3hNVHF1NFFnQ3RjVUw5X19n?oc=5",
-      "title": "구미 지역주택조합 자금 120억원 빼돌린 혐의···업무대행사 대표 등 7명 기소 - 경향신문",
-      "date": "Fri, 04 Dec 2026 00:29:00 GMT"
-    },
-    {
       "url": "https://www.hankookilbo.com/news/article/A2026120409050003095?did=NA",
       "title": "문경시 민선9기 첫 기업유치…머큐리광통신 130억 투자",
       "date": "Fri, 04 Dec 2026 10:01:00 +0900"
-    },
-    {
-      "url": "https://www.nocutnews.co.kr/news/6617021",
-      "title": "허위계약·부정환급으로 '120억' 횡령한 조합장 등 7명 기소",
-      "date": "Fri, 04 Dec 2026 09:57:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WYnJqTlBtaUNHUDRueUV0WU0tU2hLUncxM21PVEl6RXhRcjVtUWU5OFR3SVRsTXpfNmJZUFdkOGZOVnJqVjhhOWQ0cHphQWhLOU1WdElleXJEN1RpTm9UWnVFOA?oc=5",
-      "title": "영천시, 영천역 환승센터 건립 본격화 - 인터넷조은뉴스",
-      "date": "Fri, 04 Dec 2026 00:53:42 GMT"
-    },
-    {
-      "url": "https://www.hankyung.com/article/202612025356i",
-      "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 ...",
-      "date": "Fri, 04 Dec 2026 09:46:00 +0900"
-    },
-    {
-      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291088&CMPT_CD=P0010",
-      "title": "TK 시민단체 대표 \"정권교체 2년? 일상적 민주주의 회복 안돼\"",
-      "date": "Fri, 04 Dec 2026 09:41:00 +0900"
-    },
-    {
-      "url": "https://www.imaeil.com/page/view/2026120316560467244",
-      "title": "포항 시, 내년도 국가투자예산 1조5천637억원 확보",
-      "date": "Fri, 04 Dec 2026 09:39:00 +0900"
     },
     {
       "url": "https://www.kukinews.com/article/view/kuk202612040055",
@@ -9321,6 +9243,36 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5",
       "title": "경상북도 ˝올해 투자유치 12조 9,656억 원 협약이 착공. 준공으로 이어졌다˝ - CBN뉴스",
       "date": "Thu, 17 Dec 2026 23:03:24 GMT"
+    },
+    {
+      "url": "https://www.etnews.com/20261218000146",
+      "title": "대구 TP '글로벌 비상 프로젝트', 베트남서 수출계약· MOU 14건 등 괄목 성...",
+      "date": "Fri, 18 Dec 2026 09:59:00 +0900"
+    },
+    {
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001086",
+      "title": "화우, 이수페타시스 제이오 인수 무산 158억원 계약금 소송 1심 승소 이...",
+      "date": "Fri, 18 Dec 2026 09:42:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391160",
+      "title": "경북 도, 올해 투자 유치 12.9조…반도체·방산·수소 등으로 확대",
+      "date": "Fri, 18 Dec 2026 09:25:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pY29NMDBMYUdlRXI2RnBydW5jeEYxdXNHX1BHdFoxTGFXQ0o0ZEhYWjdscGpCMzJZenFIYlFxUTZzb20tWVlYZkFNUS1nbnlEQlJuWFRZMlFRODhsVVlTSk5qdUpwRkJnbzNwa29DcnBtUQ?oc=5",
+      "title": "경북에 몰린 투자 12조 9,656억 원…기업들이 실제 공장 짓기 시작했다 - http://www.reporternside.com/",
+      "date": "Fri, 18 Dec 2026 00:24:03 GMT"
+    },
+    {
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891",
+      "title": "경북 도, 올해 투자유치 12조9656억원…실제 투자 성과",
+      "date": "Fri, 18 Dec 2026 09:22:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzFXZkdtZ0RFTjlQZ0U3VWp3TzdCYnltSUUzMUJYVEVwaVd3d3FKSGowUHcwZDVFb2pUNUsxSWw1VE1nMGZuNVhMMTRrZzNmX3BPMEk4V2dwQnotNngycW43SjA3R29FMFgwMnZ4WEJOMGluUklpcndMNEZRQ2JrVdIBlAFBVV95cUxQMnk4NV9pdVB4QzA1U0pnbWlMQ2VFaUFjQ1E0ZnVJUXNmR0xJNUtELXg1MGdQLS1qenF5Y0Y5aGVST1RDcVIya0FfbXJyUDA2X05CYWotMk1iZ1hrVG1xSWNSenE0S2lfRTRjeWxiN1U1ZHh5ckVBRm9jb1lJZDlKUXNWMnkyUzhrSi1CYjE3S3pscHI3?oc=5",
+      "title": "ISU Petasys loses deposit lawsuit over failed JEIO acquisition - Chosunbiz",
+      "date": "Fri, 18 Dec 2026 00:44:00 GMT"
     }
   ],
   "brief_articles": [
