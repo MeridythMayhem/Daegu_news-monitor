@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00",
     "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": "2026-12-05T09:09:22.394548+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261205020034769": "2026-12-05T10:09:45.810590+09:00",
     "https://news.tf.co.kr/read/national/2397278.htm": "2026-12-05T11:06:25.974389+09:00",
@@ -812,10 +811,11 @@
     "https://www.hidomin.com/news/articleView.html?idxno=734467": "2026-12-18T21:09:18.053424+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=568837": "2026-12-18T21:09:18.053424+09:00",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5": "2026-12-18T21:09:18.053424+09:00",
-    "https://www.donga.com/news/Economy/article/all/20261218/135227752/1": "2026-12-18T21:09:18.053424+09:00"
+    "https://www.donga.com/news/Economy/article/all/20261218/135227752/1": "2026-12-18T21:09:18.053424+09:00",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5": "2026-12-18T22:09:05.940515+09:00",
+    "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": "2026-12-18T22:09:05.940515+09:00"
   },
   "titles": {
-    "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00",
     "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00",
     "651d13d8769962124fa0e2f83b45843a2252ef73f094a7b475c1809456704a50": "2026-12-05T10:09:45.810590+09:00",
     "990655b85ba75418dbbc42761841fe1eb8f6cea2a65bb8f898ed64c7e592d8b3": "2026-12-05T11:06:25.974389+09:00",
@@ -1627,7 +1627,9 @@
     "135e5e62ac2ad1dc39f46b76a7b4645a85892272bc462d76420c36bc68dab9a3": "2026-12-18T21:09:18.053424+09:00",
     "30d8bce11d9ddc10ca5c0fae15edb1d69c53f91ff24fe529f8179be5a61b3876": "2026-12-18T21:09:18.053424+09:00",
     "3c1eac460747d9e98f8b4f1204cd4139c1a5cfc7ae499d6586c3023b479988ab": "2026-12-18T21:09:18.053424+09:00",
-    "a9c1627d3a66c6eb7374ad6f0260b543f03581757c5da242c74f4115519b09f6": "2026-12-18T21:09:18.053424+09:00"
+    "a9c1627d3a66c6eb7374ad6f0260b543f03581757c5da242c74f4115519b09f6": "2026-12-18T21:09:18.053424+09:00",
+    "1847d8c39b9e37404c12b628fb6408f376405e7631d37e58e3614139ceced375": "2026-12-18T22:09:05.940515+09:00",
+    "549f4501ed9c2c940b7fc06f686d41164d4358d39ddeefbd9ebe41bd20d84a06": "2026-12-18T22:09:05.940515+09:00"
   },
   "pending": {},
   "ai": {
@@ -1642,32 +1644,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": {
-      "title": "대동 , 중대형 트랙터 앞세워 대양주 매출 50% 성장…334억 원 기록",
-      "summary": "대동 이 호주와 뉴질랜드의 농장 대형화에 따른 중대형 농기계 수요 증가에 힘입어 대양주 시장에서 매출을... 대동 (공동대표 김준식·원유현)은 올해 대양주 지역 매출이 지난해보다 50% 증가한 334억 원을 기록했다고...",
-      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72766",
-      "date": "Wed, 16 Dec 2026 21:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.sentv.co.kr/article/view/sentv202612160215": {
-      "title": "포스코 홀딩스, 차기 회장 선임 절차 개시…장인화 현 회장도 동등 조건",
-      "summary": "포스코 홀딩스 이사회는 ‘회장후보추천위원회(회추위)’ 운영 의결을 위한 임시이사회를 개최했다고 16일... 회추위는 개선된 ‘ 포스코 형 신지배구조’에 따른 후보군 발굴 기준과 절차를 적용한다. 후보군 대상은...",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612160215",
-      "date": "Wed, 16 Dec 2026 21:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.gukjenews.com/news/articleView.html?idxno=3784445": {
       "title": "영주지청 관내 중대재해 전년 동기 대비 50% 감소…올해 4건",
       "summary": "영주고용노동지청, 중대재해 50% 감소(영주고용노동지청 제공) 백성호 기자 = 대구 고용노동청영주지청... 사고 는 끼임 ․추락 등 재래형에 해당하는 것으로 분석된다. 감소 배경으로는 사업장 스스로 추진한 안전관리와...",
@@ -4782,6 +4758,46 @@
       "summary": "의성군, 경상북도 투자유치대상 4년 연속 대상 수상 국제i저널",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5",
       "date": "Fri, 18 Dec 2026 11:37:55 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": {
+      "title": "대동 회생 신청...지역 경제 '먹구름'",
+      "summary": "지역에는 주력 공장과 핵심 계열사, 협력업체가 집중돼 있어 대금 결제와 고용 등 지역 경제 에 미치는... 이전한 지 40여 년, 내년 창립 80주년을 앞둔 대동이 최대 위기를 맞고 있습니다. TBC 이종웅입니다.(영상취재 김남용)",
+      "url": "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744",
+      "date": "Fri, 18 Dec 2026 21:14:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=734471": {
+      "title": "영주시, 경북 투자유치대상 2년 연속 전 부문 수상",
+      "summary": "투자양해각서( MOU )를 체결했다. 또한 어려운 대내외 경제 여건 속에서도 총 5개 기업으로부터 2680억원 규모의... 우수기업 유치와 양질의 일자리 창출을 이어갈 방침이다.영주시, 경북 투자유치대상 2년 연속 전 부문 수상",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734471",
+      "date": "Fri, 18 Dec 2026 21:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5": {
+      "title": "의성군, 2026년 경상북도 투자유치대상 4년 연속 수상 - 웹이코노미",
+      "summary": "의성군, 2026년 경상북도 투자유치대상 4년 연속 수상 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5",
+      "date": "Fri, 18 Dec 2026 12:31:38 GMT",
       "channels": [
         "domestic"
       ],
@@ -8873,6 +8889,16 @@
       "url": "https://www.donga.com/news/Economy/article/all/20261218/135227752/1",
       "title": "농기계 1위 기업 대동 , 법원에 회생절차 신청",
       "date": "Fri, 18 Dec 2026 20:14:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5",
+      "title": "의성군, 2026년 경상북도 투자유치대상 4년 연속 수상 - 웹이코노미",
+      "date": "Fri, 18 Dec 2026 12:31:38 GMT"
+    },
+    {
+      "url": "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744",
+      "title": "대동 회생 신청...지역 경제 '먹구름'",
+      "date": "Fri, 18 Dec 2026 21:14:00 +0900"
     }
   ],
   "brief_articles": [
