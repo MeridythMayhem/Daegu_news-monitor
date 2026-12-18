@@ -1,7 +1,5 @@
 {
   "sent": {
-    "http://www.sisacast.kr/news/articleView.html?idxno=102743": "2026-12-04T20:09:29.731253+09:00",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": "2026-12-04T20:09:29.731253+09:00",
     "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00",
     "https://www.energydaily.co.kr/news/articleView.html?idxno=205854": "2026-12-05T09:09:22.394548+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261205020034769": "2026-12-05T10:09:45.810590+09:00",
@@ -810,11 +808,13 @@
     "https://www.kbmaeil.com/article/20261218500241": "2026-12-18T20:04:04.815909+09:00",
     "https://www.wikitree.co.kr/articles/1184350": "2026-12-18T20:04:04.815909+09:00",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=318098": "2026-12-18T20:04:04.815909+09:00",
-    "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver": "2026-12-18T20:04:04.815909+09:00"
+    "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver": "2026-12-18T20:04:04.815909+09:00",
+    "https://www.hidomin.com/news/articleView.html?idxno=734467": "2026-12-18T21:09:18.053424+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568837": "2026-12-18T21:09:18.053424+09:00",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5": "2026-12-18T21:09:18.053424+09:00",
+    "https://www.donga.com/news/Economy/article/all/20261218/135227752/1": "2026-12-18T21:09:18.053424+09:00"
   },
   "titles": {
-    "7b2d04c1acf3d7e8ee4d21a7552aa06dd6197abdb638d090947a27012561f347": "2026-12-04T20:09:29.731253+09:00",
-    "d29f24b4327d7ab58fa49a46e6f372abec6176c7769a03457d8d1dab004066cb": "2026-12-04T20:09:29.731253+09:00",
     "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00",
     "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00",
     "651d13d8769962124fa0e2f83b45843a2252ef73f094a7b475c1809456704a50": "2026-12-05T10:09:45.810590+09:00",
@@ -1623,7 +1623,11 @@
     "f26851dedc7883ddf40689c4a08be3dca9a5bd249f119124a9473aab8aad73ec": "2026-12-18T20:04:04.815909+09:00",
     "ef67babe5e449538c31b1e7c8bf37d12f5d455156da785f5eab5aa39984a5c03": "2026-12-18T20:04:04.815909+09:00",
     "4346c2421de55b3cef36d4c38535fa8f16c437856700ae0213cbd403f32c3513": "2026-12-18T20:04:04.815909+09:00",
-    "825e569d008a39433f1732e84f70eb70715ff066818ea7c416420aaf5b287561": "2026-12-18T20:04:04.815909+09:00"
+    "825e569d008a39433f1732e84f70eb70715ff066818ea7c416420aaf5b287561": "2026-12-18T20:04:04.815909+09:00",
+    "135e5e62ac2ad1dc39f46b76a7b4645a85892272bc462d76420c36bc68dab9a3": "2026-12-18T21:09:18.053424+09:00",
+    "30d8bce11d9ddc10ca5c0fae15edb1d69c53f91ff24fe529f8179be5a61b3876": "2026-12-18T21:09:18.053424+09:00",
+    "3c1eac460747d9e98f8b4f1204cd4139c1a5cfc7ae499d6586c3023b479988ab": "2026-12-18T21:09:18.053424+09:00",
+    "a9c1627d3a66c6eb7374ad6f0260b543f03581757c5da242c74f4115519b09f6": "2026-12-18T21:09:18.053424+09:00"
   },
   "pending": {},
   "ai": {
@@ -1638,59 +1642,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.ksmnews.co.kr/news/view.php?idx=633835": {
-      "title": "포항 시, 사용후 LFP 배터리 재활용 실증센터 착공",
-      "summary": "포항 시가 사용후 리튬인산철(LFP) 배터리 재활용 상용화를 겨냥한 실증센터 건립 에 돌입했다. 16일 착공식을 열고 본격 조성에 나선 이 시설은 전기차·ESS 확산에 따른 LFP 폐배터리 증가와 재활용 수익성 확보라는...",
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=633835",
-      "date": "Wed, 16 Dec 2026 20:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.yeongnam.com/web/view.php?key=20261216021377076": {
-      "title": "경산~울산, 영덕~울진, 경주~포항 잇는 고속도로 신설된다",
-      "summary": "영남 일보 DB 경북 경산~울산, 경주~포항, 영덕~울진을 잇는 고속도로가 신설되고, 경부·중부내륙·중앙... 대구 경북 일부 혼잡구간이 확장된다. 광역 교통망 확충에 따른 경제 활성화는 물론, 상습 정체구간 해소 등...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261216021377076",
-      "date": "Wed, 16 Dec 2026 20:30:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.hidomin.com/news/articleView.html?idxno=734199": {
-      "title": "군위 제1첨단 산업단지 조성 본격화…기업 입주수요 조사",
-      "summary": "특히 최근 ' 대구 - 경북 광역철도'와 '구미-군위 고속도로'가 예비타당성조사를 통과하면서 산업단지 의 교통·물류 여건 개선에 대한 기대도 커지고 있다. 광역 교통망 확충을 통해 기업의 인력 수급과 물류 이동 여건이...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734199",
-      "date": "Wed, 16 Dec 2026 20:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.jasm.co.kr/news/view/328443/?sc=Naver": {
-      "title": "포스코 , 차기 회장 선임 절차 착수…장인화 현 회장 연임 도전",
-      "summary": "포스코 홀딩스가 16일 회장후보추천위원회(회추위)를 가동하며 차기 회장 선임 절차에 본격 착수했다. 장인화 현 회장이 연임 도전을 공식화한 가운데 계열사 대표들을 비롯한 내외부 후보들과 경쟁에 나선다. 포스코 홀딩...",
-      "url": "https://www.jasm.co.kr/news/view/328443/?sc=Naver",
-      "date": "Wed, 16 Dec 2026 20:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": {
       "title": "대동 , 중대형 트랙터 앞세워 대양주 매출 50% 성장…334억 원 기록",
       "summary": "대동 이 호주와 뉴질랜드의 농장 대형화에 따른 중대형 농기계 수요 증가에 힘입어 대양주 시장에서 매출을... 대동 (공동대표 김준식·원유현)은 올해 대양주 지역 매출이 지난해보다 50% 증가한 334억 원을 기록했다고...",
@@ -4786,6 +4737,58 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=734467": {
+      "title": "의성군, 경북 투자유치대상 4년 연속 대상 수상",
+      "summary": "구축하며 경북 을 대표하는 투자유치 우수 지자체로 자리매김했다. 군은 18일 경북 도청에서 열린 '2026년... 경상북도 투자유치대상은 도내 22개 시군을 대상으로 투자유치 업무협약( MOU ) 체결 실적과 일자리 창출...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734467",
+      "date": "Fri, 18 Dec 2026 20:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568837": {
+      "title": "의성군, 2026년 경상북도 투자유치대상 '대상' 수상",
+      "summary": "의성군, 2026년 경상북도 투자유치대상 '대상' 수상 - 4년 연속 대상 수상 영예 - 의성군이 18일 경북 도청에서... '경상북도 투자유치대상'은 도내 22개 시군을 대상으로 △투자유치 업무협약( MOU ) 체결 실적 △일자리 창출...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568837",
+      "date": "Fri, 18 Dec 2026 20:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.donga.com/news/Economy/article/all/20261218/135227752/1": {
+      "title": "농기계 1위 기업 대동 , 법원에 회생절차 신청",
+      "summary": "국내 농기계 1위 기업인 대동 이 서울회생법원에 회생절차를 신청했다. 대동 은 18일 입장문을 내고 단기 유동성 부담과 차입금 만기 구조를 해결하고 기업가치를 보존하기 위해 회생절차 개시를 신청하고...",
+      "url": "https://www.donga.com/news/Economy/article/all/20261218/135227752/1",
+      "date": "Fri, 18 Dec 2026 20:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5": {
+      "title": "의성군, 경상북도 투자유치대상 4년 연속 대상 수상 - 국제i저널",
+      "summary": "의성군, 경상북도 투자유치대상 4년 연속 대상 수상 국제i저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5",
+      "date": "Fri, 18 Dec 2026 11:37:55 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4811,11 +4814,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-18",
   "sent_articles": [
-    {
-      "url": "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7",
-      "title": "영천시, 영천역 환승센터 설계비 국비 1억원 확보…2030년 준공 추진",
-      "date": "Fri, 04 Dec 2026 20:20:00 +0900"
-    },
     {
       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205854",
       "title": "한수원, 원전 주변 산불 대응체계 강화… 헬기 산불지연제 살포 첫 실증",
@@ -8855,6 +8853,26 @@
       "url": "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver",
       "title": "의성군, 경북 도 투자유치대상 4년 연속 ‘대상’",
       "date": "Fri, 18 Dec 2026 19:20:00 +0900"
+    },
+    {
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734467",
+      "title": "의성군, 경북 투자유치대상 4년 연속 대상 수상",
+      "date": "Fri, 18 Dec 2026 20:56:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568837",
+      "title": "의성군, 2026년 경상북도 투자유치대상 '대상' 수상",
+      "date": "Fri, 18 Dec 2026 20:54:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5",
+      "title": "의성군, 경상북도 투자유치대상 4년 연속 대상 수상 - 국제i저널",
+      "date": "Fri, 18 Dec 2026 11:37:55 GMT"
+    },
+    {
+      "url": "https://www.donga.com/news/Economy/article/all/20261218/135227752/1",
+      "title": "농기계 1위 기업 대동 , 법원에 회생절차 신청",
+      "date": "Fri, 18 Dec 2026 20:14:00 +0900"
     }
   ],
   "brief_articles": [
