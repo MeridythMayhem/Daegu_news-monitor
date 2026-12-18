@@ -797,7 +797,11 @@
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170096&t=NN": "2026-12-17T22:09:33.229455+09:00",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=56107": "2026-12-17T22:09:33.229455+09:00",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE52ZzZOWW42VUNUSHpobXlzaklFcFJRYUlCTl9nR0UyZW44eHdGYURBbEo0RTRQaGx4VFJlX2NzeHRfS2dEaXZOdzJSY3FCX09UNjVhTVRRTk0teEFjNHJBMVg0Rl9DR3ZTclFIU1RMby0zdw?oc=5": "2026-12-17T22:09:33.229455+09:00",
-    "https://www.newscj.com/news/articleView.html?idxno=3458538": "2026-12-17T23:07:07.876145+09:00"
+    "https://www.newscj.com/news/articleView.html?idxno=3458538": "2026-12-17T23:07:07.876145+09:00",
+    "https://www.fnnews.com/news/202612180732481326": "2026-12-18T09:08:32.807228+09:00",
+    "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver": "2026-12-18T09:08:32.807228+09:00",
+    "https://www.m-i.kr/news/articleView.html?idxno=2032348": "2026-12-18T09:08:32.807228+09:00",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5": "2026-12-18T09:08:32.807228+09:00"
   },
   "titles": {
     "12a285642c864b25a708dd2a39d8f72a835fac407be0d5f34687fd428518fb8b": "2026-12-04T09:09:28.958888+09:00",
@@ -1597,7 +1601,11 @@
     "a4505f54fb5e0e3c67fe8b8ac3c2c068c46ef5f189907d19405cae93594cebb9": "2026-12-17T22:09:33.229455+09:00",
     "7ba31c69a6adcaafb3fb69a9f229fb5b05489c38e18cebf04aa05fb8ca679d00": "2026-12-17T22:09:33.229455+09:00",
     "f9f7ba2f355713585a861cbb2adc1435fc02fcbc99dbc1fbed4660f31ab8eb60": "2026-12-17T22:09:33.229455+09:00",
-    "e147168488de57d2c6f42f4a0183959ae504c823ab892933f46ac2684fed5970": "2026-12-17T23:07:07.876145+09:00"
+    "e147168488de57d2c6f42f4a0183959ae504c823ab892933f46ac2684fed5970": "2026-12-17T23:07:07.876145+09:00",
+    "30c660268829716d20f97f436290fbb7307dd840a03ed97fa0131dbc59699a20": "2026-12-18T09:08:32.807228+09:00",
+    "a55e05263f17c73c8df5c6ae8b0b87dc9433209cb5a7a6379e38060567d23985": "2026-12-18T09:08:32.807228+09:00",
+    "f271e5d4ea03af64f38f2727458fd29a11ff0e396b07754d0a9716012cbe8841": "2026-12-18T09:08:32.807228+09:00",
+    "20433b3a6ac76330250dce1593dcab616487efb1eac82f60b2038b10c7b9164c": "2026-12-18T09:08:32.807228+09:00"
   },
   "pending": {},
   "ai": {
@@ -1608,36 +1616,10 @@
     "2026-12-15": 16,
     "2026-12-16": 18,
     "2026-12-17": 14,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "cursor": 0,
   "archive": {
-    "https://www.epnc.co.kr/news/articleView.html?idxno=411264": {
-      "title": "제논, 한국가스공사 AI 고도화 사업 수주…에이전트 기반 AX 넓힌다",
-      "summary": "제논이 한국가스공사 의 23억원 규모 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 수주하고 이달부터 본격적인 사업에 착수한다고 밝혔다. 이번 사업은 지난해 제논이 수주한 한국가스공사 의 '사내 전용...",
-      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411264",
-      "date": "Wed, 16 Dec 2026 08:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5": {
-      "title": "[세리포트] 국세청 세무조사에서 사라진 ‘역외탈세’…‘장바구니 경제’에 화력 집중 - 세정일보",
-      "summary": "[세리포트] 국세청 세무조사에서 사라진 ‘역외탈세’…‘장바구니 경제’에 화력 집중 세정일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5",
-      "date": "Tue, 15 Dec 2026 23:21:14 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.press9.kr/news/articleView.html?idxno=90247": {
       "title": "DB손보, 경산시와 딥테크 스타트업 육성 MOU",
       "summary": "DB손해보험이 경북 경산시와 지역 딥테크(첨단기술) 스타트업 육성을 위한 업무협약을 체결했다. 양측은 내년 문을 여는 경산시 창업 지원시설 '임당유니콘파크'와 DB손보의 스타트업 투자·육성 프로그램을 연계한다....",
@@ -5293,6 +5275,58 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2032348": {
+      "title": "내년 1조 공급 추진하는 징검다리론… iM뱅크 실적 돋보여",
+      "summary": "매일일보 = 김현태 기자 | iM뱅크 의 징검다리론 공급 실적이 돋보인다. 17일 금융권에 따르면 정부는 내년 징검다리론 신규 공급 규모를 1조원 넘게 확대하는 방안을 추진하고 있다. 징검다리론 이차보전 예산을...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032348",
+      "date": "Fri, 18 Dec 2026 08:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.fnnews.com/news/202612180732481326": {
+      "title": "경북 형 투자 플랫폼 구축 박차 경북 도",
+      "summary": "이에 따라 도는 18일 도청 다목적홀에서 이철우 지사와 수상 기업, 시·군, 유공 공무원 등이 참석한 가운데 '2026 경북 도 투자 유치대상' 시상식을 개최했다. 올해 수상 기업은 투자협약 에 그치지 않고 공장 착공과 준공...",
+      "url": "https://www.fnnews.com/news/202612180732481326",
+      "date": "Fri, 18 Dec 2026 08:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver": {
+      "title": "경북, 올해 투자 유치 12조 9,656억 원… 협약 넘어 착공·준공 ‘결실’",
+      "summary": "삼성에스디에스㈜( 구미 )는 올해 1월 미국 CES 2026에서 도· 구미 시와 체결한 AI 인프라 투자협약 에 따라 삼성전자 구미 1사업장 부지에 60MW급 센터 조성에 나서며 협약 10개월 만인 11월 착공에 들어갔다. 특별상은 3곳에...",
+      "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver",
+      "date": "Fri, 18 Dec 2026 08:25:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5": {
+      "title": "경상북도 ˝올해 투자유치 12조 9,656억 원 협약이 착공. 준공으로 이어졌다˝ - CBN뉴스",
+      "summary": "경상북도 ˝올해 투자유치 12조 9,656억 원 협약이 착공. 준공으로 이어졌다˝ CBN뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5",
+      "date": "Thu, 17 Dec 2026 23:03:24 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 18
     }
   },
   "brief_sent": {
@@ -5318,46 +5352,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-18",
   "sent_articles": [
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091207",
-      "title": "문경시, 머큐리광통신 130억원 투자 유치…첨단산업 육성 시동",
-      "date": "Fri, 04 Dec 2026 08:58:00 +0900"
-    },
-    {
-      "url": "http://www.newsprime.co.kr/news/article.html?no=757771",
-      "title": "영천시, 영천역 환승센터 건립 본격화···국비 1억원 확보",
-      "date": "Fri, 04 Dec 2026 08:54:00 +0900"
-    },
-    {
-      "url": "http://www.lkp.news/news/articleView.html?idxno=86768",
-      "title": "포스코 노사, 파업 진통 끝 2026년 임단협 최종 타결…수익성 개선 과제...",
-      "date": "Fri, 04 Dec 2026 08:54:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdUlSanRKNHJQYlg1cG03azZYUXZLOGxKYkFrVDhGLUNoMzRfZTZ1WmU0SjFDVmItUWdjcERaRE5aR0ZEZHhSTUsxQ2pabUxkS3FaRjFrSFBGSFIzNDhhdnc0cGlhZw?oc=5",
-      "title": "문경시, ㈜머큐리광통신과 투자유치 양해각서(MOU) 체결 - 데일리대구경북뉴스",
-      "date": "Thu, 03 Dec 2026 23:48:05 GMT"
-    },
-    {
-      "url": "https://www.sidae.com/article/2026120320391334694",
-      "title": "경북 국립의대 신설 본격화…\"2030년 첫 신입생 모집\"",
-      "date": "Fri, 04 Dec 2026 08:41:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10958776?ref=naver",
-      "title": "[단독] 선관위 특검, ‘입찰비리’ 업체 구속영장에 ‘친인척 들러리’...",
-      "date": "Fri, 04 Dec 2026 08:14:00 +0900"
-    },
-    {
-      "url": "http://www.metroseoul.co.kr/article/20261203500585",
-      "title": "포항 시, 2027년도 국가투자예산 1조 5,637억 원 확보…정부안 대비 383억...",
-      "date": "Fri, 04 Dec 2026 08:10:00 +0900"
-    },
-    {
-      "url": "http://www.metroseoul.co.kr/article/20261203500577",
-      "title": "영천시, 영천역 환승센터 건립 국비 확보…2030년 준공 목표",
-      "date": "Fri, 04 Dec 2026 08:10:00 +0900"
-    },
     {
       "url": "https://www.khan.co.kr/article/202612040929001",
       "title": "구미 지역주택조합 자금 120억원 빼돌린 혐의 ···업무대행사 대표 등 ...",
@@ -9307,6 +9301,26 @@
       "url": "https://www.newscj.com/news/articleView.html?idxno=3458538",
       "title": "한수원, 겨울나기 지원에 지역경제 상생 더했다",
       "date": "Thu, 17 Dec 2026 22:20:00 +0900"
+    },
+    {
+      "url": "https://www.fnnews.com/news/202612180732481326",
+      "title": "경북 형 투자 플랫폼 구축 박차 경북 도",
+      "date": "Fri, 18 Dec 2026 08:44:00 +0900"
+    },
+    {
+      "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver",
+      "title": "경북, 올해 투자 유치 12조 9,656억 원… 협약 넘어 착공·준공 ‘결실’",
+      "date": "Fri, 18 Dec 2026 08:25:00 +0900"
+    },
+    {
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032348",
+      "title": "내년 1조 공급 추진하는 징검다리론… iM뱅크 실적 돋보여",
+      "date": "Fri, 18 Dec 2026 08:20:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5",
+      "title": "경상북도 ˝올해 투자유치 12조 9,656억 원 협약이 착공. 준공으로 이어졌다˝ - CBN뉴스",
+      "date": "Thu, 17 Dec 2026 23:03:24 GMT"
     }
   ],
   "brief_articles": [
@@ -9359,7 +9373,7 @@
     "2026-12-15": 11,
     "2026-12-16": 10,
     "2026-12-17": 10,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
