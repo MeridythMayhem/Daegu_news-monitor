@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.viva100.com/article/20261204500412": "2026-12-04T13:08:49.830360+09:00",
     "https://www.news1.kr/local/gwangju-jeonnam/6376379": "2026-12-04T14:08:56.836937+09:00",
     "http://www.inews24.com/view/2033872": "2026-12-04T14:08:56.836937+09:00",
     "https://www.newsmin.co.kr/news/139606/": "2026-12-04T14:08:56.836937+09:00",
@@ -799,10 +798,16 @@
     "https://www.newstopkorea.com/ko-kr/articles/49816": "2026-12-18T12:09:51.257343+09:00",
     "https://www.taxtimes.co.kr/news/article.html?no=278326": "2026-12-18T12:09:51.257343+09:00",
     "https://www.esgeconomy.com/news/articleView.html?idxno=17828": "2026-12-18T12:39:46.577448+09:00",
-    "https://www.kbmaeil.com/article/20261218500136": "2026-12-18T12:39:46.577448+09:00"
+    "https://www.kbmaeil.com/article/20261218500136": "2026-12-18T12:39:46.577448+09:00",
+    "https://www.etoday.co.kr/news/view/2662730": "2026-12-18T14:09:02.159687+09:00",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038": "2026-12-18T14:09:02.159687+09:00",
+    "https://www.mt.co.kr/society/2026/12/18/2026121812005778971": "2026-12-18T14:09:02.159687+09:00",
+    "https://news.mtn.co.kr/article/2026121813474478210": "2026-12-18T14:09:02.159687+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5": "2026-12-18T14:09:02.159687+09:00",
+    "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF": "2026-12-18T14:09:02.159687+09:00",
+    "https://www.ekn.kr/web/view.php?key=20261218029485279": "2026-12-18T14:09:02.159687+09:00"
   },
   "titles": {
-    "34abdb5cc5c5789dbe216fe7f2f29cc8e6b66253698f4fba997e73ecdbd41f53": "2026-12-04T13:08:49.830360+09:00",
     "936436a1090ce9a2e00c5eb416caaf3867070bccc08b87125d9a178efa2e5901": "2026-12-04T14:08:56.836937+09:00",
     "85cbb9066c12fd880a0cae23fa4aea5e0347e218f373aa33e6d0032aab7e4f0e": "2026-12-04T14:08:56.836937+09:00",
     "c7c9f093b59e3fd504b7b1622af4b4fec53e80b9317e175ee30c5de1c2c52714": "2026-12-04T14:08:56.836937+09:00",
@@ -1601,7 +1606,14 @@
     "5b5a44f685f1527d29dd06dcdb73af7159de5a928b34347bdad2bbd1a1fb17a4": "2026-12-18T12:09:51.257343+09:00",
     "9eb8cf976336b2cbc163cd402c4695772c349901323169090ca902a7589ba8a6": "2026-12-18T12:09:51.257343+09:00",
     "e25dc92ebf091af8ce0698ab957fa35ae35159588d570811a3795999b88adb82": "2026-12-18T12:39:46.577448+09:00",
-    "ee9a70455ecb32041405b6a6e4814bfbe7e409e0068a38525e572bbf747507a4": "2026-12-18T12:39:46.577448+09:00"
+    "ee9a70455ecb32041405b6a6e4814bfbe7e409e0068a38525e572bbf747507a4": "2026-12-18T12:39:46.577448+09:00",
+    "7885d76e0a8440022294be95425709a3c60bcb2a24a7e46a25c6f1b1eac70c2a": "2026-12-18T14:09:02.159687+09:00",
+    "f97da6dddc31e8a7a491ee4fcabb8a2459ce1a10c15a41b29668943d8f380fca": "2026-12-18T14:09:02.159687+09:00",
+    "582f5ae3b34f0cc398e4ac8a8ec022ad43d65f1263835d0c91cb9f67bfb9b7ad": "2026-12-18T14:09:02.159687+09:00",
+    "24257c3b981e11e1857d28d0ac4cc4196b61bf6087dc16f83a1050015040f444": "2026-12-18T14:09:02.159687+09:00",
+    "7113618f3e7950fd77fa894e5f765dda20f503d0eff4679df85d099ada88c9a5": "2026-12-18T14:09:02.159687+09:00",
+    "a03177acffca2ac5e7e516a68604792a4a26ea6e5499b3916da5dcaa6c319322": "2026-12-18T14:09:02.159687+09:00",
+    "8a3d467e0a96f9d02032d0bf19162ec626d7bf74450cc0e73db20eb2640f0bad": "2026-12-18T14:09:02.159687+09:00"
   },
   "pending": {},
   "ai": {
@@ -1616,58 +1628,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.com/news/articleView.html?idxno=667760": {
-      "title": "김승수 \"TK 현안 정부가 외면…대구 돔구장 선정 기준 공개해야\"",
-      "summary": "김승수 국민의힘 대구시당위원장(대구 북구을)이 대구 경북 (TK) 현안이 중앙 정치권의 주요 의제로 다뤄지지... 대구 돔구장 건립 사업에 대해서도 공모 평가 기준이 공개되지 않는 등 선정 과정이 불투명하다며 정부에...",
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=667760",
-      "date": "Wed, 16 Dec 2026 13:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.womentimes.co.kr/news/articleView.html?idxno=108876": {
-      "title": "한국환경공단, 포항에 'LFP배터리 재활용 실증센터' 착공",
-      "summary": "한국환경공단은 12월 16일, 경북 포항 블루밸리 국가산업단지에서 'LFP배터리 재활용 기술개발 실증센터... 실증센터는 기존 배터리 자원순환 클러스터 인접 부지(9844㎡)에 총사업비 156억원을 투입돼 건립 된다. 전처리동과...",
-      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108876",
-      "date": "Wed, 16 Dec 2026 13:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kmib.co.kr/article/20261216500796": {
-      "title": "대구 보건대 인도네시아 8개 대학과 공동 발전 MOU",
-      "summary": "대구 보건대학교가 인도네시아와 보건의료 협력을 강화한다. 인도네시아 대학들과 교류를 통해 양국의 보건의료 공동 발전에 이바지할 방침이다. 글로컬대학 대구 보건대학교는 최근 인도네시아 자카르타에서 보건부 산하...",
-      "url": "https://www.kmib.co.kr/article/20261216500796",
-      "date": "Wed, 16 Dec 2026 13:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZVJudHA0ZkdrWWpKRDFHc3d2WXAyaTFnbk5hb1l4OGpRYW1MeW1PUG8wdkdyWE1EVEVNY2dMX3VFMVVNdUw0S3ZyWEU1NFZiRnJzX2hIRTUycmFqbXVXRXc4YTBEbWNJSnd5M29n?oc=5": {
-      "title": "\"경북 경제혁신 500일의 기적\"…도비 141억으로 1조5천억 투자 유치 - 국제뉴스",
-      "summary": "\"경북 경제혁신 500일의 기적\"…도비 141억으로 1조5천억 투자 유치 국제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZVJudHA0ZkdrWWpKRDFHc3d2WXAyaTFnbk5hb1l4OGpRYW1MeW1PUG8wdkdyWE1EVEVNY2dMX3VFMVVNdUw0S3ZyWEU1NFZiRnJzX2hIRTUycmFqbXVXRXc4YTBEbWNJSnd5M29n?oc=5",
-      "date": "Wed, 16 Dec 2026 04:07:46 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.newsmin.co.kr/news/139891/": {
       "title": "금속노조, 조양 대표 법정구속 촉구…18일 보복협박 혐의 선고",
       "summary": "특정범죄 가중처벌 등에 관한 법률 위반(보복협박) 혐의 로 기소된 기 대표의 1심 선고는 오는 18일 오전 10시 대구 지방법원에서 열린다. ▲16일 오전 민주노총 전국금속노조 대구 지부는 대구 지방법원 정문 앞에서...",
@@ -5401,6 +5361,97 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF": {
+      "title": "법정서 증언한 직원에 보복협박 혐의 …업체 대표 집행유예",
+      "summary": "대구 지법은 오늘(18일) 자신에게 불리한 법정 증언을 한 근로자를 협박해 특정범죄가중처벌법상 보복협박 혐의 로 기소된 대구 의 한 제조업체 대표 A씨에게 징역 10개월에 집행유예 2년을 선고했습니다. A씨는 올해 세 차례...",
+      "url": "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF",
+      "date": "Fri, 18 Dec 2026 13:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2662730": {
+      "title": "창립 80년 앞둔 대동 , 결국 기업회생 신청…M&A 병행",
+      "summary": "기업 대동 이 기업회생을 신청했다. 차입금이 1조원을 넘어선 가운데 단기 차입금 만기가 몰리면서 자금 조달에 어려움을 겪은 탓이다. 대동 은 채권단과 채무조정을 추진하는 한편 국내외 기업과 인수합병(M&A)을 논의...",
+      "url": "https://www.etoday.co.kr/news/view/2662730",
+      "date": "Fri, 18 Dec 2026 13:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038": {
+      "title": "창립 80주년 앞둔 대동 , 유동성 위기에 회생절차 신청…M&A도 검토",
+      "summary": "대동 이 서울회생법원에 회생절차 개시를 신청하고 자율구조조정지원(ARS) 프로그램 적용을 요청했다. 연합뉴스 | 서울=한스경제 김진영 기자 | 국내 농기계 시장점유율 40%를 차지하는 대동 이 창립 80주년을 앞두고 유동성...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038",
+      "date": "Fri, 18 Dec 2026 13:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.mtn.co.kr/article/2026121813474478210": {
+      "title": "'국내 최대' 농기계 기업 대동 , 유동성 위기에 회생절차 신청",
+      "summary": "대동 로고국내 최대 농기계 기업 대동 이 단기 유동성 부담을 해소하기 위해 회생절차 개시를 신청했다. 차입금 만기가 집중된 데다 자금조달과 차환 여건까지 악화하면서 기존 자구책만으로는 재무 부담을 해결하기...",
+      "url": "https://news.mtn.co.kr/article/2026121813474478210",
+      "date": "Fri, 18 Dec 2026 13:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.mt.co.kr/society/2026/12/18/2026121812005778971": {
+      "title": "법무법인 화우, 158억원 계약금 제이오 인수 무산 소송 1심 승소",
+      "summary": "약 3000억원 규모의 제이오 M&A(인수·합병)이 무산된 책임을 둘러싼 소송에서 법원이 매수인인 이수페타시스 의 책임을 인정했다. 이수페타시스 가 돌려달라고 요구한 158억원의 계약금은 반환받지 못하게 됐고 매도인 측에...",
+      "url": "https://www.mt.co.kr/society/2026/12/18/2026121812005778971",
+      "date": "Fri, 18 Dec 2026 13:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.ekn.kr/web/view.php?key=20261218029485279": {
+      "title": "[인터뷰] 강창호 한수원 노조위원장 “원전 전력으로 글로벌 빅테크 데...",
+      "summary": "강창호 한국수력원자력 노동조합 위원장은 18일 서울 영등포구 여의도 모처에서 진행 된 에너지경제신문과의 인터뷰에서 “안정적인 전력 공급은 데이터센터 운영의 기본이자 반도체 산업의 기반\"이라며 “국내 원전...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261218029485279",
+      "date": "Fri, 18 Dec 2026 13:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5": {
+      "title": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다!... - 대한투데이",
+      "summary": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다!... 대한투데이",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5",
+      "date": "Fri, 18 Dec 2026 04:40:02 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5426,26 +5477,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-18",
   "sent_articles": [
-    {
-      "url": "https://www.news1.kr/local/gwangju-jeonnam/6376379",
-      "title": "대동 문화재단, '세계를 취재한 기자가 본 우리 문화유산' 송년 특강",
-      "date": "Fri, 04 Dec 2026 13:55:00 +0900"
-    },
-    {
-      "url": "http://www.inews24.com/view/2033872",
-      "title": "대구 도시개발공사, 한파·산불 ‘선제 차단’…CEO가 직접 건설현장 챙...",
-      "date": "Fri, 04 Dec 2026 13:35:00 +0900"
-    },
-    {
-      "url": "https://www.newsmin.co.kr/news/139606/",
-      "title": "학생 떠난 학교, 홀로 남는 돌봄 노동자 ··· 대구 학비노조, 안전대책 촉...",
-      "date": "Fri, 04 Dec 2026 13:58:00 +0900"
-    },
-    {
-      "url": "https://www.naeil.com/news/read/611172?ref=naver",
-      "title": "[다산목민대상 본상(행안부장관상) | 대구 달성군] 교육·보육 투자, 아...",
-      "date": "Fri, 04 Dec 2026 13:04:00 +0900"
-    },
     {
       "url": "https://www.newsis.com/view/NISX20261204_0003896217",
       "title": "대구·경북기업 138개사 '수출의 탑'…1조 달러 달성 견인",
@@ -9420,6 +9451,41 @@
       "url": "https://www.kbmaeil.com/article/20261218500136",
       "title": "불리한 법정 증언에 근로자 보복협박…제조업체 대표 집유",
       "date": "Fri, 18 Dec 2026 12:12:00 +0900"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2662730",
+      "title": "창립 80년 앞둔 대동 , 결국 기업회생 신청…M&A 병행",
+      "date": "Fri, 18 Dec 2026 13:58:00 +0900"
+    },
+    {
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038",
+      "title": "창립 80주년 앞둔 대동 , 유동성 위기에 회생절차 신청…M&A도 검토",
+      "date": "Fri, 18 Dec 2026 13:56:00 +0900"
+    },
+    {
+      "url": "https://www.mt.co.kr/society/2026/12/18/2026121812005778971",
+      "title": "법무법인 화우, 158억원 계약금 제이오 인수 무산 소송 1심 승소",
+      "date": "Fri, 18 Dec 2026 13:50:00 +0900"
+    },
+    {
+      "url": "https://news.mtn.co.kr/article/2026121813474478210",
+      "title": "'국내 최대' 농기계 기업 대동 , 유동성 위기에 회생절차 신청",
+      "date": "Fri, 18 Dec 2026 13:48:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5",
+      "title": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다!... - 대한투데이",
+      "date": "Fri, 18 Dec 2026 04:40:02 GMT"
+    },
+    {
+      "url": "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF",
+      "title": "법정서 증언한 직원에 보복협박 혐의 …업체 대표 집행유예",
+      "date": "Fri, 18 Dec 2026 13:22:00 +0900"
+    },
+    {
+      "url": "https://www.ekn.kr/web/view.php?key=20261218029485279",
+      "title": "[인터뷰] 강창호 한수원 노조위원장 “원전 전력으로 글로벌 빅테크 데...",
+      "date": "Fri, 18 Dec 2026 13:08:00 +0900"
     }
   ],
   "brief_articles": [
