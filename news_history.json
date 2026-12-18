@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE03NlJadGRESkU0cmZqNUljVjBMaFR3VWg0dHR2UHZCTGlVRi1abmhRd1FXTDE2dkthNXJvYm5wZjNGY21LWVZlb2xnTWZlZHhvMy1ieDNLajlEdHZnVjRlb1NBX3NUX05OdTU00gFrQVVfeXFMTTc2Ulp0ZERKRTRyZmo1SWNWMExoVHdVaDR0dHZQdkJMaVVGLVpuaFF3UVdMMTZ2S2E1cm9ibnBmM0ZjbUtZVmVvbGdNZmVkeG8zLWJ4M0tqOUR0dmdWNGVvU0Ffc1RfTk51NTQ?oc=5": "2026-12-04T16:09:10.602526+09:00",
-    "https://www.nspna.com/news/?mode=view&newsid=839208": "2026-12-04T16:09:10.602526+09:00",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1026718": "2026-12-04T16:09:10.602526+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=03270166645675240&mediaCodeNo=257": "2026-12-04T16:09:10.602526+09:00",
     "https://www.enetnews.co.kr/news/articleView.html?idxno=57164": "2026-12-04T17:09:48.928721+09:00",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=732845": "2026-12-04T17:09:48.928721+09:00",
     "https://www.dailian.co.kr/news/view/1723539/?sc=Naver": "2026-12-04T17:09:48.928721+09:00",
@@ -811,13 +807,12 @@
     "https://www.hankyung.com/article/202612188956i": "2026-12-18T16:09:21.860012+09:00",
     "https://www.chukkyung.co.kr/news/articleView.html?idxno=84300": "2026-12-18T16:09:21.860012+09:00",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087547": "2026-12-18T16:09:21.860012+09:00",
-    "https://www.fnnews.com/news/202612181432309753": "2026-12-18T16:09:21.860012+09:00"
+    "https://www.fnnews.com/news/202612181432309753": "2026-12-18T16:09:21.860012+09:00",
+    "https://www.hidomin.com/news/articleView.html?idxno=734464": "2026-12-18T17:08:23.344958+09:00",
+    "https://www.yna.co.kr/view/AKR20261218131200030?input=1195m": "2026-12-18T17:08:23.344958+09:00",
+    "https://www.womennews.co.kr/news/articleView.html?idxno=285879": "2026-12-18T17:08:23.344958+09:00"
   },
   "titles": {
-    "ad7d582bc6eac6900b4a93492cc613e87b00993914d1fd45f82bcafd0cb0c4b6": "2026-12-04T16:09:10.602526+09:00",
-    "54d40586f440148d5fbe42299e9530cf25920e74b7dd23291779c3744449b67c": "2026-12-04T16:09:10.602526+09:00",
-    "c88694dc5adeb66feb756a8c5e645f7e8fd491c1ecd8acb5a943ab52a763d2fa": "2026-12-04T16:09:10.602526+09:00",
-    "2ead49a5342cbc07d006cba0329845987815637ba1fc1b3c79c355f7e7f0cfea": "2026-12-04T16:09:10.602526+09:00",
     "571f22db38c9478bdb62b78f4c977478107633ac76ddf8e541cad97c1a16e206": "2026-12-04T17:09:48.928721+09:00",
     "00114429f41d6dc575e54ac11cf7209045a8e3db1f80a5324ae1f6e6f26e9caa": "2026-12-04T17:09:48.928721+09:00",
     "b0439375109413be1374701d7ce0eac5a034b7526465531b05290a9766d71247": "2026-12-04T17:09:48.928721+09:00",
@@ -1625,7 +1620,10 @@
     "791542a30917d0e57b8830045823138692552fb47c30df4d658f9f164f130266": "2026-12-18T16:09:21.860012+09:00",
     "c3a0c0c140bfe4ec6ec4b984922338d5419f4b9580672d1167d53e1d736971d1": "2026-12-18T16:09:21.860012+09:00",
     "26fd1925fa09ce8e2e2e5cf9d81fb01afd6f5ccb640d715aa608992bd2af9417": "2026-12-18T16:09:21.860012+09:00",
-    "b53fb571e63c5e801049915896a2a11f88e4bffe4ebe0a05ea9b06666512b25b": "2026-12-18T16:09:21.860012+09:00"
+    "b53fb571e63c5e801049915896a2a11f88e4bffe4ebe0a05ea9b06666512b25b": "2026-12-18T16:09:21.860012+09:00",
+    "18388af7c2cbdf8a962c2303b311dafeedbc3f365ecb9c62c64bc3d0af6a3683": "2026-12-18T17:08:23.344958+09:00",
+    "69aff60de51d28339a1facac4267422bd6a13cbae9aa58ae9b23cfdeb19425f7": "2026-12-18T17:08:23.344958+09:00",
+    "8622d36aae5bcc93f7118a9ad4414fc5aed4ec217f0181a4a4df3f0b38f41eee": "2026-12-18T17:08:23.344958+09:00"
   },
   "pending": {},
   "ai": {
@@ -1636,192 +1634,10 @@
     "2026-12-15": 16,
     "2026-12-16": 18,
     "2026-12-17": 14,
-    "2026-12-18": 4
+    "2026-12-18": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.yna.co.kr/view/AKR20261216155600053?input=1195m": {
-      "title": "포항 LFP배터리 재활용 실증센터 착공…연간 600t 처리",
-      "summary": "포항 시는 실증센터를 건립 하면 LFP 배터리 재활용 기업과 연구기관에 실증 및 사업화를 지원할 수 있을 것으로 기대한다. 시 관계자는 \"이번 착공은 포항 이 축적해 온 배터리 자원순환 산업 기반을 LFP 배터리 분야까지...",
-      "url": "https://www.yna.co.kr/view/AKR20261216155600053?input=1195m",
-      "date": "Wed, 16 Dec 2026 16:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3784078": {
-      "title": "포항 시, LFP 배터리 재활용 실증센터 착공…총사업비 175억 1300만 원",
-      "summary": "포항 시는 사용후 리튬인산철(LFP) 배터리 재활용 기술 실증을 위한 센터 건립 에 착수하며 'LFP 배터리 재활용 기술개발 실증센터' 착공식을 개최했다. (사진 = 포항 시) 포항 시는 사용후 리튬인산철(LFP) 배터리 재활용 기술...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784078",
-      "date": "Wed, 16 Dec 2026 16:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbmaeil.com/article/20261216500401": {
-      "title": "대구 경북 홈플러스 9곳 멈췄다…노조 “MBK 경영진 기소해야”",
-      "summary": "홈플러스의 기업회생 사태로 대구 경북 지역 대형마트 9곳이 임시휴업에 들어가는 등 지역 유통업계의 피해가 이어지는 가운데 노동조합이 김병주 MBK파트너스 회장 등 경영진에 대한 기소를 촉구하고 나섰다. 17일 공소청 ...",
-      "url": "https://www.kbmaeil.com/article/20261216500401",
-      "date": "Wed, 16 Dec 2026 16:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568560": {
-      "title": "대구 서부소방, 서 대구 산업단지 지상식 소화전 21개소 확충",
-      "summary": "대구 서부소방, 서 대구 산업단지 지상식 소화전 21개소 확충 대구 서부소방서는 서 대구 산업단지 내 화재 발생 시 신속하고 안정적인 소방용수 공급을 위해 신규 소화전 설치 사업을 완료했다. 이번 사업은 서 대구 산업단지...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568560",
-      "date": "Wed, 16 Dec 2026 16:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094525": {
-      "title": "영주·상주·문경·봉화 중대재해 8건서 4건으로…3건은 50인 미만 사업...",
-      "summary": "대구 지방고용노동청 영주지청 관내 사업장의 중대재해가 지난해보다 50% 감소한 것으로 나타났다. 다만... 올해 사고 유형은 끼임 2건, 깔림 1건, 떨어짐 1건으로 집계됐다. 특히 전체 사고 의 75%가 50인 미만 사업장에서...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094525",
-      "date": "Wed, 16 Dec 2026 16:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.kbmaeil.com/article/20261216500610": {
-      "title": "대구 시, 산업 재해 예방 앞장선 기업 5곳 선정",
-      "summary": "대구 시는 16일 산격청사에서 올해 제2회 중대재해 안전협의회를 열고 산업안전보건 선도기업 가운데 평가 결과 상위 2개 기업에 대구 시장 표창장과 현판을 수여한다. 산업안전보건 선도기업 인증제도는 산업 재해 예방에...",
-      "url": "https://www.kbmaeil.com/article/20261216500610",
-      "date": "Wed, 16 Dec 2026 16:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.tf.co.kr/read/national/2401889.htm": {
-      "title": "포스코 미술관 광양, 파노라마 워크 준공 기념전 3305명 관람",
-      "summary": "광양제철소는 포스코 미술관 광양에서 지난 10월 6일부터 12월 12일까지 열린 파노라마 워크 준공 기념전... 전시는 광양의 자연과 예술, 포스코 의 기술이 만나 하나의 공간을 완성하기까지의 여정을 담았다. 1층...",
-      "url": "https://news.tf.co.kr/read/national/2401889.htm",
-      "date": "Wed, 16 Dec 2026 16:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283928": {
-      "title": "한수원, 에너지 취약계층 230가구 'e-안심하우스' 준공",
-      "summary": "에너지 비용 부담으로 겨울철 추위에 노출된 취약계층을 위해 한국수력원자력 이 주거 환경 개선 지원을 전국 단위로 확대하고 있다. 한국수력원자력 (이하 한수원)은 16일 경북 영덕군청에서 '2026년도 e-안심하우스...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283928",
-      "date": "Wed, 16 Dec 2026 16:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.businessplus.kr/news/articleView.html?idxno=121576": {
-      "title": "한수원, 에너지 취약계층 주거개선 'e-안심하우스' 준공…영덕군까지 확...",
-      "summary": "한국수력원자력 (한수원)이 에너지 취약계층의 냉·난방 효율을 높여주는 주거환경 개선 사업인 'e-안심하우스'의 올해 일정을 마무리하고 사업 대상지를 경북 영덕군까지 넓혔다. 한수원은 16일 경북 영덕군청에서...",
-      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121576",
-      "date": "Wed, 16 Dec 2026 16:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BS0NYbTNzS0pTNzJKODZEdjZIT18xUFd2MV9vMUhFV0ZWemRhNDNGSm1OeWpiYUhRMjRQVTZCQ1E2dGhwM2l4YTJIRXI3TlVaOGRBbFRXWUN3RHM?oc=5": {
-      "title": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다 - 누리일보",
-      "summary": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다 누리일보",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BS0NYbTNzS0pTNzJKODZEdjZIT18xUFd2MV9vMUhFV0ZWemRhNDNGSm1OeWpiYUhRMjRQVTZCQ1E2dGhwM2l4YTJIRXI3TlVaOGRBbFRXWUN3RHM?oc=5",
-      "date": "Wed, 16 Dec 2026 07:31:03 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rOEtXWGhpYXZVNWp6Zl9SQ1c2QnQyZFpBZk5Ldm1hYy1NQWNEQVBSN2hIS2xHRkVycW80aDJzYUkyY2ZjT1NBV3V2dloxQ2xTXzMwTS1XODlSOG1aOGJDVG9UeWg?oc=5": {
-      "title": "포항시, LFP 배터리 재활용 실증센터 착공…배터리 순환경제 기반 확장 - OMATE 시니어",
-      "summary": "포항시, LFP 배터리 재활용 실증센터 착공…배터리 순환경제 기반 확장 OMATE 시니어",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rOEtXWGhpYXZVNWp6Zl9SQ1c2QnQyZFpBZk5Ldm1hYy1NQWNEQVBSN2hIS2xHRkVycW80aDJzYUkyY2ZjT1NBV3V2dloxQ2xTXzMwTS1XODlSOG1aOGJDVG9UeWg?oc=5",
-      "date": "Wed, 16 Dec 2026 07:21:37 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fcDF0UXRybjl6MWNzclBkUk1IWFhhTVhzbDVraTloS2F0U0J2SU9CUHZwS0tJVTNUYzE0aHgwQnhuMm56SlNwN2hINU51QVpLeXN6UnhNdk5kU0JKcnFrTlg4UQ?oc=5": {
-      "title": "LG이노텍, 반도체 기판 생산에 3조 투자...구미경제청신호 - 경북 탑 뉴스",
-      "summary": "LG이노텍, 반도체 기판 생산에 3조 투자...구미경제청신호 경북 탑 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fcDF0UXRybjl6MWNzclBkUk1IWFhhTVhzbDVraTloS2F0U0J2SU9CUHZwS0tJVTNUYzE0aHgwQnhuMm56SlNwN2hINU51QVpLeXN6UnhNdk5kU0JKcnFrTlg4UQ?oc=5",
-      "date": "Wed, 16 Dec 2026 07:32:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9odWxsc09CQUEtbUkwNnZIMkwtdFgwMWVHSzA0SnlDeWdQMzNCcVp3OFFpLWxiNy1vaW9sNEpxTHdrbUlZXzZWcTQ4SFZjMUxUdUw3ajdiM1EwOUlUWElCTS1BVEFVc2xZTThURjJWcw?oc=5": {
-      "title": "영주·상주·문경·봉화 중대재해 8건서 4건으로…3건은 50인 미만 사업장 - 경북일보",
-      "summary": "영주·상주·문경·봉화 중대재해 8건서 4건으로…3건은 50인 미만 사업장 경북일보",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9odWxsc09CQUEtbUkwNnZIMkwtdFgwMWVHSzA0SnlDeWdQMzNCcVp3OFFpLWxiNy1vaW9sNEpxTHdrbUlZXzZWcTQ4SFZjMUxUdUw3ajdiM1EwOUlUWElCTS1BVEFVc2xZTThURjJWcw?oc=5",
-      "date": "Wed, 16 Dec 2026 07:39:46 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MLVQ5Y1lVMzJTdlJkMk85LXE5bWk1dWp3UXVWUk5xb01KakgtNVJSNXlMZTZWQjdmV3FtNkpwMWpSSmtWenp1U0JnV3BrT3lIdDV3bXJmQmZkSzBKbUl4Y3NNX2hXUQ?oc=5": {
-      "title": "구미 방산혁신클러스터, 성과 바탕으로 기업지원 강화 - 데일리대구경북뉴스",
-      "summary": "구미 방산혁신클러스터, 성과 바탕으로 기업지원 강화 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MLVQ5Y1lVMzJTdlJkMk85LXE5bWk1dWp3UXVWUk5xb01KakgtNVJSNXlMZTZWQjdmV3FtNkpwMWpSSmtWenp1U0JnV3BrT3lIdDV3bXJmQmZkSzBKbUl4Y3NNX2hXUQ?oc=5",
-      "date": "Wed, 16 Dec 2026 07:29:28 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.hinews.co.kr/view.php?ud=2026121617145619869284fa285d_48": {
       "title": "경산 막창 제조 와룡식품, 후속 투자 받아...공장 증설·자동화에 투입",
       "summary": "경북 경산의 막창 제조업체 와룡식품이 빌드업4호 투자조합에서 후속 투자를 받았다. 회사는 이번 투자에서... 제품은 온라인 커머스와 배달 플랫폼, 기업 간 거래 (B2B)를 통해 전국에 공급한다. 회사에 따르면 서울 강남권...",
@@ -5373,6 +5189,58 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.ytn.co.kr/_ln/0115_202612181610178866": {
+      "title": "[경북] 경북 포항 시, 데이터센터 착공 등 10대 뉴스 선정",
+      "summary": "경북 포항 시는 시민 4천여 명을 대상으로 설문조사를 해 '올해 포항 시정 10대 뉴스'를 선정했습니다. 10대... 해양관광 분야에서는 환호지구 4천800억 원 규모의 특급호텔 건립 추진과 호미 반도 국가 해양 생태공원...",
+      "url": "https://www.ytn.co.kr/_ln/0115_202612181610178866",
+      "date": "Fri, 18 Dec 2026 16:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=734464": {
+      "title": "대구 수성구 공공건축물 건립 사업 26건 중 약 85% 준공 지연",
+      "summary": "대구 수성구가 추진 중인 공공건축물 건립 사업에서 사업비 증가와 준공·개관 지연이 반복되면서 체계적인 사업 관리와 행정의 책임성을 강화해야 한다는 지적이 나왔다. 수성구의회에 따르면 송현주 의원(비례대표)은...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734464",
+      "date": "Fri, 18 Dec 2026 16:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.yna.co.kr/view/AKR20261218131200030?input=1195m": {
+      "title": "'농슬라' 대동 의 위기…환율 하락·차입금 상환 부담에 '휘청'",
+      "summary": "글로벌 업황 부진·내수 침체 겹쳐…3분기 말 차입금 1조원 대동 \"영업·서비스망 정상 가동…북미 시장 회복·품목 다각화 기대\" 올해 상반기까지 비교적 양호한 실적을 이어가던 농기계 기업 대동 이 서울회생법원에...",
+      "url": "https://www.yna.co.kr/view/AKR20261218131200030?input=1195m",
+      "date": "Fri, 18 Dec 2026 16:39:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.womennews.co.kr/news/articleView.html?idxno=285879": {
+      "title": "포스코 180억 투자한 광양 파노라마 워크 기부채납 동의안 가결…해 넘...",
+      "summary": "포스코 가 180억 원을 들여 조성한 전남광주통합특별시 광양시 구봉산 파노라마 워크의 기부채납 동의안이... 파노라마 워크는 포스코 가 약 180억 원을 투자해 구봉산 정상부에 조성한 체험형 전망시설이다. 해발 473m...",
+      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285879",
+      "date": "Fri, 18 Dec 2026 16:37:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5398,56 +5266,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-18",
   "sent_articles": [
-    {
-      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57164",
-      "title": "원전 안전, 자연재해 대응까지···한수원-산림청, 산불 대응 협력 강화",
-      "date": "Fri, 04 Dec 2026 16:46:00 +0900"
-    },
-    {
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732845",
-      "title": "한수원, 원전 산불 대응에 헬기 투입… 내년 전 사업장 확대",
-      "date": "Fri, 04 Dec 2026 16:34:00 +0900"
-    },
-    {
-      "url": "https://www.dailian.co.kr/news/view/1723539/?sc=Naver",
-      "title": "한수원, 산불지연제 항공살포로 산불 대응 역량 강화",
-      "date": "Fri, 04 Dec 2026 16:31:00 +0900"
-    },
-    {
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597711965908",
-      "title": "한수원, 헬기 활용 산불 대응 강화…원전 안전·전력 공급 안정성 확보",
-      "date": "Fri, 04 Dec 2026 16:24:00 +0900"
-    },
-    {
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282975",
-      "title": "한수원, 원전 최초 헬기 동원 산불지연제 살포",
-      "date": "Fri, 04 Dec 2026 16:22:00 +0900"
-    },
-    {
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161611",
-      "title": "기후변화에 커지는 원전 산불 리스크···한수원, 항공 방재 강화",
-      "date": "Fri, 04 Dec 2026 16:18:00 +0900"
-    },
-    {
-      "url": "https://news.tf.co.kr/read/national/2397191.htm",
-      "title": "구미에 뿌리내린 기업의 비상…보백씨엔에스 매출 1000억 시대",
-      "date": "Fri, 04 Dec 2026 16:55:00 +0900"
-    },
-    {
-      "url": "https://dgmbc.com/NewsArticle/877100",
-      "title": "대구·경북 기업 138곳 '수출의 탑' 수상···2025년보다 16곳 증가",
-      "date": "Fri, 04 Dec 2026 16:06:00 +0900"
-    },
-    {
-      "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102640",
-      "title": "[제63회 무역의 날-은탑산업훈장] 임재성 | 포스코 인터내셔널 전무",
-      "date": "Fri, 04 Dec 2026 16:04:00 +0900"
-    },
-    {
-      "url": "https://www.greened.kr/news/articleView.html?idxno=356514",
-      "title": "[데이터 뉴스룸] 유통상사 업체 50곳 매출 10% 넘게 껑충… 포스코 인터내...",
-      "date": "Fri, 04 Dec 2026 16:02:00 +0900"
-    },
     {
       "url": "https://www.newscj.com/news/articleView.html?idxno=3454789",
       "title": "한수원, 원전 방호에 헬기 투입...산불 확산 전 선제 차단",
@@ -9437,6 +9255,21 @@
       "url": "https://www.fnnews.com/news/202612181432309753",
       "title": "아시아나 이어 제이오까지…화우, 158억 M&A 계약금 분쟁 승소",
       "date": "Fri, 18 Dec 2026 15:20:00 +0900"
+    },
+    {
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734464",
+      "title": "대구 수성구 공공건축물 건립 사업 26건 중 약 85% 준공 지연",
+      "date": "Fri, 18 Dec 2026 16:46:00 +0900"
+    },
+    {
+      "url": "https://www.yna.co.kr/view/AKR20261218131200030?input=1195m",
+      "title": "'농슬라' 대동 의 위기…환율 하락·차입금 상환 부담에 '휘청'",
+      "date": "Fri, 18 Dec 2026 16:39:00 +0900"
+    },
+    {
+      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285879",
+      "title": "포스코 180억 투자한 광양 파노라마 워크 기부채납 동의안 가결…해 넘...",
+      "date": "Fri, 18 Dec 2026 16:37:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9489,7 +9322,7 @@
     "2026-12-15": 11,
     "2026-12-16": 10,
     "2026-12-17": 10,
-    "2026-12-18": 4
+    "2026-12-18": 5
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
