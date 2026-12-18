@@ -813,7 +813,10 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5": "2026-12-18T21:09:18.053424+09:00",
     "https://www.donga.com/news/Economy/article/all/20261218/135227752/1": "2026-12-18T21:09:18.053424+09:00",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5": "2026-12-18T22:09:05.940515+09:00",
-    "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": "2026-12-18T22:09:05.940515+09:00"
+    "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": "2026-12-18T22:09:05.940515+09:00",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5": "2026-12-18T23:08:29.152099+09:00",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5": "2026-12-18T23:08:29.152099+09:00",
+    "https://www.hidomin.com/news/articleView.html?idxno=734473": "2026-12-18T23:08:29.152099+09:00"
   },
   "titles": {
     "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00",
@@ -1629,7 +1632,10 @@
     "3c1eac460747d9e98f8b4f1204cd4139c1a5cfc7ae499d6586c3023b479988ab": "2026-12-18T21:09:18.053424+09:00",
     "a9c1627d3a66c6eb7374ad6f0260b543f03581757c5da242c74f4115519b09f6": "2026-12-18T21:09:18.053424+09:00",
     "1847d8c39b9e37404c12b628fb6408f376405e7631d37e58e3614139ceced375": "2026-12-18T22:09:05.940515+09:00",
-    "549f4501ed9c2c940b7fc06f686d41164d4358d39ddeefbd9ebe41bd20d84a06": "2026-12-18T22:09:05.940515+09:00"
+    "549f4501ed9c2c940b7fc06f686d41164d4358d39ddeefbd9ebe41bd20d84a06": "2026-12-18T22:09:05.940515+09:00",
+    "b4d036209a4352c6d362de0aead23170faf32af81d5bf000c9ad8dfd3ec75099": "2026-12-18T23:08:29.152099+09:00",
+    "e4969fd3059cd915c4ee8da83e1bbf2656937832caa9353a07afde7155eba081": "2026-12-18T23:08:29.152099+09:00",
+    "7bdddb27e2cc6a786e9e73010a2089bc5e43067075bdf574fb21fd4cd743724f": "2026-12-18T23:08:29.152099+09:00"
   },
   "pending": {},
   "ai": {
@@ -1640,23 +1646,10 @@
     "2026-12-15": 16,
     "2026-12-16": 18,
     "2026-12-17": 14,
-    "2026-12-18": 9
+    "2026-12-18": 10
   },
   "cursor": 0,
   "archive": {
-    "https://www.gukjenews.com/news/articleView.html?idxno=3784445": {
-      "title": "영주지청 관내 중대재해 전년 동기 대비 50% 감소…올해 4건",
-      "summary": "영주고용노동지청, 중대재해 50% 감소(영주고용노동지청 제공) 백성호 기자 = 대구 고용노동청영주지청... 사고 는 끼임 ․추락 등 재래형에 해당하는 것으로 분석된다. 감소 배경으로는 사업장 스스로 추진한 안전관리와...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784445",
-      "date": "Wed, 16 Dec 2026 22:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=97907": {
       "title": "불법사금융 근절·금융취약계층 보호 연대 확산…삼성화재, '사람 살리...",
       "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했으며 다음 참여자로 홍원학 삼성생명 사장을 지목해 '사람 살리는 금융'의 가치가 금융권 전역으로 퍼져나가기를 바라는 뜻을...",
@@ -4798,6 +4791,58 @@
       "summary": "의성군, 2026년 경상북도 투자유치대상 4년 연속 수상 웹이코노미",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5",
       "date": "Fri, 18 Dec 2026 12:31:38 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4125876": {
+      "title": "경북 투자유치 12조 9,656억...착공·준공으로 결실",
+      "summary": "이상 신공장 준공) 등 7개사를 선정했습니다. 시군 부문에서는 포항 시·안동시·의성군이 대상을, 구미시·영주시가 우수상, 경주시·영천시가 장려상을 받았습니다. 공무원 부문에서는 구미시 최진주· 포항 시 정성민...",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125876",
+      "date": "Fri, 18 Dec 2026 22:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=734473": {
+      "title": "군위군의회, 대구경북 신공항 조기 착공 촉구",
+      "summary": "공항신도시와 배후 산업단지 조성, 광역교통망 확충을 위한 국가 차원의 적극적인 지원도 촉구했다. 군위군의회 관계자는 \"앞으로 대구경북 신공항·군부대 통합추진 특별위원회를 중심으로 군민들의 목소리를 적극...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734473",
+      "date": "Fri, 18 Dec 2026 22:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5": {
+      "title": "카펙발레오, 영천에 1600억 투자…경북 투자유치대상 우수상 - 경북TV",
+      "summary": "카펙발레오, 영천에 1600억 투자…경북 투자유치대상 우수상 경북TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5",
+      "date": "Fri, 18 Dec 2026 13:57:54 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5": {
+      "title": "영주시, 경북 투자유치대상 2년 연속 전 부문 수상…시·기업·공무원 모두 선정 - 국제뉴스",
+      "summary": "영주시, 경북 투자유치대상 2년 연속 전 부문 수상…시·기업·공무원 모두 선정 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5",
+      "date": "Fri, 18 Dec 2026 13:41:16 GMT",
       "channels": [
         "domestic"
       ],
@@ -8899,6 +8944,21 @@
       "url": "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744",
       "title": "대동 회생 신청...지역 경제 '먹구름'",
       "date": "Fri, 18 Dec 2026 21:14:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5",
+      "title": "카펙발레오, 영천에 1600억 투자…경북 투자유치대상 우수상 - 경북TV",
+      "date": "Fri, 18 Dec 2026 13:57:54 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5",
+      "title": "영주시, 경북 투자유치대상 2년 연속 전 부문 수상…시·기업·공무원 모두 선정 - 국제뉴스",
+      "date": "Fri, 18 Dec 2026 13:41:16 GMT"
+    },
+    {
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=734473",
+      "title": "군위군의회, 대구경북 신공항 조기 착공 촉구",
+      "date": "Fri, 18 Dec 2026 22:20:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8951,7 +9011,7 @@
     "2026-12-15": 11,
     "2026-12-16": 10,
     "2026-12-17": 10,
-    "2026-12-18": 7
+    "2026-12-18": 8
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
