@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WeVMyR1lqRFVJSndSTURKa2Myb0l6a3oxU01aTl9aVWh0TUtqcFAteEtHQnZNNlZhc1BUYWZmNzlPUXFadC1sNE01LTJLdklfbUJ0cEFjaVotNHJVSUJ3UEFWY0kzcDAtWkdqR19xMVHSAXRBVV95cUxNNnVtVWowSjFfU3dna0JFMDBJQmc5bGZXZDZPOXZoSWlLTlctVUF1X3JucWNoZjFMRkFrZjBHUWRnWV92R210aXNjTVdFX0FuR0JuZlVnSVNPWThXTnZNZ1VQMWpMOFptRTh6UUJGTVN2bjFidw?oc=5": "2026-12-04T19:08:38.303498+09:00",
     "http://www.sisacast.kr/news/articleView.html?idxno=102743": "2026-12-04T20:09:29.731253+09:00",
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063": "2026-12-04T20:09:29.731253+09:00",
     "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7": "2026-12-04T21:08:28.798931+09:00",
@@ -807,10 +806,13 @@
     "https://www.ngonews.kr/news/articleView.html?idxno=246517": "2026-12-18T19:10:00.880183+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=03995046645679832&mediaCodeNo=257": "2026-12-18T19:10:00.880183+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=03972086645679832&mediaCodeNo=257": "2026-12-18T19:10:00.880183+09:00",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1437170": "2026-12-18T19:10:00.880183+09:00"
+    "https://daily.hankooki.com/news/articleView.html?idxno=1437170": "2026-12-18T19:10:00.880183+09:00",
+    "https://www.kbmaeil.com/article/20261218500241": "2026-12-18T20:04:04.815909+09:00",
+    "https://www.wikitree.co.kr/articles/1184350": "2026-12-18T20:04:04.815909+09:00",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318098": "2026-12-18T20:04:04.815909+09:00",
+    "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver": "2026-12-18T20:04:04.815909+09:00"
   },
   "titles": {
-    "2b5b6bfc3864f9425f4ab8dbf802bd9b1a97aedfd02a82d02aeb5b21fcbb0f0c": "2026-12-04T19:08:38.303498+09:00",
     "7b2d04c1acf3d7e8ee4d21a7552aa06dd6197abdb638d090947a27012561f347": "2026-12-04T20:09:29.731253+09:00",
     "d29f24b4327d7ab58fa49a46e6f372abec6176c7769a03457d8d1dab004066cb": "2026-12-04T20:09:29.731253+09:00",
     "07bfced19d4b59da9891d91ff1f584a54f6dea7d198864855ef640fe86a540f9": "2026-12-04T21:08:28.798931+09:00",
@@ -1617,7 +1619,11 @@
     "bb5d813e406c91b14ff801507701924bdede79f8a590e4a8184c74842d014bda": "2026-12-18T19:10:00.880183+09:00",
     "898231a1f74da4ee356420b4a8859d81b0b22d2e62fd66a90c3312177e38d997": "2026-12-18T19:10:00.880183+09:00",
     "b7d99ae090bd9d091578549d82e8fc2fec981858722a7910ef78a9ec849aaeab": "2026-12-18T19:10:00.880183+09:00",
-    "d98c23358426cb5e40453eedd5ad1e8413dfaf50592d3ca9df15e03b6e95895c": "2026-12-18T19:10:00.880183+09:00"
+    "d98c23358426cb5e40453eedd5ad1e8413dfaf50592d3ca9df15e03b6e95895c": "2026-12-18T19:10:00.880183+09:00",
+    "f26851dedc7883ddf40689c4a08be3dca9a5bd249f119124a9473aab8aad73ec": "2026-12-18T20:04:04.815909+09:00",
+    "ef67babe5e449538c31b1e7c8bf37d12f5d455156da785f5eab5aa39984a5c03": "2026-12-18T20:04:04.815909+09:00",
+    "4346c2421de55b3cef36d4c38535fa8f16c437856700ae0213cbd403f32c3513": "2026-12-18T20:04:04.815909+09:00",
+    "825e569d008a39433f1732e84f70eb70715ff066818ea7c416420aaf5b287561": "2026-12-18T20:04:04.815909+09:00"
   },
   "pending": {},
   "ai": {
@@ -1632,71 +1638,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631": {
-      "title": "포항 서 폐배터리 리튬 회수할 LFP 재활용 실증센터 착공",
-      "summary": "이날 착공식에는 문갑생 한국환경공단 자원순환이사를 비롯해 기후에너지환경부, 포항 시, 경북 포항 이차전지기업협의회, 경북테크노파크 관계자 등 60여 명이 참석했다. 실증센터 건립 에는 총사업비 175억1300만 원이...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631",
-      "date": "Wed, 16 Dec 2026 19:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003574": {
-      "title": "포스코 홀딩스, 차기 회장 선임 절차 돌입… 장인화 연임 도전 공식화",
-      "summary": "포스코 그룹의 차기 회장 선임 절차가 본격적으로 시작됐다. 장인회 회장은 연임 도전을 공식화했다. 이로써 장 회장은 다른 후보자들과 동등한 절차로 경쟁을 벌이게 된다. 포스코 홀딩스 이사회는 16일 임시이사회를 거쳐...",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003574",
-      "date": "Wed, 16 Dec 2026 19:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.wikitree.co.kr/articles/1183858": {
-      "title": "포스코 홀딩스 차기 회장 선임 절차 개시...현 장인화 회장 재도전",
-      "summary": "포스코 홀딩스가 차기 회장 인선 절차에 돌입했다. 현 장인화 회장이 재도전 의사를 밝힌 가운데 12월... 포스코 홀딩스 이사회는 12월 16일 ‘회장후보추천위원회(이하 회추위)’ 운영 의결을 위한 임시이사회를 개최하고...",
-      "url": "https://www.wikitree.co.kr/articles/1183858",
-      "date": "Wed, 16 Dec 2026 19:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.thelec.kr/news/articleView.html?idxno=66954": {
-      "title": "포스코 홀딩스, 차기 회장 선임 절차 착수",
-      "summary": "포스코 홀딩스가 차기 회장 인선에 착수했다. 장인화 현 회장도 후보군에 참여한다. 포스코 홀딩스는 16일 임시이사회를 열고 회장후보추천위원회(회추위)를 구성했다고 밝혔다. 회추위는 독립이사 7명 전원으로 구성했다....",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66954",
-      "date": "Wed, 16 Dec 2026 19:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094632": {
-      "title": "포스코 차기 회장 선임 절차 착수…장인화 회장도 연임 도전",
-      "summary": "포스코홀딩스 이사회는 16일 임시이사회를 열어 회추위 구성을 마쳤다. 회추위는 이날 첫 회의를 열고 내년 3월 주주총회와 이사회에서 선임할 대표이사 회장 인선 절차에 착수했다. 이날 1차 회의에서는 유진녕 이사회...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094632",
-      "date": "Wed, 16 Dec 2026 19:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.ksmnews.co.kr/news/view.php?idx=633835": {
       "title": "포항 시, 사용후 LFP 배터리 재활용 실증센터 착공",
       "summary": "포항 시가 사용후 리튬인산철(LFP) 배터리 재활용 상용화를 겨냥한 실증센터 건립 에 돌입했다. 16일 착공식을 열고 본격 조성에 나선 이 시설은 전기차·ESS 확산에 따른 LFP 폐배터리 증가와 재활용 수익성 확보라는...",
@@ -4793,6 +4734,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver": {
+      "title": "의성군, 경북 도 투자유치대상 4년 연속 ‘대상’",
+      "summary": "쿠키뉴스=최재용 기자 | 경북 의성군이 바이오·푸드테크 분야 핵심기업 유치와 노후 농공단지 기반 개선을... 업무협약( MOU ) 체결 실적, 일자리 창출 실적, 투자유치 특수시책 발굴 및 기반 조성 노력 등을 종합적으로...",
+      "url": "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver",
+      "date": "Fri, 18 Dec 2026 19:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.wikitree.co.kr/articles/1184350": {
+      "title": "경북, 올해 12조 9,656억 투자 유치…반도체·수소 등 미래산업 집중",
+      "summary": "삼성에스디에스㈜( 구미 )는 올해 1월 미국 CES 2026에서 도· 구미 시와 AI 인프라 건립 투자협약 을 체결했다. 구미 삼성전자 1사업장 부지에 60MW급 센터를 짓는 사업으로, 11월 착공해 협약 체결 10개월 만에 실제 투자 로...",
+      "url": "https://www.wikitree.co.kr/articles/1184350",
+      "date": "Fri, 18 Dec 2026 19:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318098": {
+      "title": "의성군, 4년 연속 경북 도 투자유치대상 수상 달성",
+      "summary": "경북 의성군이 18일 경북 도청에서 열린 '2026년 경상북도 투자유치대상' 시상식에서 4년 연속 대상을... 이와 함께 다인농공단지와 의성·봉양농공단지에 대한 패키지 지원과 단밀농공단지 기숙사 건립 등 인프라 투자도...",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318098",
+      "date": "Fri, 18 Dec 2026 19:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kbmaeil.com/article/20261218500241": {
+      "title": "적자에 끊긴 포항~김포 하늘길…“산단·경주 묶어 수익성 찾아야”",
+      "summary": "연간 5000만명 이상이 찾는 경주의 보문단지와 황리단길 등 주요 관광 거점과 공항을 잇는 전용 셔틀버스를 구축해 관광·생활 인구를 끌어들이고, 포스코· 에코프로 등 산단 기업과 군 장병을 겨냥한 맞춤형 할인...",
+      "url": "https://www.kbmaeil.com/article/20261218500241",
+      "date": "Fri, 18 Dec 2026 19:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4818,16 +4811,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-18",
   "sent_articles": [
-    {
-      "url": "http://www.sisacast.kr/news/articleView.html?idxno=102743",
-      "title": "iM뱅크 , 사랑의 급식차 제막식 개최...결식위기 아동 도시락 후원",
-      "date": "Fri, 04 Dec 2026 19:10:00 +0900"
-    },
-    {
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612021856104400108063",
-      "title": "[더벨][News Briefing] \"PRS는 대출\"…25조 자금조달 시장 막히나",
-      "date": "Fri, 04 Dec 2026 19:08:00 +0900"
-    },
     {
       "url": "https://www.thepowernews.co.kr/view.php?ud=202612041513058638c923548bdf_7",
       "title": "영천시, 영천역 환승센터 설계비 국비 1억원 확보…2030년 준공 추진",
@@ -8852,6 +8835,26 @@
       "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437170",
       "title": "사상 최대 매출 찍고도 회생 신청…'농기계 1위' 대동 에 무슨 일이",
       "date": "Fri, 18 Dec 2026 18:04:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261218500241",
+      "title": "적자에 끊긴 포항~김포 하늘길…“산단·경주 묶어 수익성 찾아야”",
+      "date": "Fri, 18 Dec 2026 19:54:00 +0900"
+    },
+    {
+      "url": "https://www.wikitree.co.kr/articles/1184350",
+      "title": "경북, 올해 12조 9,656억 투자 유치…반도체·수소 등 미래산업 집중",
+      "date": "Fri, 18 Dec 2026 19:36:00 +0900"
+    },
+    {
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318098",
+      "title": "의성군, 4년 연속 경북 도 투자유치대상 수상 달성",
+      "date": "Fri, 18 Dec 2026 19:30:00 +0900"
+    },
+    {
+      "url": "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver",
+      "title": "의성군, 경북 도 투자유치대상 4년 연속 ‘대상’",
+      "date": "Fri, 18 Dec 2026 19:20:00 +0900"
     }
   ],
   "brief_articles": [
