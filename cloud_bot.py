@@ -1,5 +1,7 @@
-"""대구경북 뉴스 모니터 v19. Python 3.12 / pip install requests"""
+"""대구경북 뉴스 모니터 v20. Python 3.12 / pip install requests"""
 from collections import Counter
+from difflib import SequenceMatcher
+from functools import lru_cache
 import hashlib
 import html
 import json
@@ -349,6 +351,39 @@ def finance_term(text):
         re.search(r'(?<![A-Za-z])(?:CB|BW)(?![A-Za-z])', text, re.I))
 
 
+# 그룹과 지주사의 표기는 회장 인선 비교에 한해서만 통합합니다.
+CHAIR_PHASES = (
+    ('무산', r'무산|불발|부결|고사|사퇴|포기|철회|탈락'),
+    ('최종후보', r'최종후보(?:자)?(?:로)?(?:확정|선정|결정|추천|내정)|단독후보(?:로)?(?:확정|추천)'),
+    ('압축', r'압축|숏리스트|쇼트리스트|롱리스트|후보군발표'),
+    ('확정', r'(?:연임|재임|선임|재선임|취임)(?:이|을)?(?:확정|성공|가결|승인)|주총통과|선임의결'),
+    ('개시', r'착수|돌입|개시|시작|가동|출범|공식화|연임(?:에도|에)?도전|연임의사|회추위구성'),
+)
+
+
+@lru_cache(maxsize=4096)
+def chair_event(title):
+    text = compact(title)
+    if '회장' not in text and '회추위' not in text:
+        return None
+    if not contains(text, ['선임','연임','재임','인선','후보','회추위','회장추천위']):
+        return None
+    firms = {'포스코' if n in ('포스코그룹','포스코홀딩스') else n for n in entities(title)}
+    if len(firms) != 1 or '부회장' in text:
+        return None
+    phase = next((name for name, pattern in CHAIR_PHASES if re.search(pattern, text)), '기타')
+    if re.search(r'(?:예정|전망|가능성|유력|관측|할까|할지|여부|미정|논의|검토|부인|\?)', title):
+        opening = re.search(r'선임(?:절차)?(?:착수|돌입|개시)', text)
+        phase = '개시' if opening and re.search(r'최종후보.{0,6}예정', text) else '전망'
+    people = re.findall(r'(?<![가-힣])([가-힣]{3})\s*(?:(?:포스코(?:그룹|홀딩스)?)?\s*회장|연임)', title)
+    people = tuple(sorted({p for p in people if p not in ('포스코','그룹의','회장의','후보로','현직인','홀딩스')}))
+    return next(iter(firms)), phase, people
+
+
+def chair_news(title):
+    return bool(chair_event(title)) and not contains(title, ['사망','숨져','중상','폭발','추락','끼임','화재','중대재해 발생'])
+
+
 def classify_core(a):
     title = headline(a)
     local = has_local(title)
@@ -375,7 +410,12 @@ def classify_core(a):
         return '관계인 거래', 90
     if actor and (action or finance_term(title)):
         return '자본이동', 80
+    if chair_news(title):
+        return '주요인물·기관 인사', 100
     preventive = contains(title,['예방','훈련','안전교육','방지','막고','막는다','막는'])
+    if contains(title, ['중대재해','산재']) and contains(title, ['감소 성과','감소 목표','감축 목표','감소율','감축 성과','변수','대책 발표']):
+        if not contains(title, ['사망','숨져','중상','폭발','화재','끼임','추락','특별감독','작업중지']):
+            preventive = True
     if not preventive and (actor or (local and contains(title, WORK))) and contains(title, ACCIDENTS + ['산불']):
         if not contains(title,['주가 추락','실적 추락','매출 추락']):
             return '산재·사업장 사고', 100
@@ -391,7 +431,7 @@ def classify_core(a):
 
 
 # 검색망과 발송 기준은 분리합니다. 경제 기사는 제목에서 지역/기업 근거를 확인합니다.
-COMPANY_ALIASES = COMPANIES + ['한수원', '포스코이앤씨', '한국가스공사']
+COMPANY_ALIASES = COMPANIES + ['포스코그룹', '한수원', '포스코이앤씨', '한국가스공사']
 BUSINESS_CATEGORIES = {'경제·투자', '지역언론 경제·정책', '지역경제·기업동향',
                        '관심기업 동향', '해외기업 동향'}
 ENTITY_CANONICAL = {'한수원':'한국수력원자력', 'posco':'포스코', 'ecopro':'에코프로',
@@ -407,6 +447,7 @@ def headline(a):
     return title
 
 
+@lru_cache(maxsize=4096)
 def entities(text):
     matches = []
     for name in COMPANY_ALIASES + GLOBAL_ALIASES:
@@ -420,6 +461,7 @@ def entities(text):
         for left,right,_ in matches)}
 
 
+@lru_cache(maxsize=4096)
 def local_names(text):
     # 대구경북/대구·경북 결합 표기와 구미에/포항에서 같은 조사 처리.
     text = re.sub(r'대구\s*[·ㆍ∙/‧-]?\s*경북', '대구 경북', text)
@@ -463,7 +505,13 @@ def classify(a):
              '라이온즈','대구FC','실내체육관','끝내기','결승','스포츠','MVP','매치','트레일런']
     if contains(title,sport) or re.search(r'(?<![가-힣])선수(?:단|들)?(?=$|[^가-힣]|가|는|를)',title) or ('감독' in title and contains(title,['경기','구단','선수단'])):
         return None
-    if contains(title, POLITICAL) or MAYOR.search(title) or re.search(r'군수(?!품|산업|물자|공장|지원업체)', title) or re.search(r'(?<![가-힣])의원(?:이|은|의|에게)?(?=$|[^가-힣])', title):
+    # 기업 회장 후보의 '후보'는 정치 후보와 구분합니다.
+    political_terms = POLITICAL
+    if chair_event(title):
+        political_terms = [word for word in POLITICAL if word != '후보']
+    if (contains(title, political_terms) or MAYOR.search(title)
+            or re.search(r'군수(?!품|산업|물자|공장|지원업체)', title)
+            or re.search(r'(?<![가-힣])의원(?:이|은|의|에게)?(?=$|[^가-힣])', title)):
         if direct and business_allegation(title):
             return '기업 비리 의혹', 100
         # 제목에 사건 단서가 있어야 요약 근거로 보완합니다.
@@ -540,20 +588,26 @@ def event_signature(a):
         return ('실적', tuple(sorted(subjects)), year.group() if year else str(date(a['date']).year), quarter.group(1))
     return None
 
-STAGES = ('압수수색','구속','기소','선고','무죄','사망','중상','영장기각','정정','수정공시')
-EVENT_WORDS = ('횡령','배임','탈세','추징','세무조사','끼임','추락','화재','질식','폭발',
+STAGES = ('영장청구','기각','불구속','불기소','송치','입건','사망','숨져','부상','구조 완료','구조돼','중태','작업중지','특별감독','부인','반박','철회','압수수색','구속','기소','선고','무죄','사망','중상','영장기각','정정','수정공시')
+EVENT_WORDS = ('선임','연임','재임','회장','인선','후보추천위원회','회추위','횡령','배임','탈세','추징','세무조사','끼임','추락','화재','질식','폭발',
                '전보','승진','취임','증설','착공','준공','투자협약','수주','영업이익','매출','실적','파업','비리','의혹','특혜','끼여','사망','인사','발령','fraud','earnings','investment','plant','contract')
 
 
 def follows_different_event(a, b):
     at, bt = headline(a), headline(b)
+    left, right = chair_event(at), chair_event(bt)
+    if left or right:
+        if not left or not right or left[:2] != right[:2]:
+            return True
+        if left[2] and right[2] and left[2] != right[2]:
+            return True
     if {x for x in STAGES if x in at} != {x for x in STAGES if x in bt}:
         return True
     amounts = r'\d[\d,.]*\s*(?:명|억\s*원|조\s*원|%)'
     x, y = (set(re.findall(amounts, t)) for t in (at, bt))
     if x and y and x != y:
         return True
-    for extract in (entities, local_names):
+    for extract in ((local_names,) if left and right else (entities, local_names)):
         x, y = extract(at), extract(bt)
         if x and y and x.isdisjoint(y):
             return True
@@ -563,7 +617,44 @@ def follows_different_event(a, b):
 def same_event(a, b):
     if a.get('url') and a['url'] == b.get('url'):
         return True
-    return title_key(a['title']) == title_key(b['title'])
+    if title_key(a['title']) == title_key(b['title']):
+        return True
+    da, db = date(a.get('date')), date(b.get('date'))
+    if not da or not db or abs(da - db) > timedelta(hours=24):
+        return False
+    at, bt = headline(a), headline(b)
+    if follows_different_event(a, b):
+        return False
+    chair = chair_event(at)
+    if chair:
+        # 인선 개시 보도만 묶습니다. 이후 후보자와 결과가 달라지면 보존합니다.
+        if contains(at + ' ' + bt, CRIME + ['사퇴','반발','논란','중상','사망','부상','화재','횡령']):
+            return False
+        if chair[1] == '개시' and chair_news(at) and chair_news(bt):
+            return True
+        if chair[2] != chair_event(bt)[2]:
+            return False
+    if not (entities(at) & entities(bt) or local_names(at) & local_names(bt)):
+        return False
+    if re.findall(r'\d+(?:\.\d+)?', at) != re.findall(r'\d+(?:\.\d+)?', bt):
+        return False
+    if event_signature(a) != event_signature(b):
+        return False
+    # 짧은 제목, 다른 사업장·인명, 새 행위는 유사도만으로 지우지 않습니다.
+    clean_titles = [re.sub(r'[^가-힣a-z0-9]', '', t.casefold()) for t in (at, bt)]
+    if min(map(len, clean_titles)) < 14:
+        return False
+    matcher = SequenceMatcher(None, *clean_titles, autojunk=False)
+    if matcher.ratio() < 0.85:
+        return False
+    for op, i, j, k, m in matcher.get_opcodes():
+        if op == 'replace':
+            return False
+        if op != 'equal':
+            change = clean_titles[0][i:j] or clean_titles[1][k:m]
+            if change not in {'이','가','을','를','의','은','는','에','서','에서','도','관련','공식','절차','속보','종합','단독','발표','밝혀'}:
+                return False
+    return True
 
 
 def deduplicate(items, previous):
@@ -589,7 +680,7 @@ def prepare_pending(s, now, cutoff=None, end=None, pending_key='pending'):
         for field in ('needs_ai','review','ai_result','ai_wait_reason','ai_failure_kind','ai_format_retry_v13','ai_retry_note'):
             a.pop(field, None)
         a['category'], a['priority'] = result
-        a['filter_version'] = 18
+        a['filter_version'] = 20
     return sorted(s[pending_key].values(), key=lambda a: (a['priority'], date(a['date'])), reverse=True)
 
 
@@ -801,7 +892,11 @@ class AI:
         features = []
         for a in rows:
             title = headline(a)
-            features.append((entities(title) | local_names(title), event_signature(a),
+            actors = entities(title) | local_names(title)
+            chair = chair_event(title)
+            if chair:
+                actors.add(chair[0])
+            features.append((actors, event_signature(a),
                              {w for w in EVENT_WORDS if w in title.casefold()}, date(a['date'])))
         edges = {}
         for i in range(len(past), len(rows)):
@@ -888,7 +983,7 @@ def report_window(now, mode='auto'):
 def main():
     global GOOGLE_SEARCH
     GOOGLE_SEARCH = GoogleSearch()
-    log.info('대구경북 뉴스 모니터 v19 시작 — 세무 / 주요인사 / 산재')
+    log.info('대구경북 뉴스 모니터 v20 시작 — 세무 / 주요인사 / 산재')
     if not DISCORD_URL and not DRY_RUN:
         raise RuntimeError('GitHub Secrets의 DISCORD_URL 설정이 필요합니다')
     now = datetime.now(KST)
