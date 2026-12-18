@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://daily.hankooki.com/news/articleView.html?idxno=1432301": "2026-12-04T12:09:28.515919+09:00",
-    "https://www.mk.co.kr/article/12226068": "2026-12-04T12:09:28.515919+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=02666646645675240&mediaCodeNo=257": "2026-12-04T12:09:28.515919+09:00",
-    "https://www.the-today.com/news/articleView.html?idxno=94544": "2026-12-04T12:09:28.515919+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6376200": "2026-12-04T12:09:28.515919+09:00",
     "https://www.viva100.com/article/20261204500412": "2026-12-04T13:08:49.830360+09:00",
     "https://www.news1.kr/local/gwangju-jeonnam/6376379": "2026-12-04T14:08:56.836937+09:00",
     "http://www.inews24.com/view/2033872": "2026-12-04T14:08:56.836937+09:00",
@@ -802,14 +797,11 @@
     "https://www.ekn.kr/web/view.php?key=20261218025215213": "2026-12-18T12:09:51.257343+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1436907": "2026-12-18T12:09:51.257343+09:00",
     "https://www.newstopkorea.com/ko-kr/articles/49816": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.taxtimes.co.kr/news/article.html?no=278326": "2026-12-18T12:09:51.257343+09:00"
+    "https://www.taxtimes.co.kr/news/article.html?no=278326": "2026-12-18T12:09:51.257343+09:00",
+    "https://www.esgeconomy.com/news/articleView.html?idxno=17828": "2026-12-18T12:39:46.577448+09:00",
+    "https://www.kbmaeil.com/article/20261218500136": "2026-12-18T12:39:46.577448+09:00"
   },
   "titles": {
-    "ad266d9b8974a377a7dd332608424558a46e0c67aa78bf100a79f944e6491550": "2026-12-04T12:09:28.515919+09:00",
-    "c98c582427a1a9b36d8187c543d85e77dc787d046bce921bd2556fcb1310b350": "2026-12-04T12:09:28.515919+09:00",
-    "3e4c4493d514b7d63dd30b1e3421905477e1e6414e7f2148eb590f21634ad7e1": "2026-12-04T12:09:28.515919+09:00",
-    "b9bfe499db9058138fe2d1218989ae074fdaf1c07beea44abdca24c16b95b694": "2026-12-04T12:09:28.515919+09:00",
-    "8e52438e5bdc97a395d12c459ce243f5804eb8d0e794ea53c40a8d1a1a86614a": "2026-12-04T12:09:28.515919+09:00",
     "34abdb5cc5c5789dbe216fe7f2f29cc8e6b66253698f4fba997e73ecdbd41f53": "2026-12-04T13:08:49.830360+09:00",
     "936436a1090ce9a2e00c5eb416caaf3867070bccc08b87125d9a178efa2e5901": "2026-12-04T14:08:56.836937+09:00",
     "85cbb9066c12fd880a0cae23fa4aea5e0347e218f373aa33e6d0032aab7e4f0e": "2026-12-04T14:08:56.836937+09:00",
@@ -1607,7 +1599,9 @@
     "d2cb8259141f3b790c11a5e1225cbc9dd5c250b4d307b774d3bc39e40f4b8fdd": "2026-12-18T12:09:51.257343+09:00",
     "ca1be6906514094966fe9f75616f0a5c92203a319d5bc1c280d4e5bd89a00733": "2026-12-18T12:09:51.257343+09:00",
     "5b5a44f685f1527d29dd06dcdb73af7159de5a928b34347bdad2bbd1a1fb17a4": "2026-12-18T12:09:51.257343+09:00",
-    "9eb8cf976336b2cbc163cd402c4695772c349901323169090ca902a7589ba8a6": "2026-12-18T12:09:51.257343+09:00"
+    "9eb8cf976336b2cbc163cd402c4695772c349901323169090ca902a7589ba8a6": "2026-12-18T12:09:51.257343+09:00",
+    "e25dc92ebf091af8ce0698ab957fa35ae35159588d570811a3795999b88adb82": "2026-12-18T12:39:46.577448+09:00",
+    "ee9a70455ecb32041405b6a6e4814bfbe7e409e0068a38525e572bbf747507a4": "2026-12-18T12:39:46.577448+09:00"
   },
   "pending": {},
   "ai": {
@@ -5381,6 +5375,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 18
+    },
+    "https://www.kbmaeil.com/article/20261218500136": {
+      "title": "불리한 법정 증언에 근로자 보복협박…제조업체 대표 집유",
+      "summary": "대구 지법 형사12부(정한근 부장판사)는 특정범죄 가중처벌 등에 관한 법률 위반(보복협박) 혐의 로 기소된 제조업체 대표 A씨에게 징역 10개월에 집행유예 2년을 선고했다고 18일 밝혔다. A씨는 올해 3차례에 걸쳐 근로자...",
+      "url": "https://www.kbmaeil.com/article/20261218500136",
+      "date": "Fri, 18 Dec 2026 12:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.esgeconomy.com/news/articleView.html?idxno=17828": {
+      "title": "계급장 떼고 붙는 포스코 회장 레이스…커진 장인화의 연임 리스크",
+      "summary": "장인화 포스코 회장. 사진= 포스코 포스코 그룹의 차기 회장 선임 레이스가 막을 올렸다. 내년 3월 임기가 만료되는 장인화 회장이 연임 도전을 공식화했지만 역대 회장들과 달리 현직 회장이라는 제도적 프리미엄 없이 내...",
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17828",
+      "date": "Fri, 18 Dec 2026 11:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5406,11 +5426,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-18",
   "sent_articles": [
-    {
-      "url": "https://www.viva100.com/article/20261204500412",
-      "title": "[기자수첩] 경북 의료 혁신, 국립의대 신설로 시작",
-      "date": "Fri, 04 Dec 2026 12:12:00 +0900"
-    },
     {
       "url": "https://www.news1.kr/local/gwangju-jeonnam/6376379",
       "title": "대동 문화재단, '세계를 취재한 기자가 본 우리 문화유산' 송년 특강",
@@ -9395,6 +9410,16 @@
       "url": "https://www.taxtimes.co.kr/news/article.html?no=278326",
       "title": "화우, 제이오 인수 무산 158억원 계약금 소송 1심 승소",
       "date": "Fri, 18 Dec 2026 11:02:00 +0900"
+    },
+    {
+      "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17828",
+      "title": "계급장 떼고 붙는 포스코 회장 레이스…커진 장인화의 연임 리스크",
+      "date": "Fri, 18 Dec 2026 11:34:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261218500136",
+      "title": "불리한 법정 증언에 근로자 보복협박…제조업체 대표 집유",
+      "date": "Fri, 18 Dec 2026 12:12:00 +0900"
     }
   ],
   "brief_articles": [
