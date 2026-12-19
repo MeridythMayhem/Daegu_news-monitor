@@ -821,7 +821,8 @@
     "https://www.greened.kr/news/articleView.html?idxno=358005": "2026-12-19T14:08:53.758970+09:00",
     "https://www.kbmaeil.com/article/20261219500111": "2026-12-19T15:06:08.279036+09:00",
     "https://www.etoday.co.kr/news/view/2662978": "2026-12-19T18:08:59.205985+09:00",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=751222": "2026-12-19T19:04:03.095685+09:00"
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751222": "2026-12-19T19:04:03.095685+09:00",
+    "https://www.ppss.kr/news/articleView.html?idxno=327591": "2026-12-19T20:09:14.893796+09:00"
   },
   "titles": {
     "04dd0dcc2c3c3a713be029787d38a04d3b44045cc6a678a87c5ed075df65398e": "2026-12-05T20:09:17.200962+09:00",
@@ -1645,7 +1646,8 @@
     "1380072ec16203a84a0244fcc528ffb2b62570a6799f030cc9dde49a052deae1": "2026-12-19T14:08:53.758970+09:00",
     "a3c0622a0da63e0f6a2cc8c25cd9b485edc10658ef8536d19a6b1289b4cc4dad": "2026-12-19T15:06:08.279036+09:00",
     "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00",
-    "4cad8586b4b859a1818a01898b3bb8db46ad564979e0b587794cdb811b4bbc8f": "2026-12-19T19:04:03.095685+09:00"
+    "4cad8586b4b859a1818a01898b3bb8db46ad564979e0b587794cdb811b4bbc8f": "2026-12-19T19:04:03.095685+09:00",
+    "1caf078394008b9f876eed2aabd99cfbfe3e8b0666cb3153a7a55f55ef629f16": "2026-12-19T20:09:14.893796+09:00"
   },
   "pending": {},
   "ai": {
@@ -1660,19 +1662,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.newstown.co.kr/news/articleView.html?idxno=725987": {
-      "title": "포항 시민이 뽑은 올해 시정 뉴스 1위 '글로벌 AI 데이터센터 착공'",
-      "summary": "포항 사랑카드 충전 시간 개선 등 시민과 소상공인의 생활 불편을 줄이기 위한 정책도 선정됐다. 해양관광 분야에서는 호미반도 국가해양생태공원의 예비타당성조사 통과와 환호지구 내 4,800억 원 규모의 특급호텔 건립 ...",
-      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725987",
-      "date": "Thu, 17 Dec 2026 19:33:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.safetimes.co.kr/news/articleView.html?idxno=248721": {
       "title": "고속도로 청소 노동자 , 후진 작업차에 치여 ' 사망 '",
       "summary": "경북 상주시 중부내륙고속도로에서 도로 청소를 하던 60대 노동자 가 작업차에 치여 숨졌다. 17일 오후 1시 3분쯤 상주시 사벌국면 중부내륙고속도로 양평 방향 상주IC 인근에서 A씨가 후진하던 2.5t 청소 작업차에 치였다....",
@@ -3571,6 +3560,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.ppss.kr/news/articleView.html?idxno=327591": {
+      "title": "대동, 회생절차 신청…농기계 산업 생태계·지역경제에 파장 우려",
+      "summary": "수반하는 인수합병 (M&A) 가능성까지 열어두면서 농기계 산업과 지역경제에 미칠 파장에 관심이 쏠리고 있다.... ■ 40여년간 대구 제조업 이끌어…협력업체·고용·농업 현장까지 파장 우려 1947년 경남 진주에서 출범한...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327591",
+      "date": "Sat, 19 Dec 2026 19:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3606,11 +3608,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-19",
   "sent_articles": [
-    {
-      "url": "https://www.ajunews.com/view/20261205192108904",
-      "title": "안산소방, 한국가스공사 경기지역본부 ESS 화재 안전관리 점검",
-      "date": "Sat, 05 Dec 2026 19:26:00 +0900"
-    },
     {
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6377322",
       "title": "주말 경북 곳곳서 화재 …성주 공장 ·청도·영천 축사 소실",
@@ -7715,6 +7712,11 @@
       "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751222",
       "title": "의성군, 경북 투자 유치대상서 4년 연속 '대상'에 빛났다… 투자 유치 활...",
       "date": "Sat, 19 Dec 2026 18:20:00 +0900"
+    },
+    {
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327591",
+      "title": "대동, 회생절차 신청…농기계 산업 생태계·지역경제에 파장 우려",
+      "date": "Sat, 19 Dec 2026 19:02:00 +0900"
     }
   ],
   "brief_articles": [
