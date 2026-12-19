@@ -818,7 +818,9 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5": "2026-12-19T11:06:21.477602+09:00",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5": "2026-12-19T11:06:21.477602+09:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wUFMxZnZJSFlfSC02eVJvdDBtMTNnVHQ4czVWVU5JZGg2WW5LUDl4TEtxWjNHTnYyWWMwSGw1Q04tWjNxNlIwbFVqQzEyR3p3TVdLSTVRTnE0cnN1?oc=5": "2026-12-19T12:07:46.296491+09:00",
-    "https://kpenews.com/View.aspx?No=4366239": "2026-12-19T12:07:46.296491+09:00"
+    "https://kpenews.com/View.aspx?No=4366239": "2026-12-19T12:07:46.296491+09:00",
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=69879": "2026-12-19T13:09:13.863199+09:00",
+    "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1": "2026-12-19T13:09:13.863199+09:00"
   },
   "titles": {
     "15eb0b26a2942b1a1a0af3103ff3105ed6f0fbc47a4095b138f3ef8af36d240b": "2026-12-05T16:09:14.015385+09:00",
@@ -1639,7 +1641,9 @@
     "147ffc4351a4f209c62c0308e67af2e43710372e97af3e7b4d5164a0ffa2897f": "2026-12-19T11:06:21.477602+09:00",
     "3ef6e4f19aa11b60f3bada267f94e97fd473f2cadb33a0689022e5727e6eea02": "2026-12-19T11:06:21.477602+09:00",
     "475d65d73eba07a38b75824c1076ca73e199f2aad52cb4bb7660725dd58ebb1e": "2026-12-19T12:07:46.296491+09:00",
-    "9dd7581c589bee6b44116c98e71c861c22717edb388d0b39f10d60993751c6af": "2026-12-19T12:07:46.296491+09:00"
+    "9dd7581c589bee6b44116c98e71c861c22717edb388d0b39f10d60993751c6af": "2026-12-19T12:07:46.296491+09:00",
+    "51a0fb452bba1647993dcec539705a69539fcd2ec8aa0ea287f93987923a2939": "2026-12-19T13:09:13.863199+09:00",
+    "35686ff17264153ac892e071425c80b6ca69c28eb082d595b605e6ffcf5f042c": "2026-12-19T13:09:13.863199+09:00"
   },
   "pending": {},
   "ai": {
@@ -1650,49 +1654,10 @@
     "2026-12-16": 18,
     "2026-12-17": 14,
     "2026-12-18": 10,
-    "2026-12-19": 1
+    "2026-12-19": 2
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261217500260": {
-      "title": "‘목적 외 예산 전용’ 울릉군, 30억 제재부가금 소송 항소심 패소",
-      "summary": "국고보조금을 애초 목적이 아닌 다른 사업에 사용했다가 30억 원의 제재부가금 처분을 받은 경북 울릉군이... 울릉군의 청구 를 기각했다. 소송비용도 모두 울릉군이 부담하도록 했다. 이번 소송은 2022년 감사 원 정기 감사 ...",
-      "url": "https://www.kbmaeil.com/article/20261217500260",
-      "date": "Thu, 17 Dec 2026 12:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.sejungilbo.com/news/articleView.html?idxno=61619": {
-      "title": "국세청, 전국 지방청 조사 국에 '특별 조사 팀' 신설…탈세·고액체납 동시...",
-      "summary": "17일 세정가에 따르면 국세청은 서울지방국세청 조사 4국과 중부지방국세청 조사 3국, 인천·대전·광주· 대구 ·부산지방국세청 조사 1국에 특별 조사 팀을 설치할 계획이다. 특별 조사 팀은 세무조사 와 범칙 조사 (조세포탈...",
-      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61619",
-      "date": "Thu, 17 Dec 2026 12:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mN3JmOVplNmJrT3ZSbmxtSDFWd0h1MVhCT2NtRE1xZDBxZkpxR09rRXBCbjFBUTFjb3RQUzN5VExfQUNoWXhCYjZ1aTM1N1FrWUVZZmRxV3JjSTFDXzFTTmRHTkxBRE5acEE2NQ?oc=5": {
-      "title": "국세청, 전국 지방청 조사국에 ‘특별조사팀’ 신설…탈세·고액체납 동시 겨냥 - 세정일보",
-      "summary": "국세청, 전국 지방청 조사국에 ‘특별조사팀’ 신설…탈세·고액체납 동시 겨냥 세정일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mN3JmOVplNmJrT3ZSbmxtSDFWd0h1MVhCT2NtRE1xZDBxZkpxR09rRXBCbjFBUTFjb3RQUzN5VExfQUNoWXhCYjZ1aTM1N1FrWUVZZmRxV3JjSTFDXzFTTmRHTkxBRE5acEE2NQ?oc=5",
-      "date": "Thu, 17 Dec 2026 03:35:21 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 18
-    },
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096471": {
       "title": "영덕군, 창업지원사업 성과공유회 개최…지역 기업 협력 강화",
       "summary": "경북 영덕군이 지역자원 기반 창업 기업 의 성장 사례를 공유하고 기업 간 협력체계 구축에 나섰다. 영덕군은... 확대해 일자리 창출과 지역경제 활성화에 기여할 수 있도록 최선을 다하겠다\"고 밝혔다. [신아 일보 ] 영덕",
@@ -4408,6 +4373,32 @@
       ],
       "basis": "관심기업: iM뱅크",
       "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1": {
+      "title": "알루코·포스코퓨처엠 계약액 1.7조 감소…K배터리 장기 수주 리스크",
+      "summary": "생산, 포항 인조흑연과 베트남 공장 건설을 추진 중이다. 2025년 10월 6710억원 천연흑연, 올해 3월 1조100억원 인조흑연 음극재 계약을 확보했고 LG에너지솔루션(72만t 협력 MOU )·현대차그룹(베트남 인조흑연 LOI)...",
+      "url": "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1",
+      "date": "Sat, 19 Dec 2026 12:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코퓨처엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=69879": {
+      "title": "삼성전자·HD현대일렉·효성重· 포스코 수출 가를 변수… CSIS가 짚은 대...",
+      "summary": "▲텍사스 발전설비 발주와 포스코 강재 수출 패러 선임연구원은 삼성전자에 이어 한국의 텍사스... 차 석좌가 정상회담의 주요 의제로 거론한 알래스카 액화천연가스(LNG) 사업에는 포스코 그룹이 참여하고 있다....",
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69879",
+      "date": "Sat, 19 Dec 2026 12:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 20
     }
@@ -8539,6 +8530,16 @@
       "url": "https://kpenews.com/View.aspx?No=4366239",
       "title": "대동 , 영업이익 급감·모빌리티 지분 부담 겹쳐..회생절차 신청",
       "date": "Sat, 19 Dec 2026 11:28:00 +0900"
+    },
+    {
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69879",
+      "title": "삼성전자·HD현대일렉·효성重· 포스코 수출 가를 변수… CSIS가 짚은 대...",
+      "date": "Sat, 19 Dec 2026 12:50:00 +0900"
+    },
+    {
+      "url": "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1",
+      "title": "알루코·포스코퓨처엠 계약액 1.7조 감소…K배터리 장기 수주 리스크",
+      "date": "Sat, 19 Dec 2026 12:34:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8616,7 +8617,7 @@
     "2026-12-16": 10,
     "2026-12-17": 10,
     "2026-12-18": 8,
-    "2026-12-19": 1
+    "2026-12-19": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
