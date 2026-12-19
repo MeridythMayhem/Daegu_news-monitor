@@ -821,7 +821,8 @@
     "https://www.kbmaeil.com/article/20261219500111": "2026-12-19T15:06:08.279036+09:00",
     "https://www.etoday.co.kr/news/view/2662978": "2026-12-19T18:08:59.205985+09:00",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751222": "2026-12-19T19:04:03.095685+09:00",
-    "https://www.ppss.kr/news/articleView.html?idxno=327591": "2026-12-19T20:09:14.893796+09:00"
+    "https://www.ppss.kr/news/articleView.html?idxno=327591": "2026-12-19T20:09:14.893796+09:00",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": "2026-12-19T23:09:31.660816+09:00"
   },
   "titles": {
     "6ad4d9cac4a7907c5d87d84ab97cd030c256f072da06ff614f268c6de2c1096f": "2026-12-06T09:02:14.045283+09:00",
@@ -1645,7 +1646,8 @@
     "a3c0622a0da63e0f6a2cc8c25cd9b485edc10658ef8536d19a6b1289b4cc4dad": "2026-12-19T15:06:08.279036+09:00",
     "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00",
     "4cad8586b4b859a1818a01898b3bb8db46ad564979e0b587794cdb811b4bbc8f": "2026-12-19T19:04:03.095685+09:00",
-    "1caf078394008b9f876eed2aabd99cfbfe3e8b0666cb3153a7a55f55ef629f16": "2026-12-19T20:09:14.893796+09:00"
+    "1caf078394008b9f876eed2aabd99cfbfe3e8b0666cb3153a7a55f55ef629f16": "2026-12-19T20:09:14.893796+09:00",
+    "07053e7ad3d2ba5cad671406274703058cf213790b4c5b40d51b66a41198fefa": "2026-12-19T23:09:31.660816+09:00"
   },
   "pending": {},
   "ai": {
@@ -1660,19 +1662,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.newscj.com/news/articleView.html?idxno=3458538": {
-      "title": "한수원, 겨울나기 지원에 지역경제 상생 더했다",
-      "summary": "한국수력원자력 (사장 김회천)이 단순 물품 기부를 넘어 지역 소상공인과 취약계층을 동시에 돕는 '이중 상생'형 겨울나기 지원에 나선다. 한수원은 밥상공동체 연탄은행과 함께 전국의 국가유공자와 저소득층 등 에너지...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3458538",
-      "date": "Thu, 17 Dec 2026 22:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.biztribune.co.kr/news/articleView.html?idxno=364640": {
       "title": "삼성화재, 불법사금융 근절 위한 '사람 살리는 금융' 캠페인 동참",
       "summary": "강정훈 iM뱅크 행장 지목을 받은 이문화 삼성화재 사장은 임직원과 함께 캠페인에 참여했다. 이 사장은 다음 주자로 홍원학 삼성생명 사장을 지목했다. 해당 캠페인은 서민금융진흥원이 주관하며, 참여 기관이 릴레이...",
@@ -3439,6 +3428,19 @@
       ],
       "basis": "관심기업: 대동",
       "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": {
+      "title": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' - 중도일보",
+      "summary": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' 중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5",
+      "date": "Sat, 19 Dec 2026 13:12:36 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
     }
@@ -7585,6 +7587,11 @@
       "url": "https://www.ppss.kr/news/articleView.html?idxno=327591",
       "title": "대동, 회생절차 신청…농기계 산업 생태계·지역경제에 파장 우려",
       "date": "Sat, 19 Dec 2026 19:02:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5",
+      "title": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' - 중도일보",
+      "date": "Sat, 19 Dec 2026 13:12:36 GMT"
     }
   ],
   "brief_articles": [
