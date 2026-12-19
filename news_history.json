@@ -820,7 +820,8 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wUFMxZnZJSFlfSC02eVJvdDBtMTNnVHQ4czVWVU5JZGg2WW5LUDl4TEtxWjNHTnYyWWMwSGw1Q04tWjNxNlIwbFVqQzEyR3p3TVdLSTVRTnE0cnN1?oc=5": "2026-12-19T12:07:46.296491+09:00",
     "https://kpenews.com/View.aspx?No=4366239": "2026-12-19T12:07:46.296491+09:00",
     "http://www.newsroad.co.kr/news/articleView.html?idxno=69879": "2026-12-19T13:09:13.863199+09:00",
-    "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1": "2026-12-19T13:09:13.863199+09:00"
+    "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1": "2026-12-19T13:09:13.863199+09:00",
+    "https://www.greened.kr/news/articleView.html?idxno=358005": "2026-12-19T14:08:53.758970+09:00"
   },
   "titles": {
     "15eb0b26a2942b1a1a0af3103ff3105ed6f0fbc47a4095b138f3ef8af36d240b": "2026-12-05T16:09:14.015385+09:00",
@@ -1643,7 +1644,8 @@
     "475d65d73eba07a38b75824c1076ca73e199f2aad52cb4bb7660725dd58ebb1e": "2026-12-19T12:07:46.296491+09:00",
     "9dd7581c589bee6b44116c98e71c861c22717edb388d0b39f10d60993751c6af": "2026-12-19T12:07:46.296491+09:00",
     "51a0fb452bba1647993dcec539705a69539fcd2ec8aa0ea287f93987923a2939": "2026-12-19T13:09:13.863199+09:00",
-    "35686ff17264153ac892e071425c80b6ca69c28eb082d595b605e6ffcf5f042c": "2026-12-19T13:09:13.863199+09:00"
+    "35686ff17264153ac892e071425c80b6ca69c28eb082d595b605e6ffcf5f042c": "2026-12-19T13:09:13.863199+09:00",
+    "1380072ec16203a84a0244fcc528ffb2b62570a6799f030cc9dde49a052deae1": "2026-12-19T14:08:53.758970+09:00"
   },
   "pending": {},
   "ai": {
@@ -1658,71 +1660,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096471": {
-      "title": "영덕군, 창업지원사업 성과공유회 개최…지역 기업 협력 강화",
-      "summary": "경북 영덕군이 지역자원 기반 창업 기업 의 성장 사례를 공유하고 기업 간 협력체계 구축에 나섰다. 영덕군은... 확대해 일자리 창출과 지역경제 활성화에 기여할 수 있도록 최선을 다하겠다\"고 밝혔다. [신아 일보 ] 영덕",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096471",
-      "date": "Thu, 17 Dec 2026 13:40:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 18
-    },
-    "https://www.kukinews.com/article/view/kuk202612170107?mtm_campaign=naver": {
-      "title": "군위군, 지역먹거리 지수 A등급…매출 2년 만에 5.7배 급증",
-      "summary": "군은 앞으로 대도시 소비거점 확대, 먹거리통합지원센터 건립 , 공공급식 공급체계 구축 등으로 정책의 지속가능성과 공공성을 강화할 계획이다. 김진열 군위군수는 “이번 수상은 대구 시 편입이라는 변화를 농업...",
-      "url": "https://www.kukinews.com/article/view/kuk202612170107?mtm_campaign=naver",
-      "date": "Thu, 17 Dec 2026 14:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89771": {
-      "title": "포스코 차기 회장 선임 돌입…장인화 회장, 경영 성과 앞세워 연임 성공...",
-      "summary": "포스코 그룹이 차기 회장 선임 절차에 돌입하면서 장인화 회장의 연임 여부에 산업계의 관심이 쏠린다. 내년... ◇ 우선심사제 없는 연임 도전…내년 3월 차기 회장 확정 17일 포스코 홀딩스에 따르면 이사회는 전날 서울...",
-      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89771",
-      "date": "Thu, 17 Dec 2026 13:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.naeil.com/news/read/612725?ref=naver": {
-      "title": "포스코 홀딩스, 차기 회장 선임 착수",
-      "summary": "포스코 홀딩스가 16일 회장후보추천위원회(회추위)를 열고 차기 회장 선임 절차에 착수했다. 장인화 현 회장이 연임 도전의사를 밝힌 것으로 알려진 가운데 내외부 후보들간 경쟁이 주목된다. 포스코 홀딩스 이사회는 이날...",
-      "url": "https://www.naeil.com/news/read/612725?ref=naver",
-      "date": "Thu, 17 Dec 2026 13:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcW1BWkp4X1VHdEo0M09HYnAxa3EtVS1Sbnk1N2h0VmRJTHJ2QVFpN29rSDFkYTJJUlNuOXVzRzhuQXBFRFZ2c0dKZXE5UVNfTTNxd0Nsc0xFcUU1LU1KYVBoSjk2X2VJRUx6Qy1n?oc=5": {
-      "title": "칠곡군-쿠팡풀필먼트서비스, 지역일자리창출 MOU 체결 - 칠성고라이프",
-      "summary": "칠곡군-쿠팡풀필먼트서비스, 지역일자리창출 MOU 체결 칠성고라이프",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcW1BWkp4X1VHdEo0M09HYnAxa3EtVS1Sbnk1N2h0VmRJTHJ2QVFpN29rSDFkYTJJUlNuOXVzRzhuQXBFRFZ2c0dKZXE5UVNfTTNxd0Nsc0xFcUU1LU1KYVBoSjk2X2VJRUx6Qy1n?oc=5",
-      "date": "Thu, 17 Dec 2026 04:21:42 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://news.dealsitetv.com/articles/180178": {
       "title": "[보험·카드24시] 삼성화재, '사람 살리는 금융' 릴레이 캠페인 동참 外",
       "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장 지목을 받았다. 이 사장은 다음 참여자로 홍원학 삼성생명 사장을 지목했다. ◆현대해상, 임직원 나눔 '마음펀드' 30년째…누적 17억3000만원 현대해상은 지난 14일 서울...",
@@ -4399,6 +4336,32 @@
       ],
       "basis": "관심기업: 포스코",
       "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087721": {
+      "title": "군위군의회 대구경북 신공항 조기 착공 촉구",
+      "summary": "공항신도시와 배후 산업단지 조성, 광역 교통망 확충에 대한 국가 차원의 지원도 건의했다. 군의회는 대외 압박을 이어가기 위한 조직 정비도 마쳤다. 앞서 지난 15일 제2차 본회의에서 대구경북 신공항, 군부대 통합추진...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087721",
+      "date": "Sat, 19 Dec 2026 13:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.greened.kr/news/articleView.html?idxno=358005": {
+      "title": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심...",
+      "summary": "포스코퓨처엠 포항 인조흑연 음극재 공장 생산라인 모습. 포스코퓨처엠 제공 커지는 음극재 시장…중국... 최근에는 글로벌 완성차·배터리 기업과 각각 소재 공급 및 개발을 위한 업무협약( MOU )도 성사시켰다....",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358005",
+      "date": "Sat, 19 Dec 2026 13:15:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코퓨처엠 · 시설 투자/계약",
+      "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
     }
@@ -8540,6 +8503,11 @@
       "url": "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1",
       "title": "알루코·포스코퓨처엠 계약액 1.7조 감소…K배터리 장기 수주 리스크",
       "date": "Sat, 19 Dec 2026 12:34:00 +0900"
+    },
+    {
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358005",
+      "title": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심...",
+      "date": "Sat, 19 Dec 2026 13:15:00 +0900"
     }
   ],
   "brief_articles": [
