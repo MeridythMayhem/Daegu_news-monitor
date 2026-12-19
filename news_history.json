@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.yeongnam.com/web/view.php?key=20261205020034769": "2026-12-05T10:09:45.810590+09:00",
     "https://news.tf.co.kr/read/national/2397278.htm": "2026-12-05T11:06:25.974389+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2027428": "2026-12-05T11:06:25.974389+09:00",
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684": "2026-12-05T16:09:14.015385+09:00",
@@ -816,10 +815,12 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5": "2026-12-18T23:08:29.152099+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5": "2026-12-18T23:08:29.152099+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=734473": "2026-12-18T23:08:29.152099+09:00",
-    "https://www.newsis.com/view/NISX20261219_0003915835": "2026-12-19T09:09:15.744175+09:00"
+    "https://www.newsis.com/view/NISX20261219_0003915835": "2026-12-19T09:09:15.744175+09:00",
+    "https://www.bzeronews.com/news/articleView.html?idxno=826966": "2026-12-19T11:06:21.477602+09:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5": "2026-12-19T11:06:21.477602+09:00",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5": "2026-12-19T11:06:21.477602+09:00"
   },
   "titles": {
-    "651d13d8769962124fa0e2f83b45843a2252ef73f094a7b475c1809456704a50": "2026-12-05T10:09:45.810590+09:00",
     "990655b85ba75418dbbc42761841fe1eb8f6cea2a65bb8f898ed64c7e592d8b3": "2026-12-05T11:06:25.974389+09:00",
     "977f4f15cfd6ad68425c6b95cc3b8719fbf4f7f449c4ca37931015e056e84a7f": "2026-12-05T11:06:25.974389+09:00",
     "15eb0b26a2942b1a1a0af3103ff3105ed6f0fbc47a4095b138f3ef8af36d240b": "2026-12-05T16:09:14.015385+09:00",
@@ -1635,7 +1636,10 @@
     "b4d036209a4352c6d362de0aead23170faf32af81d5bf000c9ad8dfd3ec75099": "2026-12-18T23:08:29.152099+09:00",
     "e4969fd3059cd915c4ee8da83e1bbf2656937832caa9353a07afde7155eba081": "2026-12-18T23:08:29.152099+09:00",
     "7bdddb27e2cc6a786e9e73010a2089bc5e43067075bdf574fb21fd4cd743724f": "2026-12-18T23:08:29.152099+09:00",
-    "7f60ba828431d66aacfb812ca7bb94c9665a3540bfe169b740accfdc4f6862ae": "2026-12-19T09:09:15.744175+09:00"
+    "7f60ba828431d66aacfb812ca7bb94c9665a3540bfe169b740accfdc4f6862ae": "2026-12-19T09:09:15.744175+09:00",
+    "7726548d5283cf71c7210acd656aec834c592e2e29f6fe0322d0a2344da5bb98": "2026-12-19T11:06:21.477602+09:00",
+    "147ffc4351a4f209c62c0308e67af2e43710372e97af3e7b4d5164a0ffa2897f": "2026-12-19T11:06:21.477602+09:00",
+    "3ef6e4f19aa11b60f3bada267f94e97fd473f2cadb33a0689022e5727e6eea02": "2026-12-19T11:06:21.477602+09:00"
   },
   "pending": {},
   "ai": {
@@ -1650,110 +1654,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.thebigdata.co.kr/view.php?ud=202612170958137258df3c2a17b7_23": {
-      "title": "삼성화재, '사람 살리는 금융' 릴레이 캠페인 동참...관심도 상승",
-      "summary": "한편, 이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 이번 캠페인에 참여했다. 다음 참여자로는 홍원학 삼성생명 사장을 지목하며 '사람 살리는 금융'의 가치가 금융권 전반으로...",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612170958137258df3c2a17b7_23",
-      "date": "Thu, 17 Dec 2026 10:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.financialreview.co.kr/news/articleView.html?idxno=47227": {
-      "title": "[오늘의 보험] 삼성화재·현대해상· iM 라이프·DB생명·손해보험협회·생...",
-      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했으며, 다음 참여자로 홍원학 삼성생명 사장을 지목했다. 삼성화재는 삼성미소금융재단을 통해 저소득·저신용...",
-      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47227",
-      "date": "Thu, 17 Dec 2026 10:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://sateconomy.co.kr/news/view/1065575483996468": {
-      "title": "삼성금융, 모니모에 예·적금부터 연금까지...삼성화재, 불법사금융 피...",
-      "summary": "강정훈 iM뱅크 행장의 지목을 받은 이문화 삼성화재 사장은 임직원들과 함께 불법사금융 근절 메시지를 전달하고 다음 참여자로 홍원학 삼성생명 사장을 지목했다. 삼성화재는 삼성미소금융재단을 통해 저소득...",
-      "url": "https://sateconomy.co.kr/news/view/1065575483996468",
-      "date": "Thu, 17 Dec 2026 10:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.newsis.com/view/NISX20261217_0003912820": {
-      "title": "삼성화재 불법사금융 예방·현대해상 임직원 기부…보험사 나눔 확산",
-      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 참여했다. 다음 참여자로 홍원학 삼성생명 사장을 지목했다. 삼성화재는 삼성미소금융재단을 통해 저소득·저신용 금융취약계층의 경제적...",
-      "url": "https://www.newsis.com/view/NISX20261217_0003912820",
-      "date": "Thu, 17 Dec 2026 10:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.kbsm.net/news/view.php?idx=546365": {
-      "title": "경주 중수로해체연구소 개소…원전 해체 로봇실증센터도 착공",
-      "summary": "경주에 국내 유일의 중수로해체연구소가 문을 열고 원전 해체 로봇실증센터 건립 도 본격화됐다.경주시는... 최영숙 경북 도 환동해지역본부장, 임활 경주시의회 의장, 이승재 한국에너지기술평가원장 등이 참석했다....",
-      "url": "https://www.kbsm.net/news/view.php?idx=546365",
-      "date": "Thu, 17 Dec 2026 10:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.smartbizn.com/news/articleView.html?idxno=162725": {
-      "title": "에코프로 , 로봇·ESS로 양극재 시장 확대···신규 수주 나선다",
-      "summary": "| 스마트비즈 = 김종훈 기자 | 에코프로 는 내년 사업화에 주력할 5대 중점기술로 차세대 양극재, 전고체 배터리 소재, 배터리 재활용, 반도체 소재, 차세대 환경기술을 선정했다고 17일 밝혔다. 에코프로 는 올해 처음 연...",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162725",
-      "date": "Thu, 17 Dec 2026 10:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.betanews.net/article/view/beta202612170069": {
-      "title": "포스코 홀딩스, 차기 회장 선임 절차 개시…장인화 회장 동등 심사",
-      "summary": "포스코 홀딩스 이사회는 16일 '회장후보추천위원회(회추위)' 운영 의결을 위한 임시이사회를 열고 내년 3월... 회추위는 개선된 ' 포스코 형 신(新)지배구조'에 따라 이사회 산하 회장후보군관리위원회가 발굴한 사내외...",
-      "url": "https://www.betanews.net/article/view/beta202612170069",
-      "date": "Thu, 17 Dec 2026 10:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "http://www.snmnews.com/news/articleView.html?idxno=578852": {
-      "title": "포스코 경영연구원 \"日 철강사, 소재 수출서 해외 일관제철 투자로 선회...",
-      "summary": "이진우 포스코 경영연구원 철강연구센터 수석연구원은 지난 14일 발간한 '일본 철강사 글로벌 전략의 변화와 시사점' 보고서를 통해 일본 철강사들이 해외 상공정 투자를 확대하며 현지 사업 자체의 성장과 수익 창출을...",
-      "url": "http://www.snmnews.com/news/articleView.html?idxno=578852",
-      "date": "Thu, 17 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.kdfnews.com/news/articleView.html?idxno=192401": {
       "title": "삼성화재, 불법사금융 피해 예방 릴레이 캠페인 동참",
       "summary": "사진=삼성화재 제공 이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했다. 다음 참여자로는 홍원학 삼성생명 사장을 지목했다. 삼성화재는 삼성미소금융재단을 통해...",
@@ -4511,6 +4411,45 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.bzeronews.com/news/articleView.html?idxno=826966": {
+      "title": "경북 투자유치 12조9656억 '실제 투자'로 이어진 성과 …자화전자㈜ 대...",
+      "summary": "경북 도가 올해 12조9656억원의 투자유치 실적을 기록했다. 투자협약 체결에 머물지 않고 공장 착공과 준공... 삼성에스디에스는 구미 삼성전자 1사업장 부지에 60MW급 AI 인프라센터를 건립 하기로 하고 지난 1월 투자협약을...",
+      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826966",
+      "date": "Sat, 19 Dec 2026 10:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5": {
+      "title": "영천시, 경북 투자유치대상 2개 부문 수상 - 인터넷조은뉴스",
+      "summary": "영천시, 경북 투자유치대상 2개 부문 수상 인터넷조은뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5",
+      "date": "Sat, 19 Dec 2026 01:45:50 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5": {
+      "title": "경북 투자유치 12조9656억 ‘실제 투자’로 이어진 성과 …자화전자㈜ 대상 - 공뉴스",
+      "summary": "경북 투자유치 12조9656억 ‘실제 투자’로 이어진 성과 …자화전자㈜ 대상 공뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5",
+      "date": "Sat, 19 Dec 2026 01:52:45 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4546,16 +4485,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-19",
   "sent_articles": [
-    {
-      "url": "https://news.tf.co.kr/read/national/2397278.htm",
-      "title": "문경 고무제품 제조공장서 60대 작업자 기계 끼임 사고로 숨져",
-      "date": "Sat, 05 Dec 2026 10:23:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2027428",
-      "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
-      "date": "Sat, 05 Dec 2026 10:54:00 +0900"
-    },
     {
       "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122684",
       "title": "경북 국립경국대 의대 신설 확정...2030년 개교로 지역의료·미래산업 새...",
@@ -8625,6 +8554,21 @@
       "url": "https://www.newsis.com/view/NISX20261219_0003915835",
       "title": "경북 농식품수출, 전국 증가율 2배…식품산업 급성장",
       "date": "Sat, 19 Dec 2026 08:28:00 +0900"
+    },
+    {
+      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826966",
+      "title": "경북 투자유치 12조9656억 '실제 투자'로 이어진 성과 …자화전자㈜ 대...",
+      "date": "Sat, 19 Dec 2026 10:54:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5",
+      "title": "경북 투자유치 12조9656억 ‘실제 투자’로 이어진 성과 …자화전자㈜ 대상 - 공뉴스",
+      "date": "Sat, 19 Dec 2026 01:52:45 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5",
+      "title": "영천시, 경북 투자유치대상 2개 부문 수상 - 인터넷조은뉴스",
+      "date": "Sat, 19 Dec 2026 01:45:50 GMT"
     }
   ],
   "brief_articles": [
