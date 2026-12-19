@@ -820,7 +820,8 @@
     "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1": "2026-12-19T13:09:13.863199+09:00",
     "https://www.greened.kr/news/articleView.html?idxno=358005": "2026-12-19T14:08:53.758970+09:00",
     "https://www.kbmaeil.com/article/20261219500111": "2026-12-19T15:06:08.279036+09:00",
-    "https://www.etoday.co.kr/news/view/2662978": "2026-12-19T18:08:59.205985+09:00"
+    "https://www.etoday.co.kr/news/view/2662978": "2026-12-19T18:08:59.205985+09:00",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751222": "2026-12-19T19:04:03.095685+09:00"
   },
   "titles": {
     "04dd0dcc2c3c3a713be029787d38a04d3b44045cc6a678a87c5ed075df65398e": "2026-12-05T20:09:17.200962+09:00",
@@ -1643,7 +1644,8 @@
     "35686ff17264153ac892e071425c80b6ca69c28eb082d595b605e6ffcf5f042c": "2026-12-19T13:09:13.863199+09:00",
     "1380072ec16203a84a0244fcc528ffb2b62570a6799f030cc9dde49a052deae1": "2026-12-19T14:08:53.758970+09:00",
     "a3c0622a0da63e0f6a2cc8c25cd9b485edc10658ef8536d19a6b1289b4cc4dad": "2026-12-19T15:06:08.279036+09:00",
-    "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00"
+    "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00",
+    "4cad8586b4b859a1818a01898b3bb8db46ad564979e0b587794cdb811b4bbc8f": "2026-12-19T19:04:03.095685+09:00"
   },
   "pending": {},
   "ai": {
@@ -1658,58 +1660,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.hankyung.com/article/2026121770571": {
-      "title": "대구 시 신청사 건립 기금 301억원 확보",
-      "summary": "권영진 국민의힘 국회의원( 대구 달서구병)은 내년도 대구 시 예산에 신청사 건립 예산 301억2466만원을 확보했다고 17일 밝혔다. 대구 시 신청사는 권 의원이 대구 시장으로 재임하던 2019년 시민 공론화 과정을 거쳐...",
-      "url": "https://www.hankyung.com/article/2026121770571",
-      "date": "Thu, 17 Dec 2026 18:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://futurechosun.com/?p=170040": {
-      "title": "[더나은미래 경제브리핑] 포스코홀딩스 차기 회장 선임 절차 돌입, 장인...",
-      "summary": "심텍(5.06%), 주성엔지니어링(3.15%), 에코프로 비엠(1.23%), 알테오젠(0.45%) 등이 상승 마감한 반면 HLB(-1.48%), 레인보우로보틱스(-1.43%), 에코프로 (-0.83%) 등은 하락 마감했다. ◇미래대응기금 출범...연 4.2% 수익률 목표...",
-      "url": "https://futurechosun.com/?p=170040",
-      "date": "Thu, 17 Dec 2026 18:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://www.betanews.net/article/view/beta202612170149": {
-      "title": "포항 시, AI 데이터센터 착공 등 올해 포항 시정 10대 뉴스 발표",
-      "summary": "점심시간 주정차단속 유예 확대와 포항 사랑카드 충전 시간 개선 도 10대 뉴스에 들어갔다. 호미반도 국가해양생태공원의 예비타당성조사 통과와 환호지구 4,800억원 규모의 특급호텔 건립 도 관심을 받았다. 2028년...",
-      "url": "https://www.betanews.net/article/view/beta202612170149",
-      "date": "Thu, 17 Dec 2026 18:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=99440": {
-      "title": "포항 시, 시민이 뽑은 2026년 10대 뉴스 발표…글로벌 AI 데이터센터 착공...",
-      "summary": "확대와 포항 사랑카드 충전 시간 개선도 시민과 소상공인의 생활 속 불편을 해소한 주요 정책으로 꼽혔다. 해양관광 분야에서는 호미반도 국가해양생태공원 조성사업의 예비타당성조사 통과와 환호지구 특급호텔 건립 사...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=99440",
-      "date": "Thu, 17 Dec 2026 18:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.newstown.co.kr/news/articleView.html?idxno=725987": {
       "title": "포항 시민이 뽑은 올해 시정 뉴스 1위 '글로벌 AI 데이터센터 착공'",
       "summary": "포항 사랑카드 충전 시간 개선 등 시민과 소상공인의 생활 불편을 줄이기 위한 정책도 선정됐다. 해양관광 분야에서는 호미반도 국가해양생태공원의 예비타당성조사 통과와 환호지구 내 4,800억 원 규모의 특급호텔 건립 ...",
@@ -3606,6 +3556,19 @@
       ],
       "basis": "관심기업: iM뱅크, 대구은행",
       "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751222": {
+      "title": "의성군, 경북 투자 유치대상서 4년 연속 '대상'에 빛났다… 투자 유치 활...",
+      "summary": "실질적 투자 성과를 인정받았다. 의성군(군수 최유철)은 지난 18일 경북 도청에서 열린 '2026년 경상북도... 규모의 투자협약 을 이끌어냈다. 투자협약 에 따라 씨위드는 200억 원을 투자 하고 46명을, 오그래는 255억 원을...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751222",
+      "date": "Sat, 19 Dec 2026 18:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
     }
@@ -7747,6 +7710,11 @@
       "url": "https://www.etoday.co.kr/news/view/2662978",
       "title": "전국금융노조 iM뱅크 대구은행 지부, ‘산타원정대’ 3천만원 후원",
       "date": "Sat, 19 Dec 2026 17:26:00 +0900"
+    },
+    {
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751222",
+      "title": "의성군, 경북 투자 유치대상서 4년 연속 '대상'에 빛났다… 투자 유치 활...",
+      "date": "Sat, 19 Dec 2026 18:20:00 +0900"
     }
   ],
   "brief_articles": [
