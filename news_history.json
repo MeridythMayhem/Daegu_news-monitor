@@ -816,7 +816,8 @@
     "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": "2026-12-18T22:09:05.940515+09:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5": "2026-12-18T23:08:29.152099+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5": "2026-12-18T23:08:29.152099+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=734473": "2026-12-18T23:08:29.152099+09:00"
+    "https://www.hidomin.com/news/articleView.html?idxno=734473": "2026-12-18T23:08:29.152099+09:00",
+    "https://www.newsis.com/view/NISX20261219_0003915835": "2026-12-19T09:09:15.744175+09:00"
   },
   "titles": {
     "4361ee4c3845f4ccf629167439c79df8476198d7f9cde52f150dc4c6f4378d65": "2026-12-05T09:09:22.394548+09:00",
@@ -1635,7 +1636,8 @@
     "549f4501ed9c2c940b7fc06f686d41164d4358d39ddeefbd9ebe41bd20d84a06": "2026-12-18T22:09:05.940515+09:00",
     "b4d036209a4352c6d362de0aead23170faf32af81d5bf000c9ad8dfd3ec75099": "2026-12-18T23:08:29.152099+09:00",
     "e4969fd3059cd915c4ee8da83e1bbf2656937832caa9353a07afde7155eba081": "2026-12-18T23:08:29.152099+09:00",
-    "7bdddb27e2cc6a786e9e73010a2089bc5e43067075bdf574fb21fd4cd743724f": "2026-12-18T23:08:29.152099+09:00"
+    "7bdddb27e2cc6a786e9e73010a2089bc5e43067075bdf574fb21fd4cd743724f": "2026-12-18T23:08:29.152099+09:00",
+    "7f60ba828431d66aacfb812ca7bb94c9665a3540bfe169b740accfdc4f6862ae": "2026-12-19T09:09:15.744175+09:00"
   },
   "pending": {},
   "ai": {
@@ -1650,149 +1652,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.joongangenews.com/news/articleView.html?idxno=571637": {
-      "title": "삼성화재, 불법사금융 근절 릴레이… iM뱅크 이어 삼성생명 지목",
-      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 나섰다. 다음 주자로는 홍원학 삼성생명 사장을 지목해 '사람 살리는 금융'의 가치가 금융권 전반으로 퍼지기를 바라는 뜻을 밝혔다....",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571637",
-      "date": "Thu, 17 Dec 2026 08:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 18
-    },
-    "https://biz.heraldcorp.com/article/10972084?ref=naver": {
-      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
-      "summary": "이문화 삼성화재 사장이 강정훈 iM뱅크 은행장의 지목을 받아 캠페인에 참여했으며, 다음 참여자로는 홍원학 삼성생명 사장을 지목했다. 사람 살리는 금융 캠페인은 서민금융진흥원 주관으로, 불법사금융 피해를 예방하고...",
-      "url": "https://biz.heraldcorp.com/article/10972084?ref=naver",
-      "date": "Thu, 17 Dec 2026 08:49:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.press9.kr/news/articleView.html?idxno=90316": {
-      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 동참",
-      "summary": "강정훈 iM뱅크 은행장의 추천을 받은 이문화 삼성화재 사장은 임직원들과 함께 캠페인에 참여했다. 다음 주자로는 홍원학 삼성생명 사장을 지목했다. 서민금융진흥원이 주관하는 이번 캠페인은 금융권 참여 기관들이...",
-      "url": "https://www.press9.kr/news/articleView.html?idxno=90316",
-      "date": "Thu, 17 Dec 2026 08:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.betanews.net/article/view/beta202612170009": {
-      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 동참…다음 주자 홍원학 ...",
-      "summary": "17일 삼성화재에 따르면 이문화 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 ‘사람 살리는 금융 릴레이 캠페인’에 참여했다. 다음 주자로는 홍원학 삼성생명 사장을 지목했다. 서민금융진흥원이...",
-      "url": "https://www.betanews.net/article/view/beta202612170009",
-      "date": "Thu, 17 Dec 2026 08:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.socialvalue.kr/news/view/1065568636675216": {
-      "title": "“불법사금융 막는다” 삼성화재, ‘사람 살리는 금융’ 릴레이 합류",
-      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했으며 다음 주자로 홍원학 삼성생명 사장을 지목했다. ▲ 이문화 삼성화재 사장이 임직원들과 함께 불법사금융 피해 예방을...",
-      "url": "https://www.socialvalue.kr/news/view/1065568636675216",
-      "date": "Thu, 17 Dec 2026 08:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.ajunews.com/view/20261217081321870": {
-      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
-      "summary": "이문화 삼성화재 사장은 강정훈 iM뱅크 은행장의 지목을 받아 임직원들과 함께 캠페인에 참여했다. 다음 주자로는 홍원학 삼성생명 사장을 지목했다. 삼성화재는 삼성미소금융재단을 통해 저소득·저신용...",
-      "url": "https://www.ajunews.com/view/20261217081321870",
-      "date": "Thu, 17 Dec 2026 08:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "http://www.newsprime.co.kr/news/article.html?no=759592": {
-      "title": "포항 시, 175억원 투입해 폐배터리 재활용 기술개발 실증센터 착공",
-      "summary": "정부가 156억원을 지원해 시설과 장비를 마련하고, 포항 시는 19억1300만원을 들여 부지를 확보했다. 건립 장소는 국가배터리순환클러스터 인근 9844㎡ 규모의 부지로, 전처리 시설과 후처리 시설, 외부 설비 등을 갖춘 3개...",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=759592",
-      "date": "Thu, 17 Dec 2026 08:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154": {
-      "title": "군위군, 동부~용대 간 도로 확장공사 준공…245억원 투입",
-      "summary": "경제 활성화에도 도움이 될 전망이다. 추경호 시장은 축사를 통해 군위의 숙원사업 해결을 축하하고 대구 경... 대비한 교통망을 갖춰 군위의 새로운 도약과 지역 균형발전을 이끌어 나가겠다\"고 말했다. [신아 일보 ] 군위",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154",
-      "date": "Thu, 17 Dec 2026 08:56:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6389579": {
-      "title": "권영진 \" 대구 시 신청사 건립 예산 301억 확보\"…사업 속도 전망",
-      "summary": "국회에서 대구 시 신청사 건립 예산 일부가 확보돼 사업 추진에 속도가 붙을 것으로 보인다. 17일 권영진 국민의힘 국회의원( 대구 달서구병)에 따르면 내년도 대구 시 국비 예산에 신청사 건립 예산 301억 2466만 원 등...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6389579",
-      "date": "Thu, 17 Dec 2026 08:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.fnnews.com/news/202612170830524696": {
-      "title": "포스코홀딩스 , 내수 지켜도 수출길 막혔다…리튬도 가격 부담",
-      "summary": "LS증권은 17일 포스코홀딩스 에 대해 국내 반덤핑 조치에 따른 실적 개선 효과가 주요국의 수입 규제로 상쇄될 수 있다고 분석했다. 투자의견은 '보유(Hold)', 목표주가는 31만원을 제시했다. 이재광 LS증권 연구원은 \"철강...",
-      "url": "https://www.fnnews.com/news/202612170830524696",
-      "date": "Thu, 17 Dec 2026 08:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.press9.kr/news/articleView.html?idxno=90322": {
-      "title": "포스코 홀딩스, 철강·리튬 업황 회복 필요…투자의견 '중립'-LS證",
-      "summary": "LS증권은 17일 포스코 홀딩스에 대해 철강 공급과잉과 리튬 가격 부진으로 주가 상승세가 지속되기 어려울 것으로 전망했다. 목표주가 31만원과 투자의견 '중립(Hold)'을 신규 제시했다. 철강 업황 개선을 위해서는 중국의...",
-      "url": "https://www.press9.kr/news/articleView.html?idxno=90322",
-      "date": "Thu, 17 Dec 2026 08:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "http://www.newscape.co.kr/news/articleView.html?idxno=126615": {
       "title": "이문화 삼성화재 사장, '사람 살리는 금융' 캠페인 동참",
       "summary": "17일 삼성화재에 따르면 이 사장은 강정훈 iM뱅크 은행장의 추천으로 이번 캠페인에 참여했다. 다음 참여자로는 홍원학 삼성생명 사장을 추천했다. 삼성화재는 삼성미소금융재단을 통해 금융취약계층의 경제적 자립을 위한...",
@@ -4850,6 +4709,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261219_0003915835": {
+      "title": "경북 농식품수출, 전국 증가율 2배…식품산업 급성장",
+      "summary": "포도·참외·버섯·딸기 등의 성장세가 두드러졌고, 김치·음료·전통주 등 가공 식품의 해외시장 확대가... 청도군 1399만 달러, 구미 시 331만 달러, 경주시 139만 달러 등 지역별 전문 생산·수출 기반이 힘을 내고 있다....",
+      "url": "https://www.newsis.com/view/NISX20261219_0003915835",
+      "date": "Sat, 19 Dec 2026 08:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4885,11 +4757,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-19",
   "sent_articles": [
-    {
-      "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205854",
-      "title": "한수원, 원전 주변 산불 대응체계 강화… 헬기 산불지연제 살포 첫 실증",
-      "date": "Sat, 05 Dec 2026 08:04:00 +0900"
-    },
     {
       "url": "https://www.yeongnam.com/web/view.php?key=20261205020034769",
       "title": "티에이치엔 8억불· 대구텍 5억불…대구경북 138개사 ‘수출의 탑’ 쌓았...",
@@ -8969,6 +8836,11 @@
       "url": "https://www.hidomin.com/news/articleView.html?idxno=734473",
       "title": "군위군의회, 대구경북 신공항 조기 착공 촉구",
       "date": "Fri, 18 Dec 2026 22:20:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261219_0003915835",
+      "title": "경북 농식품수출, 전국 증가율 2배…식품산업 급성장",
+      "date": "Sat, 19 Dec 2026 08:28:00 +0900"
     }
   ],
   "brief_articles": [
