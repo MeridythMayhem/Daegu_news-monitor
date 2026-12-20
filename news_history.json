@@ -1730,62 +1730,10 @@
     "2026-12-17": 14,
     "2026-12-18": 10,
     "2026-12-19": 2,
-    "2026-12-20": 4
+    "2026-12-20": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.hidomin.com/news/articleView.html?idxno=734467": {
-      "title": "의성군, 경북 투자유치대상 4년 연속 대상 수상",
-      "summary": "구축하며 경북 을 대표하는 투자유치 우수 지자체로 자리매김했다. 군은 18일 경북 도청에서 열린 '2026년... 경상북도 투자유치대상은 도내 22개 시군을 대상으로 투자유치 업무협약( MOU ) 체결 실적과 일자리 창출...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734467",
-      "date": "Fri, 18 Dec 2026 20:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568837": {
-      "title": "의성군, 2026년 경상북도 투자유치대상 '대상' 수상",
-      "summary": "의성군, 2026년 경상북도 투자유치대상 '대상' 수상 - 4년 연속 대상 수상 영예 - 의성군이 18일 경북 도청에서... '경상북도 투자유치대상'은 도내 22개 시군을 대상으로 △투자유치 업무협약( MOU ) 체결 실적 △일자리 창출...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568837",
-      "date": "Fri, 18 Dec 2026 20:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.donga.com/news/Economy/article/all/20261218/135227752/1": {
-      "title": "농기계 1위 기업 대동 , 법원에 회생절차 신청",
-      "summary": "국내 농기계 1위 기업인 대동 이 서울회생법원에 회생절차를 신청했다. 대동 은 18일 입장문을 내고 단기 유동성 부담과 차입금 만기 구조를 해결하고 기업가치를 보존하기 위해 회생절차 개시를 신청하고...",
-      "url": "https://www.donga.com/news/Economy/article/all/20261218/135227752/1",
-      "date": "Fri, 18 Dec 2026 20:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5": {
-      "title": "의성군, 경상북도 투자유치대상 4년 연속 대상 수상 - 국제i저널",
-      "summary": "의성군, 경상북도 투자유치대상 4년 연속 대상 수상 국제i저널",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5",
-      "date": "Fri, 18 Dec 2026 11:37:55 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": {
       "title": "대동 회생 신청...지역 경제 '먹구름'",
       "summary": "지역에는 주력 공장과 핵심 계열사, 협력업체가 집중돼 있어 대금 결제와 고용 등 지역 경제 에 미치는... 이전한 지 40여 년, 내년 창립 80주년을 앞둔 대동이 최대 위기를 맞고 있습니다. TBC 이종웅입니다.(영상취재 김남용)",
@@ -3133,6 +3081,19 @@
       "summary": "영주, 투자유치대상 전 부문 석권…올해 2680억 유치 경상매일신문",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQlp5R254dVZFeEpKa3ByVHFaMGt0aXluWG5ONnlpb2JOcjVrSl81WFBYQ0NZTy1PajkzU0VtaGlJWVVHOVMzUXFRSVBuaE1IbTV2aWl6WEJZRXVBNVZN?oc=5",
       "date": "Sun, 20 Dec 2026 10:37:44 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506463": {
+      "title": "군위군의회, 대구경북 신공항 조기 착공 촉구 결의문 채택…\"기다림에 지...",
+      "summary": "배후 산업단지 조성과 광역 교통망 확충에 대한 국가 차원의 전폭적인 지원도 함께 요청했다. 의회 차원의 대응 조직도 발 빠르게 정비했다. 앞서 군위군의회는 지난 15일 제2차 본회의에서 ' 대구경북 신공항·군부대...",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506463",
+      "date": "Sun, 20 Dec 2026 20:15:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -7483,7 +7444,7 @@
     "2026-12-17": 10,
     "2026-12-18": 8,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 4
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
