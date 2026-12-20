@@ -1721,199 +1721,17 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-13": 15,
     "2026-12-14": 16,
     "2026-12-15": 16,
     "2026-12-16": 18,
     "2026-12-17": 14,
     "2026-12-18": 10,
     "2026-12-19": 2,
-    "2026-12-20": 5
+    "2026-12-20": 5,
+    "2026-12-21": 1
   },
   "cursor": 0,
   "archive": {
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506328": {
-      "title": "\"협약이 곧 공장 가동과 일자리로\"… 의성군, 경북 도 투자유치대상 '4년...",
-      "summary": "'의성형 바이오산업 생태계' 구축과 과감한 노후 산업단지 혁신으로 기업들의 발길을 끌어모은 경북 ... '경상북도 투자유치대상'은 도내 22개 시·군을 대상으로 ▲투자유치 업무협약( MOU ) 체결 실적 ▲일자리 창출 실적...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506328",
-      "date": "Sat, 19 Dec 2026 07:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://biz.heraldcorp.com/article/10974554?ref=naver": {
-      "title": "경북 도, 올해 투자유치 12조9656억원…기업 투자 현실화 성과",
-      "summary": "경북 도가 올해 12조9656억원의 투자유치 실적을 올리며 미래 첨단산업 중심의 투자 기반을 확대했다. 특히... 구미 삼성에스디에스㈜는 60MW급 AI 인프라센터 건립 에 나서 투자협약 10개월 만에 착공했으며, 영천 카펙발레오...",
-      "url": "https://biz.heraldcorp.com/article/10974554?ref=naver",
-      "date": "Sat, 19 Dec 2026 07:59:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.jemin.com/news/articleView.html?idxno=853062": {
-      "title": "경상북도 투자 유치 12조 9,656억 원… 구미 는 AI센터 착공, 안동은 공장 ...",
-      "summary": "Ai 구미 에서는 1월 투자협약 을 맺은 인공지능 인프라 사업이 11월 첫 삽을 떴다. 같은 달 안동에서는 산불로 제조시설을 잃은 식품기업이 새 공장을 완공했다. 경상북도는 18일 두 사업을 포함해 올해 투자 유치대상 기업...",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=853062",
-      "date": "Sat, 19 Dec 2026 04:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.jemin.com/news/articleView.html?idxno=853078": {
-      "title": "농기계 1위 대동 , 회생절차 신청…563억 유상증자 철회·거래정지",
-      "summary": "사진= 대동 CI 국내 농기계 판매 1위 기업인 대동 이 18일 서울회생법원에 회생절차 개시를 신청하고 추진 중이던 563억원 규모의 유상증자를 철회했다. 단기 차입금 상환 부담이 커진 데다 자금 조달 여건까지 나빠지자...",
-      "url": "https://www.jemin.com/news/articleView.html?idxno=853078",
-      "date": "Sat, 19 Dec 2026 07:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9803": {
-      "title": "[위기해부] 한국 농기계산업의 대부 대동 법정관리 신청 충격...원인은?",
-      "summary": "한국 농기계산업의 시초이자 부동의 국내 농기계 1위 기업인 대동 과 100% 자회사 제주 대동 이 18일 회생절차(법정관리) 개시를 전격 신청, 충격을 던져주고 있다. 대동 과 제주 대동 은 18일 서울회생법원에 \"회생절차개시...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9803",
-      "date": "Fri, 18 Dec 2026 23:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kpinews.kr/newsView/1065564252867827": {
-      "title": "포스코 튀르키예 합작사 분쟁 격화…180억 원 부당 이익 이전 의혹",
-      "summary": "포스코 그룹과 튀르키예 현지 합작 파트너인 키바르홀딩 간 법적 분쟁이 새 국면에 접어들었다. 양사의 합작법인 포스코 아산TST가 한국 관계사들로부터 원자재를 시세보다 높은 가격에 매입했다는 내용의 감정...",
-      "url": "https://www.kpinews.kr/newsView/1065564252867827",
-      "date": "Sat, 19 Dec 2026 07:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tYnJWd2h2ZXJXenVSZElWU2R5cWFOMTItMWktUGJ4ZURYTWIxSTN0dkNfckhXdDNXSjhYcWR2ZzdEMkZycTMwMjdvcUszZWZPcFFhUC12UGg1cFA2aXExWHVnTGtfMll4X3NMb0FldE9rMkJHR0E?oc=5": {
-      "title": "South Korea's POSCO Future M Signs ₩420.9 Billion Anode Material Supply Deal, Converting Cathode Contract - BigGo Finance",
-      "summary": "South Korea's POSCO Future M Signs ₩420.9 Billion Anode Material Supply Deal, Converting Cathode Contract BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tYnJWd2h2ZXJXenVSZElWU2R5cWFOMTItMWktUGJ4ZURYTWIxSTN0dkNfckhXdDNXSjhYcWR2ZzdEMkZycTMwMjdvcUszZWZPcFFhUC12UGg1cFA2aXExWHVnTGtfMll4X3NMb0FldE9rMkJHR0E?oc=5",
-      "date": "Fri, 18 Dec 2026 14:05:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코 · 계약/가동/실적 발표",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZUm81VkdnODV4dmJTS1doLXdLeWVsVnZKRVBpMF9ZNHdvMU9jT2hreGNoYnVIWktBRS1TMnNQcUtDQlBUc1RVYUZGRlF0b0NIb1NWMm1sRVFtMFhvZS1oV1MtMzNQWjg?oc=5": {
-      "title": "㈜카펙발레오, 2026년 경상북도 투자유치대상 ‘우수상’ 수상 - 씨원뉴스",
-      "summary": "㈜카펙발레오, 2026년 경상북도 투자유치대상 ‘우수상’ 수상 씨원뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZUm81VkdnODV4dmJTS1doLXdLeWVsVnZKRVBpMF9ZNHdvMU9jT2hreGNoYnVIWktBRS1TMnNQcUtDQlBUc1RVYUZGRlF0b0NIb1NWMm1sRVFtMFhvZS1oV1MtMzNQWjg?oc=5",
-      "date": "Fri, 18 Dec 2026 19:02:56 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMHVGeVFSckNvYjEwRmdmal9tUzZSZ3Ffa0dZMnZCTHRGME5zU2ZCR1pqaXRBWGd0N1hGQi0zQkRhcmFlSlB1Vnd1ZFA4d2k2dEt6RGtfWklnbmdsdnNqaUJvSmJZb3ZIN1hUZEJEZ1nSAXRBVV95cUxNRHdRZTV3SExaMG85RUV1SzNvTmlqME00UU1ST3duRkZZSnI4U0dlRE1FT3lsSnpBd0lWSDFhRlBmQkF6TTk3NjZJcEV6MWxNUFVrVElpSnJoTUhWb1Jhei1WZUlRWm9SeS1JUHExRVZaNlh6UA?oc=5": {
-      "title": "“협약이 곧 공장 가동과 일자리로”… 의성군, 경북도 투자유치대상 ‘4년 연속 대상’ 금자탑 - 이뉴스투데이",
-      "summary": "“협약이 곧 공장 가동과 일자리로”… 의성군, 경북도 투자유치대상 ‘4년 연속 대상’ 금자탑 이뉴스투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMHVGeVFSckNvYjEwRmdmal9tUzZSZ3Ffa0dZMnZCTHRGME5zU2ZCR1pqaXRBWGd0N1hGQi0zQkRhcmFlSlB1Vnd1ZFA4d2k2dEt6RGtfWklnbmdsdnNqaUJvSmJZb3ZIN1hUZEJEZ1nSAXRBVV95cUxNRHdRZTV3SExaMG85RUV1SzNvTmlqME00UU1ST3duRkZZSnI4U0dlRE1FT3lsSnpBd0lWSDFhRlBmQkF6TTk3NjZJcEV6MWxNUFVrVElpSnJoTUhWb1Jhei1WZUlRWm9SeS1JUHExRVZaNlh6UA?oc=5",
-      "date": "Fri, 18 Dec 2026 22:00:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnaVhrWHVIdEUxUm1SeWJGbVZDYU5uOS1nUGtSNDUwb3Awb0g4QzZkaVI3Z0Uzekg2SlpVQ01Id2dLendMQS1PXzdyR256SzlZMmN3aEp2c1pRSkJqMHZHSmYxejc?oc=5": {
-      "title": "경북 투자유치 12조9656억…협약 넘어 공장 짓고 생산라인 돌렸다 - 경북TV",
-      "summary": "경북 투자유치 12조9656억…협약 넘어 공장 짓고 생산라인 돌렸다 경북TV",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnaVhrWHVIdEUxUm1SeWJGbVZDYU5uOS1nUGtSNDUwb3Awb0g4QzZkaVI3Z0Uzekg2SlpVQ01Id2dLendMQS1PXzdyR256SzlZMmN3aEp2c1pRSkJqMHZHSmYxejc?oc=5",
-      "date": "Fri, 18 Dec 2026 14:45:46 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iSFo2bHd2S096TXdMaEcxUW4yTFZYdlFGYjdtb0lQb094blRGX21HXzBsaUVueWJaS2RfcW00S2pQcDZpeGNBY0M2RHMzbkJlbVFyamVZdjNrUWR3eXV3ZlBUU2RxQQ?oc=5": {
-      "title": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 재건 - 제민일보",
-      "summary": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 재건 제민일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iSFo2bHd2S096TXdMaEcxUW4yTFZYdlFGYjdtb0lQb094blRGX21HXzBsaUVueWJaS2RfcW00S2pQcDZpeGNBY0M2RHMzbkJlbVFyamVZdjNrUWR3eXV3ZlBUU2RxQQ?oc=5",
-      "date": "Fri, 18 Dec 2026 19:17:51 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXFDaUE3ZlI0X2RjUS1JQTg4cjFMMzU4VWR1anBucmRrbG1yR21FMlJwaFF0UHFXTDFLd0pBT3BjY25fZmZDNjZNWHNQa0ZQeHJXUFRfV2t0QThIWjhqeFpSWFM1czN1R1lsOENIYngxVExFYXl1VW9iUVFkNmFnWGQybzNGNVdteENoeUR4WQ?oc=5": {
-      "title": "[대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성 : 네이버 블로그 - Naver Blog",
-      "summary": "[대동 M&A] 1년 내 갚을 빚만 8500억…매각보다 워크아웃 가능성 : 네이버 블로그 Naver Blog",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXFDaUE3ZlI0X2RjUS1JQTg4cjFMMzU4VWR1anBucmRrbG1yR21FMlJwaFF0UHFXTDFLd0pBT3BjY25fZmZDNjZNWHNQa0ZQeHJXUFRfV2t0QThIWjhqeFpSWFM1czN1R1lsOENIYngxVExFYXl1VW9iUVFkNmFnWGQybzNGNVdteENoeUR4WQ?oc=5",
-      "date": "Fri, 18 Dec 2026 14:03:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pWDl3bWpqVXNvV2JNT2NSSE9uSHZrMWxPNFdmWDJ1bF9wUEtFNHNzTGdsa0lDZzI2bFhNcnpqbkJvaWxkU2VuRDFlMmx1VlB1akw1TlhjcmQ0MFkyek1jX2F0bnNwSVMxZk1JX21FNmxSRm9wdUljSzVRRQ?oc=5": {
-      "title": "철강산업 위기 돌파 위해 현장과 함께.. 산업부 장관, 포항 포스코 시찰 및 업계 간담회 - 서울Pn",
-      "summary": "철강산업 위기 돌파 위해 현장과 함께.. 산업부 장관, 포항 포스코 시찰 및 업계 간담회 서울Pn",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pWDl3bWpqVXNvV2JNT2NSSE9uSHZrMWxPNFdmWDJ1bF9wUEtFNHNzTGdsa0lDZzI2bFhNcnpqbkJvaWxkU2VuRDFlMmx1VlB1akw1TlhjcmQ0MFkyek1jX2F0bnNwSVMxZk1JX21FNmxSRm9wdUljSzVRRQ?oc=5",
-      "date": "Fri, 18 Dec 2026 14:03:10 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85ZG15Nms0QWNEMEdFdXIxbFRJOV9GZHVwOWtkY2xQZThlbHJoc1RWaFd1Q0VxNzlyb2x0ak9RUkJralpPX1lpQ19RSQ?oc=5": {
-      "title": "포스코퓨처엠, 4200억원 규모 음극재 공급계약 체결 - 재경일보",
-      "summary": "포스코퓨처엠, 4200억원 규모 음극재 공급계약 체결 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85ZG15Nms0QWNEMEdFdXIxbFRJOV9GZHVwOWtkY2xQZThlbHJoc1RWaFd1Q0VxNzlyb2x0ak9RUkJralpPX1lpQ19RSQ?oc=5",
-      "date": "Fri, 18 Dec 2026 15:01:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠 · 시설 투자/계약",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.newsis.com/view/NISX20261219_0003915835": {
       "title": "경북 농식품수출, 전국 증가율 2배…식품산업 급성장",
       "summary": "포도·참외·버섯·딸기 등의 성장세가 두드러졌고, 김치·음료·전통주 등 가공 식품의 해외시장 확대가... 청도군 1399만 달러, 구미 시 331만 달러, 경주시 139만 달러 등 지역별 전문 생산·수출 기반이 힘을 내고 있다....",
@@ -3020,22 +2838,104 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170858191200108240": {
+      "title": "[더벨][ 포스코 차기 회장 경쟁] 장인화 회장, 회추위 첫날 출사표…'경...",
+      "summary": "장인화 포스코 그룹 제10대 회장이 연임 도전을 공식화했다. 회추위가 출범하자마자 연임 의사를... ◇회추위 첫날 '참여' 선언…현직 프리미엄 없는 첫 정면승부 장인화 포스코 그룹 회장 포스코 홀딩스는 17일 따르면...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170858191200108240",
+      "date": "Mon, 21 Dec 2026 07:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315638": {
+      "title": "[ 포스코 인사의 조건] ③'반복된 안전사고', 현장관리 역량 '눈길'",
+      "summary": "포스코 그룹의 차기 회장 선임은 주요 계열사 사장단과 사업전략의 방향을 정하는 출발점이다. 지배주주가... FETV는 지배구조와 안전, 투자전략을 중심으로 포스코 그룹 인사의 조건을 짚어본다. 포스코 그룹 차기 회장...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315638",
+      "date": "Mon, 21 Dec 2026 07:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307657": {
+      "title": "[최부건의 시선] 포스코 회추위 막전막후…장인화 첫 시험대",
+      "summary": "\"특권은 없다.\" 포스코 홀딩스 회장후보추천위원회(이하 회추위)가 본격 가동에 들어가면서 장인화 포스코 그룹 회장이 정면 돌파를 선언했다. 발표 직후 만난 재계 관계자들의 입에서 가장 먼저 나온 키워드는 단연 '원점...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307657",
+      "date": "Mon, 21 Dec 2026 06:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181342412560957": {
+      "title": "[2026 도시정비 결산]②광주ㆍ창원ㆍ대구 ‘지방 수주거점’ 확산… 소...",
+      "summary": "삼성물산(광주 신가동ㆍ창원 용호1), 현대건설(울산 B-01ㆍ대구 명륜), 포스코 이앤씨(대전 태평동5, 연말 총회 예정) 등 대형사들이 입지가 검증된 거점 대단지를 골라 담은 결과다. 주요 사업장 밖의 ‘숨은 물량’도...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181342412560957",
+      "date": "Mon, 21 Dec 2026 05:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://sateconomy.co.kr/news/view/1065621611207588": {
+      "title": "포스코 인터내셔널, 인니 안다만 가스전 지분 인수 추진…2607억 채무보증",
+      "summary": "[무바달라에너지] 포스코 인터내셔널이 인도네시아 안다만 가스전 개발자산 지분 인수를 위해 현지 자회사의 거래대금 지급을 최대 2607억원까지 보증하기로 했다. 20일 금융감독원 전자공시시스템에 따르면 포스코 ...",
+      "url": "https://sateconomy.co.kr/news/view/1065621611207588",
+      "date": "Sun, 20 Dec 2026 23:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOXNaZXJ2bDVYWFVlN2N5dmtMNEQ3U0JqajlzMGdoMXZOUmpiMXNiQkdycGZaRFczeUctUHltVlNJS1NkelJneklUUlZDclQxNWRLZHpwampBOFRRVmdTa1FlYXBQZzJ2RmfSAWxBVV95cUxQdUZGQ1V1d1hfQmxoUEFSZmE3bXBLd1E1dEFfUGFRZ05Nb2xHOHpKUkJWbkxLVFRzSDBWUUh2NHlhUjBsTzJHOHBiRnB2UXJRbk1oTHh0UUdvNnlJdmVUWVFCbTBrTU1PbjRhS1Q?oc=5": {
+      "title": "포항시, 2026 경북도 투자유치대상서 시·군·공무원 부문 대상에 기업 부문 우수상까지 - 시사경제신문",
+      "summary": "포항시, 2026 경북도 투자유치대상서 시·군·공무원 부문 대상에 기업 부문 우수상까지 시사경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOXNaZXJ2bDVYWFVlN2N5dmtMNEQ3U0JqajlzMGdoMXZOUmpiMXNiQkdycGZaRFczeUctUHltVlNJS1NkelJneklUUlZDclQxNWRLZHpwampBOFRRVmdTa1FlYXBQZzJ2RmfSAWxBVV95cUxQdUZGQ1V1d1hfQmxoUEFSZmE3bXBLd1E1dEFfUGFRZ05Nb2xHOHpKUkJWbkxLVFRzSDBWUUh2NHlhUjBsTzJHOHBiRnB2UXJRbk1oTHh0UUdvNnlJdmVUWVFCbTBrTU1PbjRhS1Q?oc=5",
+      "date": "Sun, 20 Dec 2026 14:22:40 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454644": "2026-12-20T08:09:03.355761+09:00",
-    "https://www.newspim.com/news/view/20261218001001": "2026-12-20T08:09:03.355761+09:00",
-    "https://www.ajunews.com/view/20261220005059569": "2026-12-20T08:09:03.355761+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUTZKencza2Z0cGtMY1M0X0h6d0VYUG1rTjNPRVJvLVIwbTA0QWlvd3o4RHNpRmRfUlRKZWdOdkl4SjNZc29QY0lmVUtjMEFpUU1RNWFpQnBNbTB5b1ZSUTJvcEpXRDI4dGc?oc=5": "2026-12-20T08:09:03.355761+09:00"
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170858191200108240": "2026-12-21T08:08:51.812435+09:00",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307657": "2026-12-21T08:08:51.812435+09:00",
+    "https://sateconomy.co.kr/news/view/1065621611207588": "2026-12-21T08:08:51.812435+09:00",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315638": "2026-12-21T08:08:51.812435+09:00",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181342412560957": "2026-12-21T08:08:51.812435+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOXNaZXJ2bDVYWFVlN2N5dmtMNEQ3U0JqajlzMGdoMXZOUmpiMXNiQkdycGZaRFczeUctUHltVlNJS1NkelJneklUUlZDclQxNWRLZHpwampBOFRRVmdTa1FlYXBQZzJ2RmfSAWxBVV95cUxQdUZGQ1V1d1hfQmxoUEFSZmE3bXBLd1E1dEFfUGFRZ05Nb2xHOHpKUkJWbkxLVFRzSDBWUUh2NHlhUjBsTzJHOHBiRnB2UXJRbk1oTHh0UUdvNnlJdmVUWVFCbTBrTU1PbjRhS1Q?oc=5": "2026-12-21T08:08:51.812435+09:00"
   },
   "brief_titles": {
-    "778847b23a3ef9801f1d7a1321cc700f6b2af52d9071952042d7fe79ede4264e": "2026-12-20T08:09:03.355761+09:00",
-    "12f006cd304a2cdb2ce5d12fcd8d29217a498e59d6d1003358348ec4d17ddf38": "2026-12-20T08:09:03.355761+09:00",
-    "e9c551869542dde27384c628f7a844647e97ec313d02f9f198ba948423c2ce89": "2026-12-20T08:09:03.355761+09:00",
-    "0cc52e727bd289e4c09432f12f9495e7dcfa087826f058faacde332754a133b3": "2026-12-20T08:09:03.355761+09:00"
+    "8df1844a7b0eef8453fbd2ec8127a852c4c4589c4af7a328fdb91d65bd1de076": "2026-12-21T08:08:51.812435+09:00",
+    "cfa9e8306f018dc56635cad57510d327ab910976349d8c4ac118b9bcd0423fc7": "2026-12-21T08:08:51.812435+09:00",
+    "d6e314789e1ef96b5c727273604d8d8bcd90e6833e34c631433f18881e9f53ac": "2026-12-21T08:08:51.812435+09:00",
+    "a4ade8db4eb417b8f530d97f8538d76a4a60c23db568da51fabcfb425f5fbee0": "2026-12-21T08:08:51.812435+09:00",
+    "474b35c809f7ff6b30619c6f5b5dfa316709a59c5f564f7ac12299fc47e185dd": "2026-12-21T08:08:51.812435+09:00",
+    "0e244f389affaebeced08b43a71026989e6959ebc5418a3e71bc084fd80e1f8c": "2026-12-21T08:08:51.812435+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-20",
+  "brief_date": "2026-12-21",
   "sent_articles": [
     {
       "url": "https://www.seoulfn.com/news/articleView.html?idxno=645057",
@@ -7330,35 +7230,45 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454644",
-      "title": "송치영 포스코 이앤씨 위기 수습하다 도시정비 선두권서 이탈, 목동·분당...",
-      "date": "Sun, 20 Dec 2026 06:02:00 +0900"
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170858191200108240",
+      "title": "[더벨][ 포스코 차기 회장 경쟁] 장인화 회장, 회추위 첫날 출사표…'경...",
+      "date": "Mon, 21 Dec 2026 07:02:00 +0900"
     },
     {
-      "url": "https://www.newspim.com/news/view/20261218001001",
-      "title": "포스코이앤씨, 건축사업 호조에 실적 반등…플랜트 적자 탈출은 과제",
-      "date": "Sun, 20 Dec 2026 06:00:00 +0900"
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307657",
+      "title": "[최부건의 시선] 포스코 회추위 막전막후…장인화 첫 시험대",
+      "date": "Mon, 21 Dec 2026 06:00:00 +0900"
     },
     {
-      "url": "https://www.ajunews.com/view/20261220005059569",
-      "title": "경북, 올해 투자 유치 12조9656억원…대형 투자 사업 착공·준공 본격화",
-      "date": "Sun, 20 Dec 2026 01:08:00 +0900"
+      "url": "https://sateconomy.co.kr/news/view/1065621611207588",
+      "title": "포스코 인터내셔널, 인니 안다만 가스전 지분 인수 추진…2607억 채무보증",
+      "date": "Sun, 20 Dec 2026 23:08:00 +0900"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUTZKencza2Z0cGtMY1M0X0h6d0VYUG1rTjNPRVJvLVIwbTA0QWlvd3o4RHNpRmRfUlRKZWdOdkl4SjNZc29QY0lmVUtjMEFpUU1RNWFpQnBNbTB5b1ZSUTJvcEpXRDI4dGc?oc=5",
-      "title": "한국로봇융합연구원 본원 포항 이전·신축 MOU 체결 - 경북구미신문",
-      "date": "Sat, 19 Dec 2026 15:46:12 GMT"
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315638",
+      "title": "[ 포스코 인사의 조건] ③'반복된 안전사고', 현장관리 역량 '눈길'",
+      "date": "Mon, 21 Dec 2026 07:00:00 +0900"
+    },
+    {
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181342412560957",
+      "title": "[2026 도시정비 결산]②광주ㆍ창원ㆍ대구 ‘지방 수주거점’ 확산… 소...",
+      "date": "Mon, 21 Dec 2026 05:20:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOXNaZXJ2bDVYWFVlN2N5dmtMNEQ3U0JqajlzMGdoMXZOUmpiMXNiQkdycGZaRFczeUctUHltVlNJS1NkelJneklUUlZDclQxNWRLZHpwampBOFRRVmdTa1FlYXBQZzJ2RmfSAWxBVV95cUxQdUZGQ1V1d1hfQmxoUEFSZmE3bXBLd1E1dEFfUGFRZ05Nb2xHOHpKUkJWbkxLVFRzSDBWUUh2NHlhUjBsTzJHOHBiRnB2UXJRbk1oTHh0UUdvNnlJdmVUWVFCbTBrTU1PbjRhS1Q?oc=5",
+      "title": "포항시, 2026 경북도 투자유치대상서 시·군·공무원 부문 대상에 기업 부문 우수상까지 - 시사경제신문",
+      "date": "Sun, 20 Dec 2026 14:22:40 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-12-13": 8,
     "2026-12-14": 10,
     "2026-12-15": 11,
     "2026-12-16": 10,
     "2026-12-17": 10,
     "2026-12-18": 8,
     "2026-12-19": 2,
-    "2026-12-20": 4
+    "2026-12-20": 4,
+    "2026-12-21": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
