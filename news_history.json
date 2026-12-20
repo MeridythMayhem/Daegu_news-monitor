@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6377322": "2026-12-06T09:02:14.045283+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257": "2026-12-06T11:09:17.190316+09:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fWU03Y3FMNllnd0l3ZF9WanNiNEZONWd1TWZXcllQMk9jV3hWMzFBdWJYSXpCNUh5bWdvcHJYQ2NqN2FNUW5mWkRIVFcyNUJ5aHZVRjNxSmktdlJTcnBXY0RR?oc=5": "2026-12-06T12:09:06.846954+09:00",
     "https://www.imaeil.com/page/view/2026120413383480125": "2026-12-06T12:09:06.846954+09:00",
@@ -823,10 +822,13 @@
     "https://www.polinews.co.kr/news/articleView.html?idxno=751222": "2026-12-19T19:04:03.095685+09:00",
     "https://www.ppss.kr/news/articleView.html?idxno=327591": "2026-12-19T20:09:14.893796+09:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": "2026-12-19T23:09:31.660816+09:00",
-    "https://www.joongangenews.com/news/articleView.html?idxno=572159": "2026-12-20T09:09:17.819286+09:00"
+    "https://www.joongangenews.com/news/articleView.html?idxno=572159": "2026-12-20T09:09:17.819286+09:00",
+    "https://www.kbmaeil.com/article/20261220500073": "2026-12-20T10:09:12.717578+09:00",
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007978": "2026-12-20T10:09:12.717578+09:00",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284196": "2026-12-20T10:09:12.717578+09:00",
+    "https://sports.donga.com/region/article/all/20261220/135230471/1": "2026-12-20T10:09:12.717578+09:00"
   },
   "titles": {
-    "6ad4d9cac4a7907c5d87d84ab97cd030c256f072da06ff614f268c6de2c1096f": "2026-12-06T09:02:14.045283+09:00",
     "08845a68363d7095768a57710162eb85bad170284fa6ec01d4c5fc93b41ad6fa": "2026-12-06T11:09:17.190316+09:00",
     "6122402e5fdbab0d62acf9bedaf9201291b8d1ede0ae52d94d43ffee26f5d47a": "2026-12-06T12:09:06.846954+09:00",
     "c8e195dae721d2a09f13bd0d527a28f5621a4d591ba4c49980551276a8c2c3cf": "2026-12-06T12:09:06.846954+09:00",
@@ -1649,7 +1651,11 @@
     "4cad8586b4b859a1818a01898b3bb8db46ad564979e0b587794cdb811b4bbc8f": "2026-12-19T19:04:03.095685+09:00",
     "1caf078394008b9f876eed2aabd99cfbfe3e8b0666cb3153a7a55f55ef629f16": "2026-12-19T20:09:14.893796+09:00",
     "07053e7ad3d2ba5cad671406274703058cf213790b4c5b40d51b66a41198fefa": "2026-12-19T23:09:31.660816+09:00",
-    "d641ca9b6595c82976c5a6a01cd38ef3e59ed618c1185f1dce005263e6f32907": "2026-12-20T09:09:17.819286+09:00"
+    "d641ca9b6595c82976c5a6a01cd38ef3e59ed618c1185f1dce005263e6f32907": "2026-12-20T09:09:17.819286+09:00",
+    "0ac522c110a87a3438cfeed77c9b97832c3f51e12db21ad279900ff497e1fe95": "2026-12-20T10:09:12.717578+09:00",
+    "978b1db55f355326cc6233da71a7f7b927f925252c24a4d49a7b23fe64a19bcb": "2026-12-20T10:09:12.717578+09:00",
+    "9a0ba296c35a5edf9b1d16a5eda3076007718d062175d27e6773e646ee1e5617": "2026-12-20T10:09:12.717578+09:00",
+    "a72411d242cd78c04fecd25d522e451769a00deb63501ff0585b51ab099ab078": "2026-12-20T10:09:12.717578+09:00"
   },
   "pending": {},
   "ai": {
@@ -1663,84 +1669,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891": {
-      "title": "경북 도, 올해 투자유치 12조9656억원…실제 투자 성과",
-      "summary": "삼성에스디에스는 구미에 60MW급 AI 인프라센터를 건립 하기 위해 지난 11월 착공했다. 베어링아트는 영주에... 공무원 부문 대상은 구미시 최진주·포항시 정성민 주무관, 우수상은 경주시 이태호· 경북 도 정형근 주무관...",
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891",
-      "date": "Fri, 18 Dec 2026 09:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6391160": {
-      "title": "경북 도, 올해 투자 유치 12.9조…반도체·방산·수소 등으로 확대",
-      "summary": "경북 도는 18일 올해 12조 9656억 원의 투자 를 유치했다고 밝혔다. 반도체와 방위산업, 수소, 첨단소재 등... 카펙발레오는 1600억 원 규모의 투자협약 을 맺고 지난 1월 영천에 배터리 시스템 생산공장을 짓고있다. 삼성SDS는...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391160",
-      "date": "Fri, 18 Dec 2026 09:25:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.etnews.com/20261218000146": {
-      "title": "대구 TP '글로벌 비상 프로젝트', 베트남서 수출계약· MOU 14건 등 괄목 성...",
-      "summary": "대구 테크노파크(원장 송규호)는 최근 지역 미래신산업 분야 혁신기업 8개사와 함께 베트남(호치민)에서... 업무협약( MOU ) 14건 등 다수의 사업 협력 제안이 들어와 추가 성과가 기대되고 있다. 인트인은 올해 초 글로벌...",
-      "url": "https://www.etnews.com/20261218000146",
-      "date": "Fri, 18 Dec 2026 09:59:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.intn.co.kr/news/articleView.html?idxno=3001086": {
-      "title": "화우, 이수페타시스 제이오 인수 무산 158억원 계약금 소송 1심 승소 이...",
-      "summary": "법무법인(유한) 화우(대표변호사 이명수)는 주식회사 이수페타시스 의 주식회사 제이오 인수 무산을 둘러싸고 약 158억원의 계약금 귀속 등이 문제된 소송(이하 '이 사건 소송')에서 제이오의 강득주 대표이사와 제이오...",
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001086",
-      "date": "Fri, 18 Dec 2026 09:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzFXZkdtZ0RFTjlQZ0U3VWp3TzdCYnltSUUzMUJYVEVwaVd3d3FKSGowUHcwZDVFb2pUNUsxSWw1VE1nMGZuNVhMMTRrZzNmX3BPMEk4V2dwQnotNngycW43SjA3R29FMFgwMnZ4WEJOMGluUklpcndMNEZRQ2JrVdIBlAFBVV95cUxQMnk4NV9pdVB4QzA1U0pnbWlMQ2VFaUFjQ1E0ZnVJUXNmR0xJNUtELXg1MGdQLS1qenF5Y0Y5aGVST1RDcVIya0FfbXJyUDA2X05CYWotMk1iZ1hrVG1xSWNSenE0S2lfRTRjeWxiN1U1ZHh5ckVBRm9jb1lJZDlKUXNWMnkyUzhrSi1CYjE3S3pscHI3?oc=5": {
-      "title": "ISU Petasys loses deposit lawsuit over failed JEIO acquisition - Chosunbiz",
-      "summary": "ISU Petasys loses deposit lawsuit over failed JEIO acquisition Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzFXZkdtZ0RFTjlQZ0U3VWp3TzdCYnltSUUzMUJYVEVwaVd3d3FKSGowUHcwZDVFb2pUNUsxSWw1VE1nMGZuNVhMMTRrZzNmX3BPMEk4V2dwQnotNngycW43SjA3R29FMFgwMnZ4WEJOMGluUklpcndMNEZRQ2JrVdIBlAFBVV95cUxQMnk4NV9pdVB4QzA1U0pnbWlMQ2VFaUFjQ1E0ZnVJUXNmR0xJNUtELXg1MGdQLS1qenF5Y0Y5aGVST1RDcVIya0FfbXJyUDA2X05CYWotMk1iZ1hrVG1xSWNSenE0S2lfRTRjeWxiN1U1ZHh5ckVBRm9jb1lJZDlKUXNWMnkyUzhrSi1CYjE3S3pscHI3?oc=5",
-      "date": "Fri, 18 Dec 2026 00:44:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5pY29NMDBMYUdlRXI2RnBydW5jeEYxdXNHX1BHdFoxTGFXQ0o0ZEhYWjdscGpCMzJZenFIYlFxUTZzb20tWVlYZkFNUS1nbnlEQlJuWFRZMlFRODhsVVlTSk5qdUpwRkJnbzNwa29DcnBtUQ?oc=5": {
-      "title": "경북에 몰린 투자 12조 9,656억 원…기업들이 실제 공장 짓기 시작했다 - http://www.reporternside.com/",
-      "summary": "경북에 몰린 투자 12조 9,656억 원…기업들이 실제 공장 짓기 시작했다 http://www.reporternside.com/",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pY29NMDBMYUdlRXI2RnBydW5jeEYxdXNHX1BHdFoxTGFXQ0o0ZEhYWjdscGpCMzJZenFIYlFxUTZzb20tWVlYZkFNUS1nbnlEQlJuWFRZMlFRODhsVVlTSk5qdUpwRkJnbzNwa29DcnBtUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 00:24:03 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.tournews21.com/news/articleView.html?idxno=150733": {
       "title": "\"기업하기 좋은 도시 역시 다르네\".... 영주시, ' 경북 투자유치대상' 2년...",
       "summary": "경북 영주시가 지난 18일 열린 '경상북도 투자유치대상' 시상식에서 2년 연속 전 부문 수상 기록을 세웠다.... 투자양해각서( MOU )를 체결하는 등 어려운 대내외 경제 여건 속에서도 총 5개사, 2,680억 원 규모의 투자유치와...",
@@ -3339,6 +3267,58 @@
       "basis": "관심기업: 포스코",
       "category": "주요인물·기관 인사",
       "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.kbmaeil.com/article/20261220500073": {
+      "title": "구미시, 4조3219억원 투자유치… 경북 도 평가 6년 연속 수상",
+      "summary": "구미시는 18일 경북 도청 1층 다목적홀에서 열린 ‘2026년 경상북도 투자유치대상’ 시상식에서 시군... 구미시는 올해 9개 기업과 총 4조3219억원 규모의 투자양해각서( MOU )를 체결했다. 이를 통해 3267명의 신규 고용이...",
+      "url": "https://www.kbmaeil.com/article/20261220500073",
+      "date": "Sun, 20 Dec 2026 09:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://sports.donga.com/region/article/all/20261220/135230471/1": {
+      "title": "영주시, 경북 도 투자유치대상 2년 연속 전 부문 수상",
+      "summary": "박차 경북 영주시가 18일 경북 도청 다목적홀에서 열린 ‘2026 경상북도 투자유치대상’ 시상식에서 2년 연속... 투자양해각서( MOU )를 체결하는 등 어려운 경제 여건 속에서도 5개 기업, 총 2,680억 원 규모의 투자와 740명의...",
+      "url": "https://sports.donga.com/region/article/all/20261220/135230471/1",
+      "date": "Sun, 20 Dec 2026 09:09:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007978": {
+      "title": "경북 도, 국립의대 신설 확정·통합돌봄 정착…지역 의료·복지 기반 강화",
+      "summary": "국립경국대 의대는 2030년 개교를 목표로 입학정원 40명 규모로 설립되며 500병상 이상의 교육병원 건립 도 함께 추진된다.도는 지난 3일 도민 보고회를 열고 국립경국대 및 대구· 경북 6개 의대병원과 공동협력...",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007978",
+      "date": "Sun, 20 Dec 2026 09:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284196": {
+      "title": "포스코 퓨처엠, 글로벌 배터리사와 음극재 공급계약 체결",
+      "summary": "포스코 퓨처엠은 18일 글로벌 배터리사와 4200억원 규모의 음극재 장기 공급계약을 체결했다고 밝혔다.... 포스코 퓨처엠은 음극재 원료부터 중간소재, 최종 제품에 이르는 전 과정을 내재화하며 글로벌 완성차 및 배터리...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284196",
+      "date": "Sun, 20 Dec 2026 09:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코퓨처엠 · 시설 투자/계약",
+      "category": "경제·투자",
+      "priority": 70,
       "filter_version": 20
     }
   },
@@ -7471,6 +7451,26 @@
       "url": "https://www.joongangenews.com/news/articleView.html?idxno=572159",
       "title": "[주간 산업 나침반] 통합 대한항공 시대 개막... 포스코 차기 회장 인선...",
       "date": "Sun, 20 Dec 2026 09:00:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261220500073",
+      "title": "구미시, 4조3219억원 투자유치… 경북 도 평가 6년 연속 수상",
+      "date": "Sun, 20 Dec 2026 09:58:00 +0900"
+    },
+    {
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007978",
+      "title": "경북 도, 국립의대 신설 확정·통합돌봄 정착…지역 의료·복지 기반 강화",
+      "date": "Sun, 20 Dec 2026 09:44:00 +0900"
+    },
+    {
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284196",
+      "title": "포스코 퓨처엠, 글로벌 배터리사와 음극재 공급계약 체결",
+      "date": "Sun, 20 Dec 2026 09:44:00 +0900"
+    },
+    {
+      "url": "https://sports.donga.com/region/article/all/20261220/135230471/1",
+      "title": "영주시, 경북 도 투자유치대상 2년 연속 전 부문 수상",
+      "date": "Sun, 20 Dec 2026 09:09:00 +0900"
     }
   ],
   "brief_articles": [
