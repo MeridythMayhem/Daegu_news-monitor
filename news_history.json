@@ -858,7 +858,8 @@
     "https://www.sedaily.com/article/20128947?ref=naver": "2026-12-20T19:08:38.291514+09:00",
     "https://www.dailian.co.kr/news/view/1729559/?sc=Naver": "2026-12-20T20:09:23.125762+09:00",
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4126002": "2026-12-20T20:09:23.125762+09:00",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQlp5R254dVZFeEpKa3ByVHFaMGt0aXluWG5ONnlpb2JOcjVrSl81WFBYQ0NZTy1PajkzU0VtaGlJWVVHOVMzUXFRSVBuaE1IbTV2aWl6WEJZRXVBNVZN?oc=5": "2026-12-20T20:09:23.125762+09:00"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQlp5R254dVZFeEpKa3ByVHFaMGt0aXluWG5ONnlpb2JOcjVrSl81WFBYQ0NZTy1PajkzU0VtaGlJWVVHOVMzUXFRSVBuaE1IbTV2aWl6WEJZRXVBNVZN?oc=5": "2026-12-20T20:09:23.125762+09:00",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdzFDNGxCTmVTZ0VsVE9NNi1BYURFZWNIR2IxZGRDdWd2NHBHbTlsRWlDUEJHZGRBUS15U3p3SGk5SFdDcEEybEVJYVJYdDVmZzdWUnplektzVjJhX2syRVU3M2dWaU0?oc=5": "2026-12-20T22:08:53.426834+09:00"
   },
   "titles": {
     "0c14c5839183798f6a26ceb506a2e41981c5fbc06bc136e41324fe0bee7d6a18": "2026-12-06T22:07:58.848836+09:00",
@@ -1719,7 +1720,8 @@
     "e37800a5cce4d12fd058cbb7d5ee6999c014621976cf37382172c17db393d87f": "2026-12-20T19:08:38.291514+09:00",
     "0e4c645936eac4959f26a08df88912ca218f98f0722133c8d00b7d672e8e7505": "2026-12-20T20:09:23.125762+09:00",
     "1b680dc9ec211916a13c74f8348cc72cae00e8af76573bc3e4ccfa0391149346": "2026-12-20T20:09:23.125762+09:00",
-    "f5638c9617192a10d58e57ffd5f84f3dd96eaa6c3faa358fdfec1e0a862a8895": "2026-12-20T20:09:23.125762+09:00"
+    "f5638c9617192a10d58e57ffd5f84f3dd96eaa6c3faa358fdfec1e0a862a8895": "2026-12-20T20:09:23.125762+09:00",
+    "173afefd9b70838d9285db7cb52fb07ddff0b8be2c4c496d709eca62b6fdbf2a": "2026-12-20T22:08:53.426834+09:00"
   },
   "pending": {},
   "ai": {
@@ -1734,46 +1736,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": {
-      "title": "대동 회생 신청...지역 경제 '먹구름'",
-      "summary": "지역에는 주력 공장과 핵심 계열사, 협력업체가 집중돼 있어 대금 결제와 고용 등 지역 경제 에 미치는... 이전한 지 40여 년, 내년 창립 80주년을 앞둔 대동이 최대 위기를 맞고 있습니다. TBC 이종웅입니다.(영상취재 김남용)",
-      "url": "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744",
-      "date": "Fri, 18 Dec 2026 21:14:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.hidomin.com/news/articleView.html?idxno=734471": {
-      "title": "영주시, 경북 투자유치대상 2년 연속 전 부문 수상",
-      "summary": "투자양해각서( MOU )를 체결했다. 또한 어려운 대내외 경제 여건 속에서도 총 5개 기업으로부터 2680억원 규모의... 우수기업 유치와 양질의 일자리 창출을 이어갈 방침이다.영주시, 경북 투자유치대상 2년 연속 전 부문 수상",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734471",
-      "date": "Fri, 18 Dec 2026 21:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5": {
-      "title": "의성군, 2026년 경상북도 투자유치대상 4년 연속 수상 - 웹이코노미",
-      "summary": "의성군, 2026년 경상북도 투자유치대상 4년 연속 수상 웹이코노미",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5",
-      "date": "Fri, 18 Dec 2026 12:31:38 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4125876": {
       "title": "경북 투자유치 12조 9,656억...착공·준공으로 결실",
       "summary": "이상 신공장 준공) 등 7개사를 선정했습니다. 시군 부문에서는 포항 시·안동시·의성군이 대상을, 구미시·영주시가 우수상, 경주시·영천시가 장려상을 받았습니다. 공무원 부문에서는 구미시 최진주· 포항 시 정성민...",
@@ -3101,6 +3063,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdzFDNGxCTmVTZ0VsVE9NNi1BYURFZWNIR2IxZGRDdWd2NHBHbTlsRWlDUEJHZGRBUS15U3p3SGk5SFdDcEEybEVJYVJYdDVmZzdWUnplektzVjJhX2syRVU3M2dWaU0?oc=5": {
+      "title": "포항시, 2026년 경상북도 투자유치대상 3개 부문 수상 - 국제i저널",
+      "summary": "포항시, 2026년 경상북도 투자유치대상 3개 부문 수상 국제i저널",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdzFDNGxCTmVTZ0VsVE9NNi1BYURFZWNIR2IxZGRDdWd2NHBHbTlsRWlDUEJHZGRBUS15U3p3SGk5SFdDcEEybEVJYVJYdDVmZzdWUnplektzVjJhX2syRVU3M2dWaU0?oc=5",
+      "date": "Sun, 20 Dec 2026 12:06:15 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3118,16 +3093,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-20",
   "sent_articles": [
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567510",
-      "title": "수출 1조 달러 시대…대구·경북 138개사 '수출탑' 수상",
-      "date": "Sun, 06 Dec 2026 21:44:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZS1NOTRkaU0yZ1VzajNYSDVHTnJIWkpOM0FmVkJhY0JFc2ltWWZWTzBRcmJoYjlRZVJod2I3YUlCakRDVDMySFZvMWZhQ0o3S21sNGhQY29HS09PSlhhMjQtekMtMFY1dXJlUlpwbw?oc=5",
-      "title": "iM뱅크(아이엠뱅크), \" 사랑의 급식차 후원 및 결식위기 아동 도시락 지원 \" 행사 개최 !! - 내외일보",
-      "date": "Sun, 06 Dec 2026 12:19:00 GMT"
-    },
     {
       "url": "https://www.seoulfn.com/news/articleView.html?idxno=645057",
       "title": "[인사] 이수 그룹",
@@ -7412,6 +7377,11 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQlp5R254dVZFeEpKa3ByVHFaMGt0aXluWG5ONnlpb2JOcjVrSl81WFBYQ0NZTy1PajkzU0VtaGlJWVVHOVMzUXFRSVBuaE1IbTV2aWl6WEJZRXVBNVZN?oc=5",
       "title": "영주, 투자유치대상 전 부문 석권…올해 2680억 유치 - 경상매일신문",
       "date": "Sun, 20 Dec 2026 10:37:44 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdzFDNGxCTmVTZ0VsVE9NNi1BYURFZWNIR2IxZGRDdWd2NHBHbTlsRWlDUEJHZGRBUS15U3p3SGk5SFdDcEEybEVJYVJYdDVmZzdWUnplektzVjJhX2syRVU3M2dWaU0?oc=5",
+      "title": "포항시, 2026년 경상북도 투자유치대상 3개 부문 수상 - 국제i저널",
+      "date": "Sun, 20 Dec 2026 12:06:15 GMT"
     }
   ],
   "brief_articles": [
