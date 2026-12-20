@@ -853,7 +853,10 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094948": "2026-12-20T17:10:07.429978+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=99715": "2026-12-20T17:10:07.429978+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2033194": "2026-12-20T17:10:07.429978+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568881": "2026-12-20T17:10:07.429978+09:00"
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568881": "2026-12-20T17:10:07.429978+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095000": "2026-12-20T18:08:54.729012+09:00",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1437277": "2026-12-20T18:08:54.729012+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094966": "2026-12-20T18:08:54.729012+09:00"
   },
   "titles": {
     "d6f196ede51aac5109456ba4326f9e6a6aed6fcfa8687773b3ac500311fd0cb1": "2026-12-06T18:09:30.172127+09:00",
@@ -1709,7 +1712,10 @@
     "96af73bd7dc6175a6ba9f2499289c11d23ca825b33b561e5ea4e4405d296b771": "2026-12-20T17:10:07.429978+09:00",
     "1583a0c00a2ef6537e1dc8ef26f4e28cb499a5d6fe1a889344a837c3a16ae3c4": "2026-12-20T17:10:07.429978+09:00",
     "ccebd56f0569bb5905c842e9b40ae9d407d295c5237e75e5064a13329bd19964": "2026-12-20T17:10:07.429978+09:00",
-    "8d2e3336e35d95d8d6a3913b3b06cdd35ad3735c283d1d1f3b26e50329d3068d": "2026-12-20T17:10:07.429978+09:00"
+    "8d2e3336e35d95d8d6a3913b3b06cdd35ad3735c283d1d1f3b26e50329d3068d": "2026-12-20T17:10:07.429978+09:00",
+    "6f472e99854ba88ce046d95a9ce0985318bd7038dd83df29847f934d2885e78c": "2026-12-20T18:08:54.729012+09:00",
+    "93114c235096cdadf3f47d01fc41b4f20c53351e6ec61d6cf4499567fe779de2": "2026-12-20T18:08:54.729012+09:00",
+    "29ff6c122521ebd5e0b38f1685bd0c3c1b19333c93cad3fff36538a1101692f7": "2026-12-20T18:08:54.729012+09:00"
   },
   "pending": {},
   "ai": {
@@ -1720,205 +1726,10 @@
     "2026-12-17": 14,
     "2026-12-18": 10,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 4
   },
   "cursor": 0,
   "archive": {
-    "https://www.eroun.net/news/articleView.html?idxno=99542": {
-      "title": "영주시, '2026 경북 투자유치대상' 2년 연속 전 부문 석권 쾌거",
-      "summary": "영주시는 18일 경북 도청 다목적홀에서 열린 '2026 경상북도 투자유치대상' 시상식에서 자치단체 부문... 투자기업 부문 특별상을 받은 ㈜베어링아트는 지난 2019년 투자양해각서( MOU ) 체결 이후 영주...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=99542",
-      "date": "Fri, 18 Dec 2026 17:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbmaeil.com/article/20261218500222": {
-      "title": "경북 도 올해 투자유치 12조9656억원 달성",
-      "summary": "경북 도가 글로벌 경기 불확실성 속에서도 12월 현재 12조9656억원의 투자유치 실적을 달성하며 미래산업... 삼성에스디에스는 구미 삼성전자 1사업장 부지에 60MW급 AI 인프라 센터 건립 을 추진해 지난 11월 착공했다....",
-      "url": "https://www.kbmaeil.com/article/20261218500222",
-      "date": "Fri, 18 Dec 2026 17:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261218_0003914548": {
-      "title": "영주시, ' 경북 투자 유치대상' 2년 연속 전 부문 수상",
-      "summary": "경북 영주시가 기업 투자 유치와 고용 창출 성과를 인정받아 경북 도 투자 유치대상에서 2년 연속 전 부문 수상의 기록을 세웠다. 올해 5개 기업과 2680억원 규모의 투자협약 을 체결하고 740명의 신규 고용을 이끌어내는 등...",
-      "url": "https://www.newsis.com/view/NISX20261218_0003914548",
-      "date": "Fri, 18 Dec 2026 17:57:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026121816521716025": {
-      "title": "국내 농기계 1위 대동, 유동성 위기에 법원 회생절차 개시 신청",
-      "summary": "대구 에 본사를 둔 국내 농기계 1위 기업 대동이 자금난에 따른 유동성 위기를 넘지 못하고 법원에 회생절차... 한편, 대동은 조속한 경영 정상화를 위해 인수합병( M＆A )을 포함한 다양한 재무구조 개선 방안도 검토하고...",
-      "url": "https://www.imaeil.com/page/view/2026121816521716025",
-      "date": "Fri, 18 Dec 2026 17:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.socialvalue.kr/news/view/1065600613437260": {
-      "title": "창립 80주년 앞둔 대동 , 유동성 위기에 기업회생 신청…M&A도 검토",
-      "summary": "내년 창립 80주년을 앞둔 국내 농기계 기업 대동 이 단기 유동성 부담을 견디지 못하고 기업회생 절차 개시를... 대동 은 18일 단기 유동성 부담과 차입금 만기구조 문제를 해결하고 계속기업가치를 보존하기 위해...",
-      "url": "https://www.socialvalue.kr/news/view/1065600613437260",
-      "date": "Fri, 18 Dec 2026 17:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.topdaily.kr/articles/113546": {
-      "title": "[기업 Check!] [ 대동 ] 매출 1.5조 '농슬라' 회생절차 신청…새 주인 찾기...",
-      "summary": "전문기업 대동 이 회생절차를 신청하면서 인수·합병(M&A) 가능성에 관심이 쏠린다. 1조원을 웃도는 차입금과... 18일 금융투자업계에 따르면 대동 은 이날 법원에 회생절차 개시를 신청했다. 법원이 회생절차 개시를...",
-      "url": "https://www.topdaily.kr/articles/113546",
-      "date": "Fri, 18 Dec 2026 17:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://weekly.hankooki.com/news/articleView.html?idxno=7199663": {
-      "title": "포스코퓨처엠, 4200억원 규모 음극재 공급계약 체결",
-      "summary": "인조흑연 음극재는 포항 에 양산 기반을 마련했으며, 베트남 공장 건설도 추진 중이다. 회사는 최근 글로벌 완성차 업체와 배터리 업체 등과 소재 공급 및 공동 개발을 위한 업무협약( MOU )을 잇달아 맺었다. 이번 장기...",
-      "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199663",
-      "date": "Fri, 18 Dec 2026 17:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠 · 시설 투자/계약",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506223": {
-      "title": "포스코퓨처엠, 4200억원 규모 음극재 수주···공급망 내재화 결실",
-      "summary": "인조흑연 음극재의 경우 포항 에 양산체계를 구축한 데 이어 원가경쟁력과 미국 등 주요국과의 무역 여건을... 최근에는 글로벌 완성차 기업 및 배터리 기업과 각각 소재 공급·개발을 위한 업무협약( MOU )을 잇달아 체결하며...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506223",
-      "date": "Fri, 18 Dec 2026 17:53:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2662874": {
-      "title": "포스코 퓨처엠, 4200억원 음극재 수주…공급망 경쟁력으로 고객사 넓힌다",
-      "summary": "이투데이=김해욱 기자 | 글로벌 완성차·배터리 기업과 MOU 체결 포스코 퓨처엠이 글로벌 배터리 기업으로부터 4200억원 규모의 음극재 공급 물량을 확보하며 고객사 다변화에 속도를 내고 있다. 18일 포스코 퓨처엠은 글로벌...",
-      "url": "https://www.etoday.co.kr/news/view/2662874",
-      "date": "Fri, 18 Dec 2026 17:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sentv.co.kr/article/view/sentv202612180210": {
-      "title": "포스코 퓨처엠, 4200억원 규모 음극재 수주…글로벌 고객사 확대",
-      "summary": "포스코 퓨처엠은 18일 글로벌 배터리 업체와 4200억원 규모의 음극재 장기 공급계약을 체결했다고 밝혔다.... 포스코 퓨처엠은 음극재 원료부터 중간소재, 최종 제품에 이르는 공급망 내재화를 통해 이 같은 통상환경 변화에...",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612180210",
-      "date": "Fri, 18 Dec 2026 17:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sidae.com/article/2026121817380558077": {
-      "title": "포스코 퓨처엠, 4200억원 음극재 공급계약 체결",
-      "summary": "포스코 퓨처엠이 글로벌 배터리기업과 4200억원 규모의 음극재 장기 공급계약을 체결했다. 올해 3월 1조원대 인조흑연 음극재 수주에 이어 추가 계약을 확보하며 고객사 확대에 나섰다. 포스코 퓨처엠은 18일 글로벌...",
-      "url": "https://www.sidae.com/article/2026121817380558077",
-      "date": "Fri, 18 Dec 2026 17:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠 · 시설 투자/계약",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087632": {
-      "title": "[ 포스코 그룹 역할추적]② 김승준 자금조달 의결·정석모 계열사 투자 심...",
-      "summary": "포스코 그룹,장인화,역할추적 왼쪽부터 김기수 포스코 홀딩스 미래기술연구원장, 김승준 재무IR본부장, 정석모 사업시너지본부장. 사진= 포스코 그룹 포스코 그룹이 지난 11일 정기 임원인사를 통해 지주사와 사업회사의...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087632",
-      "date": "Fri, 18 Dec 2026 17:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코그룹",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ROGNHZFJRUVVrSnN4c2huMC1DZmRKNkVDYi1Pc1p1dUt3WmlMV2JNdEFHV25vcWotMk11bFFMQVZfSmIyVndSSzRFVnllVml1MVVqSTNnelhTTUt2eTc0V0JwZDExUQ?oc=5": {
-      "title": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 - 데일리대구경북뉴스",
-      "summary": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ROGNHZFJRUVVrSnN4c2huMC1DZmRKNkVDYi1Pc1p1dUt3WmlMV2JNdEFHV25vcWotMk11bFFMQVZfSmIyVndSSzRFVnllVml1MVVqSTNnelhTTUt2eTc0V0JwZDExUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 08:25:11 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBURnNMaDR5T0wyVmNhcEtMbzNDY1JOeG1LRXh3UDhFaWVzWWRaZDZzT0tEUkI5NlJHMkVpSjdLZHFoSjNuNUlZWk9ZUEd4enRXaDBDcHlrYVdPSHRwU3NyREZFajZWbThiMnliYg?oc=5": {
-      "title": "'K-POP 돔 공연장 건립' 추진할까 말까 기로에 선 영천시 - 중도일보",
-      "summary": "'K-POP 돔 공연장 건립' 추진할까 말까 기로에 선 영천시 중도일보",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBURnNMaDR5T0wyVmNhcEtMbzNDY1JOeG1LRXh3UDhFaWVzWWRaZDZzT0tEUkI5NlJHMkVpSjdLZHFoSjNuNUlZWk9ZUEd4enRXaDBDcHlrYVdPSHRwU3NyREZFajZWbThiMnliYg?oc=5",
-      "date": "Fri, 18 Dec 2026 08:28:52 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4R2cya2p3QU9VMkg0ZzNvZmd4NjRaSVRvQ0NSaUczbHNXN01HOVIyalJmbEpyUE5sRFNLYkhFOEl2TXA0cWVRczhyV2lJMm9ZNWdWRDNjOS1POEEzLWxVeWlseVdhM05rVlE?oc=5": {
-      "title": "안동시, 투자유치 성과 빛났다...대기업·호텔 유치, 국가산단 예타통과에 경북도 '大賞' - 안동인터넷뉴스",
-      "summary": "안동시, 투자유치 성과 빛났다...대기업·호텔 유치, 국가산단 예타통과에 경북도 '大賞' 안동인터넷뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4R2cya2p3QU9VMkg0ZzNvZmd4NjRaSVRvQ0NSaUczbHNXN01HOVIyalJmbEpyUE5sRFNLYkhFOEl2TXA0cWVRczhyV2lJMm9ZNWdWRDNjOS1POEEzLWxVeWlseVdhM05rVlE?oc=5",
-      "date": "Fri, 18 Dec 2026 08:19:45 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://zdnet.co.kr/view/?no=20261218181738": {
       "title": "포스코퓨처엠, 4200억원 음극재 수주…'탈중국' 공급망 효과",
       "summary": "포스코퓨처엠 포항 인조흑연 음극재 공장 생산라인 모습 (사진=포스코퓨처엠) 최근 전기차와... 포스코퓨처엠은 최근 글로벌 완성차 기업 및 배터리 기업과 각각 소재 공급·개발을 위한 업무협약( MOU )도 체결했다. 이를...",
@@ -3390,6 +3201,45 @@
       "category": "산재·사업장 사고",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094966": {
+      "title": "구미 시, 4조3219억원 투자협약…경북도 투자유치대상 6년 연속 수상",
+      "summary": "올해 구미 시의 투자유치 실적은 9개 기업과 체결한 4조3천219억원 규모의 투자양해각서( MOU )다. 협약에 따른 신규 고용 규모는 3천267명으로 예상된다. 개별 부문에서도 수상자가 나왔다. 투자기업 부문에서는 자화전자㈜가...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094966",
+      "date": "Sun, 20 Dec 2026 17:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095000": {
+      "title": "포항시, 3년 만에 경북 도 투자 유치대상…첨단소재·AI로 유치 분야 확대",
+      "summary": "등으로 투자 유치 분야를 넓혀 3년 만에 경북 도 투자 유치대상을 다시 받았다. 포항시는 지난 18일... 등과 투자협약 을 체결했다. 네오AI클라우드 등 8개 기업과는 데이터센터 구축을 위한 투자 업무 협약 을 맺으며 디지털...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095000",
+      "date": "Sun, 20 Dec 2026 17:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://daily.hankooki.com/news/articleView.html?idxno=1437277": {
+      "title": "포항 시, 경북도 투자 유치대상 '대상'…3개 부문 수상",
+      "summary": "경북도 투자 유치대상 '대상' 수상 모습. 사진= 포항 시 제공 경북 포항 시가 경북도 투자 유치대상에서 시·군... 올해 씨앤피신소재테크놀로지㈜, 현대중공업터보기계㈜, ㈜케이엠엠아이 등 첨단 제조기업과 투자협약 을...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437277",
+      "date": "Sun, 20 Dec 2026 17:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3407,11 +3257,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-20",
   "sent_articles": [
-    {
-      "url": "http://www.jndn.com/article.php?aid=1796545815444437011",
-      "title": "대동 문화재단 풍류사랑방 송년 특강 개최",
-      "date": "Sun, 06 Dec 2026 17:34:00 +0900"
-    },
     {
       "url": "https://www.kbmaeil.com/article/20261206500300",
       "title": "대구 경북 국비 23조시대 미래 위한 투자로",
@@ -7676,6 +7521,21 @@
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568881",
       "title": "대구 강서소방, 연말연시 대비 모다아울렛 화재 안전 현장 확인",
       "date": "Sun, 20 Dec 2026 16:04:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095000",
+      "title": "포항시, 3년 만에 경북 도 투자 유치대상…첨단소재·AI로 유치 분야 확대",
+      "date": "Sun, 20 Dec 2026 17:32:00 +0900"
+    },
+    {
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437277",
+      "title": "포항 시, 경북도 투자 유치대상 '대상'…3개 부문 수상",
+      "date": "Sun, 20 Dec 2026 17:22:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094966",
+      "title": "구미 시, 4조3219억원 투자협약…경북도 투자유치대상 6년 연속 수상",
+      "date": "Sun, 20 Dec 2026 17:06:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7708,7 +7568,7 @@
     "2026-12-17": 10,
     "2026-12-18": 8,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
