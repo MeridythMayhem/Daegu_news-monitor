@@ -822,7 +822,8 @@
     "https://www.etoday.co.kr/news/view/2662978": "2026-12-19T18:08:59.205985+09:00",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751222": "2026-12-19T19:04:03.095685+09:00",
     "https://www.ppss.kr/news/articleView.html?idxno=327591": "2026-12-19T20:09:14.893796+09:00",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": "2026-12-19T23:09:31.660816+09:00"
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": "2026-12-19T23:09:31.660816+09:00",
+    "https://www.joongangenews.com/news/articleView.html?idxno=572159": "2026-12-20T09:09:17.819286+09:00"
   },
   "titles": {
     "6ad4d9cac4a7907c5d87d84ab97cd030c256f072da06ff614f268c6de2c1096f": "2026-12-06T09:02:14.045283+09:00",
@@ -1647,7 +1648,8 @@
     "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00",
     "4cad8586b4b859a1818a01898b3bb8db46ad564979e0b587794cdb811b4bbc8f": "2026-12-19T19:04:03.095685+09:00",
     "1caf078394008b9f876eed2aabd99cfbfe3e8b0666cb3153a7a55f55ef629f16": "2026-12-19T20:09:14.893796+09:00",
-    "07053e7ad3d2ba5cad671406274703058cf213790b4c5b40d51b66a41198fefa": "2026-12-19T23:09:31.660816+09:00"
+    "07053e7ad3d2ba5cad671406274703058cf213790b4c5b40d51b66a41198fefa": "2026-12-19T23:09:31.660816+09:00",
+    "d641ca9b6595c82976c5a6a01cd38ef3e59ed618c1185f1dce005263e6f32907": "2026-12-20T09:09:17.819286+09:00"
   },
   "pending": {},
   "ai": {
@@ -1661,58 +1663,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2032348": {
-      "title": "내년 1조 공급 추진하는 징검다리론… iM뱅크 실적 돋보여",
-      "summary": "매일일보 = 김현태 기자 | iM뱅크 의 징검다리론 공급 실적이 돋보인다. 17일 금융권에 따르면 정부는 내년 징검다리론 신규 공급 규모를 1조원 넘게 확대하는 방안을 추진하고 있다. 징검다리론 이차보전 예산을...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032348",
-      "date": "Fri, 18 Dec 2026 08:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.fnnews.com/news/202612180732481326": {
-      "title": "경북 형 투자 플랫폼 구축 박차 경북 도",
-      "summary": "이에 따라 도는 18일 도청 다목적홀에서 이철우 지사와 수상 기업, 시·군, 유공 공무원 등이 참석한 가운데 '2026 경북 도 투자 유치대상' 시상식을 개최했다. 올해 수상 기업은 투자협약 에 그치지 않고 공장 착공과 준공...",
-      "url": "https://www.fnnews.com/news/202612180732481326",
-      "date": "Fri, 18 Dec 2026 08:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver": {
-      "title": "경북, 올해 투자 유치 12조 9,656억 원… 협약 넘어 착공·준공 ‘결실’",
-      "summary": "삼성에스디에스㈜( 구미 )는 올해 1월 미국 CES 2026에서 도· 구미 시와 체결한 AI 인프라 투자협약 에 따라 삼성전자 구미 1사업장 부지에 60MW급 센터 조성에 나서며 협약 10개월 만인 11월 착공에 들어갔다. 특별상은 3곳에...",
-      "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver",
-      "date": "Fri, 18 Dec 2026 08:25:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5": {
-      "title": "경상북도 ˝올해 투자유치 12조 9,656억 원 협약이 착공. 준공으로 이어졌다˝ - CBN뉴스",
-      "summary": "경상북도 ˝올해 투자유치 12조 9,656억 원 협약이 착공. 준공으로 이어졌다˝ CBN뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5",
-      "date": "Thu, 17 Dec 2026 23:03:24 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 18
-    },
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891": {
       "title": "경북 도, 올해 투자유치 12조9656억원…실제 투자 성과",
       "summary": "삼성에스디에스는 구미에 60MW급 AI 인프라센터를 건립 하기 위해 지난 11월 착공했다. 베어링아트는 영주에... 공무원 부문 대상은 구미시 최진주·포항시 정성민 주무관, 우수상은 경주시 이태호· 경북 도 정형근 주무관...",
@@ -3377,6 +3327,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.joongangenews.com/news/articleView.html?idxno=572159": {
+      "title": "[주간 산업 나침반] 통합 대한항공 시대 개막... 포스코 차기 회장 인선...",
+      "summary": "포스코 그룹은 차기 회장 선임 절차에 돌입한 가운데 장인화 회장이 연임 도전을 공식화했다. 삼성전자는... 포스코 그룹은 차기 회장 선임 절차에 돌입한 가운데 장인화 회장이 연임 도전을 공식화했다. 삼성전자는...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572159",
+      "date": "Sun, 20 Dec 2026 09:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3394,11 +3357,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-20",
   "sent_articles": [
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6377322",
-      "title": "주말 경북 곳곳서 화재 …성주 공장 ·청도·영천 축사 소실",
-      "date": "Sun, 06 Dec 2026 08:04:00 +0900"
-    },
     {
       "url": "https://www.edaily.co.kr/News/Read?newsId=01298886645675896&mediaCodeNo=257",
       "title": "대동 , 재고 879억 줄여 운전자금 부담 완화…매출처 다변화 속도",
@@ -7508,6 +7466,11 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5",
       "title": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' - 중도일보",
       "date": "Sat, 19 Dec 2026 13:12:36 GMT"
+    },
+    {
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572159",
+      "title": "[주간 산업 나침반] 통합 대한항공 시대 개막... 포스코 차기 회장 인선...",
+      "date": "Sun, 20 Dec 2026 09:00:00 +0900"
     }
   ],
   "brief_articles": [
