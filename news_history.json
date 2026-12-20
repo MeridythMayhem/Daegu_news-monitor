@@ -1,6 +1,5 @@
 {
   "sent": {
-    "http://www.jndn.com/article.php?aid=1796545815444437011": "2026-12-06T18:09:30.172127+09:00",
     "https://www.kbmaeil.com/article/20261206500300": "2026-12-06T19:02:06.998631+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": "2026-12-06T19:02:06.998631+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567510": "2026-12-06T22:07:58.848836+09:00",
@@ -856,10 +855,11 @@
     "https://www.idaegu.co.kr/news/articleView.html?idxno=568881": "2026-12-20T17:10:07.429978+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095000": "2026-12-20T18:08:54.729012+09:00",
     "https://daily.hankooki.com/news/articleView.html?idxno=1437277": "2026-12-20T18:08:54.729012+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094966": "2026-12-20T18:08:54.729012+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094966": "2026-12-20T18:08:54.729012+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=01908966645680488&mediaCodeNo=257": "2026-12-20T19:08:38.291514+09:00",
+    "https://www.sedaily.com/article/20128947?ref=naver": "2026-12-20T19:08:38.291514+09:00"
   },
   "titles": {
-    "d6f196ede51aac5109456ba4326f9e6a6aed6fcfa8687773b3ac500311fd0cb1": "2026-12-06T18:09:30.172127+09:00",
     "db98c1bfb687089d7aa680001fda3a0b2627a41ab969cd6b97cee509ce2ae76f": "2026-12-06T19:02:06.998631+09:00",
     "f9a6b1af1099f9927ce14ea30d2900cef8cc22978100cd55aee5f2a41d8d7205": "2026-12-06T19:02:06.998631+09:00",
     "0c14c5839183798f6a26ceb506a2e41981c5fbc06bc136e41324fe0bee7d6a18": "2026-12-06T22:07:58.848836+09:00",
@@ -1715,7 +1715,9 @@
     "8d2e3336e35d95d8d6a3913b3b06cdd35ad3735c283d1d1f3b26e50329d3068d": "2026-12-20T17:10:07.429978+09:00",
     "6f472e99854ba88ce046d95a9ce0985318bd7038dd83df29847f934d2885e78c": "2026-12-20T18:08:54.729012+09:00",
     "93114c235096cdadf3f47d01fc41b4f20c53351e6ec61d6cf4499567fe779de2": "2026-12-20T18:08:54.729012+09:00",
-    "29ff6c122521ebd5e0b38f1685bd0c3c1b19333c93cad3fff36538a1101692f7": "2026-12-20T18:08:54.729012+09:00"
+    "29ff6c122521ebd5e0b38f1685bd0c3c1b19333c93cad3fff36538a1101692f7": "2026-12-20T18:08:54.729012+09:00",
+    "e3ab78cfed55935b788b91432d793deb9175fafeb166317b12ddf1cd4d212939": "2026-12-20T19:08:38.291514+09:00",
+    "e37800a5cce4d12fd058cbb7d5ee6999c014621976cf37382172c17db393d87f": "2026-12-20T19:08:38.291514+09:00"
   },
   "pending": {},
   "ai": {
@@ -1730,123 +1732,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://zdnet.co.kr/view/?no=20261218181738": {
-      "title": "포스코퓨처엠, 4200억원 음극재 수주…'탈중국' 공급망 효과",
-      "summary": "포스코퓨처엠 포항 인조흑연 음극재 공장 생산라인 모습 (사진=포스코퓨처엠) 최근 전기차와... 포스코퓨처엠은 최근 글로벌 완성차 기업 및 배터리 기업과 각각 소재 공급·개발을 위한 업무협약( MOU )도 체결했다. 이를...",
-      "url": "https://zdnet.co.kr/view/?no=20261218181738",
-      "date": "Fri, 18 Dec 2026 18:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ngonews.kr/news/articleView.html?idxno=246517": {
-      "title": "영천에 1600억원 투자 하는 카펙발레오, 경북 도 투자 유치대상 우수상",
-      "summary": "영천시는 투자협약 체결 이후 카펙발레오의 입지 조건과 생산계획에 맞춰 관계기관과 협의하며 행정 지원을 이어왔다. 경북 도는 지난해 11월부터 올해 10월까지 1년간의 투자 유치 성과를 평가해 투자 기업, 시·군...",
-      "url": "https://www.ngonews.kr/news/articleView.html?idxno=246517",
-      "date": "Fri, 18 Dec 2026 18:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=03995046645679832&mediaCodeNo=257": {
-      "title": "경북 도, 올해 12조9656억원 투자 유치…대상에 자화전자",
-      "summary": "사진= 경북 도 삼성SDS는 지난 1월 미국 라스베이거스에서 열린 CES 2026에서 경북 도·구미시와 투자협약 을 맺고 옛 삼성전자 구미1사업장 부지에 AI 데이터센터를 짓고 있다. 삼성SDS에 따르면 건물과 설비 투자 공시액은...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03995046645679832&mediaCodeNo=257",
-      "date": "Fri, 18 Dec 2026 18:13:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=03972086645679832&mediaCodeNo=257": {
-      "title": "영주시, 올해 2680억원 투자 유치… 경북 투자 유치대상 3개 부문 수상",
-      "summary": "영주시가 올해 5개사로부터 2680억원 규모의 투자 를 유치하고, 경북 도 투자 유치 평가에서 2년 연속 자치단체... 특별상을 받은 베어링아트는 2019년 영주시와 투자협약 을 맺은 뒤 반구전문농공단지에서 자동차·산업용...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03972086645679832&mediaCodeNo=257",
-      "date": "Fri, 18 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://daily.hankooki.com/news/articleView.html?idxno=1437170": {
-      "title": "사상 최대 매출 찍고도 회생 신청…'농기계 1위' 대동 에 무슨 일이",
-      "summary": "사진= 대동 제공 지난해 사상 최대 매출을 기록하며 외형을 키웠던 국내 농기계 1위 기업 대동 이 결국 법정관리 문턱에 섰다. 단기 차입금 만기가 몰린 상황에서 유동성 부담을 버티지 못해 기업회생절차를 신청한...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437170",
-      "date": "Fri, 18 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=907385": {
-      "title": "'배터리 탈 중국' 수요 움켜쥔 포스코퓨처엠…4200억 규모 음극재 수주",
-      "summary": "이와 별개로 글로벌 완성차사, 배터리사와는 소재 공급과 개발 협력을 약속하는 양해각서( MOU )를 각각... 인조흑연 음극재는 2021년 경상북도 포항 에 공장을 준공해 양산체제를 갖췄고, 해외 거점도 따로 마련 중이다....",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907385",
-      "date": "Fri, 18 Dec 2026 18:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.popcornnews.net/news/articleView.html?idxno=144803": {
-      "title": "포스코퓨처엠, 4200억 규모 음극재 수주…공급망 내재화로 고객 다변화",
-      "summary": "인조흑연 음극재는 포항 에 양산체계를 구축한 데 이어 생산 원가와 주요국의 통상환경을 고려해 베트남에도... 포스코퓨처엠은 최근 글로벌 완성차 및 배터리 기업과 각각 소재 공급과 공동 개발을 위한 업무협약( MOU )도...",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144803",
-      "date": "Fri, 18 Dec 2026 18:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbmaeil.com/article/20261218500244": {
-      "title": "포스코퓨처엠, 4200억 음극재 장기 수주… 포항 양산체계 ‘공급망 프리...",
-      "summary": "주력 거점인 포항 에는 인조흑연 음극재 양산체계를 이미 구축했다. 원가 경쟁력과 미국 등 주요국과의 무역... 상대로 각각 소재 공급과 개발을 위한 업무협약( MOU )을 연이어 체결해 향후 추가 수주 기대감을 높이고 있다.",
-      "url": "https://www.kbmaeil.com/article/20261218500244",
-      "date": "Fri, 18 Dec 2026 18:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94OXdoVWI2ZTlRREFodEhjMDlVaFE2UllVZWxQUnNBUjVUYnlvSUt0dXNTNkxWOFhaeHRGLXJjZmg2QWdLaTcxM1dnWVJoVWNDZUs3enpFMEk2aVZKNEQ2cg?oc=5": {
-      "title": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 - www.newsgb.co.kr",
-      "summary": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 www.newsgb.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94OXdoVWI2ZTlRREFodEhjMDlVaFE2UllVZWxQUnNBUjVUYnlvSUt0dXNTNkxWOFhaeHRGLXJjZmg2QWdLaTcxM1dnWVJoVWNDZUs3enpFMEk2aVZKNEQ2cg?oc=5",
-      "date": "Fri, 18 Dec 2026 09:50:24 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver": {
       "title": "의성군, 경북 도 투자유치대상 4년 연속 ‘대상’",
       "summary": "쿠키뉴스=최재용 기자 | 경북 의성군이 바이오·푸드테크 분야 핵심기업 유치와 노후 농공단지 기반 개선을... 업무협약( MOU ) 체결 실적, 일자리 창출 실적, 투자유치 특수시책 발굴 및 기반 조성 노력 등을 종합적으로...",
@@ -3240,6 +3125,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.sedaily.com/article/20128947?ref=naver": {
+      "title": "AI·첨단산업 품은 경북, 올해 13조 원 투자 확보",
+      "summary": "포항 시는 이달 1일 네오AI클라우드 등 8개 기업과 건축비 3조 2000억 원 규모의 2단계 투자협약 도 체결했다. 260㎿급 데이터센터를 추가 건립하는 사업으로 2028년 6월 준공이 목표다. 미래차와 2차전지 분야의 투자 도...",
+      "url": "https://www.sedaily.com/article/20128947?ref=naver",
+      "date": "Sun, 20 Dec 2026 18:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=01908966645680488&mediaCodeNo=257": {
+      "title": "포항시, 경북 투자 유치대상 수상…기업·공무원까지 3개 부문 성과",
+      "summary": "포항시가 경북 도 투자 유치 평가에서 시·군 부문 대상을 받았다. 이차전지와 첨단소재, 친환경 에너지... 시는 지난 1년간 씨앤피신소재테크놀로지와 현대중공업터보기계, 케이엠엠아이 등 첨단 제조기업과 투자협약 을...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01908966645680488&mediaCodeNo=257",
+      "date": "Sun, 20 Dec 2026 18:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3257,16 +3168,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-20",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261206500300",
-      "title": "대구 경북 국비 23조시대 미래 위한 투자로",
-      "date": "Sun, 06 Dec 2026 18:52:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287",
-      "title": "대구·경북 기업 138곳 '수출의 탑'…지난해보다 16곳 늘어",
-      "date": "Sun, 06 Dec 2026 18:12:00 +0900"
-    },
     {
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567510",
       "title": "수출 1조 달러 시대…대구·경북 138개사 '수출탑' 수상",
@@ -7536,6 +7437,16 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094966",
       "title": "구미 시, 4조3219억원 투자협약…경북도 투자유치대상 6년 연속 수상",
       "date": "Sun, 20 Dec 2026 17:06:00 +0900"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01908966645680488&mediaCodeNo=257",
+      "title": "포항시, 경북 투자 유치대상 수상…기업·공무원까지 3개 부문 성과",
+      "date": "Sun, 20 Dec 2026 18:58:00 +0900"
+    },
+    {
+      "url": "https://www.sedaily.com/article/20128947?ref=naver",
+      "title": "AI·첨단산업 품은 경북, 올해 13조 원 투자 확보",
+      "date": "Sun, 20 Dec 2026 18:04:00 +0900"
     }
   ],
   "brief_articles": [
