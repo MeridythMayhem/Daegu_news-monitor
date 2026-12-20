@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.kbmaeil.com/article/20261206500150": "2026-12-06T13:09:34.840666+09:00",
-    "https://www.imaeil.com/page/view/2026120610254250822": "2026-12-06T13:09:34.840666+09:00",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfUUxTdTQ1VF9BTVFLUG8yQWQxV1k4bnpEWm5PMDY2MUtHVTljOUd2Rjk3SXNxOUsyVWVPc2lKbXV2ZXQ2Y2JCT2t1Zjg0ZWlZRnEtQ0Z1em8wUzhtbUlPdDN3?oc=5": "2026-12-06T13:09:34.840666+09:00",
     "https://www.imaeil.com/page/view/2026120418215608028": "2026-12-06T14:09:16.691622+09:00",
     "https://www.pressman.kr/news/articleView.html?idxno=104844": "2026-12-06T14:09:16.691622+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=732462": "2026-12-06T15:09:11.669481+09:00",
@@ -844,12 +841,18 @@
     "https://www.kbsm.net/news/view.php?idx=546753": "2026-12-20T13:08:32.621106+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=734571": "2026-12-20T13:08:32.621106+09:00",
     "https://www.todaykorea.co.kr/news/articleView.html?idxno=410708": "2026-12-20T13:08:32.621106+09:00",
-    "https://www.public25.com/news/articleView.html?idxno=60532": "2026-12-20T13:08:32.621106+09:00"
+    "https://www.public25.com/news/articleView.html?idxno=60532": "2026-12-20T13:08:32.621106+09:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsWHNmVUoyTWtIQTJWdkN1VEJ1ZGJvb3RQa1U2T0RrX3BPV2R2MDBWNnZ3RGt3cHIzZF9NMWFPVHdrLWx6aktXWGJTejg0VHBQOW9aRHA0Rmp4MlBkR3A5U0xiR0E1RTRBUmxPaG1WdXA?oc=5": "2026-12-20T14:09:15.398785+09:00",
+    "https://www.newsis.com/view/NISX20261220_0003916391": "2026-12-20T14:09:15.398785+09:00",
+    "https://www.imaeil.com/page/view/2026121813224193792": "2026-12-20T14:09:15.398785+09:00",
+    "https://www.imaeil.com/page/view/2026121917264240146": "2026-12-20T14:09:15.398785+09:00",
+    "https://www.imaeil.com/page/view/2026122010330933854": "2026-12-20T14:09:15.398785+09:00",
+    "https://www.imaeil.com/page/view/2026122011254943959": "2026-12-20T14:09:15.398785+09:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdkdmY25NX19NZzZMNVZ1aHZSRHhxdV9nbm9jbnZsdjRKLTRjeUY0MXlYU1IzZGI0aTMtMnU1LTMxeGg1MHdHbWVYTWNKeVVuclowY0hJeTdvZHlEdEFhcVFyU0llUzQwT2RTUkNid1A?oc=5": "2026-12-20T14:09:15.398785+09:00",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=891347": "2026-12-20T14:09:15.398785+09:00",
+    "https://www.etoday.co.kr/news/view/2662829": "2026-12-20T14:09:15.398785+09:00"
   },
   "titles": {
-    "b7574343f9a1f5e2b63b54d332f6f6b6bedf824dd9c4b24a71d4d46b00954eb8": "2026-12-06T13:09:34.840666+09:00",
-    "69bff17c085ab1b198a940ccabcda8472588d07d5e5b124caf8702ca815ab524": "2026-12-06T13:09:34.840666+09:00",
-    "27bedc8fba1b93b7079858f3ddcfaac3078f5df5ad6ce51199b9ae28cd7e0aed": "2026-12-06T13:09:34.840666+09:00",
     "2c29c27779c698ab0d42b7ab7bcf13d489bd1416fe7035898059b6015aa085e2": "2026-12-06T14:09:16.691622+09:00",
     "8c9fb2a43874ebe213bcf702ec5ce9bd2a69a554f1b88d182218d90481a76646": "2026-12-06T14:09:16.691622+09:00",
     "9a199b6d3bdfc215bf5e3ab03d7ab5f07512baceded400dbfc859ca7e12f7865": "2026-12-06T15:09:11.669481+09:00",
@@ -1691,7 +1694,16 @@
     "25d7c32379993a4e3c9e77bcd2a87b0f7387fc4bde84041674be830671136ada": "2026-12-20T13:08:32.621106+09:00",
     "f3692a3d36a2b044334900af6dba7a2dc95d770500170813412fc9802f5366b0": "2026-12-20T13:08:32.621106+09:00",
     "9d78f4fd116210d30be30b709f8c3b643ec22ea22eace776100397da0733bc2c": "2026-12-20T13:08:32.621106+09:00",
-    "99759a799785d97679e1ce0481d78f4d2bcc147e5b749dd88bd48a7e29af174b": "2026-12-20T13:08:32.621106+09:00"
+    "99759a799785d97679e1ce0481d78f4d2bcc147e5b749dd88bd48a7e29af174b": "2026-12-20T13:08:32.621106+09:00",
+    "fac0117e1d0ec712ec6ab981953004552e239f4dc5bb9a9f35ad9d7426708fac": "2026-12-20T14:09:15.398785+09:00",
+    "9ce8e485efdfa82246578efd6003a79d2110bfeb66c1bc2d77c2871c60d5b240": "2026-12-20T14:09:15.398785+09:00",
+    "2e997f704e659fa1c732a243774743e3078534e3a34aa869199ef3cff00f2985": "2026-12-20T14:09:15.398785+09:00",
+    "b0e909fbfc2ffbbdac6d6e893de9fd7254b1ae11188a272c617c7c85e5d0d452": "2026-12-20T14:09:15.398785+09:00",
+    "3b93a29c8908b0da4785639a689fdcf1f558d7a99f4393bed6cb8cdd17d6e0ac": "2026-12-20T14:09:15.398785+09:00",
+    "48cd18999dba717f4699024900426683e9919ee467a823dded66852a8903798d": "2026-12-20T14:09:15.398785+09:00",
+    "9772002bdc796be1fc631b990aa4fa4ed5a72ae96fee669353b94110d80bfece": "2026-12-20T14:09:15.398785+09:00",
+    "9255413aa3d6427e1ad69679ca9bf0e561227b8d665be9dcfcd11b66cdf305e2": "2026-12-20T14:09:15.398785+09:00",
+    "7e69471e694a9ebf4362405d495dbc5a4df576c0b5c31f3993b69c64a964a2b4": "2026-12-20T14:09:15.398785+09:00"
   },
   "pending": {},
   "ai": {
@@ -1705,97 +1717,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF": {
-      "title": "법정서 증언한 직원에 보복협박 혐의 …업체 대표 집행유예",
-      "summary": "대구 지법은 오늘(18일) 자신에게 불리한 법정 증언을 한 근로자를 협박해 특정범죄가중처벌법상 보복협박 혐의 로 기소된 대구 의 한 제조업체 대표 A씨에게 징역 10개월에 집행유예 2년을 선고했습니다. A씨는 올해 세 차례...",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF",
-      "date": "Fri, 18 Dec 2026 13:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2662730": {
-      "title": "창립 80년 앞둔 대동 , 결국 기업회생 신청…M&A 병행",
-      "summary": "기업 대동 이 기업회생을 신청했다. 차입금이 1조원을 넘어선 가운데 단기 차입금 만기가 몰리면서 자금 조달에 어려움을 겪은 탓이다. 대동 은 채권단과 채무조정을 추진하는 한편 국내외 기업과 인수합병(M&A)을 논의...",
-      "url": "https://www.etoday.co.kr/news/view/2662730",
-      "date": "Fri, 18 Dec 2026 13:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038": {
-      "title": "창립 80주년 앞둔 대동 , 유동성 위기에 회생절차 신청…M&A도 검토",
-      "summary": "대동 이 서울회생법원에 회생절차 개시를 신청하고 자율구조조정지원(ARS) 프로그램 적용을 요청했다. 연합뉴스 | 서울=한스경제 김진영 기자 | 국내 농기계 시장점유율 40%를 차지하는 대동 이 창립 80주년을 앞두고 유동성...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038",
-      "date": "Fri, 18 Dec 2026 13:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.mtn.co.kr/article/2026121813474478210": {
-      "title": "'국내 최대' 농기계 기업 대동 , 유동성 위기에 회생절차 신청",
-      "summary": "대동 로고국내 최대 농기계 기업 대동 이 단기 유동성 부담을 해소하기 위해 회생절차 개시를 신청했다. 차입금 만기가 집중된 데다 자금조달과 차환 여건까지 악화하면서 기존 자구책만으로는 재무 부담을 해결하기...",
-      "url": "https://news.mtn.co.kr/article/2026121813474478210",
-      "date": "Fri, 18 Dec 2026 13:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.mt.co.kr/society/2026/12/18/2026121812005778971": {
-      "title": "법무법인 화우, 158억원 계약금 제이오 인수 무산 소송 1심 승소",
-      "summary": "약 3000억원 규모의 제이오 M&A(인수·합병)이 무산된 책임을 둘러싼 소송에서 법원이 매수인인 이수페타시스 의 책임을 인정했다. 이수페타시스 가 돌려달라고 요구한 158억원의 계약금은 반환받지 못하게 됐고 매도인 측에...",
-      "url": "https://www.mt.co.kr/society/2026/12/18/2026121812005778971",
-      "date": "Fri, 18 Dec 2026 13:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ekn.kr/web/view.php?key=20261218029485279": {
-      "title": "[인터뷰] 강창호 한수원 노조위원장 “원전 전력으로 글로벌 빅테크 데...",
-      "summary": "강창호 한국수력원자력 노동조합 위원장은 18일 서울 영등포구 여의도 모처에서 진행 된 에너지경제신문과의 인터뷰에서 “안정적인 전력 공급은 데이터센터 운영의 기본이자 반도체 산업의 기반\"이라며 “국내 원전...",
-      "url": "https://www.ekn.kr/web/view.php?key=20261218029485279",
-      "date": "Fri, 18 Dec 2026 13:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5": {
-      "title": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다!... - 대한투데이",
-      "summary": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다!... 대한투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5",
-      "date": "Fri, 18 Dec 2026 04:40:02 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181326246560950": {
       "title": "영주시, 경북 투자 유치대상 2년 연속 전 부문 석권",
       "summary": "경상북도 투자 유치대상’에서 2년 연속 전 부문 수상했다. 영주시는 18일 경북 도청에서 열린 시상식에서... ㈜코리아화인에프티(300억원·200명), 대한홍삼㈜(130억원·100명) 등과 투자협약 도 체결했다. 투자 기업...",
@@ -3422,6 +3343,136 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261220_0003916391": {
+      "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+      "summary": "포항시는 ‘2026년 경북 도 투자 유치 대상 시상식'에서 시군부문 대상, 정성민 주무관이 공무원부문 대상... 기업과 투자 업무 협약 (MOU)을 맺었다. 네오AI클라우드 등 8개 기업과 데이터 센터 구축을 위한 투자 업무 협약 을...",
+      "url": "https://www.newsis.com/view/NISX20261220_0003916391",
+      "date": "Sun, 20 Dec 2026 13:45:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026121813224193792": {
+      "title": "영주시, 2026 경북 투자유치대상 2년 연속 '전 부문' 수상",
+      "summary": "경북 영주시가 '2026 경상북도 투자유치대상'에서 2년 연속 전 부문 수상이라는 성과를 거뒀다. 영주시는... 투자양해각서( MOU )를 체결하는 등 총 5개 기업으로부터 2천680억 원의 투자와 740명의 고용 창출 성과를 거뒀다....",
+      "url": "https://www.imaeil.com/page/view/2026121813224193792",
+      "date": "Sun, 20 Dec 2026 13:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026122010330933854": {
+      "title": "구미시, 경북 도 투자유치대상 6년 연속 수상…올해 4조3천억 투자유치",
+      "summary": "경북 구미시가 '2026년 경상북도 투자유치대상'에서 6년 연속 수상하며 기업하기 좋은 대표 산업도시로서의... 구미시는 2026년 한 해 동안 9개 기업과 총 4조 3천219억 원 규모의 투자양해각서( MOU )를 체결했으며, 이를 통해...",
+      "url": "https://www.imaeil.com/page/view/2026122010330933854",
+      "date": "Sun, 20 Dec 2026 13:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026121917264240146": {
+      "title": "경북 도 투자 유치대상에 의성군…4년 연속 대상 수상",
+      "summary": "경북 도는 도내 22개 시·군을 대상으로 지난해 11월부터 올해 10월까지의 투자 유치 업무 협약 체결 및 일자리 창출 실적, 투자 유치 특수시책 발굴, 투자 기반 조성 노력 등을 종합적으로 평가했다. 의성군은 바이오산업...",
+      "url": "https://www.imaeil.com/page/view/2026121917264240146",
+      "date": "Sun, 20 Dec 2026 13:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026122011254943959": {
+      "title": "포항 , 업황 부진 뚫고 투자 유치 3년 만에 정상 탈환",
+      "summary": "경북 포항 시가 철강·2차전지 업황 부진 속에서도 5천억원 규모 양극재 공장과 인공지능(AI) 데이터센터 등... 제조기업과 투자협약 을 맺었고, 네오AI클라우드 등 8개 기업과는 데이터센터 구축 투자 업무 협약 을...",
+      "url": "https://www.imaeil.com/page/view/2026122011254943959",
+      "date": "Sun, 20 Dec 2026 13:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.getnews.co.kr/news/articleView.html?idxno=891347": {
+      "title": "포항시, 투자 유치 경쟁력 빛났다… 경북 도 평가 3개 부문 석권",
+      "summary": "독보적인 투자 유치 경쟁력과 기업 친화적 행정 역량을 다시 한번 입증했다. 포항시는 지난 18일 경북 도청에... 연이어 투자협약 을 체결했다. 아울러 네오AI클라우드 등 8개 기업과 데이터센터 구축을 위한 투자 업무 협약 을...",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891347",
+      "date": "Sun, 20 Dec 2026 13:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2662829": {
+      "title": "미분양 75% 줄었지만 경매는 역대 최대⋯ 대구 주택시장 여전한 한파",
+      "summary": "온 대구 주택시장이 미분양 감소에도 좀처럼 회복하지 못하고 있다. 신규 공급을 줄이면서 미분양 물량은... 최근 경매 물량 급증에는 달성군 테크노폴리스 일대의 법인 소유 민간임대아파트 약 200건이 무더기로...",
+      "url": "https://www.etoday.co.kr/news/view/2662829",
+      "date": "Sun, 20 Dec 2026 13:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOUZzODM0YXJ5RkJiSUdxRWxyUlc5dnFsSHFWbWN0OWtTcGU2dzBjLXJ3cXVLQjJqOVdDV2JtWnZZeGxEck5DYVZITzVtc1BxSVl3aktobThqc045OW5kS3Jn?oc=5": {
+      "title": "영주시, 2026 경북 투자유치대상 2년 연속 `전 부문` 수상 - 매일신문",
+      "summary": "영주시, 2026 경북 투자유치대상 2년 연속 `전 부문` 수상 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOUZzODM0YXJ5RkJiSUdxRWxyUlc5dnFsSHFWbWN0OWtTcGU2dzBjLXJ3cXVLQjJqOVdDV2JtWnZZeGxEck5DYVZITzVtc1BxSVl3aktobThqc045OW5kS3Jn?oc=5",
+      "date": "Sun, 20 Dec 2026 04:39:17 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdkdmY25NX19NZzZMNVZ1aHZSRHhxdV9nbm9jbnZsdjRKLTRjeUY0MXlYU1IzZGI0aTMtMnU1LTMxeGg1MHdHbWVYTWNKeVVuclowY0hJeTdvZHlEdEFhcVFyU0llUzQwT2RTUkNid1A?oc=5": {
+      "title": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 - 산경일보",
+      "summary": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 산경일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdkdmY25NX19NZzZMNVZ1aHZSRHhxdV9nbm9jbnZsdjRKLTRjeUY0MXlYU1IzZGI0aTMtMnU1LTMxeGg1MHdHbWVYTWNKeVVuclowY0hJeTdvZHlEdEFhcVFyU0llUzQwT2RTUkNid1A?oc=5",
+      "date": "Sun, 20 Dec 2026 04:11:10 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsWHNmVUoyTWtIQTJWdkN1VEJ1ZGJvb3RQa1U2T0RrX3BPV2R2MDBWNnZ3RGt3cHIzZF9NMWFPVHdrLWx6aktXWGJTejg0VHBQOW9aRHA0Rmp4MlBkR3A5U0xiR0E1RTRBUmxPaG1WdXA?oc=5": {
+      "title": "포항시, 경북도 투자유치대상 시·군 부문 대상…3개 부문 수상 쾌거 - www.contentskoreas.com",
+      "summary": "포항시, 경북도 투자유치대상 시·군 부문 대상…3개 부문 수상 쾌거 www.contentskoreas.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsWHNmVUoyTWtIQTJWdkN1VEJ1ZGJvb3RQa1U2T0RrX3BPV2R2MDBWNnZ3RGt3cHIzZF9NMWFPVHdrLWx6aktXWGJTejg0VHBQOW9aRHA0Rmp4MlBkR3A5U0xiR0E1RTRBUmxPaG1WdXA?oc=5",
+      "date": "Sun, 20 Dec 2026 04:53:25 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3439,16 +3490,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-20",
   "sent_articles": [
-    {
-      "url": "https://www.imaeil.com/page/view/2026120418215608028",
-      "title": "대구 동구체육회장 횡령 혐의 벌금 500만원 약식명령…7일 이내 정식재...",
-      "date": "Sun, 06 Dec 2026 13:52:00 +0900"
-    },
-    {
-      "url": "https://www.pressman.kr/news/articleView.html?idxno=104844",
-      "title": "쿠팡 물류투자, 대구· 경북 생산유발 7763억원…지역경제 새 성장축으로",
-      "date": "Sun, 06 Dec 2026 13:22:00 +0900"
-    },
     {
       "url": "https://www.hidomin.com/news/articleView.html?idxno=732462",
       "title": "한수원, 헬기 산불지연제 살포...원전 방호체계 강화",
@@ -7648,6 +7689,51 @@
       "url": "https://www.public25.com/news/articleView.html?idxno=60532",
       "title": "소방청·산업은행 '따뜻한 동행'… 화재 피해 보상 사각지대 소상공인 3...",
       "date": "Sun, 20 Dec 2026 12:06:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsWHNmVUoyTWtIQTJWdkN1VEJ1ZGJvb3RQa1U2T0RrX3BPV2R2MDBWNnZ3RGt3cHIzZF9NMWFPVHdrLWx6aktXWGJTejg0VHBQOW9aRHA0Rmp4MlBkR3A5U0xiR0E1RTRBUmxPaG1WdXA?oc=5",
+      "title": "포항시, 경북도 투자유치대상 시·군 부문 대상…3개 부문 수상 쾌거 - www.contentskoreas.com",
+      "date": "Sun, 20 Dec 2026 04:53:25 GMT"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261220_0003916391",
+      "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+      "date": "Sun, 20 Dec 2026 13:45:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026121813224193792",
+      "title": "영주시, 2026 경북 투자유치대상 2년 연속 '전 부문' 수상",
+      "date": "Sun, 20 Dec 2026 13:40:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026121917264240146",
+      "title": "경북 도 투자 유치대상에 의성군…4년 연속 대상 수상",
+      "date": "Sun, 20 Dec 2026 13:40:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026122010330933854",
+      "title": "구미시, 경북 도 투자유치대상 6년 연속 수상…올해 4조3천억 투자유치",
+      "date": "Sun, 20 Dec 2026 13:38:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026122011254943959",
+      "title": "포항 , 업황 부진 뚫고 투자 유치 3년 만에 정상 탈환",
+      "date": "Sun, 20 Dec 2026 13:36:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdkdmY25NX19NZzZMNVZ1aHZSRHhxdV9nbm9jbnZsdjRKLTRjeUY0MXlYU1IzZGI0aTMtMnU1LTMxeGg1MHdHbWVYTWNKeVVuclowY0hJeTdvZHlEdEFhcVFyU0llUzQwT2RTUkNid1A?oc=5",
+      "title": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 - 산경일보",
+      "date": "Sun, 20 Dec 2026 04:11:10 GMT"
+    },
+    {
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891347",
+      "title": "포항시, 투자 유치 경쟁력 빛났다… 경북 도 평가 3개 부문 석권",
+      "date": "Sun, 20 Dec 2026 13:10:00 +0900"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2662829",
+      "title": "미분양 75% 줄었지만 경매는 역대 최대⋯ 대구 주택시장 여전한 한파",
+      "date": "Sun, 20 Dec 2026 13:04:00 +0900"
     }
   ],
   "brief_articles": [
