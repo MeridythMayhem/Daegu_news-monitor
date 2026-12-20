@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sS3hYVFh3NFl4b29xN2FzTEtud1VEMDZkc251Mi1FLTB1SDlXeTdZYTRGY0hidFUtR3ZDbFl0Y0UzbmR6MGxuZFRZOUh4RnF2blY3ZElqZy1ucnk3eGFkTg?oc=5": "2026-12-06T16:08:39.709458+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=563300": "2026-12-06T16:08:39.709458+09:00",
-    "https://www.newsis.com/view/NISX20261206_0003897603": "2026-12-06T16:08:39.709458+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=732493": "2026-12-06T16:08:39.709458+09:00",
     "http://www.jndn.com/article.php?aid=1796545815444437011": "2026-12-06T18:09:30.172127+09:00",
     "https://www.kbmaeil.com/article/20261206500300": "2026-12-06T19:02:06.998631+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093287": "2026-12-06T19:02:06.998631+09:00",
@@ -852,13 +848,14 @@
     "https://www.polinews.co.kr/news/articleView.html?idxno=751239": "2026-12-20T16:08:42.477261+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097270": "2026-12-20T16:08:42.477261+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097273": "2026-12-20T16:08:42.477261+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094872": "2026-12-20T16:08:42.477261+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094872": "2026-12-20T16:08:42.477261+09:00",
+    "https://dgmbc.com/NewsArticle/879878": "2026-12-20T17:10:07.429978+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094948": "2026-12-20T17:10:07.429978+09:00",
+    "https://www.eroun.net/news/articleView.html?idxno=99715": "2026-12-20T17:10:07.429978+09:00",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033194": "2026-12-20T17:10:07.429978+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568881": "2026-12-20T17:10:07.429978+09:00"
   },
   "titles": {
-    "6eb4c0770a1997a602b7ea3c0024d20014ec74d4cd0f1c70af2feaf76f23ab70": "2026-12-06T16:08:39.709458+09:00",
-    "c13a368dfeb8e851f6884aa7ef0c4b59ca4d07bc5753f7ac9571d283296f3f5e": "2026-12-06T16:08:39.709458+09:00",
-    "00646c321030578a6fac63730978765915ec35258db8c1e40b639084829eb6e3": "2026-12-06T16:08:39.709458+09:00",
-    "9f0ca8b98fadbbddd0b9abf1c6dd861652e8f3b4573133ed63868ab654c9d4bf": "2026-12-06T16:08:39.709458+09:00",
     "d6f196ede51aac5109456ba4326f9e6a6aed6fcfa8687773b3ac500311fd0cb1": "2026-12-06T18:09:30.172127+09:00",
     "db98c1bfb687089d7aa680001fda3a0b2627a41ab969cd6b97cee509ce2ae76f": "2026-12-06T19:02:06.998631+09:00",
     "f9a6b1af1099f9927ce14ea30d2900cef8cc22978100cd55aee5f2a41d8d7205": "2026-12-06T19:02:06.998631+09:00",
@@ -1707,7 +1704,12 @@
     "ae2a766eaf914139ebd17e8ebae4674c033a18a6c3333185fe6925f3e080b3ef": "2026-12-20T16:08:42.477261+09:00",
     "4fcc94ee4e3611fbb8e393466f7ab53fb1b27ff067c01c82d56594cda5467e70": "2026-12-20T16:08:42.477261+09:00",
     "54010f2a9b04df3746df298bd4374a5c88e919c3f07f6d531a3378f53005af8f": "2026-12-20T16:08:42.477261+09:00",
-    "b91434a8c1a42af7cfdefb3963bfec04dbd29c493e7009db0688b061f55294b2": "2026-12-20T16:08:42.477261+09:00"
+    "b91434a8c1a42af7cfdefb3963bfec04dbd29c493e7009db0688b061f55294b2": "2026-12-20T16:08:42.477261+09:00",
+    "b7b4e6c3cb0a836b72b01c1bbeeac76ea8691bf69185f7200df6c60da061c507": "2026-12-20T17:10:07.429978+09:00",
+    "96af73bd7dc6175a6ba9f2499289c11d23ca825b33b561e5ea4e4405d296b771": "2026-12-20T17:10:07.429978+09:00",
+    "1583a0c00a2ef6537e1dc8ef26f4e28cb499a5d6fe1a889344a837c3a16ae3c4": "2026-12-20T17:10:07.429978+09:00",
+    "ccebd56f0569bb5905c842e9b40ae9d407d295c5237e75e5064a13329bd19964": "2026-12-20T17:10:07.429978+09:00",
+    "8d2e3336e35d95d8d6a3913b3b06cdd35ad3735c283d1d1f3b26e50329d3068d": "2026-12-20T17:10:07.429978+09:00"
   },
   "pending": {},
   "ai": {
@@ -1718,62 +1720,10 @@
     "2026-12-17": 14,
     "2026-12-18": 10,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.ytn.co.kr/_ln/0115_202612181610178866": {
-      "title": "[경북] 경북 포항 시, 데이터센터 착공 등 10대 뉴스 선정",
-      "summary": "경북 포항 시는 시민 4천여 명을 대상으로 설문조사를 해 '올해 포항 시정 10대 뉴스'를 선정했습니다. 10대... 해양관광 분야에서는 환호지구 4천800억 원 규모의 특급호텔 건립 추진과 호미 반도 국가 해양 생태공원...",
-      "url": "https://www.ytn.co.kr/_ln/0115_202612181610178866",
-      "date": "Fri, 18 Dec 2026 16:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.hidomin.com/news/articleView.html?idxno=734464": {
-      "title": "대구 수성구 공공건축물 건립 사업 26건 중 약 85% 준공 지연",
-      "summary": "대구 수성구가 추진 중인 공공건축물 건립 사업에서 사업비 증가와 준공·개관 지연이 반복되면서 체계적인 사업 관리와 행정의 책임성을 강화해야 한다는 지적이 나왔다. 수성구의회에 따르면 송현주 의원(비례대표)은...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734464",
-      "date": "Fri, 18 Dec 2026 16:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.yna.co.kr/view/AKR20261218131200030?input=1195m": {
-      "title": "'농슬라' 대동 의 위기…환율 하락·차입금 상환 부담에 '휘청'",
-      "summary": "글로벌 업황 부진·내수 침체 겹쳐…3분기 말 차입금 1조원 대동 \"영업·서비스망 정상 가동…북미 시장 회복·품목 다각화 기대\" 올해 상반기까지 비교적 양호한 실적을 이어가던 농기계 기업 대동 이 서울회생법원에...",
-      "url": "https://www.yna.co.kr/view/AKR20261218131200030?input=1195m",
-      "date": "Fri, 18 Dec 2026 16:39:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.womennews.co.kr/news/articleView.html?idxno=285879": {
-      "title": "포스코 180억 투자한 광양 파노라마 워크 기부채납 동의안 가결…해 넘...",
-      "summary": "포스코 가 180억 원을 들여 조성한 전남광주통합특별시 광양시 구봉산 파노라마 워크의 기부채납 동의안이... 파노라마 워크는 포스코 가 약 180억 원을 투자해 구봉산 정상부에 조성한 체험형 전망시설이다. 해발 473m...",
-      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285879",
-      "date": "Fri, 18 Dec 2026 16:37:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.eroun.net/news/articleView.html?idxno=99542": {
       "title": "영주시, '2026 경북 투자유치대상' 2년 연속 전 부문 석권 쾌거",
       "summary": "영주시는 18일 경북 도청 다목적홀에서 열린 '2026 경상북도 투자유치대상' 시상식에서 자치단체 부문... 투자기업 부문 특별상을 받은 ㈜베어링아트는 지난 2019년 투자양해각서( MOU ) 체결 이후 영주...",
@@ -3360,6 +3310,85 @@
       "basis": "제목의 관내 지명/기관",
       "category": "경제·투자",
       "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2033194": {
+      "title": "구미시, 경상북도 투자유치대상 시군 부문 우수상…6년 연속 수상",
+      "summary": "시상식은 지난 18일 경북 도청 1층 다목적홀에서 열렸으며 도지사와 기업 대표·임직원, 시군 공무원 등 100여... 구미시에 따르면 올해 9개 기업과 체결한 투자양해각서( MOU ) 규모는 4조3219억원이다. 이를 통해 신규 고용...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033194",
+      "date": "Sun, 20 Dec 2026 16:22:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=99715": {
+      "title": "경북 도, 유사투자자문 피해 43.8% 줄였다…소비자정책 3개 과제 최고 등...",
+      "summary": "경북경찰청 과 금융감독원, 한국소비자원 등 관계기관과 협력해 실제 피해 사례를 중심으로 금융사기 예방활동도 펼쳤다. 초고령사회에 대응해 추진한 '고령자 소비안전망 구축' 사업은 지난해 한국행정혁신대상에서...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=99715",
+      "date": "Sun, 20 Dec 2026 16:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=568881": {
+      "title": "대구 강서소방, 연말연시 대비 모다아울렛 화재 안전 현장 확인",
+      "summary": "신기선 대구 강서소방서장은 \" 화재 가 발생하면 시설 구조에 익숙하지 않은 이용객에게는 직원의 안내가 큰 도움이 된다\"며 \"관계자들은 평소 피난통로를 비워 두는 기본부터 지키고, 직원들이 비상시 누구를 어디로...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568881",
+      "date": "Sun, 20 Dec 2026 16:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094948": {
+      "title": "군위군의회, 대구경북 신공항 조기 착공·주민 이주 대책 촉구",
+      "summary": "공항신도시와 배후 산업단지 조성, 광역교통망 확충을 위한 국가 차원의 지원도 강조했다. 앞서 군의회는 지난 15일 제2차 본회의에서 대구경북 신공항·군부대 통합추진 특별위원회 구성안을 의결했다. 이어 17일 열린 첫...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094948",
+      "date": "Sun, 20 Dec 2026 16:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://dgmbc.com/NewsArticle/879878": {
+      "title": "5연승 폭발 한국가스공사 , 선두 정관장 3연패로 몰아…김민규·이주영 ...",
+      "summary": "5연승에 성공한 3위 대구 한국가스공사 가 선두와의 격차도 2.5게임 차로 좁혔습니다. 20일 오후 안양정관장아레나에서 펼쳐진 2026-27 KCC 프로농구 1위 안양정관장과의 맞대결에서 한국가스공사 는 13점 차 격차를 뒤집는...",
+      "url": "https://dgmbc.com/NewsArticle/879878",
+      "date": "Sun, 20 Dec 2026 16:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.topstarnews.net/news/articleView.html?idxno=16305267": {
+      "title": "김민규 22점 폭발…대구 한국가스공사 , 안양 정관장 꺾고 5연승 질주",
+      "summary": "대구 한국가스공사 가 안양 원정에서 선두 안양 정관장을 꺾고 5연승을 이어가며 상위권 도약의 발판을 마련했다. 가스공사는 20일 안양 정관장 아레나에서 열린 2026-2027 프로농구 정규시즌 원정 경기에서 정관장을 99...",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305267",
+      "date": "Sun, 20 Dec 2026 16:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
       "filter_version": 20
     }
   },
@@ -7622,6 +7651,31 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094872",
       "title": "iM뱅크 노조, 지역 아동 위한 산타 됐다…초록우산에 3000만원 후원",
       "date": "Sun, 20 Dec 2026 15:18:00 +0900"
+    },
+    {
+      "url": "https://dgmbc.com/NewsArticle/879878",
+      "title": "5연승 폭발 한국가스공사 , 선두 정관장 3연패로 몰아…김민규·이주영 ...",
+      "date": "Sun, 20 Dec 2026 16:42:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094948",
+      "title": "군위군의회, 대구경북 신공항 조기 착공·주민 이주 대책 촉구",
+      "date": "Sun, 20 Dec 2026 16:52:00 +0900"
+    },
+    {
+      "url": "https://www.eroun.net/news/articleView.html?idxno=99715",
+      "title": "경북 도, 유사투자자문 피해 43.8% 줄였다…소비자정책 3개 과제 최고 등...",
+      "date": "Sun, 20 Dec 2026 16:38:00 +0900"
+    },
+    {
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2033194",
+      "title": "구미시, 경상북도 투자유치대상 시군 부문 우수상…6년 연속 수상",
+      "date": "Sun, 20 Dec 2026 16:22:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568881",
+      "title": "대구 강서소방, 연말연시 대비 모다아울렛 화재 안전 현장 확인",
+      "date": "Sun, 20 Dec 2026 16:04:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7654,7 +7708,7 @@
     "2026-12-17": 10,
     "2026-12-18": 8,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
