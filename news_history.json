@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.taxtimes.co.kr/news/article.html?no=278132": "2026-12-07T14:06:29.097697+09:00",
-    "https://www.imaeil.com/page/view/2026120712504270064": "2026-12-07T14:06:29.097697+09:00",
-    "https://www.ajunews.com/view/20261207130324412": "2026-12-07T14:06:29.097697+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=667557": "2026-12-07T14:06:29.097697+09:00",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61466": "2026-12-07T15:08:34.979159+09:00",
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4123188": "2026-12-07T15:08:34.979159+09:00",
     "https://www.vegannews.co.kr/news/article.html?no=417897": "2026-12-07T15:08:34.979159+09:00",
@@ -881,13 +877,16 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDd3ZjV2S1dlUE9ETjltZkJGQzlyY3cxMy16T1NVNXlvakFZNDZiTFVKZTZXVFdpR2YzU1NFblJGd091UHVvVmsxWFhJYU14SlFYTnVjdERreDFnN3NUNHRkT0E2dFFJRjZ6X3lYVTVOOTA?oc=5": "2026-12-21T14:09:17.596182+09:00",
     "https://www.getnews.co.kr/news/articleView.html?idxno=891431": "2026-12-21T14:09:17.596182+09:00",
     "https://www.businessplus.kr/news/articleView.html?idxno=121817": "2026-12-21T14:09:17.596182+09:00",
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=69941": "2026-12-21T14:09:17.596182+09:00"
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=69941": "2026-12-21T14:09:17.596182+09:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZGtyanlnXzFJdXpLVVdMbmJsU1ctblhSNUlRTk5vX2w3NVJnV1RTd0paQk5Gd0gzTTB3ZExfTlpEVVVETWJuTlBCRnJXUzF5dVJlX2xhZlRJaVVHQVoxbm81alNiaEhRUFc2QUJCN00?oc=5": "2026-12-21T15:09:09.429010+09:00",
+    "https://www.etoday.co.kr/news/view/2663494": "2026-12-21T15:09:09.429010+09:00",
+    "https://www.newspost.kr/news/articleView.html?idxno=228682": "2026-12-21T15:09:09.429010+09:00",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=246795": "2026-12-21T15:09:09.429010+09:00",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9856": "2026-12-21T15:09:09.429010+09:00",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hbjZfWTRHSWxuNXpUTWdoR2p1ZDhLVmRhSWNUcnRxZ2U4dTBldFNpVTdvMndFSDV0WENtTGJrR2tkQXF6NGlELUU5Z20zVXZPSmdvUGdaeW5lVjVDQVBZeTU5MkV6NlRJaVFvSVFPQTRNSGs?oc=5": "2026-12-21T15:09:09.429010+09:00",
+    "https://www.kbsm.net/news/view.php?idx=546933": "2026-12-21T15:09:09.429010+09:00"
   },
   "titles": {
-    "ecadf553373cc303c2b2bea89a73f22f091ac56a2c81eb92a9f005061221f5ad": "2026-12-07T14:06:29.097697+09:00",
-    "f3cd296113496c7925fd5049a5cc81ed3ea73206f05c6f9a03854d374c742f2c": "2026-12-07T14:06:29.097697+09:00",
-    "5d186493e27e1ee0f2b9eee064c61ac476949e12e2aad6f51ccc8b342ea1bdd3": "2026-12-07T14:06:29.097697+09:00",
-    "3fae124b066ac99e04c128aca8639abce5302b5f1ea7a1d5e86611b3df139223": "2026-12-07T14:06:29.097697+09:00",
     "824471b7400b637871c92860af1184833bb2bb8a5f83295404163501803ff18f": "2026-12-07T15:08:34.979159+09:00",
     "c52b61f96323fbf97da52cdefc500b4779022a30e19838a283706b70c8977bb4": "2026-12-07T15:08:34.979159+09:00",
     "01d49a386aeb7542f1f56500e629d294a0c1e42bc67163932bf8811b9a673e15": "2026-12-07T15:08:34.979159+09:00",
@@ -1765,7 +1764,14 @@
     "9e56a99f3adbf1a5c621508d4e329910a271aa9fb31e58da1f146573900c96e1": "2026-12-21T14:09:17.596182+09:00",
     "b81d2e2bca1b23e22278aad510a26d2a4090bf2a779110a2a712fae1e3481564": "2026-12-21T14:09:17.596182+09:00",
     "6317b38961b1d287e91b64f39788929ab957bfe7d52088c3f081714467607aed": "2026-12-21T14:09:17.596182+09:00",
-    "4ff320108e77a5182112dc49002a0018e039960e0bd86155d171014f262b6fd4": "2026-12-21T14:09:17.596182+09:00"
+    "4ff320108e77a5182112dc49002a0018e039960e0bd86155d171014f262b6fd4": "2026-12-21T14:09:17.596182+09:00",
+    "53a0f81a457bc571b6262f5b55db3121d61eac90d499a241a634571986036062": "2026-12-21T15:09:09.429010+09:00",
+    "3953453e5628c494d0f240051a03ac3a564ec34570f7b5e79f13700c5d95f3b7": "2026-12-21T15:09:09.429010+09:00",
+    "78efaccf20c0f2ce43908d9c924a617cf4aef4b181818a268ff63fb805d902bf": "2026-12-21T15:09:09.429010+09:00",
+    "37b7f58da22347d21900339dda1f87bf42296ccbc5834b28772db669abc7cb46": "2026-12-21T15:09:09.429010+09:00",
+    "d9f4eb6a0d1eb1940c83b98e2059d7cecd80d5c24b2449b0a1b2372c63f2f371": "2026-12-21T15:09:09.429010+09:00",
+    "e99b05a9a7779a2bec0d7277b31f71c77a3af7d1d13992ea4c7922f8fcb6c048": "2026-12-21T15:09:09.429010+09:00",
+    "1a0b2fc97389fd862056b0d7c01b9132968b4cb16fd2fd929b3dfe3b66b335d7": "2026-12-21T15:09:09.429010+09:00"
   },
   "pending": {},
   "ai": {
@@ -1776,23 +1782,10 @@
     "2026-12-18": 10,
     "2026-12-19": 2,
     "2026-12-20": 5,
-    "2026-12-21": 4
+    "2026-12-21": 6
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261219500111": {
-      "title": "내년 포항 이클레이 총회…기업 수출·투자 연계 서둘러야",
-      "summary": "포스코 가 추진하는 수소환원제철과 이차전지 소재, 경북도와 포항시가 육성하는 탄소포집·활용(CCU) 사업(1919억원)과 직접공기포집(DAC) 사업(308억원)이 대표적이다. 해외에 나가지 않고도 지역 안에서 수출 상담과...",
-      "url": "https://www.kbmaeil.com/article/20261219500111",
-      "date": "Sat, 19 Dec 2026 14:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.etoday.co.kr/news/view/2662978": {
       "title": "전국금융노조 iM뱅크 대구은행 지부, ‘산타원정대’ 3천만원 후원",
       "summary": "이투데이=대구경북취재본부 이종팔 기자 | 취약계층 아동 ‘냉난방비’ 지원 전국금융산업노동조합(이하 전국금융노조) iM뱅크 대구은행 지부는 지역 취약계층 아동들에게 따뜻한 연말을 선물하고자 초록우산...",
@@ -3485,6 +3478,136 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2663494": {
+      "title": "대구 경북 경제자유구역청, ‘국가로봇테스트필드’ 착공 속도낸다",
+      "summary": "이투데이=대구 경북 취재본부 이종팔 기자 | 27년 4월 착공, 약 5만평 규모...로봇제품 개발ㆍ실증ㆍ인증 등 인프라 구축 대구 경북 경제자유구역청(이하 대경경자청)은 대구 달성군 테크노폴리스 에 조성되는...",
+      "url": "https://www.etoday.co.kr/news/view/2663494",
+      "date": "Mon, 21 Dec 2026 14:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kbsm.net/news/view.php?idx=546933": {
+      "title": "대구 테크노폴리스 , 국가로봇테스트필드 품고 첨단산업 거점 도약",
+      "summary": "대구· 경북 의 AI 기술과 로봇 연구개발 역량, 실증 인프라를 연계해 대경권을 로봇·피지컬 AI 산업의 핵심 거점으로 육성할 계획이라고 21일 밝혔다. 테크노폴리스 4단계 구역의 핵심 부지인 연구 7-1블록(16만4545...",
+      "url": "https://www.kbsm.net/news/view.php?idx=546933",
+      "date": "Mon, 21 Dec 2026 14:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026122111372084160": {
+      "title": "안동시, '2026 경상북도 투자 유치대상' 대상 수상",
+      "summary": "안동시가 지난 18일 경북 도청 다목적홀에서 열린 '2026 경상북도 투자 유치대상' 시상식에서 투자 유치 대상을... 안동시는 분야별 전문성을 바탕으로 한 전략적인 투자 유치 활동과 투자협약 체결 등의 성과를 인정받았다....",
+      "url": "https://www.imaeil.com/page/view/2026122111372084160",
+      "date": "Mon, 21 Dec 2026 14:59:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.pressian.com/pages/articles/2026122114062644575": {
+      "title": "안동시, 경북 도 투자 유치대상 ‘대상’ … 4,539억 원 투자협약 성과",
+      "summary": "바이오·식품 제조업 넘어 관광·서비스산업으로 투자 유치 다변화 경북 안동시가 올해 4,539억 원 규모의 투자협약 을 이끌어내며 경상북도 투자 유치 평가에서 최고상을 받았다. 안동시는 지난 18일 경북 도청 다목적홀에서...",
+      "url": "https://www.pressian.com/pages/articles/2026122114062644575",
+      "date": "Mon, 21 Dec 2026 14:13:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9856": {
+      "title": "[위기추적] 법정관리신청 대동 관련 금융권 대출 등 모두 1조660억원.......",
+      "summary": "최근 회생절차(법정관리)를 신청한 대동 관련 대출 등 익스포저(위험노출액)가 가장 많은 금융권은 지난... 나이스신용평가(이하 나신평)는 최근 보고서에서 대동 및 종속기업에 대한 직접 신용공여(대출 등)와 관련...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9856",
+      "date": "Mon, 21 Dec 2026 14:41:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.job-post.co.kr/news/articleView.html?idxno=246795": {
+      "title": "에코프로 비엠 10만원선 밑돌아…3분기 영업이익 120억원",
+      "summary": "21일 오후 2시34분 기준 코스닥 시장에서 에코프로 비엠은 전 거래일 대비 700원(0.71%) 오른 9만9900원에 거래됐다. 에코프로 비엠은 11월 공개한 3분기 연결 잠정실적에서 매출 5579억원과 영업이익 120억원을...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246795",
+      "date": "Mon, 21 Dec 2026 14:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newspost.kr/news/articleView.html?idxno=228682": {
+      "title": "한수원, '위기관리 매뉴얼 우수사례 경진대회' 대통령상 수상",
+      "summary": "한국수력원자력 이 지난 15일 행정안전부가 주최한 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 대통령상을 받았다고 21일 밝혔다. 이번 대회에는 1차 심사를 거쳐 선발된 12개 지자체와 공공기관이 참여해 각종...",
+      "url": "https://www.newspost.kr/news/articleView.html?idxno=228682",
+      "date": "Mon, 21 Dec 2026 14:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.bizwork.co.kr/news/articleView.html?idxno=421975": {
+      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상",
+      "summary": "한국수력원자력 이 정보시스템 재난 대비 매뉴얼의 실효성을 인정받아 지난 15일 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 받았다고 21일 밝혔다. 예선을 통과한 12개...",
+      "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421975",
+      "date": "Mon, 21 Dec 2026 14:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZGtyanlnXzFJdXpLVVdMbmJsU1ctblhSNUlRTk5vX2w3NVJnV1RTd0paQk5Gd0gzTTB3ZExfTlpEVVVETWJuTlBCRnJXUzF5dVJlX2xhZlRJaVVHQVoxbm81alNiaEhRUFc2QUJCN00?oc=5": {
+      "title": "국세청, 역외탈세 세무조사…해외 황제사택·비자금·법인·개인·배우·가수까지 - 산경일보",
+      "summary": "국세청, 역외탈세 세무조사…해외 황제사택·비자금·법인·개인·배우·가수까지 산경일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZGtyanlnXzFJdXpLVVdMbmJsU1ctblhSNUlRTk5vX2w3NVJnV1RTd0paQk5Gd0gzTTB3ZExfTlpEVVVETWJuTlBCRnJXUzF5dVJlX2xhZlRJaVVHQVoxbm81alNiaEhRUFc2QUJCN00?oc=5",
+      "date": "Mon, 21 Dec 2026 05:48:50 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hbjZfWTRHSWxuNXpUTWdoR2p1ZDhLVmRhSWNUcnRxZ2U4dTBldFNpVTdvMndFSDV0WENtTGJrR2tkQXF6NGlELUU5Z20zVXZPSmdvUGdaeW5lVjVDQVBZeTU5MkV6NlRJaVFvSVFPQTRNSGs?oc=5": {
+      "title": "국가로봇테스트필드 건축허가 신청…대구 달성서 내년 4월 착공 목표 - 오늘경제",
+      "summary": "국가로봇테스트필드 건축허가 신청…대구 달성서 내년 4월 착공 목표 오늘경제",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hbjZfWTRHSWxuNXpUTWdoR2p1ZDhLVmRhSWNUcnRxZ2U4dTBldFNpVTdvMndFSDV0WENtTGJrR2tkQXF6NGlELUU5Z20zVXZPSmdvUGdaeW5lVjVDQVBZeTU5MkV6NlRJaVFvSVFPQTRNSGs?oc=5",
+      "date": "Mon, 21 Dec 2026 05:14:45 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3506,36 +3629,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-21",
   "sent_articles": [
-    {
-      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61466",
-      "title": "국세청 , `26년 하반기 서기관 승진 인사 …40명 내외 선발한다",
-      "date": "Mon, 07 Dec 2026 14:34:00 +0900"
-    },
-    {
-      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123188",
-      "title": "대구·경북 138개사 '수출의 탑' 수상…지난해보다 16개사 늘어",
-      "date": "Mon, 07 Dec 2026 14:54:00 +0900"
-    },
-    {
-      "url": "https://www.vegannews.co.kr/news/article.html?no=417897",
-      "title": "NH투자증권, 에코프로 비엠 목표가 12만5000원으로 하향",
-      "date": "Mon, 07 Dec 2026 14:46:00 +0900"
-    },
-    {
-      "url": "http://www.breaknews.com/1257347",
-      "title": "iM뱅크 , 에너지 절감 실적 따라 최고 연 8% 금리 제공하는 ‘e에너지 적...",
-      "date": "Mon, 07 Dec 2026 14:44:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243517",
-      "title": "포스코퓨처엠 17만3700원으로 내려…3분기 영업이익은 821억원",
-      "date": "Mon, 07 Dec 2026 14:40:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092182",
-      "title": "상주시, 출향·지역 기업 인 교류 확대…지역경제 활성화 모색",
-      "date": "Mon, 07 Dec 2026 15:00:00 +0900"
-    },
     {
       "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000782",
       "title": "국세청 , 내년 6급 이하 정기전보 1월 15일 단행…관서배치 5일 발표",
@@ -7895,6 +7988,41 @@
       "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69941",
       "title": "삼전·닉스· 포스코 투자비 가르는 한중 산업정책… 직접보조금 비중 中...",
       "date": "Mon, 21 Dec 2026 13:16:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZGtyanlnXzFJdXpLVVdMbmJsU1ctblhSNUlRTk5vX2w3NVJnV1RTd0paQk5Gd0gzTTB3ZExfTlpEVVVETWJuTlBCRnJXUzF5dVJlX2xhZlRJaVVHQVoxbm81alNiaEhRUFc2QUJCN00?oc=5",
+      "title": "국세청, 역외탈세 세무조사…해외 황제사택·비자금·법인·개인·배우·가수까지 - 산경일보",
+      "date": "Mon, 21 Dec 2026 05:48:50 GMT"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2663494",
+      "title": "대구 경북 경제자유구역청, ‘국가로봇테스트필드’ 착공 속도낸다",
+      "date": "Mon, 21 Dec 2026 14:56:00 +0900"
+    },
+    {
+      "url": "https://www.newspost.kr/news/articleView.html?idxno=228682",
+      "title": "한수원, '위기관리 매뉴얼 우수사례 경진대회' 대통령상 수상",
+      "date": "Mon, 21 Dec 2026 14:54:00 +0900"
+    },
+    {
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246795",
+      "title": "에코프로 비엠 10만원선 밑돌아…3분기 영업이익 120억원",
+      "date": "Mon, 21 Dec 2026 14:48:00 +0900"
+    },
+    {
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9856",
+      "title": "[위기추적] 법정관리신청 대동 관련 금융권 대출 등 모두 1조660억원.......",
+      "date": "Mon, 21 Dec 2026 14:41:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hbjZfWTRHSWxuNXpUTWdoR2p1ZDhLVmRhSWNUcnRxZ2U4dTBldFNpVTdvMndFSDV0WENtTGJrR2tkQXF6NGlELUU5Z20zVXZPSmdvUGdaeW5lVjVDQVBZeTU5MkV6NlRJaVFvSVFPQTRNSGs?oc=5",
+      "title": "국가로봇테스트필드 건축허가 신청…대구 달성서 내년 4월 착공 목표 - 오늘경제",
+      "date": "Mon, 21 Dec 2026 05:14:45 GMT"
+    },
+    {
+      "url": "https://www.kbsm.net/news/view.php?idx=546933",
+      "title": "대구 테크노폴리스 , 국가로봇테스트필드 품고 첨단산업 거점 도약",
+      "date": "Mon, 21 Dec 2026 14:12:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7937,7 +8065,7 @@
     "2026-12-18": 8,
     "2026-12-19": 2,
     "2026-12-20": 4,
-    "2026-12-21": 4
+    "2026-12-21": 5
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
