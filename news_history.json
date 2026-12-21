@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.kbmaeil.com/article/20261207500267": "2026-12-07T20:09:21.369433+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=563619": "2026-12-07T21:03:37.436465+09:00",
     "https://www.intn.co.kr/news/articleView.html?idxno=3000794": "2026-12-08T09:08:47.929494+09:00",
     "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html": "2026-12-08T10:02:11.931135+09:00",
@@ -897,10 +896,10 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5": "2026-12-21T19:08:06.515733+09:00",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVTjJNQ19RVTJLTjhMMjJNRG5sNkp2anp4TTVsUGNfOUxPSmV5TkM4ZFhEX0dqNHFIZG9IM1ItMUdncW54TjZsSmtjVXVqdWR3U29aUEI0QUFLR2NWWkFTWg?oc=5": "2026-12-21T20:09:14.703086+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744398&ref=A": "2026-12-21T20:09:14.703086+09:00",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5": "2026-12-21T20:09:14.703086+09:00"
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5": "2026-12-21T20:09:14.703086+09:00",
+    "https://www.segye.com/newsView/20261221514927?OutUrl=naver": "2026-12-21T21:02:11.169374+09:00"
   },
   "titles": {
-    "b4878d39965695891e65ddf24a799f544c317814641c5fbdc4f05e72fd177a2c": "2026-12-07T20:09:21.369433+09:00",
     "954678ced3f401bb75c59c39d7de1d6bd8b01fc9133f4c6cedd748898b0cbb09": "2026-12-07T21:03:37.436465+09:00",
     "da0e4ca88821fc0fab6c0152996166b2a07d9fa4e892387d79d14367ed1daba7": "2026-12-08T09:08:47.929494+09:00",
     "5ad1ca674f155f12ba491e3b0d847b5aa3dd71ead8c773ba332d231766527286": "2026-12-08T10:02:11.931135+09:00",
@@ -1797,7 +1796,8 @@
     "8d342807efd5fd5cd14da0362ea7f82e63d6d33220dc29edf3c33cf70a9e96b8": "2026-12-21T19:08:06.515733+09:00",
     "e428348c1a85ede9cc2a5fefc6296bad53aca4b087585e8e874df1b416070565": "2026-12-21T20:09:14.703086+09:00",
     "9a721f79a253e9cba7fba105bf4c5b82c7500f41a137b0cc32c4a7c6c9c7c4fc": "2026-12-21T20:09:14.703086+09:00",
-    "6a825712743b047ce7a02e8b8190c2b82827076af17fe1a8d9a3350cca26d878": "2026-12-21T20:09:14.703086+09:00"
+    "6a825712743b047ce7a02e8b8190c2b82827076af17fe1a8d9a3350cca26d878": "2026-12-21T20:09:14.703086+09:00",
+    "142725ed133592a395422319357abb5a12050834e69fb4fb6e8be18a7a591986": "2026-12-21T21:02:11.169374+09:00"
   },
   "pending": {},
   "ai": {
@@ -4545,6 +4545,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.segye.com/newsView/20261221514927?OutUrl=naver": {
+      "title": "[ 인사 ] 국세청 외",
+      "summary": "김지윤 △ 인사 기획과 이준영 △운영지원과 정성훈 △서울지방 국세청 부가가치세과 표삼미 △〃 조사1국 조사1과 황지원 △〃 조사2국 조사관리과 김태욱 △〃 조사2국 조사2과 신용범 △〃 조사3국 조사관리과 김대철...",
+      "url": "https://www.segye.com/newsView/20261221514927?OutUrl=naver",
+      "date": "Mon, 21 Dec 2026 20:09:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4566,11 +4579,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-21",
   "sent_articles": [
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563619",
-      "title": "포스코 그룹 '인사의 계절'…안정이냐 쇄신이냐",
-      "date": "Mon, 07 Dec 2026 20:06:00 +0900"
-    },
     {
       "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000794",
       "title": "국세청 , \"2026 하반기 서기관 승진자 40명\"",
@@ -9050,6 +9058,11 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5",
       "title": "대구 ‘국가로봇테스트필드’ 조성 본궤도…건축허가 신청·내년 4월 착공 - 쿠키뉴스",
       "date": "Mon, 21 Dec 2026 10:22:16 GMT"
+    },
+    {
+      "url": "https://www.segye.com/newsView/20261221514927?OutUrl=naver",
+      "title": "[ 인사 ] 국세청 외",
+      "date": "Mon, 21 Dec 2026 20:09:00 +0900"
     }
   ],
   "brief_articles": [
