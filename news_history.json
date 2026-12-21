@@ -898,7 +898,9 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5": "2026-12-21T20:09:14.703086+09:00",
     "https://www.segye.com/newsView/20261221514927?OutUrl=naver": "2026-12-21T21:02:11.169374+09:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybzgyLVJHZzgtSU1peXBacF9TcXA1bEE0QUFlWTRCNHo4ekw2Y3JiNlJPYVRfalowY1lQQkcxSG9SWndRODIwamFTcWNOVVJpdkI1T2tkR3lCbHg5MXVQazhFN1FoNG5aYVB3UlJJaw?oc=5": "2026-12-21T22:09:16.190251+09:00",
-    "http://wemakenews.co.kr/news/view.php?no=27143": "2026-12-21T22:09:16.190251+09:00"
+    "http://wemakenews.co.kr/news/view.php?no=27143": "2026-12-21T22:09:16.190251+09:00",
+    "https://www.smartbizn.com/news/articleView.html?idxno=163060": "2026-12-21T23:06:06.948301+09:00",
+    "https://www.segye.com/newsView/20261221517939?OutUrl=naver": "2026-12-21T23:06:06.948301+09:00"
   },
   "titles": {
     "da0e4ca88821fc0fab6c0152996166b2a07d9fa4e892387d79d14367ed1daba7": "2026-12-08T09:08:47.929494+09:00",
@@ -1799,7 +1801,9 @@
     "6a825712743b047ce7a02e8b8190c2b82827076af17fe1a8d9a3350cca26d878": "2026-12-21T20:09:14.703086+09:00",
     "142725ed133592a395422319357abb5a12050834e69fb4fb6e8be18a7a591986": "2026-12-21T21:02:11.169374+09:00",
     "ef68d9085fa8de354b53b05096d46557257f2ed8ce4915ba9802f9df225787c5": "2026-12-21T22:09:16.190251+09:00",
-    "0dbd1fe55d417f097f6088551d50730a55e5b18a67f9b75c0e961173f4499ace": "2026-12-21T22:09:16.190251+09:00"
+    "0dbd1fe55d417f097f6088551d50730a55e5b18a67f9b75c0e961173f4499ace": "2026-12-21T22:09:16.190251+09:00",
+    "0a838b389482305641dfe71701f03a6692250de5a61a7645c29085875472e139": "2026-12-21T23:06:06.948301+09:00",
+    "c1b278f536752eeef788f5f2a58cfbb5b37f0ae21f420a05b20bd37501d67c29": "2026-12-21T23:06:06.948301+09:00"
   },
   "pending": {},
   "ai": {
@@ -1814,19 +1818,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": {
-      "title": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' - 중도일보",
-      "summary": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' 중도일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5",
-      "date": "Sat, 19 Dec 2026 13:12:36 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.ajunews.com/view/20261220005059569": {
       "title": "경북, 올해 투자 유치 12조9656억원…대형 투자 사업 착공·준공 본격화",
       "summary": "올해 1월 도· 구미 시와 투자협약 을 체결한 데 이어 11월 착공했다. 협약 이후 약 10개월 만에 실제 공사에 들어가면서 구미 의 인공지능 산업 기반 확충 사업이 실행 단계에 진입했다. 경주 ㈜일지테크는 2023년 12월 도...",
@@ -4585,6 +4576,32 @@
       "basis": "",
       "category": "주요인물·기관 인사",
       "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.smartbizn.com/news/articleView.html?idxno=163060": {
+      "title": "국가로봇테스트필드 대구 테크노폴리스에 조성…로봇 산업 경쟁력 강화 기...",
+      "summary": "AI 산업 의 핵심 거점으로 도약한다. 대구경북 경제자유구역청(이하 대경경자청)은 대구 테크노폴리스 4단계... 달성군 유가읍과 현풍읍 일원에 조성되는 대구 테크노폴리스는 총면적 725만9000㎡ 규모로, 일반 산업단지 와...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163060",
+      "date": "Mon, 21 Dec 2026 22:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.segye.com/newsView/20261221517939?OutUrl=naver": {
+      "title": "포항 시, 경북도 투자 유치대상 시·군 부문 대상",
+      "summary": "미래산업 투자 유치 확대 2021~2023년 3년 연속 대상 이어 올해 재수상, 기업하기 좋은 도시 입증 포항 시가... 제조기업과 투자협약 을 체결했다. 네오AI클라우드 등 8개 기업과는 데이터센터 구축을 위한 투자 업무 협약 을...",
+      "url": "https://www.segye.com/newsView/20261221517939?OutUrl=naver",
+      "date": "Mon, 21 Dec 2026 22:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
       "filter_version": 20
     }
   },
@@ -9101,6 +9118,16 @@
       "url": "http://wemakenews.co.kr/news/view.php?no=27143",
       "title": "국세청 , 서기관급 41명 승진 인사 …조사·AI 인력 강화",
       "date": "Mon, 21 Dec 2026 21:04:00 +0900"
+    },
+    {
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163060",
+      "title": "국가로봇테스트필드 대구 테크노폴리스에 조성…로봇 산업 경쟁력 강화 기...",
+      "date": "Mon, 21 Dec 2026 22:10:00 +0900"
+    },
+    {
+      "url": "https://www.segye.com/newsView/20261221517939?OutUrl=naver",
+      "title": "포항 시, 경북도 투자 유치대상 시·군 부문 대상",
+      "date": "Mon, 21 Dec 2026 22:02:00 +0900"
     }
   ],
   "brief_articles": [
