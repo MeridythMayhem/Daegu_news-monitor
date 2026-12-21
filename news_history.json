@@ -1807,7 +1807,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-14": 16,
     "2026-12-15": 16,
     "2026-12-16": 18,
     "2026-12-17": 14,
@@ -1818,58 +1817,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.ajunews.com/view/20261220005059569": {
-      "title": "경북, 올해 투자 유치 12조9656억원…대형 투자 사업 착공·준공 본격화",
-      "summary": "올해 1월 도· 구미 시와 투자협약 을 체결한 데 이어 11월 착공했다. 협약 이후 약 10개월 만에 실제 공사에 들어가면서 구미 의 인공지능 산업 기반 확충 사업이 실행 단계에 진입했다. 경주 ㈜일지테크는 2023년 12월 도...",
-      "url": "https://www.ajunews.com/view/20261220005059569",
-      "date": "Sun, 20 Dec 2026 01:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newspim.com/news/view/20261218001001": {
-      "title": "포스코이앤씨, 건축사업 호조에 실적 반등…플랜트 적자 탈출은 과제",
-      "summary": "본관 건립 사업을 확보했다. 주택사업의 분양 성과도 양호하다. 한국기업평가에 따르면 올해 9월 말 기준... 올해 9월 말 기준 고양 풍동2지구 오피스텔과 공동주택, 대구 MBC부지 주상복합 등 주요 사업장에 남아...",
-      "url": "https://www.newspim.com/news/view/20261218001001",
-      "date": "Sun, 20 Dec 2026 06:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454644": {
-      "title": "송치영 포스코 이앤씨 위기 수습하다 도시정비 선두권서 이탈, 목동·분당...",
-      "summary": "송치영 포스코 이앤씨 대표이사 사장이 잇따른 중대재해에 따른 경영 위기를 수습하는 사이 포스코 이앤씨와 도시정비사업 수주 선두권 건설사들의 격차가 한층 벌어졌다. 포스코 이앤씨는 리모델링 시장에서 누적...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454644",
-      "date": "Sun, 20 Dec 2026 06:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUTZKencza2Z0cGtMY1M0X0h6d0VYUG1rTjNPRVJvLVIwbTA0QWlvd3o4RHNpRmRfUlRKZWdOdkl4SjNZc29QY0lmVUtjMEFpUU1RNWFpQnBNbTB5b1ZSUTJvcEpXRDI4dGc?oc=5": {
-      "title": "한국로봇융합연구원 본원 포항 이전·신축 MOU 체결 - 경북구미신문",
-      "summary": "한국로봇융합연구원 본원 포항 이전·신축 MOU 체결 경북구미신문",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sUTZKencza2Z0cGtMY1M0X0h6d0VYUG1rTjNPRVJvLVIwbTA0QWlvd3o4RHNpRmRfUlRKZWdOdkl4SjNZc29QY0lmVUtjMEFpUU1RNWFpQnBNbTB5b1ZSUTJvcEpXRDI4dGc?oc=5",
-      "date": "Sat, 19 Dec 2026 15:46:12 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.joongangenews.com/news/articleView.html?idxno=572159": {
       "title": "[주간 산업 나침반] 통합 대한항공 시대 개막... 포스코 차기 회장 인선...",
       "summary": "포스코 그룹은 차기 회장 선임 절차에 돌입한 가운데 장인화 회장이 연임 도전을 공식화했다. 삼성전자는... 포스코 그룹은 차기 회장 선임 절차에 돌입한 가운데 장인화 회장이 연임 도전을 공식화했다. 삼성전자는...",
@@ -2122,7 +2069,7 @@
       "title": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 - 경북신문",
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
-      "date": "Sun, 20 Dec 2026 02:14:27 GMT",
+      "date": "Mon, 21 Dec 2026 22:45:17 GMT",
       "channels": [
         "domestic"
       ],
@@ -4603,26 +4550,196 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.cnbnews.com/news/articleView.html?idxno=1029650": {
+      "title": "iM뱅크 노조, 대구 아동에 3000만원 후원",
+      "summary": "전국금융산업노동조합 iM뱅크 대구은행 지부가 대구 취약계층 아동을 위해 초록우산 대구지역본부에 3000만원을 기탁했다. 지난 18일 수성구 iM뱅크 본점에서 열린 '2026 산타원정대' 행사에서 전달한 후원금은 아동...",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029650",
+      "date": "Mon, 21 Dec 2026 23:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.munhwa.com/article/11640357?ref=naver": {
+      "title": "경북 개발공사, 동절기 건설현장 안전점검… 중대재해 ‘ZERO’ 실천",
+      "summary": "청도=박천학 기자 경북 도개발공사는 청도 청려도원 지역활력타운 조성사업 현장에서 ‘동절기 건설현장... 따른 화재 ·질식 예방 조치, 근로자 방한 장구 지급 및 휴게 시설 운영 실태 등을 중점적으로 점검했다. 또 점검...",
+      "url": "https://www.munhwa.com/article/11640357?ref=naver",
+      "date": "Tue, 22 Dec 2026 06:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://biz.heraldcorp.com/article/10976550?ref=naver": {
+      "title": "대구 테크노폴리스 , 국가로봇테스트필드 조성 본격화…첨단산업 거점 도...",
+      "summary": "대구 테크노폴리스 가 국가로봇테스트필드 조성과 4단계 개발사업을 통해 미래 로봇·첨단산업 거점으로 도약한다. 대구 경북 경제자유구역청은 국가로봇테스트필드 건축허가 신청이 이뤄지는 등 관련 사업이...",
+      "url": "https://biz.heraldcorp.com/article/10976550?ref=naver",
+      "date": "Tue, 22 Dec 2026 05:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.donga.com/news/People/article/all/20261222/135242708/2": {
+      "title": "[ 인사 ] 국세청",
+      "summary": "김지윤 △ 인사 기획과 이준영 △운영지원과 정성훈 △인공지능혁신담당관실 김재석 ▽서울지방 국세청 △부가가치세과 표삼미 △조사1국 조사1과 황지원 △조사2국 조사관리과 김태욱 △〃 조사2과 신용범 △조사3국...",
+      "url": "https://www.donga.com/news/People/article/all/20261222/135242708/2",
+      "date": "Tue, 22 Dec 2026 04:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171552401160108436": {
+      "title": "[더벨][캐시플로 모니터] 포스코 , FCF 적자 속 7000억 조달 추진…단기 ...",
+      "summary": "포스코 의 올해 3분기 누적 잉여현금흐름(FCF)이 8661억원 적자로 돌아섰다. 영업활동현금흐름이 1년 새... 포스코 는 포스코 는 내년 1월 공모 회사채로 최대 7000억원 조달을 추진하고 있다. 9월 말 현재 현금...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171552401160108436",
+      "date": "Tue, 22 Dec 2026 07:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315747": {
+      "title": "[ 포스코 인사의 조건] ④29조 투자 본격화…'수익화' 기대감",
+      "summary": "포스코 그룹의 차기 회장 선임은 주요 계열사 사장단과 사업전략의 방향을 정하는 출발점이다. 지배주주가... FETV는 지배구조와 안전, 투자전략을 중심으로 포스코 그룹 인사의 조건을 짚어본다. 포스코 그룹 차기...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315747",
+      "date": "Tue, 22 Dec 2026 07:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2663507": {
+      "title": "[단독] 포스코 차기 회장 인선 새 변수…집중투표서 탈락 땐 원점으로",
+      "summary": "이투데이=정진용 기자 | 올해 3월 통합형 집중투표제로 전환 지분 1% 이상 주주 청구 시 회장 후보도 표 대결 포스코 “사내이사 선임 불발 땐 회장 인선 다시” 포스코 그룹의 차기 회장 인선에서 주주들의 영향력이 한층...",
+      "url": "https://www.etoday.co.kr/news/view/2663507",
+      "date": "Tue, 22 Dec 2026 05:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.cstimes.com/news/articleView.html?idxno=732808": {
+      "title": "한수원, 위기관리 매뉴얼 경진대회 '대통령상' 수상",
+      "summary": "컨슈머타임스=안성렬 기자 | 한국수력원자력 (한수원)이 국가 핵심 기반시설의 전산 마비 사태인 이른바 '디지털 블랙아웃' 대응력을 인정받아 정부 주관 경진대회 최고 영예인 대통령상을 수상했다. 최근 국가 안보와 사회...",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=732808",
+      "date": "Mon, 21 Dec 2026 23:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGwwMW8xUzhNWVN5WnhKQk1GWTg4LXFJa2lRZmVaeEN1cEdzQkwtMlUwTXFiYkszTm9rbXFBSDI4N1NyY2RzRmJ2NVFXNjl6Qk4tTm9GRWZuMnkya3dqNHZSUk5nWGtxUkNwWFd5bUoyNlE5bzJmWU1nSmNwNVVCTFVLWUdVRE5GRnpZNUo3emd1SUFtVDV4dk9XaGJXQy05QXdUcnBNNE1aQzM0eWlvNjF6eDgyYVVxcWlJ?oc=5": {
+      "title": "POSCO Holdings: Earnings Recovery And Resource Expansion Are Reshaping Its Investment Value - Seeking Alpha",
+      "summary": "POSCO Holdings: Earnings Recovery And Resource Expansion Are Reshaping Its Investment Value Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGwwMW8xUzhNWVN5WnhKQk1GWTg4LXFJa2lRZmVaeEN1cEdzQkwtMlUwTXFiYkszTm9rbXFBSDI4N1NyY2RzRmJ2NVFXNjl6Qk4tTm9GRWZuMnkya3dqNHZSUk5nWGtxUkNwWFd5bUoyNlE5bzJmWU1nSmNwNVVCTFVLWUdVRE5GRnpZNUo3emd1SUFtVDV4dk9XaGJXQy05QXdUcnBNNE1aQzM0eWlvNjF6eDgyYVVxcWlJ?oc=5",
+      "date": "Mon, 21 Dec 2026 14:26:21 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUhBSzkwRXJLRnl5SDktTktBZ0VLb1BxUDIwNElpanJ6MWlmMXFSb29qZ3dVY01ObHhFcG1ULWdVSjBmeGdPRDNFSklyTVpGcUFmbGltSDk3Ty1fMEF2NlhNYklFak8tSU5QamYwN3dwcGgxQ2xRLWxqNmF6cV9xdG5GdktfLW50alhVck5mVWkxQTI5WmN5S3pRNDR3Q3BNajdaaEFOdGxXdjJH?oc=5": {
+      "title": "Posco Future M signs graphite contract worth around €295 million Euros - electrive.com",
+      "summary": "Posco Future M signs graphite contract worth around €295 million Euros electrive.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUhBSzkwRXJLRnl5SDktTktBZ0VLb1BxUDIwNElpanJ6MWlmMXFSb29qZ3dVY01ObHhFcG1ULWdVSjBmeGdPRDNFSklyTVpGcUFmbGltSDk3Ty1fMEF2NlhNYklFak8tSU5QamYwN3dwcGgxQ2xRLWxqNmF6cV9xdG5GdktfLW50alhVck5mVWkxQTI5WmN5S3pRNDR3Q3BNajdaaEFOdGxXdjJH?oc=5",
+      "date": "Mon, 21 Dec 2026 14:05:10 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코 · 계약/가동/실적 발표",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXZHR2tGZW1oeURveFZwX0xOcU0xZ2t6dEZsdmhoeGJGWHRpc3BPaFBrbFB6SDVEWWx3UFZySzJnZlloUUZuVW5XUTFNYUJkeTJyNDhESnNObEpOZmVJaEtEMXFUVDRfa3pkOGFMNV80MHdsOWdxZ2RSQmZYdjB3Rk1OdnhRaDAzU19OVXJMZGNrMDdBRGV4ekhVc2dSOHhoMFNSR0Z1Rms5QjFISEVGSWlyTmZZd0JIbkxZVEZjNDNhTEpoNUxrN1Y0Szc1dkhLZWUzMEpLcw?oc=5": {
+      "title": "Legislative Update: Tariffs, Exports, Imports, Semiconductors, Ex-Im Bank - Sandler, Travis & Rosenberg, P.A.",
+      "summary": "Legislative Update: Tariffs, Exports, Imports, Semiconductors, Ex-Im Bank Sandler, Travis & Rosenberg, P.A.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXZHR2tGZW1oeURveFZwX0xOcU0xZ2t6dEZsdmhoeGJGWHRpc3BPaFBrbFB6SDVEWWx3UFZySzJnZlloUUZuVW5XUTFNYUJkeTJyNDhESnNObEpOZmVJaEtEMXFUVDRfa3pkOGFMNV80MHdsOWdxZ2RSQmZYdjB3Rk1OdnhRaDAzU19OVXJMZGNrMDdBRGV4ekhVc2dSOHhoMFNSR0Z1Rms5QjFISEVGSWlyTmZZd0JIbkxZVEZjNDNhTEpoNUxrN1Y0Szc1dkhLZWUzMEpLcw?oc=5",
+      "date": "Mon, 21 Dec 2026 20:10:58 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96TkVXdm1fVEVtLTczS3RSaVVzX210NnNpemFiT0J6aXY1ZmRLMXdWdUdEbVFyRV9yU1lCTUZMYTJMcENMY0JIQWd5eFh6eDhDM0VRaER1V01oZ9IBX0FVX3lxTE9UNnFnMlR2TVNYT1NUTUh4UGdhd19QSF9IQnJQQ05kN2dlWWN5bVF3c0VCbmh3ZlN4cXRjOHNuMWYtYlByZUZrckV6V3c5LWl3MVM5Yl9ibDlhenJjV0l3?oc=5": {
+      "title": "이 대통령 “성실히 세금 내는 국민, 억울하지 않게”···국세청장·총리·대통령 잇따라 “역외탈세 엄정 대응” - 경향신문",
+      "summary": "이 대통령 “성실히 세금 내는 국민, 억울하지 않게”···국세청장·총리·대통령 잇따라 “역외탈세 엄정 대응” 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96TkVXdm1fVEVtLTczS3RSaVVzX210NnNpemFiT0J6aXY1ZmRLMXdWdUdEbVFyRV9yU1lCTUZMYTJMcENMY0JIQWd5eFh6eDhDM0VRaER1V01oZ9IBX0FVX3lxTE9UNnFnMlR2TVNYT1NUTUh4UGdhd19QSF9IQnJQQ05kN2dlWWN5bVF3c0VCbmh3ZlN4cXRjOHNuMWYtYlByZUZrckV6V3c5LWl3MVM5Yl9ibDlhenJjV0l3?oc=5",
+      "date": "Mon, 21 Dec 2026 15:31:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170858191200108240": "2026-12-21T08:08:51.812435+09:00",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=307657": "2026-12-21T08:08:51.812435+09:00",
-    "https://sateconomy.co.kr/news/view/1065621611207588": "2026-12-21T08:08:51.812435+09:00",
-    "https://www.fetv.co.kr/news/articleView.html?idxno=315638": "2026-12-21T08:08:51.812435+09:00",
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181342412560957": "2026-12-21T08:08:51.812435+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOXNaZXJ2bDVYWFVlN2N5dmtMNEQ3U0JqajlzMGdoMXZOUmpiMXNiQkdycGZaRFczeUctUHltVlNJS1NkelJneklUUlZDclQxNWRLZHpwampBOFRRVmdTa1FlYXBQZzJ2RmfSAWxBVV95cUxQdUZGQ1V1d1hfQmxoUEFSZmE3bXBLd1E1dEFfUGFRZ05Nb2xHOHpKUkJWbkxLVFRzSDBWUUh2NHlhUjBsTzJHOHBiRnB2UXJRbk1oTHh0UUdvNnlJdmVUWVFCbTBrTU1PbjRhS1Q?oc=5": "2026-12-21T08:08:51.812435+09:00"
+    "https://www.munhwa.com/article/11640357?ref=naver": "2026-12-22T08:06:06.645812+09:00",
+    "https://www.etoday.co.kr/news/view/2663507": "2026-12-22T08:06:06.645812+09:00",
+    "https://www.donga.com/news/People/article/all/20261222/135242708/2": "2026-12-22T08:06:06.645812+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96TkVXdm1fVEVtLTczS3RSaVVzX210NnNpemFiT0J6aXY1ZmRLMXdWdUdEbVFyRV9yU1lCTUZMYTJMcENMY0JIQWd5eFh6eDhDM0VRaER1V01oZ9IBX0FVX3lxTE9UNnFnMlR2TVNYT1NUTUh4UGdhd19QSF9IQnJQQ05kN2dlWWN5bVF3c0VCbmh3ZlN4cXRjOHNuMWYtYlByZUZrckV6V3c5LWl3MVM5Yl9ibDlhenJjV0l3?oc=5": "2026-12-22T08:06:06.645812+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5": "2026-12-22T08:06:06.645812+09:00",
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171552401160108436": "2026-12-22T08:06:06.645812+09:00",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315747": "2026-12-22T08:06:06.645812+09:00",
+    "https://biz.heraldcorp.com/article/10976550?ref=naver": "2026-12-22T08:06:06.645812+09:00",
+    "https://www.cstimes.com/news/articleView.html?idxno=732808": "2026-12-22T08:06:06.645812+09:00",
+    "https://www.cnbnews.com/news/articleView.html?idxno=1029650": "2026-12-22T08:06:06.645812+09:00",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXZHR2tGZW1oeURveFZwX0xOcU0xZ2t6dEZsdmhoeGJGWHRpc3BPaFBrbFB6SDVEWWx3UFZySzJnZlloUUZuVW5XUTFNYUJkeTJyNDhESnNObEpOZmVJaEtEMXFUVDRfa3pkOGFMNV80MHdsOWdxZ2RSQmZYdjB3Rk1OdnhRaDAzU19OVXJMZGNrMDdBRGV4ekhVc2dSOHhoMFNSR0Z1Rms5QjFISEVGSWlyTmZZd0JIbkxZVEZjNDNhTEpoNUxrN1Y0Szc1dkhLZWUzMEpLcw?oc=5": "2026-12-22T08:06:06.645812+09:00",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGwwMW8xUzhNWVN5WnhKQk1GWTg4LXFJa2lRZmVaeEN1cEdzQkwtMlUwTXFiYkszTm9rbXFBSDI4N1NyY2RzRmJ2NVFXNjl6Qk4tTm9GRWZuMnkya3dqNHZSUk5nWGtxUkNwWFd5bUoyNlE5bzJmWU1nSmNwNVVCTFVLWUdVRE5GRnpZNUo3emd1SUFtVDV4dk9XaGJXQy05QXdUcnBNNE1aQzM0eWlvNjF6eDgyYVVxcWlJ?oc=5": "2026-12-22T08:06:06.645812+09:00",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUhBSzkwRXJLRnl5SDktTktBZ0VLb1BxUDIwNElpanJ6MWlmMXFSb29qZ3dVY01ObHhFcG1ULWdVSjBmeGdPRDNFSklyTVpGcUFmbGltSDk3Ty1fMEF2NlhNYklFak8tSU5QamYwN3dwcGgxQ2xRLWxqNmF6cV9xdG5GdktfLW50alhVck5mVWkxQTI5WmN5S3pRNDR3Q3BNajdaaEFOdGxXdjJH?oc=5": "2026-12-22T08:06:06.645812+09:00"
   },
   "brief_titles": {
-    "8df1844a7b0eef8453fbd2ec8127a852c4c4589c4af7a328fdb91d65bd1de076": "2026-12-21T08:08:51.812435+09:00",
-    "cfa9e8306f018dc56635cad57510d327ab910976349d8c4ac118b9bcd0423fc7": "2026-12-21T08:08:51.812435+09:00",
-    "d6e314789e1ef96b5c727273604d8d8bcd90e6833e34c631433f18881e9f53ac": "2026-12-21T08:08:51.812435+09:00",
-    "a4ade8db4eb417b8f530d97f8538d76a4a60c23db568da51fabcfb425f5fbee0": "2026-12-21T08:08:51.812435+09:00",
-    "474b35c809f7ff6b30619c6f5b5dfa316709a59c5f564f7ac12299fc47e185dd": "2026-12-21T08:08:51.812435+09:00",
-    "0e244f389affaebeced08b43a71026989e6959ebc5418a3e71bc084fd80e1f8c": "2026-12-21T08:08:51.812435+09:00"
+    "535d339d33cb06cfc49e75654eea372850935a74b7fdb8a2ceac65a67d48b92c": "2026-12-22T08:06:06.645812+09:00",
+    "0d8795e73ff7ca4a4e1724a912009d816382472ae95f12aed416eca6b93be8d5": "2026-12-22T08:06:06.645812+09:00",
+    "9b6d6a4c7ea44c9bddcc01071b6e52eaf41b5b6d5f48a91124b28e7401ad2481": "2026-12-22T08:06:06.645812+09:00",
+    "68a64773bd7e1bdc89235b0437beb901339325bfc0fa3f819827458ab4a9388f": "2026-12-22T08:06:06.645812+09:00",
+    "a3801168671aad131f93bf0fb40b3a9c45a1e47e51d19cfa570b33564fd0ab52": "2026-12-22T08:06:06.645812+09:00",
+    "be8d1004fc105e457b3f1f29e5d32b8a5620bb6700568ebe0ac5fc3f2c925358": "2026-12-22T08:06:06.645812+09:00",
+    "9f594c716ec3450db5a1b2f8966861bb937776e13bca7c51ba9e30b35935b903": "2026-12-22T08:06:06.645812+09:00",
+    "adda71d6df070bb7bdc23847216d96fd09743f4660921255784ab9b0764bf13e": "2026-12-22T08:06:06.645812+09:00",
+    "04f77283aec59f94f5b70d82db2391fd81da4c6dfa11921ec12489c84ef26c51": "2026-12-22T08:06:06.645812+09:00",
+    "5c7547faecd82561cb11031278f67a40813aa33e122a4252659ad56dcd648be9": "2026-12-22T08:06:06.645812+09:00",
+    "63223e60796235c93265defc0f06cf4ed0bbd42273202ddaa1ea1a8b5d4ebe50": "2026-12-22T08:06:06.645812+09:00",
+    "c2658f048999f2c21f85fa5d299ae6c608937dbae9eb3b0da6e2ce7723eeb94a": "2026-12-22T08:06:06.645812+09:00",
+    "d9d4f81b9c6720f570d74dd93f1a87986a8ee8f0da89c37ebe6e064c7139575e": "2026-12-22T08:06:06.645812+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-21",
+  "brief_date": "2026-12-22",
   "sent_articles": [
     {
       "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000794",
@@ -9132,38 +9249,72 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170858191200108240",
-      "title": "[더벨][ 포스코 차기 회장 경쟁] 장인화 회장, 회추위 첫날 출사표…'경...",
-      "date": "Mon, 21 Dec 2026 07:02:00 +0900"
+      "url": "https://www.munhwa.com/article/11640357?ref=naver",
+      "title": "경북 개발공사, 동절기 건설현장 안전점검… 중대재해 ‘ZERO’ 실천",
+      "date": "Tue, 22 Dec 2026 06:54:00 +0900"
     },
     {
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307657",
-      "title": "[최부건의 시선] 포스코 회추위 막전막후…장인화 첫 시험대",
-      "date": "Mon, 21 Dec 2026 06:00:00 +0900"
+      "url": "https://www.etoday.co.kr/news/view/2663507",
+      "title": "[단독] 포스코 차기 회장 인선 새 변수…집중투표서 탈락 땐 원점으로",
+      "date": "Tue, 22 Dec 2026 05:00:00 +0900"
     },
     {
-      "url": "https://sateconomy.co.kr/news/view/1065621611207588",
-      "title": "포스코 인터내셔널, 인니 안다만 가스전 지분 인수 추진…2607억 채무보증",
-      "date": "Sun, 20 Dec 2026 23:08:00 +0900"
+      "url": "https://www.donga.com/news/People/article/all/20261222/135242708/2",
+      "title": "[ 인사 ] 국세청",
+      "date": "Tue, 22 Dec 2026 04:32:00 +0900"
     },
     {
-      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315638",
-      "title": "[ 포스코 인사의 조건] ③'반복된 안전사고', 현장관리 역량 '눈길'",
-      "date": "Mon, 21 Dec 2026 07:00:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96TkVXdm1fVEVtLTczS3RSaVVzX210NnNpemFiT0J6aXY1ZmRLMXdWdUdEbVFyRV9yU1lCTUZMYTJMcENMY0JIQWd5eFh6eDhDM0VRaER1V01oZ9IBX0FVX3lxTE9UNnFnMlR2TVNYT1NUTUh4UGdhd19QSF9IQnJQQ05kN2dlWWN5bVF3c0VCbmh3ZlN4cXRjOHNuMWYtYlByZUZrckV6V3c5LWl3MVM5Yl9ibDlhenJjV0l3?oc=5",
+      "title": "이 대통령 “성실히 세금 내는 국민, 억울하지 않게”···국세청장·총리·대통령 잇따라 “역외탈세 엄정 대응” - 경향신문",
+      "date": "Mon, 21 Dec 2026 15:31:00 GMT"
     },
     {
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181342412560957",
-      "title": "[2026 도시정비 결산]②광주ㆍ창원ㆍ대구 ‘지방 수주거점’ 확산… 소...",
-      "date": "Mon, 21 Dec 2026 05:20:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
+      "title": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 - 경북신문",
+      "date": "Mon, 21 Dec 2026 22:45:17 GMT"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aOXNaZXJ2bDVYWFVlN2N5dmtMNEQ3U0JqajlzMGdoMXZOUmpiMXNiQkdycGZaRFczeUctUHltVlNJS1NkelJneklUUlZDclQxNWRLZHpwampBOFRRVmdTa1FlYXBQZzJ2RmfSAWxBVV95cUxQdUZGQ1V1d1hfQmxoUEFSZmE3bXBLd1E1dEFfUGFRZ05Nb2xHOHpKUkJWbkxLVFRzSDBWUUh2NHlhUjBsTzJHOHBiRnB2UXJRbk1oTHh0UUdvNnlJdmVUWVFCbTBrTU1PbjRhS1Q?oc=5",
-      "title": "포항시, 2026 경북도 투자유치대상서 시·군·공무원 부문 대상에 기업 부문 우수상까지 - 시사경제신문",
-      "date": "Sun, 20 Dec 2026 14:22:40 GMT"
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171552401160108436",
+      "title": "[더벨][캐시플로 모니터] 포스코 , FCF 적자 속 7000억 조달 추진…단기 ...",
+      "date": "Tue, 22 Dec 2026 07:02:00 +0900"
+    },
+    {
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315747",
+      "title": "[ 포스코 인사의 조건] ④29조 투자 본격화…'수익화' 기대감",
+      "date": "Tue, 22 Dec 2026 07:00:00 +0900"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10976550?ref=naver",
+      "title": "대구 테크노폴리스 , 국가로봇테스트필드 조성 본격화…첨단산업 거점 도...",
+      "date": "Tue, 22 Dec 2026 05:32:00 +0900"
+    },
+    {
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=732808",
+      "title": "한수원, 위기관리 매뉴얼 경진대회 '대통령상' 수상",
+      "date": "Mon, 21 Dec 2026 23:52:00 +0900"
+    },
+    {
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029650",
+      "title": "iM뱅크 노조, 대구 아동에 3000만원 후원",
+      "date": "Mon, 21 Dec 2026 23:28:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVXZHR2tGZW1oeURveFZwX0xOcU0xZ2t6dEZsdmhoeGJGWHRpc3BPaFBrbFB6SDVEWWx3UFZySzJnZlloUUZuVW5XUTFNYUJkeTJyNDhESnNObEpOZmVJaEtEMXFUVDRfa3pkOGFMNV80MHdsOWdxZ2RSQmZYdjB3Rk1OdnhRaDAzU19OVXJMZGNrMDdBRGV4ekhVc2dSOHhoMFNSR0Z1Rms5QjFISEVGSWlyTmZZd0JIbkxZVEZjNDNhTEpoNUxrN1Y0Szc1dkhLZWUzMEpLcw?oc=5",
+      "title": "Legislative Update: Tariffs, Exports, Imports, Semiconductors, Ex-Im Bank - Sandler, Travis & Rosenberg, P.A.",
+      "date": "Mon, 21 Dec 2026 20:10:58 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGwwMW8xUzhNWVN5WnhKQk1GWTg4LXFJa2lRZmVaeEN1cEdzQkwtMlUwTXFiYkszTm9rbXFBSDI4N1NyY2RzRmJ2NVFXNjl6Qk4tTm9GRWZuMnkya3dqNHZSUk5nWGtxUkNwWFd5bUoyNlE5bzJmWU1nSmNwNVVCTFVLWUdVRE5GRnpZNUo3emd1SUFtVDV4dk9XaGJXQy05QXdUcnBNNE1aQzM0eWlvNjF6eDgyYVVxcWlJ?oc=5",
+      "title": "POSCO Holdings: Earnings Recovery And Resource Expansion Are Reshaping Its Investment Value - Seeking Alpha",
+      "date": "Mon, 21 Dec 2026 14:26:21 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUhBSzkwRXJLRnl5SDktTktBZ0VLb1BxUDIwNElpanJ6MWlmMXFSb29qZ3dVY01ObHhFcG1ULWdVSjBmeGdPRDNFSklyTVpGcUFmbGltSDk3Ty1fMEF2NlhNYklFak8tSU5QamYwN3dwcGgxQ2xRLWxqNmF6cV9xdG5GdktfLW50alhVck5mVWkxQTI5WmN5S3pRNDR3Q3BNajdaaEFOdGxXdjJH?oc=5",
+      "title": "Posco Future M signs graphite contract worth around €295 million Euros - electrive.com",
+      "date": "Mon, 21 Dec 2026 14:05:10 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-12-14": 10,
     "2026-12-15": 11,
     "2026-12-16": 10,
     "2026-12-17": 10,
