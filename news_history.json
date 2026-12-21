@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429": "2026-12-07T19:09:09.219923+09:00",
-    "https://www.fnnews.com/news/202612071826305141": "2026-12-07T19:09:09.219923+09:00",
-    "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00",
     "https://www.kbmaeil.com/article/20261207500267": "2026-12-07T20:09:21.369433+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=563619": "2026-12-07T21:03:37.436465+09:00",
     "https://www.intn.co.kr/news/articleView.html?idxno=3000794": "2026-12-08T09:08:47.929494+09:00",
@@ -897,12 +894,12 @@
     "https://www.edaily.co.kr/News/Read?newsId=03683446645680816&mediaCodeNo=257": "2026-12-21T19:08:06.515733+09:00",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210745056960083": "2026-12-21T19:08:06.515733+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT0d4M2xrQ0l4LTRGZkROVWtHellDbjVuT0EwUllxZFpjZGh3RV9WT3N3YmROOERtOGxrRWNnZmxVejVUQ05RWXdCb0VaeDdfLVRXWU9TX1g?oc=5": "2026-12-21T19:08:06.515733+09:00",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5": "2026-12-21T19:08:06.515733+09:00"
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5": "2026-12-21T19:08:06.515733+09:00",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVTjJNQ19RVTJLTjhMMjJNRG5sNkp2anp4TTVsUGNfOUxPSmV5TkM4ZFhEX0dqNHFIZG9IM1ItMUdncW54TjZsSmtjVXVqdWR3U29aUEI0QUFLR2NWWkFTWg?oc=5": "2026-12-21T20:09:14.703086+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744398&ref=A": "2026-12-21T20:09:14.703086+09:00",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5": "2026-12-21T20:09:14.703086+09:00"
   },
   "titles": {
-    "50a650b5d76675803582aea93b22448f366c25856d8bb37c9451e59da917c446": "2026-12-07T19:09:09.219923+09:00",
-    "d1d327f0f7c898a815b4f014e6c1ba548555f7358e849b5b90f4f4d1779565a6": "2026-12-07T19:09:09.219923+09:00",
-    "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00",
     "b4878d39965695891e65ddf24a799f544c317814641c5fbdc4f05e72fd177a2c": "2026-12-07T20:09:21.369433+09:00",
     "954678ced3f401bb75c59c39d7de1d6bd8b01fc9133f4c6cedd748898b0cbb09": "2026-12-07T21:03:37.436465+09:00",
     "da0e4ca88821fc0fab6c0152996166b2a07d9fa4e892387d79d14367ed1daba7": "2026-12-08T09:08:47.929494+09:00",
@@ -1797,7 +1794,10 @@
     "5ab1834abdda4dcd7650870f1c1439007f2749f3ab59e607690d163cb2e44e4f": "2026-12-21T19:08:06.515733+09:00",
     "4eb9ef98aae665ebaa915a8803f4980686f9dce17b205d15ffbcae2cdef728a8": "2026-12-21T19:08:06.515733+09:00",
     "93089d4b2550b42f4b670fae255d967be215fd0b5bc24e42c8ccad147cd6b8d3": "2026-12-21T19:08:06.515733+09:00",
-    "8d342807efd5fd5cd14da0362ea7f82e63d6d33220dc29edf3c33cf70a9e96b8": "2026-12-21T19:08:06.515733+09:00"
+    "8d342807efd5fd5cd14da0362ea7f82e63d6d33220dc29edf3c33cf70a9e96b8": "2026-12-21T19:08:06.515733+09:00",
+    "e428348c1a85ede9cc2a5fefc6296bad53aca4b087585e8e874df1b416070565": "2026-12-21T20:09:14.703086+09:00",
+    "9a721f79a253e9cba7fba105bf4c5b82c7500f41a137b0cc32c4a7c6c9c7c4fc": "2026-12-21T20:09:14.703086+09:00",
+    "6a825712743b047ce7a02e8b8190c2b82827076af17fe1a8d9a3350cca26d878": "2026-12-21T20:09:14.703086+09:00"
   },
   "pending": {},
   "ai": {
@@ -1808,23 +1808,10 @@
     "2026-12-18": 10,
     "2026-12-19": 2,
     "2026-12-20": 5,
-    "2026-12-21": 13
+    "2026-12-21": 14
   },
   "cursor": 0,
   "archive": {
-    "https://www.ppss.kr/news/articleView.html?idxno=327591": {
-      "title": "대동, 회생절차 신청…농기계 산업 생태계·지역경제에 파장 우려",
-      "summary": "수반하는 인수합병 (M&A) 가능성까지 열어두면서 농기계 산업과 지역경제에 미칠 파장에 관심이 쏠리고 있다.... ■ 40여년간 대구 제조업 이끌어…협력업체·고용·농업 현장까지 파장 우려 1947년 경남 진주에서 출범한...",
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=327591",
-      "date": "Sat, 19 Dec 2026 19:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": {
       "title": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' - 중도일보",
       "summary": "카펙발레오, 경북도 투자유치대상 '우수상' 수상… 영천시는 '장려상' 중도일보",
@@ -4519,6 +4506,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744398&ref=A": {
+      "title": "[여기는 안동] 안동시·의성군, 경북 투자 유치 ‘대상’ 수상 외",
+      "summary": "안동시는 올 한 해 4개 기업과 4천539억 원 규모의 투자협약 을 체결했고, 특히 관광·서비스산업으로 투자 유치 분야를 넓힌 점에서 좋은 평가를 받았습니다. 의성군은 올해 의성바이오푸드밸리를 준공하고, 두 곳의 바이오...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744398&ref=A",
+      "date": "Mon, 21 Dec 2026 19:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5": {
+      "title": "대구 ‘국가로봇테스트필드’ 조성 본궤도…건축허가 신청·내년 4월 착공 - 쿠키뉴스",
+      "summary": "대구 ‘국가로봇테스트필드’ 조성 본궤도…건축허가 신청·내년 4월 착공 쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5",
+      "date": "Mon, 21 Dec 2026 10:22:16 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVTjJNQ19RVTJLTjhMMjJNRG5sNkp2anp4TTVsUGNfOUxPSmV5TkM4ZFhEX0dqNHFIZG9IM1ItMUdncW54TjZsSmtjVXVqdWR3U29aUEI0QUFLR2NWWkFTWg?oc=5": {
+      "title": "[프로필] 현경훈 부산지방국세청 징세과 - 조세금융신문",
+      "summary": "[프로필] 현경훈 부산지방국세청 징세과 조세금융신문",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVTjJNQ19RVTJLTjhMMjJNRG5sNkp2anp4TTVsUGNfOUxPSmV5TkM4ZFhEX0dqNHFIZG9IM1ItMUdncW54TjZsSmtjVXVqdWR3U29aUEI0QUFLR2NWWkFTWg?oc=5",
+      "date": "Mon, 21 Dec 2026 10:11:50 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4540,11 +4566,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-21",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261207500267",
-      "title": "대구경북 수출 쾌거, 기업 체질이 바뀌고 있다",
-      "date": "Mon, 07 Dec 2026 19:20:00 +0900"
-    },
     {
       "url": "https://www.dkilbo.com/news/articleView.html?idxno=563619",
       "title": "포스코 그룹 '인사의 계절'…안정이냐 쇄신이냐",
@@ -9014,6 +9035,21 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5",
       "title": "Financial-Sector Exposure Tops 1 Trillion Won... Savings Banks' Exposure Equals 67% of Half-Year Net Profit [Daedong-Triggered Financial Shock] - 파이낸셜뉴스",
       "date": "Mon, 21 Dec 2026 09:23:06 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVTjJNQ19RVTJLTjhMMjJNRG5sNkp2anp4TTVsUGNfOUxPSmV5TkM4ZFhEX0dqNHFIZG9IM1ItMUdncW54TjZsSmtjVXVqdWR3U29aUEI0QUFLR2NWWkFTWg?oc=5",
+      "title": "[프로필] 현경훈 부산지방국세청 징세과 - 조세금융신문",
+      "date": "Mon, 21 Dec 2026 10:11:50 GMT"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744398&ref=A",
+      "title": "[여기는 안동] 안동시·의성군, 경북 투자 유치 ‘대상’ 수상 외",
+      "date": "Mon, 21 Dec 2026 19:24:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY2hON0JESkRBdlZRYndRbzFBb0k0alJ3c0NXZWZPUThhbURldGNrTjllallkVjFJYXZvTXdUakVlSUZVdmstRWdCLVliYVFPNnMyUTgzTU9vSXd6dWh1VTVSYw?oc=5",
+      "title": "대구 ‘국가로봇테스트필드’ 조성 본궤도…건축허가 신청·내년 4월 착공 - 쿠키뉴스",
+      "date": "Mon, 21 Dec 2026 10:22:16 GMT"
     }
   ],
   "brief_articles": [
@@ -9056,7 +9092,7 @@
     "2026-12-18": 8,
     "2026-12-19": 2,
     "2026-12-20": 4,
-    "2026-12-21": 8
+    "2026-12-21": 9
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
