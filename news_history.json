@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.intn.co.kr/news/articleView.html?idxno=3000782": "2026-12-07T16:09:02.545005+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=667562": "2026-12-07T16:09:02.545005+09:00",
-    "http://www.inews24.com/view/2034709": "2026-12-07T16:09:02.545005+09:00",
-    "https://www.khan.co.kr/article/202612071526001": "2026-12-07T16:09:02.545005+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jMTRwTGk3VnRvajhLUGJzYzh1X25mWUVsWDc3RnNidUstZGNvLTVGOWFqZGFDN2RPczJmOXMxcTR6SXBpYW92emZCV0llUkZKcGZSMVAxN2RfRFFmSEpDWXE4S3p6UQ?oc=5": "2026-12-07T16:09:02.545005+09:00",
-    "https://www.imaeil.com/page/view/2026120713214359110": "2026-12-07T16:09:02.545005+09:00",
     "http://www.joseilbo.com/news/news_read.php?uid=581270&class=7&grp=": "2026-12-07T17:06:40.091844+09:00",
     "https://www.taxtimes.co.kr/news/article.html?no=278139": "2026-12-07T17:06:40.091844+09:00",
     "http://www.joseilbo.com/news/news_read.php?uid=581268&class=7&grp=": "2026-12-07T17:06:40.091844+09:00",
@@ -888,15 +882,19 @@
     "https://kpenews.com/View.aspx?No=4368298": "2026-12-21T16:08:48.583450+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097663": "2026-12-21T16:08:48.583450+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=99758": "2026-12-21T16:08:48.583450+09:00",
-    "https://www.kbmaeil.com/article/20261221500549": "2026-12-21T16:08:48.583450+09:00"
+    "https://www.kbmaeil.com/article/20261221500549": "2026-12-21T16:08:48.583450+09:00",
+    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324911": "2026-12-21T17:06:27.402668+09:00",
+    "http://www.joseilbo.com/news/news_read.php?uid=582316&class=7&grp=": "2026-12-21T17:06:27.402668+09:00",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE95TmRkU2FScE9OZTBmN1Z6MnMyLWVRbV93MzdzcEp5Vy00S1hINVg2alc0RG5nVGFVYmxUOXEyR2VyTF9sS0hLbHZ2T3BfaGpMNUtEU25Hd21yQ0I5anFkaThqVlNIS2d4Qm1HUG5aMA?oc=5": "2026-12-21T17:06:27.402668+09:00",
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61666": "2026-12-21T17:06:27.402668+09:00",
+    "https://www.taxtimes.co.kr/news/article.html?no=278358": "2026-12-21T17:06:27.402668+09:00",
+    "https://www.intn.co.kr/news/articleView.html?idxno=3001146": "2026-12-21T17:06:27.402668+09:00",
+    "https://www.taxtimes.co.kr/news/article.html?no=278354": "2026-12-21T17:06:27.402668+09:00",
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61663": "2026-12-21T17:06:27.402668+09:00",
+    "https://www.topdaily.kr/articles/113569": "2026-12-21T17:06:27.402668+09:00",
+    "https://www.seoul.co.kr/news/society/2026/12/21/20261221500231?wlog_tag3=naver": "2026-12-21T17:06:27.402668+09:00"
   },
   "titles": {
-    "e30c1bfe5f898e906c22ad43c5db0a0cbc778f40e6f69f1a2af4a03b1bc1930e": "2026-12-07T16:09:02.545005+09:00",
-    "97e3230003fc1147b6afc315bc6f4abc4ced9f8369e913f62296528910a7fd38": "2026-12-07T16:09:02.545005+09:00",
-    "fd9a796c2466eb408828773c48db5989de799f45b9c377855592790a216ca1f8": "2026-12-07T16:09:02.545005+09:00",
-    "c080251f5b2bc0222a799c59756386c8930e94d942f01bc8704b55c3707f7414": "2026-12-07T16:09:02.545005+09:00",
-    "f324a36b6028a705cc16cc941d7ed42d50ac92708115bb838863be0bbfd07098": "2026-12-07T16:09:02.545005+09:00",
-    "8e19695fa3f07de5e7633d0df65eb020fdcf06460e53231fd8fff1efaba049c7": "2026-12-07T16:09:02.545005+09:00",
     "b956e57c369c0a5ad523b88a31bc98b6b60d94e1224fd5f9f5235894cb244584": "2026-12-07T17:06:40.091844+09:00",
     "b89168b01b386885097169f1426fbaf14d11550108d302da5af31e5da3ba3383": "2026-12-07T17:06:40.091844+09:00",
     "5117f272a1e4a207c192f061cfb174af3d450f8801fdf89d5a84a7af53ee853c": "2026-12-07T17:06:40.091844+09:00",
@@ -1779,14 +1777,24 @@
     "f4ce94979d1a3268ff265ced69cba56ac8dde1ac8e592cdca34710b81baf66a6": "2026-12-21T16:08:48.583450+09:00",
     "910185d668b5beb9840b1a21ba18022a646a2bb1ea4724a578ce3a157d724df0": "2026-12-21T16:08:48.583450+09:00",
     "45cd07e24d2fd7c593ed874d61c215440032578935a3b23299aa8365586cf38e": "2026-12-21T16:08:48.583450+09:00",
-    "3cdea4106f2a70b875094357b273833259217c17cb47f84cdd95fa82955720bc": "2026-12-21T16:08:48.583450+09:00"
+    "3cdea4106f2a70b875094357b273833259217c17cb47f84cdd95fa82955720bc": "2026-12-21T16:08:48.583450+09:00",
+    "9b6d6a4c7ea44c9bddcc01071b6e52eaf41b5b6d5f48a91124b28e7401ad2481": "2026-12-21T17:06:27.402668+09:00",
+    "e689017d5081625f81cda3fff7d1ddca6b35a6fa006dc2282eb2f83f315a0353": "2026-12-21T17:06:27.402668+09:00",
+    "5c934882e38b3cfedfab911fa30ce2677150eb2f36003b567ac8465e9df0de26": "2026-12-21T17:06:27.402668+09:00",
+    "0fa6644eb2261e0a27b5917fb33291425e0f917bb09683c81c4d85b68447dfeb": "2026-12-21T17:06:27.402668+09:00",
+    "727b55d9818352b22e0b92cc006fbd5783f64d3a703847cdf0d38926583af0be": "2026-12-21T17:06:27.402668+09:00",
+    "16875b6ab5abaaf1ac831528d1fe5fd1edf2bdec41bffd8a535fcbe8ed3d466d": "2026-12-21T17:06:27.402668+09:00",
+    "a80d4603f4f97f2eef8b1c3c224a9289ff77ba4cfe64aeac0d0eaf7204abe5cd": "2026-12-21T17:06:27.402668+09:00",
+    "ba78e597b4f36e1afe05da872e59018cee76ee8a056e81c691b4a072b65b590a": "2026-12-21T17:06:27.402668+09:00",
+    "ff169ad3879494daed4a13a9698e0ea69ee6218afda8d5e10597fe15623f05a2": "2026-12-21T17:06:27.402668+09:00",
+    "928b52cbae654403dad5ce866101bd0123412616bda7dc695fd95edbd4cd24e3": "2026-12-21T17:06:27.402668+09:00"
   },
   "pending": {
-    "https://www.dkilbo.com/news/articleView.html?idxno=565316": {
-      "title": "안동시, 4개 기업서 4539억 원 투자 유치… ' 경북 투자 유치대상' 대상 영...",
-      "summary": "안동시 제공 안동시가 4539억 원 규모의 대규모 투자 유치 성과를 인정받으며 경북 최고 투자 유치 도시로... 규모의 투자협약 을 체결했다. 이러한 성과 뒤에는 발로 뛴 현장 중심의 유치 활동이 있었다. 시는...",
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=565316",
-      "date": "Mon, 21 Dec 2026 15:06:00 +0900",
+    "http://www.breaknews.com/1262329": {
+      "title": "대구 테크노폴리스 , 국가로봇테스트필드 건축 절차 착수…2028년 개발 완...",
+      "summary": "대구· 경북 을 로봇산업 거점으로 육성할 계획이라고 밝혔다. 국가로봇테스트필드는 대구 테크노폴리스 4단계 구역 내 연구 7-1블록에 들어선다. 부지는 16만4,545㎡로...",
+      "url": "http://www.breaknews.com/1262329",
+      "date": "Mon, 21 Dec 2026 16:40:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -1795,68 +1803,81 @@
       "priority": 70,
       "filter_version": 20
     },
-    "https://www.newspim.com/news/view/20261221000858": {
-      "title": "대동 회생절차에 농기계 업계 촉각…인수 주체 따라 순위 지각변동",
-      "summary": "국내 1위 농기계 기업 대동 이 기업회생절차(법정관리)를 신청하면서 국내 농기계 업계의 지각변동이 가속화할 전망이다. 국내 대기업이나 TYM(옛 동양물산기업), LS엠트론 등 경쟁사가 대동 의 핵심 사업부를 인수할지...",
-      "url": "https://www.newspim.com/news/view/20261221000858",
-      "date": "Mon, 21 Dec 2026 15:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.opinionnews.co.kr/news/articleView.html?idxno=148664": {
-      "title": "자이·더샵 잇단 개인정보 유출…보안 투자 GS건설 1.8%· 포스코 이앤씨...",
-      "summary": "포스코 이앤씨가 아파트 브랜드 '더샵' 홈페이지에서 회원 개인정보 유출 정황을 확인하고 정확한 유출... 그러나 최근 개인정보 유출 사고를 겪은 GS건설과 포스코 이앤씨는 지난해 나란히 정보보호 투자액을 줄였다....",
-      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148664",
-      "date": "Mon, 21 Dec 2026 15:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.fnnews.com/news/202612211459327792": {
-      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…정보시스템 재난 대응 인...",
-      "summary": "한국수력원자력 은 지난 15일 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 받았다고 21일 밝혔다. 이번 대회에는 예선을 통과한 12개 지방자치단체와 공공기관이 참가했다....",
-      "url": "https://www.fnnews.com/news/202612211459327792",
-      "date": "Mon, 21 Dec 2026 15:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.socialvalue.kr/news/view/1065576190937209": {
-      "title": "한수원, '디지털 재난 대응' 역량 인정…위기관리 경진대회서 대통령상",
-      "summary": "한국수력원자력 이 디지털 재난에 대한 대응체계를 구축해 정부 위기관리 매뉴얼 경진대회에서 대통령상을 수상했다. 한국수력원자력 은 지난 15일 행정안전부가 주관한 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서...",
-      "url": "https://www.socialvalue.kr/news/view/1065576190937209",
-      "date": "Mon, 21 Dec 2026 15:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tVGVSOEFuMUFrU2QwX3g5VHlwems5T1BsaGhyVFFXS041T1VqbG9XM3dkQ3hBSHZyYUhmYzZOTTBBWENVV0o5aW5UZjVXSXJncjh0cFFrWFc1aG8wdV9aNm13?oc=5": {
-      "title": "의성 햇가바쌀 14.8t 미국 수출길 올라 - 매일신문",
-      "summary": "의성 햇가바쌀 14.8t 미국 수출길 올라 매일신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tVGVSOEFuMUFrU2QwX3g5VHlwems5T1BsaGhyVFFXS041T1VqbG9XM3dkQ3hBSHZyYUhmYzZOTTBBWENVV0o5aW5UZjVXSXJncjh0cFFrWFc1aG8wdV9aNm13?oc=5",
-      "date": "Mon, 21 Dec 2026 06:06:27 GMT",
+    "https://www.hankookilbo.com/news/article/A2026122114520000770?did=NA": {
+      "title": "대구 국가로봇테스트필드 건축 인허가 돌입… 2028년 준공 목표",
+      "summary": "21일 대구경북 경제자유구역청에 따르면 한국로봇 산업 진흥원은 9일 연면적 1만6,960㎡, 지하 1층~지상 3층, 5개... 연구· 산업 ·주거 복합지구다. 2006년 일반 산업단지 로 지정된 이후 2016년까지 3단계에 걸쳐 전체 부지의 93.7...",
+      "url": "https://www.hankookilbo.com/news/article/A2026122114520000770?did=NA",
+      "date": "Mon, 21 Dec 2026 16:01:00 +0900",
       "channels": [
         "domestic"
       ],
       "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026122116430415662": {
+      "title": "군위군의회, 대구경북 신공항 조기 착공 촉구 결의문 채택",
+      "summary": "배후 산업단지 조성과 광역 교통망 확충을 위한 국가 차원의 적극적인 지원을 촉구했다. 군위군의회는 앞으로도 특별위원회를 중심으로 군민의 목소리를 적극 대변하고, 대구경북 신공항 건설과 군부대 이전 사업이 차질...",
+      "url": "https://www.imaeil.com/page/view/2026122116430415662",
+      "date": "Mon, 21 Dec 2026 16:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://daily.hankooki.com/news/articleView.html?idxno=1437651": {
+      "title": "3.4조 장미아파트 재건축 수주전 개막…현대·롯데· 포스코 등 관심",
+      "summary": "현장설명회에 현대건설, 롯데건설, 포스코 이앤씨 등 대형건설사들이 모습을 드러내면서 향후 경쟁 입찰이... 그 결과 △현대건설 △롯데건설 △ 포스코 이앤씨 △제일건설 등 4개 건설사가 참여했다. 이 사업은 기존...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437651",
+      "date": "Mon, 21 Dec 2026 16:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rdy00UWVhZ25QN3MtN0I4NXdUWnU4M0k3Nm8wc2w2aTFIWS1fMHItVlZkWndPUGNkWlRjZUVtTDVzWEUwTF81d3VKc2xETzFCY3ZfREREOWJrdGV4S19jQ0l4bXdVeVdLNnQ4?oc=5": {
+      "title": "대구테크노폴리스, 1997억 규모 국가로봇테스트필드 구축 본격화 - 웹플러스뉴스",
+      "summary": "대구테크노폴리스, 1997억 규모 국가로봇테스트필드 구축 본격화 웹플러스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rdy00UWVhZ25QN3MtN0I4NXdUWnU4M0k3Nm8wc2w2aTFIWS1fMHItVlZkWndPUGNkWlRjZUVtTDVzWEUwTF81d3VKc2xETzFCY3ZfREREOWJrdGV4S19jQ0l4bXdVeVdLNnQ4?oc=5",
+      "date": "Mon, 21 Dec 2026 07:19:22 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oelRJeE55MDZaU0c3Q2Z6RWo2Ung3eUllcG5ZY2FGUHVPRmcwNTZWeWlhN2hwWlkwSWsxQlZ4ZERtQnItQ0RR?oc=5": {
+      "title": "부지 조성부터 로봇 실증·인증까지 대구테크노폴리스 미래 첨단산업 거점으로 도약 - 코리아투데이뉴스",
+      "summary": "부지 조성부터 로봇 실증·인증까지 대구테크노폴리스 미래 첨단산업 거점으로 도약 코리아투데이뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oelRJeE55MDZaU0c3Q2Z6RWo2Ung3eUllcG5ZY2FGUHVPRmcwNTZWeWlhN2hwWlkwSWsxQlZ4ZERtQnItQ0RR?oc=5",
+      "date": "Mon, 21 Dec 2026 07:19:08 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ub1JfUDBYZlNtb19SYlQwTzVQeWtVUENhdGNOT2VnWkxlVllhSVpoZnlpTXg1b0tiZU9CT0JCY2VWYU5WVHlBQ0gzbDlydmF4SG1PNmc2SFhNaUVaSG84N1ZpVnppSGtIZGFnYlRYRUZSR2xp?oc=5": {
+      "title": "안동시, ‘2026 경상북도 투자유치대상’ 수상 - 대한경제",
+      "summary": "안동시, ‘2026 경상북도 투자유치대상’ 수상 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ub1JfUDBYZlNtb19SYlQwTzVQeWtVUENhdGNOT2VnWkxlVllhSVpoZnlpTXg1b0tiZU9CT0JCY2VWYU5WVHlBQ0gzbDlydmF4SG1PNmc2SFhNaUVaSG84N1ZpVnppSGtIZGFnYlRYRUZSR2xp?oc=5",
+      "date": "Mon, 21 Dec 2026 07:06:10 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
     }
@@ -1869,7 +1890,7 @@
     "2026-12-18": 10,
     "2026-12-19": 2,
     "2026-12-20": 5,
-    "2026-12-21": 9
+    "2026-12-21": 11
   },
   "cursor": 0,
   "archive": {
@@ -3994,6 +4015,254 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "http://www.breaknews.com/1262329": {
+      "title": "대구 테크노폴리스 , 국가로봇테스트필드 건축 절차 착수…2028년 개발 완...",
+      "summary": "대구· 경북 을 로봇산업 거점으로 육성할 계획이라고 밝혔다. 국가로봇테스트필드는 대구 테크노폴리스 4단계 구역 내 연구 7-1블록에 들어선다. 부지는 16만4,545㎡로...",
+      "url": "http://www.breaknews.com/1262329",
+      "date": "Mon, 21 Dec 2026 16:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hankookilbo.com/news/article/A2026122114520000770?did=NA": {
+      "title": "대구 국가로봇테스트필드 건축 인허가 돌입… 2028년 준공 목표",
+      "summary": "21일 대구경북 경제자유구역청에 따르면 한국로봇 산업 진흥원은 9일 연면적 1만6,960㎡, 지하 1층~지상 3층, 5개... 연구· 산업 ·주거 복합지구다. 2006년 일반 산업단지 로 지정된 이후 2016년까지 3단계에 걸쳐 전체 부지의 93.7...",
+      "url": "https://www.hankookilbo.com/news/article/A2026122114520000770?did=NA",
+      "date": "Mon, 21 Dec 2026 16:01:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097656": {
+      "title": "안동시, 경상북도 투자유치대상 '대상' 수상…4539억원 투자협약 성과",
+      "summary": "경북 안동시가 바이오와 식품 제조업부터 관광·서비스산업까지 투자유치 분야를 다각화하며 지역경제... 기업 이 투자하고 싶은 환경을 조성하고, 기업 과 지역이 함께 성장하는 안동을 만들겠다\"고 밝혔다. [신아 일보 ] 안동",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097656",
+      "date": "Mon, 21 Dec 2026 16:02:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.seoul.co.kr/news/society/2026/12/21/20261221500231?wlog_tag3=naver": {
+      "title": "[단독]악수하며 여직원 손바닥 긁은 노조간부… 경북 우정청 “성희롱 아...",
+      "summary": "한편, 경북 우정청은 2024년에도 남성 직원이 청각장애를 가진 여성 직원을 세 차례 강제추행했다는 신고를 받았으나 성희롱으로 인정하지 않았다. 그러나 검찰은 해당 남성 직원을 장애인강제추행 혐의 로 재판에 넘기면서...",
+      "url": "https://www.seoul.co.kr/news/society/2026/12/21/20261221500231?wlog_tag3=naver",
+      "date": "Mon, 21 Dec 2026 16:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324911": {
+      "title": "[ 인사 ] 국세청",
+      "summary": "김지윤 ▲ 국세청 인사 기획과 이준영 ▲ 국세청 운영지원과 정성훈 ▲ 서울지방국세청 부가가치세과 표삼미 ▲ 서울지방국세청 조사1국 조사1과 황지원 ▲ 서울지방국세청 조사2국 조사관리과 김태욱 ▲ 서울지방국세청...",
+      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324911",
+      "date": "Mon, 21 Dec 2026 17:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "http://www.joseilbo.com/news/news_read.php?uid=582316&class=7&grp=": {
+      "title": "'조사'와 '세대' 통했다 [ 국세청 서기관 승진 분석]",
+      "summary": "것이 국세청 의 설명이다. 지방 청에서는 서울청이 6명의 승진자를 배출하며 가장 많은 몫을 챙겼다.... 상반기에 각각 1명의 승진자를 냈던 광주청과 대구 청은 이번에는 이름을 올리지 못했다. 이번 지방 청 인사의...",
+      "url": "http://www.joseilbo.com/news/news_read.php?uid=582316&class=7&grp=",
+      "date": "Mon, 21 Dec 2026 16:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61666": {
+      "title": "[프로필] 국세청 2026년 12월 28일자 서기관 승진자",
+      "summary": "근무 △ 국세청 직속국 인사 기획과 (현) [ 정성훈 서기관 ] △ 76 년생 △ 세무대학 △ 세대14기 △ 부산청 조사1-2 근무 △ 국세청 직속국 운영지원과 (현) [ 표삼미 서기관 ] △ 71 년생 △ 세무대학 △ 세대11기 △ 국세청 ...",
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61666",
+      "date": "Mon, 21 Dec 2026 16:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.taxtimes.co.kr/news/article.html?no=278358": {
+      "title": "국세청 , 하반기 41명 서기관 승진 인사 …본청 27명",
+      "summary": "여성공무원 증가 등 인력구조 변화에 발맞춰 우수한 여성 인력을 적극 발탁하는 국세청 의 인사 기조가 반영된 것으로 풀이된다. 특히, 역량 있는 7·9급 공채 인력이 조기에 발탁하는 등 임용구분별 균형 있는 관리자...",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278358",
+      "date": "Mon, 21 Dec 2026 16:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.intn.co.kr/news/articleView.html?idxno=3001146": {
+      "title": "국세청 , 서기관 41명 승진…성과·역량 중심 우수인재 발탁",
+      "summary": "김지윤 ▲ 국세청 인사 기획과 이준영 ▲ 국세청 운영지원과 정성훈 ▲ 서울지방국세청 부가가치세과 표삼미 ▲ 서울지방국세청 조사1국 조사1과 황지원 ▲ 서울지방국세청 조사2국 조사관리과 김태욱...",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001146",
+      "date": "Mon, 21 Dec 2026 16:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.taxtimes.co.kr/news/article.html?no=278354": {
+      "title": "[ 인사 ] 국세청 서기관 승진(41명)",
+      "summary": "김지윤 ▲ 국세청 인사 기획과 이준영 ▲ 국세청 운영지원과 정성훈 ▲ 서울지방국세청 부가가치세과 표삼미 ▲ 서울지방국세청 조사1국 조사1과 황지원 ▲ 서울지방국세청 조사2국 조사관리과 김태욱 ▲ 서울지방국세청...",
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278354",
+      "date": "Mon, 21 Dec 2026 16:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61663": {
+      "title": "[ 인사 ] 국세청 , 올 하반기 서기관 승진 인사 단행(41명)…본청 66% 배출",
+      "summary": "김지윤 ▲ 국세청 인사 기획과 이준영 ▲ 국세청 운영지원과 정성훈 ▲ 서울지방국세청 부가가치세과 표삼미 ▲ 서울지방국세청 조사1국 조사1과 황지원 ▲ 서울지방국세청 조사2국 조사관리과 김태욱...",
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61663",
+      "date": "Mon, 21 Dec 2026 16:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026122116430415662": {
+      "title": "군위군의회, 대구경북 신공항 조기 착공 촉구 결의문 채택",
+      "summary": "배후 산업단지 조성과 광역 교통망 확충을 위한 국가 차원의 적극적인 지원을 촉구했다. 군위군의회는 앞으로도 특별위원회를 중심으로 군민의 목소리를 적극 대변하고, 대구경북 신공항 건설과 군부대 이전 사업이 차질...",
+      "url": "https://www.imaeil.com/page/view/2026122116430415662",
+      "date": "Mon, 21 Dec 2026 16:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.topdaily.kr/articles/113569": {
+      "title": "[흔들리는 대동 ] 회사채·CP·CB까지…복잡해진 채권자 셈법",
+      "summary": "총차입금 1조660억원·단기 비중 80%…무보증사채·CP 등 신용등급 모두 'D' 제주 대동 회생 신청에 우발부담 부각…인가 전 M&A 통한 변제 재원 확보 주목 국내 1위 농기계 업체인 대동 이 기업회생절차를 신청하면서...",
+      "url": "https://www.topdaily.kr/articles/113569",
+      "date": "Mon, 21 Dec 2026 16:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://daily.hankooki.com/news/articleView.html?idxno=1437651": {
+      "title": "3.4조 장미아파트 재건축 수주전 개막…현대·롯데· 포스코 등 관심",
+      "summary": "현장설명회에 현대건설, 롯데건설, 포스코 이앤씨 등 대형건설사들이 모습을 드러내면서 향후 경쟁 입찰이... 그 결과 △현대건설 △롯데건설 △ 포스코 이앤씨 △제일건설 등 4개 건설사가 참여했다. 이 사업은 기존...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437651",
+      "date": "Mon, 21 Dec 2026 16:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsway.co.kr/news/view?ud=2026122116105675800": {
+      "title": "한수원, '위기관리 매뉴얼 경진대회' 대통령상...디지털 재난 대응 역량...",
+      "summary": "한국수력원자력 은 지난 15일 행정안전부가 주관한 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다고 21일 밝혔다. 이번 경진대회에는 1차 예선 심사를 통과한 12개 지방자치단체와...",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026122116105675800",
+      "date": "Mon, 21 Dec 2026 16:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE95TmRkU2FScE9OZTBmN1Z6MnMyLWVRbV93MzdzcEp5Vy00S1hINVg2alc0RG5nVGFVYmxUOXEyR2VyTF9sS0hLbHZ2T3BfaGpMNUtEU25Hd21yQ0I5anFkaThqVlNIS2d4Qm1HUG5aMA?oc=5": {
+      "title": "국세청, 2조 8천억 원 규모 역외탈세 혐의자 46명 세무조사 착수 - 여성종합뉴스",
+      "summary": "국세청, 2조 8천억 원 규모 역외탈세 혐의자 46명 세무조사 착수 여성종합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95TmRkU2FScE9OZTBmN1Z6MnMyLWVRbV93MzdzcEp5Vy00S1hINVg2alc0RG5nVGFVYmxUOXEyR2VyTF9sS0hLbHZ2T3BfaGpMNUtEU25Hd21yQ0I5anFkaThqVlNIS2d4Qm1HUG5aMA?oc=5",
+      "date": "Mon, 21 Dec 2026 07:43:49 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rdy00UWVhZ25QN3MtN0I4NXdUWnU4M0k3Nm8wc2w2aTFIWS1fMHItVlZkWndPUGNkWlRjZUVtTDVzWEUwTF81d3VKc2xETzFCY3ZfREREOWJrdGV4S19jQ0l4bXdVeVdLNnQ4?oc=5": {
+      "title": "대구테크노폴리스, 1997억 규모 국가로봇테스트필드 구축 본격화 - 웹플러스뉴스",
+      "summary": "대구테크노폴리스, 1997억 규모 국가로봇테스트필드 구축 본격화 웹플러스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rdy00UWVhZ25QN3MtN0I4NXdUWnU4M0k3Nm8wc2w2aTFIWS1fMHItVlZkWndPUGNkWlRjZUVtTDVzWEUwTF81d3VKc2xETzFCY3ZfREREOWJrdGV4S19jQ0l4bXdVeVdLNnQ4?oc=5",
+      "date": "Mon, 21 Dec 2026 07:19:22 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oelRJeE55MDZaU0c3Q2Z6RWo2Ung3eUllcG5ZY2FGUHVPRmcwNTZWeWlhN2hwWlkwSWsxQlZ4ZERtQnItQ0RR?oc=5": {
+      "title": "부지 조성부터 로봇 실증·인증까지 대구테크노폴리스 미래 첨단산업 거점으로 도약 - 코리아투데이뉴스",
+      "summary": "부지 조성부터 로봇 실증·인증까지 대구테크노폴리스 미래 첨단산업 거점으로 도약 코리아투데이뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oelRJeE55MDZaU0c3Q2Z6RWo2Ung3eUllcG5ZY2FGUHVPRmcwNTZWeWlhN2hwWlkwSWsxQlZ4ZERtQnItQ0RR?oc=5",
+      "date": "Mon, 21 Dec 2026 07:19:08 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ub1JfUDBYZlNtb19SYlQwTzVQeWtVUENhdGNOT2VnWkxlVllhSVpoZnlpTXg1b0tiZU9CT0JCY2VWYU5WVHlBQ0gzbDlydmF4SG1PNmc2SFhNaUVaSG84N1ZpVnppSGtIZGFnYlRYRUZSR2xp?oc=5": {
+      "title": "안동시, ‘2026 경상북도 투자유치대상’ 수상 - 대한경제",
+      "summary": "안동시, ‘2026 경상북도 투자유치대상’ 수상 대한경제",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ub1JfUDBYZlNtb19SYlQwTzVQeWtVUENhdGNOT2VnWkxlVllhSVpoZnlpTXg1b0tiZU9CT0JCY2VWYU5WVHlBQ0gzbDlydmF4SG1PNmc2SFhNaUVaSG84N1ZpVnppSGtIZGFnYlRYRUZSR2xp?oc=5",
+      "date": "Mon, 21 Dec 2026 07:06:10 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4015,46 +4284,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-21",
   "sent_articles": [
-    {
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=581270&class=7&grp=",
-      "title": "국세청 , 내달 15일 6급 이하 전보… 체납관리팀 직원 우대",
-      "date": "Mon, 07 Dec 2026 16:47:00 +0900"
-    },
-    {
-      "url": "https://www.taxtimes.co.kr/news/article.html?no=278139",
-      "title": "국세청 , 12월 중 40명 내외 서기관 승진 인사 단행",
-      "date": "Mon, 07 Dec 2026 16:28:00 +0900"
-    },
-    {
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=581268&class=7&grp=",
-      "title": "올해 안 넘긴다…이달 40명 내외 서기관 승진 [지금 국세청 은]",
-      "date": "Mon, 07 Dec 2026 16:18:00 +0900"
-    },
-    {
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612071634109323570d99e4c8_23",
-      "title": "[ 포스코 트리플 코어-7]에너지 사업 역량 고도화 위해 M&A·공동투자 병...",
-      "date": "Mon, 07 Dec 2026 16:54:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774011",
-      "title": "\"의대 신설부터 K-푸드 세계화까지\"… 경북 도, 민선 9기 공약 본격화",
-      "date": "Mon, 07 Dec 2026 16:36:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092303",
-      "title": "상주시, 포도 산지유통시설 준공…품질관리· 수출 경쟁력 강화",
-      "date": "Mon, 07 Dec 2026 16:16:00 +0900"
-    },
-    {
-      "url": "https://www.yna.co.kr/view/AKR20261207128100053?input=1195m",
-      "title": "포항 구룡포에 해녀문화 전승·복지 개선 위한 '해녀마당' 준공",
-      "date": "Mon, 07 Dec 2026 16:07:00 +0900"
-    },
-    {
-      "url": "https://www.viva100.com/article/20261207501007",
-      "title": "경북 청송군, 2027년 ‘도약의 해’로 6140억 원 투자",
-      "date": "Mon, 07 Dec 2026 16:06:00 +0900"
-    },
     {
       "url": "http://www.newstomato.com/ReadNews.aspx?no=1323255&inflow=N",
       "title": "대동 경영난의 구조…모빌리티 지분 매입·제주 대동 매각·차입금 만기...",
@@ -8429,6 +8658,56 @@
       "url": "https://www.kbmaeil.com/article/20261221500549",
       "title": "대구 테크노폴리스 국가로봇테스트필드 건축허가 신청…2027년 4월 착공 ...",
       "date": "Mon, 21 Dec 2026 15:16:00 +0900"
+    },
+    {
+      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324911",
+      "title": "[ 인사 ] 국세청",
+      "date": "Mon, 21 Dec 2026 17:00:00 +0900"
+    },
+    {
+      "url": "http://www.joseilbo.com/news/news_read.php?uid=582316&class=7&grp=",
+      "title": "'조사'와 '세대' 통했다 [ 국세청 서기관 승진 분석]",
+      "date": "Mon, 21 Dec 2026 16:52:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95TmRkU2FScE9OZTBmN1Z6MnMyLWVRbV93MzdzcEp5Vy00S1hINVg2alc0RG5nVGFVYmxUOXEyR2VyTF9sS0hLbHZ2T3BfaGpMNUtEU25Hd21yQ0I5anFkaThqVlNIS2d4Qm1HUG5aMA?oc=5",
+      "title": "국세청, 2조 8천억 원 규모 역외탈세 혐의자 46명 세무조사 착수 - 여성종합뉴스",
+      "date": "Mon, 21 Dec 2026 07:43:49 GMT"
+    },
+    {
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61666",
+      "title": "[프로필] 국세청 2026년 12월 28일자 서기관 승진자",
+      "date": "Mon, 21 Dec 2026 16:40:00 +0900"
+    },
+    {
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278358",
+      "title": "국세청 , 하반기 41명 서기관 승진 인사 …본청 27명",
+      "date": "Mon, 21 Dec 2026 16:32:00 +0900"
+    },
+    {
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001146",
+      "title": "국세청 , 서기관 41명 승진…성과·역량 중심 우수인재 발탁",
+      "date": "Mon, 21 Dec 2026 16:18:00 +0900"
+    },
+    {
+      "url": "https://www.taxtimes.co.kr/news/article.html?no=278354",
+      "title": "[ 인사 ] 국세청 서기관 승진(41명)",
+      "date": "Mon, 21 Dec 2026 16:06:00 +0900"
+    },
+    {
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61663",
+      "title": "[ 인사 ] 국세청 , 올 하반기 서기관 승진 인사 단행(41명)…본청 66% 배출",
+      "date": "Mon, 21 Dec 2026 16:04:00 +0900"
+    },
+    {
+      "url": "https://www.topdaily.kr/articles/113569",
+      "title": "[흔들리는 대동 ] 회사채·CP·CB까지…복잡해진 채권자 셈법",
+      "date": "Mon, 21 Dec 2026 16:48:00 +0900"
+    },
+    {
+      "url": "https://www.seoul.co.kr/news/society/2026/12/21/20261221500231?wlog_tag3=naver",
+      "title": "[단독]악수하며 여직원 손바닥 긁은 노조간부… 경북 우정청 “성희롱 아...",
+      "date": "Mon, 21 Dec 2026 16:54:00 +0900"
     }
   ],
   "brief_articles": [
@@ -8471,7 +8750,7 @@
     "2026-12-18": 8,
     "2026-12-19": 2,
     "2026-12-20": 4,
-    "2026-12-21": 6
+    "2026-12-21": 7
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
