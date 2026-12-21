@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.taxtimes.co.kr/news/article.html?no=278050": "2026-12-07T10:09:39.569879+09:00",
-    "https://www.g-enews.com/view.php?ud=20261207095301589224debea800_1": "2026-12-07T10:09:39.569879+09:00",
-    "https://www.datanet.co.kr/news/articleView.html?idxno=300932": "2026-12-07T10:09:39.569879+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aODJwUW9XWjc4b21JWUM0V2VKRTh5NGFpcm91MGFCbXlZRUJFenQteTd5aFcyWnY1aS1HRlZzWmRZYzhNa0QxdnhpOFB2dENRZ3gwemYtT3IxZjJBUHlvbkwxekF5UQ?oc=5": "2026-12-07T10:09:39.569879+09:00",
     "https://www.seongjuro.co.kr/news/view.php?idx=61554": "2026-12-07T11:09:45.615496+09:00",
     "https://www.news2day.co.kr/article/20261207500088": "2026-12-07T11:09:45.615496+09:00",
     "http://www.newslock.co.kr/news/articleView.html?idxno=141887": "2026-12-07T11:09:45.615496+09:00",
@@ -864,13 +860,19 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VZFZrWjlQQ0hGdmFUR01HN3NQVFhhRjJsTU4tX1Q5cGVNNUlZSi16Um5mc0F5THBNRnFqNFJabUx3Wk1yYTlZNjZRYWFSLU5qZG1TMkJjcDYwZXNuNW5MNExMckVpS3BfWE1VNmlWS2xjU0dI?oc=5": "2026-12-21T10:09:20.178007+09:00",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nNzZ5N3hERlNGcnJMNnk2Q0NoNHJGVjBRVHc3dlZ3Z1lmTDg5emZsRzVGcmlBaUg4Yy15QkloSUtJS3dkVmR0b3RSS1QySTFkM0kwZA?oc=5": "2026-12-21T10:09:20.178007+09:00",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087775": "2026-12-21T10:09:20.178007+09:00",
-    "https://www.etoday.co.kr/news/view/2663226": "2026-12-21T10:09:20.178007+09:00"
+    "https://www.etoday.co.kr/news/view/2663226": "2026-12-21T10:09:20.178007+09:00",
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=94172": "2026-12-21T11:08:23.810709+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMVpVeEJ3eDM3TWZONjlGcUJ6RG9NSERscFh0dkgzMVhpdEQ5MDRZbGZtLTJub0hySE9YcDVVdGpESlhPMVJmYW9QS0x6d3hNQnRjQkt2Nlk?oc=5": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577031326729": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.newspim.com/news/view/20261221000313": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.sidae.com/article/2026122110132375147": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.todayenergy.kr/news/articleView.html?idxno=307284": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.imaeil.com/page/view/2026122110183217101": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284245": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516212": "2026-12-21T11:08:23.810709+09:00",
+    "https://www.ajunews.com/view/20261221100833483": "2026-12-21T11:08:23.810709+09:00"
   },
   "titles": {
-    "ca74e4602c3766e41cbd88020a0771a52ab65a78ce41a74de86a996a3617bd4c": "2026-12-07T10:09:39.569879+09:00",
-    "ccb59c014333fed9ea177d07fb8c2daddd240715570a0ee92df9818561eb3aba": "2026-12-07T10:09:39.569879+09:00",
-    "3ec1e668522bc3c500576c6f82c2c12d68e74347d6f93a5842b81dacb27c3379": "2026-12-07T10:09:39.569879+09:00",
-    "3ef62b2300ffba1610fdaf014a7d48876219f1164562b21a0932da82bd27c04e": "2026-12-07T10:09:39.569879+09:00",
     "eaa998122406ad5a593971721c8d0c4358fa76a0f8278174ef1d10da4813b6a4": "2026-12-07T11:09:45.615496+09:00",
     "536261cc68c83d4282c899c2e58d99c259fa6b36850aa0a96597ee8bdae2495a": "2026-12-07T11:09:45.615496+09:00",
     "5ae856888089d1f47aba433e0387869c21ba8e1e53814dee102c025aaa59e0ce": "2026-12-07T11:09:45.615496+09:00",
@@ -1731,9 +1733,33 @@
     "dde9102ecf609b4ffe024fddbfd2468819a1bc2d559e99b67f1ba878aa92b836": "2026-12-21T10:09:20.178007+09:00",
     "94d6f87da7b8ce51dfa5fa6a06cfcf12e19657ae8f8e4a56083f6b8d2e25539d": "2026-12-21T10:09:20.178007+09:00",
     "8b24c987b06a8736c1fef4078caeb6b084b5cf81b54185d2c6b36c07a69e2e25": "2026-12-21T10:09:20.178007+09:00",
-    "604d29bd713ad73d2bb9847f2dfd72cc066453bc488f3c7266d55b29af063843": "2026-12-21T10:09:20.178007+09:00"
+    "604d29bd713ad73d2bb9847f2dfd72cc066453bc488f3c7266d55b29af063843": "2026-12-21T10:09:20.178007+09:00",
+    "86d2b38f5ee7b887e85418261da46ed6ba8b79046146832931d58022697188f4": "2026-12-21T11:08:23.810709+09:00",
+    "74b41851ef65a10744bdc575bc3c82a2bb531cfae4a715bd6ad8745f24dca4af": "2026-12-21T11:08:23.810709+09:00",
+    "0d6aaa8d14b12a4630822f3a2af78e098770ea8fc0d7cbbcb0330f9ef82fa8ff": "2026-12-21T11:08:23.810709+09:00",
+    "ba870b2c8ddbae7b1509b2e417247295c37794f3b0c93c59daaf75189ca26abc": "2026-12-21T11:08:23.810709+09:00",
+    "433f491a0a16acfbdb2e1fd71591814ff0e9310e8de4787c27e76cec077c252d": "2026-12-21T11:08:23.810709+09:00",
+    "c965de7a0ad0b3484a3b0fec853f64ca0330d18df9d33587718fba7145a7912e": "2026-12-21T11:08:23.810709+09:00",
+    "7c17ccb3f43da5580e25d80df592b7e1a12597096943096424ee4f8b0ee114f5": "2026-12-21T11:08:23.810709+09:00",
+    "213d759f75b0267bcb4fe55ed9b3945d2d7cd8e5a87c252f0423f8dbd32a4ea8": "2026-12-21T11:08:23.810709+09:00",
+    "42ed15ef7af138ccbc4a7374a6d0056daa9d5d247cc98438bd7b213697cbf1ec": "2026-12-21T11:08:23.810709+09:00",
+    "e85247031e4c37e6566ae89718b8088bf0620e0dad5be9c1cb388cdfb669e078": "2026-12-21T11:08:23.810709+09:00"
   },
-  "pending": {},
+  "pending": {
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUkI2Z20yOFFRY3hnWGdnTVp3WkQxb21yb2dXRnNQQmlldGJyM1pKSlktU2FZdUFYM0txVkFJVllvX3JDNTVzdzJtZmw5UDI0TUtrRXNzU21GQkhkTVE?oc=5": {
+      "title": "대구·경북 기업, 지난해 매출·수익성 동반 하락 - sidae.com",
+      "summary": "대구·경북 기업, 지난해 매출·수익성 동반 하락 sidae.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUkI2Z20yOFFRY3hnWGdnTVp3WkQxb21yb2dXRnNQQmlldGJyM1pKSlktU2FZdUFYM0txVkFJVllvX3JDNTVzdzJtZmw5UDI0TUtrRXNzU21GQkhkTVE?oc=5",
+      "date": "Mon, 21 Dec 2026 01:07:17 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    }
+  },
   "ai": {
     "2026-12-14": 16,
     "2026-12-15": 16,
@@ -1742,49 +1768,10 @@
     "2026-12-18": 10,
     "2026-12-19": 2,
     "2026-12-20": 5,
-    "2026-12-21": 2
+    "2026-12-21": 3
   },
   "cursor": 0,
   "archive": {
-    "https://www.bzeronews.com/news/articleView.html?idxno=826966": {
-      "title": "경북 투자유치 12조9656억 '실제 투자'로 이어진 성과 …자화전자㈜ 대...",
-      "summary": "경북 도가 올해 12조9656억원의 투자유치 실적을 기록했다. 투자협약 체결에 머물지 않고 공장 착공과 준공... 삼성에스디에스는 구미 삼성전자 1사업장 부지에 60MW급 AI 인프라센터를 건립 하기로 하고 지난 1월 투자협약을...",
-      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826966",
-      "date": "Sat, 19 Dec 2026 10:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5": {
-      "title": "영천시, 경북 투자유치대상 2개 부문 수상 - 인터넷조은뉴스",
-      "summary": "영천시, 경북 투자유치대상 2개 부문 수상 인터넷조은뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5",
-      "date": "Sat, 19 Dec 2026 01:45:50 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5": {
-      "title": "경북 투자유치 12조9656억 ‘실제 투자’로 이어진 성과 …자화전자㈜ 대상 - 공뉴스",
-      "summary": "경북 투자유치 12조9656억 ‘실제 투자’로 이어진 성과 …자화전자㈜ 대상 공뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5",
-      "date": "Sat, 19 Dec 2026 01:52:45 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://kpenews.com/View.aspx?No=4366239": {
       "title": "대동 , 영업이익 급감·모빌리티 지분 부담 겹쳐..회생절차 신청",
       "summary": "한국정경신문 정아람 기­자 ottokaeee@gmail.com [한국정경신문=정아람 기자] 수익성 악화와 단기 차입금 부담이 겹치며 국내 1위 농기계 업체 대동 이 회생절차를 신청했다.​자회사 대동 모빌리티의 지분 매입 비용과...",
@@ -3112,6 +3099,175 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577031326729": {
+      "title": "[중대재해 사각지대] 매달 안전대책 논의한 일성건설, 노동자 추락 사에...",
+      "summary": "정확한 사고 경위와 산업안전보건법 및 중대재해처벌법(중처법) 위반 여부에 대한 조사에 착수했다. 앞서 일성건설은 지난 2022년 7월에도 경북 포항 아파트 신축현장에서 타워크레인 인상 작업 중 근로자 3명이 추락 해...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577031326729",
+      "date": "Mon, 21 Dec 2026 10:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "산재·사업장 사고",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.sidae.com/article/2026122110132375147": {
+      "title": "안동시, 2026 경북 도 투자 유치대상 '대상' 수상",
+      "summary": "안동시가 지난 18일 경북 도청 다목적홀에서 열린 '2026 경상북도 투자 유치대상' 시상식에서 대상을... 규모의 투자협약 을 체결한 성과를 인정받았다. 시는 기존 제조업 중심의 투자 유치 분야를 호텔·리조트 등 관광...",
+      "url": "https://www.sidae.com/article/2026122110132375147",
+      "date": "Mon, 21 Dec 2026 10:37:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026122110183217101": {
+      "title": "대구 경북 기업 매출·수익성 동반 악화… 대구 매출 3년 연속 감소",
+      "summary": "7%p 낮아 상대적으로 양호한 수준을 보였다. 이번 조사는 국세청 법인세 신고자료를 바탕으로 대구 경북에 본사를 둔 비금융 영리법인기업 6만7천825곳을 대상으로 이뤄졌다.",
+      "url": "https://www.imaeil.com/page/view/2026122110183217101",
+      "date": "Mon, 21 Dec 2026 10:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=94172": {
+      "title": "한수원, 정보시스템 재난 대응 역량 인정…위기관리 매뉴얼 대통령상 수...",
+      "summary": "한국수력원자력 이 지난 15일 정부세종청사에서 진행된 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다. 사진=한수원 제공 한국수력원자력 (한수원)이 정보시스템 장애와...",
+      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94172",
+      "date": "Mon, 21 Dec 2026 10:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newspim.com/news/view/20261221000313": {
+      "title": "한수원, 위기관리 경진대회 대통령상…디지털 재난 대응 역량 인정",
+      "summary": "한국수력원자력 (사장 김회천)이 정보시스템 마비 등 디지털 재난에 대비한 위기관리 매뉴얼의 우수성과 현장 대응 역량을 인정받아 대통령상을 수상했다. 한수원은 지난 15일 행정안전부가 주관한 '2026년 위기관리...",
+      "url": "https://www.newspim.com/news/view/20261221000313",
+      "date": "Mon, 21 Dec 2026 10:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.todayenergy.kr/news/articleView.html?idxno=307284": {
+      "title": "한수원 '위기관리 매뉴얼 경진대회' 대통령상 수상",
+      "summary": "한국수력원자력 (사장 김회천, 이하 한수원)이 지난 15일 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다. 이번 경진대회에는 1차 예선심사를 통과한 12개 지자체 및...",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307284",
+      "date": "Mon, 21 Dec 2026 10:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284245": {
+      "title": "한수원, 정보시스템 위기관리 역량 인정받아 '대통령상' 수상",
+      "summary": "한국수력원자력 이 국가 핵심 기반시설을 위협하는 디지털 재난 대응 역량을 인정받아 정부로부터 최고 수준의 평가를 받았다. 정보시스템 마비가 사회 기능을 마비시키는 '디지털 블랙아웃' 우려가 커지는 가운데 거둔...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284245",
+      "date": "Mon, 21 Dec 2026 10:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516212": {
+      "title": "한수원, 정보시스템 위기관리 역량 인정…대통령상 수상",
+      "summary": "한국수력원자력 (한수원) 관계자가 지난 15일 정부세종청사에서 진행된 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에 참석, 최우수상인 대통령상을 수상한 뒤 기념촬영하고 있다. 한수원....",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516212",
+      "date": "Mon, 21 Dec 2026 10:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.ajunews.com/view/20261221100833483": {
+      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…디지털 재난 대응 역량 인...",
+      "summary": "[사진= 한국수력원자력 ] 한국수력원자력 이 정보시스템 재난에 대비한 위기관리 역량을 인정받아 대통령상을 수상했다. 한수원은 지난 15일 행정안전부가 주관한 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서...",
+      "url": "https://www.ajunews.com/view/20261221100833483",
+      "date": "Mon, 21 Dec 2026 10:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dailian.co.kr/news/view/1729750/?sc=Naver": {
+      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상",
+      "summary": "한국수력원자력 이 정보시스템 재난 대비 매뉴얼의 우수성과와 현장 대응 역량을 인정받았다. 한수원은 지난 15일 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다고 21일...",
+      "url": "https://www.dailian.co.kr/news/view/1729750/?sc=Naver",
+      "date": "Mon, 21 Dec 2026 10:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUkI2Z20yOFFRY3hnWGdnTVp3WkQxb21yb2dXRnNQQmlldGJyM1pKSlktU2FZdUFYM0txVkFJVllvX3JDNTVzdzJtZmw5UDI0TUtrRXNzU21GQkhkTVE?oc=5": {
+      "title": "대구·경북 기업, 지난해 매출·수익성 동반 하락 - sidae.com",
+      "summary": "대구·경북 기업, 지난해 매출·수익성 동반 하락 sidae.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUkI2Z20yOFFRY3hnWGdnTVp3WkQxb21yb2dXRnNQQmlldGJyM1pKSlktU2FZdUFYM0txVkFJVllvX3JDNTVzdzJtZmw5UDI0TUtrRXNzU21GQkhkTVE?oc=5",
+      "date": "Mon, 21 Dec 2026 01:07:17 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMVpVeEJ3eDM3TWZONjlGcUJ6RG9NSERscFh0dkgzMVhpdEQ5MDRZbGZtLTJub0hySE9YcDVVdGpESlhPMVJmYW9QS0x6d3hNQnRjQkt2Nlk?oc=5": {
+      "title": "안동시, 4개 기업서 4539억 투자 유치…경북 투자유치대상 '대상' - 경북신문",
+      "summary": "안동시, 4개 기업서 4539억 투자 유치…경북 투자유치대상 '대상' 경북신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMVpVeEJ3eDM3TWZONjlGcUJ6RG9NSERscFh0dkgzMVhpdEQ5MDRZbGZtLTJub0hySE9YcDVVdGpESlhPMVJmYW9QS0x6d3hNQnRjQkt2Nlk?oc=5",
+      "date": "Mon, 21 Dec 2026 01:52:32 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBvZ1VXN1BEQTItbW5mUl9INS1lM1IzeUl2YmMzbFJQWEQweXktc2dhdUx5UzQycGFrUm40RWx1RkwyR3ozSzRQUGxGSFdVaUJySk9FcHA5MTVVMlBZM2ppU1RabUdWSTNabTdPQWdzb0JrQQ?oc=5": {
+      "title": "안동시, 2026 경상북도 투자유치대상 대상 수상 - 웹이코노미",
+      "summary": "안동시, 2026 경상북도 투자유치대상 대상 수상 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvZ1VXN1BEQTItbW5mUl9INS1lM1IzeUl2YmMzbFJQWEQweXktc2dhdUx5UzQycGFrUm40RWx1RkwyR3ozSzRQUGxGSFdVaUJySk9FcHA5MTVVMlBZM2ppU1RabUdWSTNabTdPQWdzb0JrQQ?oc=5",
+      "date": "Mon, 21 Dec 2026 01:48:51 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3133,36 +3289,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-21",
   "sent_articles": [
-    {
-      "url": "https://www.seongjuro.co.kr/news/view.php?idx=61554",
-      "title": "성주군 선남면 플라스틱 공장 화재 … 6천870여만원 피해",
-      "date": "Mon, 07 Dec 2026 10:04:00 +0900"
-    },
-    {
-      "url": "https://www.news2day.co.kr/article/20261207500088",
-      "title": "[N2 심층①] 에코프로의 성장 이면에 드러난 환경·안전 논란...포항시 ...",
-      "date": "Mon, 07 Dec 2026 10:26:00 +0900"
-    },
-    {
-      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141887",
-      "title": "이수 그룹, 2027년 정기 임원인사...계열사 대표 2명 선임",
-      "date": "Mon, 07 Dec 2026 10:26:00 +0900"
-    },
-    {
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612070720496110153",
-      "title": "[경북 브리핑 모음(12월 7일)] 경북도, 농산물 가공경영체 육성 논의…현...",
-      "date": "Mon, 07 Dec 2026 10:22:00 +0900"
-    },
-    {
-      "url": "https://www.joongang.co.kr/article/25485194",
-      "title": "이수 그룹, 주요계열사 대표이사 선임…정기 임원인사 단행",
-      "date": "Mon, 07 Dec 2026 10:13:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091993",
-      "title": "구미 보백씨엔에스, 창업 14년 만에 연매출 1000억 원 돌파 전망",
-      "date": "Mon, 07 Dec 2026 10:46:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43NWVUQktwZm9PQnJhRnlHampzYnpULW1iY0dKTjZsWWpKaE84Uzh0c3EwbXF1bVMxdnVybTVzY3BXUWlpRm5mc1VHRURRUWJTVmR5cTZsSlNNT1V6dzgwSlg3UjRPdw?oc=5",
       "title": "문경시, 부진지표 집중 점검 및 부서 간 협업 강화로 평가 실적 제고 - 데일리대구경북뉴스",
@@ -7437,6 +7563,56 @@
       "url": "https://www.etoday.co.kr/news/view/2663226",
       "title": "안동시, 4539억원 투자협약 … 경북 투자 유치대상 수상",
       "date": "Mon, 21 Dec 2026 09:04:00 +0900"
+    },
+    {
+      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94172",
+      "title": "한수원, 정보시스템 재난 대응 역량 인정…위기관리 매뉴얼 대통령상 수...",
+      "date": "Mon, 21 Dec 2026 10:58:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMVpVeEJ3eDM3TWZONjlGcUJ6RG9NSERscFh0dkgzMVhpdEQ5MDRZbGZtLTJub0hySE9YcDVVdGpESlhPMVJmYW9QS0x6d3hNQnRjQkt2Nlk?oc=5",
+      "title": "안동시, 4개 기업서 4539억 투자 유치…경북 투자유치대상 '대상' - 경북신문",
+      "date": "Mon, 21 Dec 2026 01:52:32 GMT"
+    },
+    {
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577031326729",
+      "title": "[중대재해 사각지대] 매달 안전대책 논의한 일성건설, 노동자 추락 사에...",
+      "date": "Mon, 21 Dec 2026 10:46:00 +0900"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261221000313",
+      "title": "한수원, 위기관리 경진대회 대통령상…디지털 재난 대응 역량 인정",
+      "date": "Mon, 21 Dec 2026 10:40:00 +0900"
+    },
+    {
+      "url": "https://www.sidae.com/article/2026122110132375147",
+      "title": "안동시, 2026 경북 도 투자 유치대상 '대상' 수상",
+      "date": "Mon, 21 Dec 2026 10:37:00 +0900"
+    },
+    {
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307284",
+      "title": "한수원 '위기관리 매뉴얼 경진대회' 대통령상 수상",
+      "date": "Mon, 21 Dec 2026 10:22:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026122110183217101",
+      "title": "대구 경북 기업 매출·수익성 동반 악화… 대구 매출 3년 연속 감소",
+      "date": "Mon, 21 Dec 2026 10:20:00 +0900"
+    },
+    {
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284245",
+      "title": "한수원, 정보시스템 위기관리 역량 인정받아 '대통령상' 수상",
+      "date": "Mon, 21 Dec 2026 10:18:00 +0900"
+    },
+    {
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516212",
+      "title": "한수원, 정보시스템 위기관리 역량 인정…대통령상 수상",
+      "date": "Mon, 21 Dec 2026 10:18:00 +0900"
+    },
+    {
+      "url": "https://www.ajunews.com/view/20261221100833483",
+      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…디지털 재난 대응 역량 인...",
+      "date": "Mon, 21 Dec 2026 10:16:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7479,7 +7655,7 @@
     "2026-12-18": 8,
     "2026-12-19": 2,
     "2026-12-20": 4,
-    "2026-12-21": 2
+    "2026-12-21": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
