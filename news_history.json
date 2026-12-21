@@ -1,11 +1,5 @@
 {
   "sent": {
-    "http://www.newstomato.com/ReadNews.aspx?no=1323255&inflow=N": "2026-12-07T18:08:38.896346+09:00",
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002756": "2026-12-07T18:08:38.896346+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2028056": "2026-12-07T18:08:38.896346+09:00",
-    "https://www.ppss.kr/news/articleView.html?idxno=325198": "2026-12-07T18:08:38.896346+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093377": "2026-12-07T18:08:38.896346+09:00",
-    "https://www.fnnews.com/news/202612071657528813": "2026-12-07T18:08:38.896346+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429": "2026-12-07T19:09:09.219923+09:00",
     "https://www.fnnews.com/news/202612071826305141": "2026-12-07T19:09:09.219923+09:00",
     "https://www.hankyung.com/article/2026120750221": "2026-12-07T19:09:09.219923+09:00",
@@ -894,15 +888,18 @@
     "https://www.taxtimes.co.kr/news/article.html?no=278356": "2026-12-21T18:09:59.343675+09:00",
     "https://www.sisajournal-e.com/news/articleView.html?idxno=425922": "2026-12-21T18:09:59.343675+09:00",
     "https://www.busan.com/view/busan/view.php?code=2026122117072912030": "2026-12-21T18:09:59.343675+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095174": "2026-12-21T18:09:59.343675+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095174": "2026-12-21T18:09:59.343675+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZUNlQlJDNG9wM1pWRGtBTXBYWjA5djNIaTB0eGJVZ1Z4aVFyVUJfQmhibDFWZXB3Wl82cS1JLTNUQW1BOFdkV3dqeElBZkhndXR2QjZoV3FhZw?oc=5": "2026-12-21T19:08:06.515733+09:00",
+    "https://www.tfmedia.co.kr/news/article.html?no=209949": "2026-12-21T19:08:06.515733+09:00",
+    "https://www.hankyung.com/article/2026122137541": "2026-12-21T19:08:06.515733+09:00",
+    "https://www.tfmedia.co.kr/news/article.html?no=209937": "2026-12-21T19:08:06.515733+09:00",
+    "https://www.ppss.kr/news/articleView.html?idxno=327913": "2026-12-21T19:08:06.515733+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=03683446645680816&mediaCodeNo=257": "2026-12-21T19:08:06.515733+09:00",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210745056960083": "2026-12-21T19:08:06.515733+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT0d4M2xrQ0l4LTRGZkROVWtHellDbjVuT0EwUllxZFpjZGh3RV9WT3N3YmROOERtOGxrRWNnZmxVejVUQ05RWXdCb0VaeDdfLVRXWU9TX1g?oc=5": "2026-12-21T19:08:06.515733+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5": "2026-12-21T19:08:06.515733+09:00"
   },
   "titles": {
-    "faac8ccd0ad9854b9dc9b14845ef2376ddecbcd4b88e2ef2c653137a962fb738": "2026-12-07T18:08:38.896346+09:00",
-    "d37cdb9df9cb6bbdec515c45999e812e34b57ad4cbdcdb996ed1fbbf1c873170": "2026-12-07T18:08:38.896346+09:00",
-    "2bdf2fc40e21e503f72e48c53c945ef8527820b3f83c588e1cdedb26c55106ce": "2026-12-07T18:08:38.896346+09:00",
-    "9e6c94629a8fd09516b765b972cc6d929e85c000b07a770d750d68e21c6fd250": "2026-12-07T18:08:38.896346+09:00",
-    "b32ea7496fcd00e930d1b28fff1b4924a13492865d842d4f702d3937121991a2": "2026-12-07T18:08:38.896346+09:00",
-    "c10b31f91b260bfcb916526ca67ed40bed527125a6fca5e69095e6f708436a4c": "2026-12-07T18:08:38.896346+09:00",
     "50a650b5d76675803582aea93b22448f366c25856d8bb37c9451e59da917c446": "2026-12-07T19:09:09.219923+09:00",
     "d1d327f0f7c898a815b4f014e6c1ba548555f7358e849b5b90f4f4d1779565a6": "2026-12-07T19:09:09.219923+09:00",
     "8b418ddac9472890325fa8c0ed8bff166d5eaa10272e008eab55f34dac5184b6": "2026-12-07T19:09:09.219923+09:00",
@@ -1791,88 +1788,18 @@
     "6107769528c983f3da24898e97197c09d6795fd8e692624cca4f4c6620f77f0b": "2026-12-21T18:09:59.343675+09:00",
     "b462ce8cdff6f2594957309a78026962a26481627e949a30921fce3443b51ed9": "2026-12-21T18:09:59.343675+09:00",
     "d943a907588bf8fea34ff343c845448da73c3329c0787adcdb3887ee8bc8fd79": "2026-12-21T18:09:59.343675+09:00",
-    "81ce5814d7f3d1734e9641f8b21e83e65441e465322f55c1fdb76b2310eb2626": "2026-12-21T18:09:59.343675+09:00"
+    "81ce5814d7f3d1734e9641f8b21e83e65441e465322f55c1fdb76b2310eb2626": "2026-12-21T18:09:59.343675+09:00",
+    "54233faa7fe5a590f6436a962e8f21f17fbb21fec525666b519242795d20cb0b": "2026-12-21T19:08:06.515733+09:00",
+    "db9d0b077fc72b3f200be8c764328a6084f20bbc8fc6d31ea520284e3db35ddb": "2026-12-21T19:08:06.515733+09:00",
+    "609067699eff3a655d9f9a6901a995b4677e7dfe242f6263cb5af9d1347ced7a": "2026-12-21T19:08:06.515733+09:00",
+    "be9c0dd0a181c21ca44638c4b4b80c1d9f071f68231792be1b93636a2f0d95bb": "2026-12-21T19:08:06.515733+09:00",
+    "315a21bad0ef2294fe38e86640ed9ce8a581b4ed05815cc73877e6c721981a42": "2026-12-21T19:08:06.515733+09:00",
+    "5ab1834abdda4dcd7650870f1c1439007f2749f3ab59e607690d163cb2e44e4f": "2026-12-21T19:08:06.515733+09:00",
+    "4eb9ef98aae665ebaa915a8803f4980686f9dce17b205d15ffbcae2cdef728a8": "2026-12-21T19:08:06.515733+09:00",
+    "93089d4b2550b42f4b670fae255d967be215fd0b5bc24e42c8ccad147cd6b8d3": "2026-12-21T19:08:06.515733+09:00",
+    "8d342807efd5fd5cd14da0362ea7f82e63d6d33220dc29edf3c33cf70a9e96b8": "2026-12-21T19:08:06.515733+09:00"
   },
-  "pending": {
-    "http://www.newsprime.co.kr/news/article.html?no=760140": {
-      "title": "대구경북 경제자유구역청, 대구 테크노폴리스 미래 첨단 산업 거점 조성에...",
-      "summary": "첨단 산업 의 핵심 공간으로 탈바꿈하고 있다. 산업단지 조성사업이 마무리 단계에 접어든 가운데 로봇... 아우르는 산업 기반을 확보하게 될지 주목된다. 대구경북 경제자유구역청(청장 정해용)은 대구 테크노폴리스...",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=760140",
-      "date": "Mon, 21 Dec 2026 17:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.hankyung.com/article/2026122135671": {
-      "title": "대동 자회사 대동 기어도 법정관리 위기",
-      "summary": "국내 1위 농기계 기업 대동 이 법정관리(기업회생절차)를 신청한 여파가 코스닥 상장 자회사 대동 기어 대동 금속 등으로 몰아치고 있다. 투자은행(IB)업계에선 대동 기어와 같이 모회사인 대동 의 보증을 받아 채권을...",
-      "url": "https://www.hankyung.com/article/2026122135671",
-      "date": "Mon, 21 Dec 2026 17:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324846": {
-      "title": "영주시, 베트남 시장 공략으로 영주사과 수출 확대",
-      "summary": "영주농산물유통센터(APC)와 NH 무역 이 공동 주최한 이번 행사는 베트남 소비자들에게 영주사과의 품질... 등을 추진하며 농촌 인력난 해소와 지역 농특산물의 해외시장 진출 확대에 힘쓸 예정이다. [전국 매일신문 ] 엄창호기자",
-      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324846",
-      "date": "Mon, 21 Dec 2026 17:18:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 20
-    },
-    "https://www.dkilbo.com/news/articleView.html?idxno=565419": {
-      "title": "한국수력원자력 , 위기관리 매뉴얼 경진대회 대통령상 수상",
-      "summary": "한수원 제공 한국수력원자력 (이하 한수원)이 최근 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다. 이번 경진대회에는 1차 예선심사를 통과한 12개 지자체 및...",
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=565419",
-      "date": "Mon, 21 Dec 2026 17:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.joongangenews.com/news/articleView.html?idxno=572523": {
-      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상...디지털 재난 대응 ...",
-      "summary": "|중앙이코노미뉴스 송태원 기자|한수원이 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다.[사진=한수원] 한국수력원자력 이 정보시스템 재난에 대비한 위기관리 역량을...",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572523",
-      "date": "Mon, 21 Dec 2026 17:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095126": {
-      "title": "한수원, 전산망 마비 대비한 위기관리 매뉴얼로 대통령상",
-      "summary": "한국수력원자력 (이하 한수원)이 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최고 영예인 대통령상을 거머쥐었다. 국가 핵심 기반시설을 마비시키는 '디지털 블랙아웃' 위협이 커지는 가운데 실전형...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095126",
-      "date": "Mon, 21 Dec 2026 17:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    }
-  },
+  "pending": {},
   "ai": {
     "2026-12-14": 16,
     "2026-12-15": 16,
@@ -1885,19 +1812,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.polinews.co.kr/news/articleView.html?idxno=751222": {
-      "title": "의성군, 경북 투자 유치대상서 4년 연속 '대상'에 빛났다… 투자 유치 활...",
-      "summary": "실질적 투자 성과를 인정받았다. 의성군(군수 최유철)은 지난 18일 경북 도청에서 열린 '2026년 경상북도... 규모의 투자협약 을 이끌어냈다. 투자협약 에 따라 씨위드는 200억 원을 투자 하고 46명을, 오그래는 255억 원을...",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751222",
-      "date": "Sat, 19 Dec 2026 18:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.ppss.kr/news/articleView.html?idxno=327591": {
       "title": "대동, 회생절차 신청…농기계 산업 생태계·지역경제에 파장 우려",
       "summary": "수반하는 인수합병 (M&A) 가능성까지 열어두면서 농기계 산업과 지역경제에 미칠 파장에 관심이 쏠리고 있다.... ■ 40여년간 대구 제조업 이끌어…협력업체·고용·농업 현장까지 파장 우려 1947년 경남 진주에서 출범한...",
@@ -4488,6 +4402,123 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210745056960083": {
+      "title": "[경북 브리핑 모음(12월 21일)] 경북 글로컬대학 4곳, 350억 재투자…첨...",
+      "summary": "대구 한의대는 K-MEDI에 바이오·재활 의료와 피지컬 AI를 접목하고, 2027년 AI 임상연구센터를 신설해 전문인력... 81명, 화재 진압·구조·구급 업무 투입 경북도 소방본부가 24주간 교육훈련을 마친 신규 소방공무원 167명을...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210745056960083",
+      "date": "Mon, 21 Dec 2026 18:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.tfmedia.co.kr/news/article.html?no=209949": {
+      "title": "[프로필] 이준영 국세청 인사 기획과",
+      "summary": "▲1979년 ▲7급 공채 ▲전북대 ▲국세청 조사국 조사기획과 ▲국세청 감찰담당관실 행정사무관 ▲ 국세청 인사 기획과 인사1팀장 ▲ 국세청 인사 기획과 (2026.12.28.)",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209949",
+      "date": "Mon, 21 Dec 2026 18:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.hankyung.com/article/2026122137541": {
+      "title": "[ 인사 ] 통일부 ; 국세청 ; 엠디엠플러스 등",
+      "summary": "김지윤▷ 인사 기획과 이준영▷운영지원과 정성훈▷서울지방 국세청 부가가치세과 표삼미▷조사1국 조사1과 황지원▷조사2국 조사관리과 김태욱▷조사2국 조사2과 신용범▷조사3국 조사관리과 김대철▷조사4국 조사1과...",
+      "url": "https://www.hankyung.com/article/2026122137541",
+      "date": "Mon, 21 Dec 2026 18:21:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.tfmedia.co.kr/news/article.html?no=209937": {
+      "title": "국세청 , 서기관 41명 승진…본청에 승진 기회 집중된 배경은",
+      "summary": "행정직 40명·전산직 1명 승진…오는 28일자 발령 여성 8명·7·9급 공채 출신 10명…임용 경로별 균형 인사 국세청 이 올해 하반기 서기관(4급) 승진 인사 를 단행했다. 본청 근무 기피 현상에 대응해 본청 인력의 승진...",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209937",
+      "date": "Mon, 21 Dec 2026 18:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.ppss.kr/news/articleView.html?idxno=327913": {
+      "title": "[ 인사 ] 국세청 , 서기관·과학기술서기관 41명 승진",
+      "summary": "국세청 (청장 안덕수)이 서기관 40명과 과학기술서기관 1명 등 총 41명에 대한 승진 인사 를 단행했다. 21일 국세청 에 따르면 이번 승진 인사 는 오는 28일 자로 시행된다. 서기관 승진 대상자는 국세청 본청 26명...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327913",
+      "date": "Mon, 21 Dec 2026 18:03:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=03683446645680816&mediaCodeNo=257": {
+      "title": "대동 發 유동성 위기 계열사로 번져… 대동 기어 회사채 280억 미지급",
+      "summary": "국내 농기계 1위 기업 대동 의 회생절차 개시 신청으로 계열사들의 재무 건전성에도 비상등이 켜졌다. 모회사의 신용을 기반으로 자금을 조달해 온 대동 기어에서 회사채 미지급이 발생하는 등 그룹 전반으로 유동성...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03683446645680816&mediaCodeNo=257",
+      "date": "Mon, 21 Dec 2026 18:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5": {
+      "title": "Financial-Sector Exposure Tops 1 Trillion Won... Savings Banks' Exposure Equals 67% of Half-Year Net Profit [Daedong-Triggered Financial Shock] - 파이낸셜뉴스",
+      "summary": "Financial-Sector Exposure Tops 1 Trillion Won... Savings Banks' Exposure Equals 67% of Half-Year Net Profit [Daedong-Triggered Financial Shock] 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5",
+      "date": "Mon, 21 Dec 2026 09:23:06 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZUNlQlJDNG9wM1pWRGtBTXBYWjA5djNIaTB0eGJVZ1Z4aVFyVUJfQmhibDFWZXB3Wl82cS1JLTNUQW1BOFdkV3dqeElBZkhndXR2QjZoV3FhZw?oc=5": {
+      "title": "국세청, 유명 가수 ‘해외 황제사택’·역외 탈세 혐의자 등 46명 세무 조사 - 브릿지경제",
+      "summary": "국세청, 유명 가수 ‘해외 황제사택’·역외 탈세 혐의자 등 46명 세무 조사 브릿지경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZUNlQlJDNG9wM1pWRGtBTXBYWjA5djNIaTB0eGJVZ1Z4aVFyVUJfQmhibDFWZXB3Wl82cS1JLTNUQW1BOFdkV3dqeElBZkhndXR2QjZoV3FhZw?oc=5",
+      "date": "Mon, 21 Dec 2026 09:39:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT0d4M2xrQ0l4LTRGZkROVWtHellDbjVuT0EwUllxZFpjZGh3RV9WT3N3YmROOERtOGxrRWNnZmxVejVUQ05RWXdCb0VaeDdfLVRXWU9TX1g?oc=5": {
+      "title": "의성군, 2026년 경상북도 투자유치대상 ‘대상’ 수상 - 대구광역일보",
+      "summary": "의성군, 2026년 경상북도 투자유치대상 ‘대상’ 수상 대구광역일보",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT0d4M2xrQ0l4LTRGZkROVWtHellDbjVuT0EwUllxZFpjZGh3RV9WT3N3YmROOERtOGxrRWNnZmxVejVUQ05RWXdCb0VaeDdfLVRXWU9TX1g?oc=5",
+      "date": "Mon, 21 Dec 2026 09:08:52 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4509,21 +4540,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-21",
   "sent_articles": [
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093429",
-      "title": "경북 스타트업 10곳, 미국·싱가포르·일본서 투자·판로 모색",
-      "date": "Mon, 07 Dec 2026 18:28:00 +0900"
-    },
-    {
-      "url": "https://www.fnnews.com/news/202612071826305141",
-      "title": "실적 반등·사업재편 가속… 장인화 포스코 회장 연임 주목",
-      "date": "Mon, 07 Dec 2026 18:27:00 +0900"
-    },
-    {
-      "url": "https://www.hankyung.com/article/2026120750221",
-      "title": "[인사] 이수 그룹 ; 오리온 ; NICE그룹 등",
-      "date": "Mon, 07 Dec 2026 18:24:00 +0900"
-    },
     {
       "url": "https://www.kbmaeil.com/article/20261207500267",
       "title": "대구경북 수출 쾌거, 기업 체질이 바뀌고 있다",
@@ -8953,6 +8969,51 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095174",
       "title": "대구 농협 2곳 임금체불·부당노동행위 의혹…노조, 노동청에 고발",
       "date": "Mon, 21 Dec 2026 17:56:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZUNlQlJDNG9wM1pWRGtBTXBYWjA5djNIaTB0eGJVZ1Z4aVFyVUJfQmhibDFWZXB3Wl82cS1JLTNUQW1BOFdkV3dqeElBZkhndXR2QjZoV3FhZw?oc=5",
+      "title": "국세청, 유명 가수 ‘해외 황제사택’·역외 탈세 혐의자 등 46명 세무 조사 - 브릿지경제",
+      "date": "Mon, 21 Dec 2026 09:39:00 GMT"
+    },
+    {
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209949",
+      "title": "[프로필] 이준영 국세청 인사 기획과",
+      "date": "Mon, 21 Dec 2026 18:30:00 +0900"
+    },
+    {
+      "url": "https://www.hankyung.com/article/2026122137541",
+      "title": "[ 인사 ] 통일부 ; 국세청 ; 엠디엠플러스 등",
+      "date": "Mon, 21 Dec 2026 18:21:00 +0900"
+    },
+    {
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209937",
+      "title": "국세청 , 서기관 41명 승진…본청에 승진 기회 집중된 배경은",
+      "date": "Mon, 21 Dec 2026 18:20:00 +0900"
+    },
+    {
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327913",
+      "title": "[ 인사 ] 국세청 , 서기관·과학기술서기관 41명 승진",
+      "date": "Mon, 21 Dec 2026 18:03:00 +0900"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03683446645680816&mediaCodeNo=257",
+      "title": "대동 發 유동성 위기 계열사로 번져… 대동 기어 회사채 280억 미지급",
+      "date": "Mon, 21 Dec 2026 18:28:00 +0900"
+    },
+    {
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210745056960083",
+      "title": "[경북 브리핑 모음(12월 21일)] 경북 글로컬대학 4곳, 350억 재투자…첨...",
+      "date": "Mon, 21 Dec 2026 18:20:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NT0d4M2xrQ0l4LTRGZkROVWtHellDbjVuT0EwUllxZFpjZGh3RV9WT3N3YmROOERtOGxrRWNnZmxVejVUQ05RWXdCb0VaeDdfLVRXWU9TX1g?oc=5",
+      "title": "의성군, 2026년 경상북도 투자유치대상 ‘대상’ 수상 - 대구광역일보",
+      "date": "Mon, 21 Dec 2026 09:08:52 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scEY4S1NsUXF0Zk44dUM2M2xOakVqUFJSRkk1c2FQbS1PcnYyVEpNTEF3TWZnd1JZVjRNMTczeFlhYjlSOWxZWHp6RzQ0UldsaTYtdDlHdG8?oc=5",
+      "title": "Financial-Sector Exposure Tops 1 Trillion Won... Savings Banks' Exposure Equals 67% of Half-Year Net Profit [Daedong-Triggered Financial Shock] - 파이낸셜뉴스",
+      "date": "Mon, 21 Dec 2026 09:23:06 GMT"
     }
   ],
   "brief_articles": [
