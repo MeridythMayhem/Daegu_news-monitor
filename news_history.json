@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.mhns.co.kr/news/articleView.html?idxno=772076": "2026-12-08T19:04:12.420973+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=98161": "2026-12-08T19:04:12.420973+09:00",
     "https://www.khan.co.kr/article/202612081942001": "2026-12-08T20:10:04.187264+09:00",
     "https://www.mt.co.kr/living/2026/12/08/2026120818442021484": "2026-12-08T20:10:04.187264+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571": "2026-12-08T20:10:04.187264+09:00",
@@ -941,11 +939,13 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXp1VmFsbVp2WWI3RUdIU1l2S2pocllNQzNCbmpYZTNjTkxScTZTTGMzT01vWGpmd1F3dWEzN2FpZzlJeDRfaGZXckFEN21jYklXRjZIa2I5YjlXOE9VVi1KU1JjYWN4WlNhcjR5WHhHcFRkc1ppVWNxVTNuTDN1Mg?oc=5": "2026-12-22T19:10:14.882709+09:00",
     "https://www.thedailypost.kr/news/articleView.html?idxno=118182": "2026-12-22T19:10:14.882709+09:00",
     "https://www.dt.co.kr/article/12102041?ref=naver": "2026-12-22T19:10:14.882709+09:00",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=638432": "2026-12-22T19:10:14.882709+09:00"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=638432": "2026-12-22T19:10:14.882709+09:00",
+    "https://www.khan.co.kr/article/202612221956001": "2026-12-22T20:08:59.948050+09:00",
+    "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310": "2026-12-22T20:08:59.948050+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aHgwQVJXLTFVWUJwelBXU0ZSaFhUcDB6OVBWbXpKQXhWcDY5b2VWTmxvd2ZsU2ZzTEhjb0l2aFdMRXJwaXJZakpHVC1TWU5wckF6amFvSlNqcllmRlBLclpZLWktTkppbVE?oc=5": "2026-12-22T20:08:59.948050+09:00",
+    "https://zdnet.co.kr/view/?no=20261222182806": "2026-12-22T20:08:59.948050+09:00"
   },
   "titles": {
-    "ba4f2311290862e909e196f20c8b92b7273b7d5d8ee0ea692c1797c5a54db496": "2026-12-08T19:04:12.420973+09:00",
-    "d53928ee61110643cf2ff3feb552fe999981809d1eff9b0183b9de3354f67fc4": "2026-12-08T19:04:12.420973+09:00",
     "763f1b85d39000d5707dcba628dbc52e6bd7fc004ba83339f083daf11ea93a5f": "2026-12-08T20:10:04.187264+09:00",
     "beb3d2159e921cd0e02a2d667264df231d5d103bee3868eedfb85ebca75ca973": "2026-12-08T20:10:04.187264+09:00",
     "42eac0af20b61d0a36cdaadaf61042f2ea88787e57d66f1d68fbffbf2140b194": "2026-12-08T20:10:04.187264+09:00",
@@ -1885,7 +1885,11 @@
     "1612b313834e4642db69f241e8be81a37bbb79658974a6325f40b1ea4edca7ee": "2026-12-22T19:10:14.882709+09:00",
     "1481522acbde2ea7e031cfe39e41f6e0f877c574457704def57c10cbc9e73968": "2026-12-22T19:10:14.882709+09:00",
     "b0f15db905499b31fea98ec1d74b83c21eef870bb93f08524815510306f7d883": "2026-12-22T19:10:14.882709+09:00",
-    "d84d4f24f6de1f243517d55613b6605898ee30962a5500ca2aef616b66169812": "2026-12-22T19:10:14.882709+09:00"
+    "d84d4f24f6de1f243517d55613b6605898ee30962a5500ca2aef616b66169812": "2026-12-22T19:10:14.882709+09:00",
+    "3b22d354408e34e2b3c71b547e056ed59cf92c6f6366df4a9566782bdc0a3a49": "2026-12-22T20:08:59.948050+09:00",
+    "eb355c42fa62b68559341a33224a9013020eb2e2ff86cce93d8189e3e864ea1a": "2026-12-22T20:08:59.948050+09:00",
+    "0e27471b84e562f33a530f5804274276843c550edc6bb9e0d8b5b2b624063cf8": "2026-12-22T20:08:59.948050+09:00",
+    "684914aa22d6e3424d43ec731559021de561f0823a98fef5aa07f6153881bd02": "2026-12-22T20:08:59.948050+09:00"
   },
   "pending": {},
   "ai": {
@@ -1905,45 +1909,6 @@
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
       "date": "Mon, 21 Dec 2026 22:45:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.dailian.co.kr/news/view/1729559/?sc=Naver": {
-      "title": "'산업도시' 포항·구미, 데이터센터·첨단소재로 투자 영역 확대",
-      "summary": "겪는 경북 포항이 인공지능(AI) 데이터센터 기업 8곳과 손잡고 5000억원 규모의 리튬인산철(LFP) 양극재 공장을 유치하며 신산업에서 활로를 찾고 있다. 구미는 올해 9개 기업과 4조3219억원 규모의 투자양해각서( MOU )를 맺어...",
-      "url": "https://www.dailian.co.kr/news/view/1729559/?sc=Naver",
-      "date": "Sun, 20 Dec 2026 19:51:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.bbsi.co.kr/news/articleView.html?idxno=4126002": {
-      "title": "대구 TP, 베트남서 '글로벌 비상 프로젝트' 성료…수출계약· MOU 17건 성과",
-      "summary": "대구 테크노파크가 지난 11월 30일부터 12월 4일까지 닷새간 베트남 호치민에서 지역 미래신산업 분야... 앞서 대구 TP는 지난 8월 참가 기업을 선발한 뒤 4개월 동안 영문 피칭과 피치덱 컨설팅, 글로벌 바이어 사전 온라인...",
-      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126002",
-      "date": "Sun, 20 Dec 2026 19:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQlp5R254dVZFeEpKa3ByVHFaMGt0aXluWG5ONnlpb2JOcjVrSl81WFBYQ0NZTy1PajkzU0VtaGlJWVVHOVMzUXFRSVBuaE1IbTV2aWl6WEJZRXVBNVZN?oc=5": {
-      "title": "영주, 투자유치대상 전 부문 석권…올해 2680억 유치 - 경상매일신문",
-      "summary": "영주, 투자유치대상 전 부문 석권…올해 2680억 유치 경상매일신문",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQlp5R254dVZFeEpKa3ByVHFaMGt0aXluWG5ONnlpb2JOcjVrSl81WFBYQ0NZTy1PajkzU0VtaGlJWVVHOVMzUXFRSVBuaE1IbTV2aWl6WEJZRXVBNVZN?oc=5",
-      "date": "Sun, 20 Dec 2026 10:37:44 GMT",
       "channels": [
         "domestic"
       ],
@@ -6155,6 +6120,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://zdnet.co.kr/view/?no=20261222182806": {
+      "title": "에코프로 비엠, 포항 양극재 공장 증설 2년 더 연기",
+      "summary": "에코프로 비엠이 경북 포항 양극재 공장 증설 계획을 2년 더 연기했다. 에코프로 비엠은 22일 포항 제4캠퍼스 양극재 9공장 신증설 투자 기간을 오는 31일에서 2028년 12월31일로 정정 공시했다. 전방시장 수요 변동성...",
+      "url": "https://zdnet.co.kr/view/?no=20261222182806",
+      "date": "Tue, 22 Dec 2026 19:01:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.khan.co.kr/article/202612221956001": {
+      "title": "포스코 인터내셔널, 인도네시아 가스전 지분 인수 초읽기",
+      "summary": "포스코 인터내셔널이 인도네시아 가스전 지분 인수를 추진한다. 22일 업계에 따르면 포스코 인터내셔널은 영국 에너지 기업 하버에너지가 보유한 인도네시아 남부 ‘안다만 광구’ 지분 20% 인수 절차를 밟고 있다....",
+      "url": "https://www.khan.co.kr/article/202612221956001",
+      "date": "Tue, 22 Dec 2026 19:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310": {
+      "title": "포스코 인터, 인니 가스전 지분 인수 추진...해외 생산거점 확대",
+      "summary": "포스코 인터내셔널이 인도네시아 남부 안다만 가스전 지분 인수를 추진한다. 미얀마와 호주, 미국에 이어 인도네시아로 천연가스 생산 거점을 확대한다는 전략이다. 22일 관련 업계에 따르면 포스코 인터내셔널은...",
+      "url": "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310",
+      "date": "Tue, 22 Dec 2026 19:25:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aHgwQVJXLTFVWUJwelBXU0ZSaFhUcDB6OVBWbXpKQXhWcDY5b2VWTmxvd2ZsU2ZzTEhjb0l2aFdMRXJwaXJZakpHVC1TWU5wckF6amFvSlNqcllmRlBLclpZLWktTkppbVE?oc=5": {
+      "title": "임종식 경상북도교육청 교육감, 직업교육 수출 - 의정일보",
+      "summary": "임종식 경상북도교육청 교육감, 직업교육 수출 의정일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aHgwQVJXLTFVWUJwelBXU0ZSaFhUcDB6OVBWbXpKQXhWcDY5b2VWTmxvd2ZsU2ZzTEhjb0l2aFdMRXJwaXJZakpHVC1TWU5wckF6amFvSlNqcllmRlBLclpZLWktTkppbVE?oc=5",
+      "date": "Tue, 22 Dec 2026 10:20:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6190,41 +6207,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-22",
   "sent_articles": [
-    {
-      "url": "https://www.khan.co.kr/article/202612081942001",
-      "title": "조직폭력계 인사 조창조씨 대구 서 사망···경찰, 빈소에 형사 투입",
-      "date": "Tue, 08 Dec 2026 19:42:00 +0900"
-    },
-    {
-      "url": "https://www.mt.co.kr/living/2026/12/08/2026120818442021484",
-      "title": "'농슬라' 대동 , 구조조정 돌입…회장 지분 등 경영권 매각 가능성",
-      "date": "Tue, 08 Dec 2026 19:28:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093571",
-      "title": "대구 사이버대, 반려동물산업학과 신설 앞두고 동물보건사협회와 협약",
-      "date": "Tue, 08 Dec 2026 19:52:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093560",
-      "title": "대구 시, 두류공원 복합 돔구장 건립 제안…최대 3만 명 수용",
-      "date": "Tue, 08 Dec 2026 19:32:00 +0900"
-    },
-    {
-      "url": "https://www.yeongnam.com/web/view.php?key=20261208029515520",
-      "title": "‘AI시티 대구 ’ 띄운 추경호·최태원…영남권 AI인재 육성센터 건립 시...",
-      "date": "Tue, 08 Dec 2026 19:20:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10963092?ref=naver",
-      "title": "추경호 대구 시장, 최태원 SK 회장과 지역경제 활성화 방안 논의",
-      "date": "Tue, 08 Dec 2026 19:08:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56WWM0TjZ5eVNSSTlHRzJZTkhBaVR4X2gyaFVmbjhXeEdDaGFwbjhYNnNQQTdOSzR2S1pfVHRDbHIyN2hueGVBYXA4Y3dpdW85ajZfV3lFem9sSFRKYnJFTTIzMDNOWlJwQUV2RmVNbllZNHBD?oc=5",
-      "title": "대구시, 두류공원에 최대 3만명 수용 '복합형 돔구장' 건립 제안서 제출 - 아시아뉴스통신",
-      "date": "Tue, 08 Dec 2026 10:04:47 GMT"
-    },
     {
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563",
       "title": "\"AI 시티 대변신 대구 에 투자 확대해달라\"",
@@ -10889,6 +10871,26 @@
       "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638432",
       "title": "에코프로 비엠, 4732억원 규모 시설투자 기간 2년 연장…2028년 말까지",
       "date": "Tue, 22 Dec 2026 18:16:00 +0900"
+    },
+    {
+      "url": "https://www.khan.co.kr/article/202612221956001",
+      "title": "포스코 인터내셔널, 인도네시아 가스전 지분 인수 초읽기",
+      "date": "Tue, 22 Dec 2026 19:56:00 +0900"
+    },
+    {
+      "url": "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310",
+      "title": "포스코 인터, 인니 가스전 지분 인수 추진...해외 생산거점 확대",
+      "date": "Tue, 22 Dec 2026 19:25:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aHgwQVJXLTFVWUJwelBXU0ZSaFhUcDB6OVBWbXpKQXhWcDY5b2VWTmxvd2ZsU2ZzTEhjb0l2aFdMRXJwaXJZakpHVC1TWU5wckF6amFvSlNqcllmRlBLclpZLWktTkppbVE?oc=5",
+      "title": "임종식 경상북도교육청 교육감, 직업교육 수출 - 의정일보",
+      "date": "Tue, 22 Dec 2026 10:20:00 GMT"
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20261222182806",
+      "title": "에코프로 비엠, 포항 양극재 공장 증설 2년 더 연기",
+      "date": "Tue, 22 Dec 2026 19:01:00 +0900"
     }
   ],
   "brief_articles": [
