@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093563": "2026-12-08T21:09:56.719652+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567695": "2026-12-08T22:09:15.752703+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567734": "2026-12-08T22:09:15.752703+09:00",
     "https://www.sentv.co.kr/article/view/sentv202612080271": "2026-12-08T23:09:24.977778+09:00",
@@ -937,10 +936,12 @@
     "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310": "2026-12-22T20:08:59.948050+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aHgwQVJXLTFVWUJwelBXU0ZSaFhUcDB6OVBWbXpKQXhWcDY5b2VWTmxvd2ZsU2ZzTEhjb0l2aFdMRXJwaXJZakpHVC1TWU5wckF6amFvSlNqcllmRlBLclpZLWktTkppbVE?oc=5": "2026-12-22T20:08:59.948050+09:00",
     "https://zdnet.co.kr/view/?no=20261222182806": "2026-12-22T20:08:59.948050+09:00",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250372.html": "2026-12-22T21:06:04.721295+09:00"
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250372.html": "2026-12-22T21:06:04.721295+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261222022477739": "2026-12-22T22:09:59.838396+09:00",
+    "https://mbcgn.kr/01_new/new01_view.asp?idx=413111": "2026-12-22T22:09:59.838396+09:00",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHRpb3NFRVlVS3RtQmVfTExzNUZOZXhER3NkcmpqMmdkdDdVSnRuaXRaS19yejdUZFl5aTJtT0lTT3lHTjI5ZG9VbzlKWmlGUWJrb3JQclBoaEFudHhJTUltYktubDh5OXlvRmJpMC1KVkt2Y0xJc1hUc3F2TGdQMDN0VktjWUlyNEdybE5VNllFYXNQVnBmZTNCUkZ0NmFkOFVoQmM4dVhpdm1pSDJn?oc=5": "2026-12-22T22:09:59.838396+09:00"
   },
   "titles": {
-    "f530b8ba36ff730521b760a6c91c876f75e0d7feadd87488a24e514ff9311e97": "2026-12-08T21:09:56.719652+09:00",
     "6bb5b9ef67d41cda81fd676aedd80f7d741e1eeca667edbf9f0f81b561a0f43d": "2026-12-08T22:09:15.752703+09:00",
     "156ec14ab761aec06a50c38771454e23296d4b2f343ea3c3361ab3f9bdc30a1e": "2026-12-08T22:09:15.752703+09:00",
     "40183a1a049d8beae1ef79f2f332cd73b9815d06b19d6a4b028a1972a0a99a9c": "2026-12-08T23:09:24.977778+09:00",
@@ -1877,7 +1878,10 @@
     "eb355c42fa62b68559341a33224a9013020eb2e2ff86cce93d8189e3e864ea1a": "2026-12-22T20:08:59.948050+09:00",
     "0e27471b84e562f33a530f5804274276843c550edc6bb9e0d8b5b2b624063cf8": "2026-12-22T20:08:59.948050+09:00",
     "684914aa22d6e3424d43ec731559021de561f0823a98fef5aa07f6153881bd02": "2026-12-22T20:08:59.948050+09:00",
-    "9796beae4f31cb0769f46731ab05f1c60e1b114fb21c028e013d3e5a3fb968b7": "2026-12-22T21:06:04.721295+09:00"
+    "9796beae4f31cb0769f46731ab05f1c60e1b114fb21c028e013d3e5a3fb968b7": "2026-12-22T21:06:04.721295+09:00",
+    "6863bfe5f5edb1e814b64f8743543d046aeeeeb48912912bdceaf85583054574": "2026-12-22T22:09:59.838396+09:00",
+    "2e8333a48d3db2d99e07220dc21f6dba4644b3dff798d7501e9ba5fb21e38e87": "2026-12-22T22:09:59.838396+09:00",
+    "53aaa89a5300cd1165c06982bb228214c710dd69ad07d424a3e6a73da37af495": "2026-12-22T22:09:59.838396+09:00"
   },
   "pending": {},
   "ai": {
@@ -1897,19 +1901,6 @@
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
       "date": "Mon, 21 Dec 2026 22:45:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdzFDNGxCTmVTZ0VsVE9NNi1BYURFZWNIR2IxZGRDdWd2NHBHbTlsRWlDUEJHZGRBUS15U3p3SGk5SFdDcEEybEVJYVJYdDVmZzdWUnplektzVjJhX2syRVU3M2dWaU0?oc=5": {
-      "title": "포항시, 2026년 경상북도 투자유치대상 3개 부문 수상 - 국제i저널",
-      "summary": "포항시, 2026년 경상북도 투자유치대상 3개 부문 수상 국제i저널",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mdzFDNGxCTmVTZ0VsVE9NNi1BYURFZWNIR2IxZGRDdWd2NHBHbTlsRWlDUEJHZGRBUS15U3p3SGk5SFdDcEEybEVJYVJYdDVmZzdWUnplektzVjJhX2syRVU3M2dWaU0?oc=5",
-      "date": "Sun, 20 Dec 2026 12:06:15 GMT",
       "channels": [
         "domestic"
       ],
@@ -6160,6 +6151,45 @@
       "category": "자본이동",
       "priority": 80,
       "filter_version": 20
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261222022477739": {
+      "title": "[ 경북 기획] 영주, 2천200억 투자할 방산기업 KDI 이어 협력사도 유치 나...",
+      "summary": "경북 영주시가 영주에 2천200억원을 투자하기로 한 방산기업 코리아디펜스인더스트리(KDI)의... 국가산단 전체 면적의 59%인 70만1천226㎡(약 21만평) 가 공 장을 지을 산업시설용지다. 이 땅 전체에 3.3㎡당...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261222022477739",
+      "date": "Tue, 22 Dec 2026 21:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://mbcgn.kr/01_new/new01_view.asp?idx=413111": {
+      "title": "진주에서 자란 ‘ 대동 ’ 회생 신청…지역 공장들 멈출 위기",
+      "summary": "MBC경남)◀ 앵 커 ▶국내 대표 농기계 제조업체인 대동 의 회생 절차 신청으로 진주지역 협력업체들의... ◀ 리포트 ▶30년 가까이 대동 에 농기계 부품을 납품해 온 진주의 한 중소기업.한창 바쁜 낮 시간이지만 공장엔...",
+      "url": "https://mbcgn.kr/01_new/new01_view.asp?idx=413111",
+      "date": "Tue, 22 Dec 2026 21:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHRpb3NFRVlVS3RtQmVfTExzNUZOZXhER3NkcmpqMmdkdDdVSnRuaXRaS19yejdUZFl5aTJtT0lTT3lHTjI5ZG9VbzlKWmlGUWJrb3JQclBoaEFudHhJTUltYktubDh5OXlvRmJpMC1KVkt2Y0xJc1hUc3F2TGdQMDN0VktjWUlyNEdybE5VNllFYXNQVnBmZTNCUkZ0NmFkOFVoQmM4dVhpdm1pSDJn?oc=5": {
+      "title": "POSCO Holdings: Profit Is Rising, But Shareholders Keep Less Of It - Sell - Seeking Alpha",
+      "summary": "POSCO Holdings: Profit Is Rising, But Shareholders Keep Less Of It - Sell Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHRpb3NFRVlVS3RtQmVfTExzNUZOZXhER3NkcmpqMmdkdDdVSnRuaXRaS19yejdUZFl5aTJtT0lTT3lHTjI5ZG9VbzlKWmlGUWJrb3JQclBoaEFudHhJTUltYktubDh5OXlvRmJpMC1KVkt2Y0xJc1hUc3F2TGdQMDN0VktjWUlyNEdybE5VNllFYXNQVnBmZTNCUkZ0NmFkOFVoQmM4dVhpdm1pSDJn?oc=5",
+      "date": "Tue, 22 Dec 2026 12:49:25 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6195,16 +6225,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-22",
   "sent_articles": [
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567695",
-      "title": "포항 구룡포 '해녀마당' 준공...해녀의 삶에 복지·관광 더한다",
-      "date": "Tue, 08 Dec 2026 21:34:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567734",
-      "title": "구미 보백씨엔에스, 창사 14년 만에 연매출 1천억 돌파 전망",
-      "date": "Tue, 08 Dec 2026 21:34:00 +0900"
-    },
     {
       "url": "https://www.sentv.co.kr/article/view/sentv202612080271",
       "title": "대동 , 비상경영 체제 돌입…희망퇴직·자산 매각 추진",
@@ -10879,6 +10899,21 @@
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250372.html",
       "title": "포스코 인터, 인니 가스전 지분 인수 추진 … 글로벌 가스 거점 확장",
       "date": "Tue, 22 Dec 2026 20:34:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261222022477739",
+      "title": "[ 경북 기획] 영주, 2천200억 투자할 방산기업 KDI 이어 협력사도 유치 나...",
+      "date": "Tue, 22 Dec 2026 21:26:00 +0900"
+    },
+    {
+      "url": "https://mbcgn.kr/01_new/new01_view.asp?idx=413111",
+      "title": "진주에서 자란 ‘ 대동 ’ 회생 신청…지역 공장들 멈출 위기",
+      "date": "Tue, 22 Dec 2026 21:02:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHRpb3NFRVlVS3RtQmVfTExzNUZOZXhER3NkcmpqMmdkdDdVSnRuaXRaS19yejdUZFl5aTJtT0lTT3lHTjI5ZG9VbzlKWmlGUWJrb3JQclBoaEFudHhJTUltYktubDh5OXlvRmJpMC1KVkt2Y0xJc1hUc3F2TGdQMDN0VktjWUlyNEdybE5VNllFYXNQVnBmZTNCUkZ0NmFkOFVoQmM4dVhpdm1pSDJn?oc=5",
+      "title": "POSCO Holdings: Profit Is Rising, But Shareholders Keep Less Of It - Sell - Seeking Alpha",
+      "date": "Tue, 22 Dec 2026 12:49:25 GMT"
     }
   ],
   "brief_articles": [
