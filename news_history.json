@@ -900,7 +900,12 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybzgyLVJHZzgtSU1peXBacF9TcXA1bEE0QUFlWTRCNHo4ekw2Y3JiNlJPYVRfalowY1lQQkcxSG9SWndRODIwamFTcWNOVVJpdkI1T2tkR3lCbHg5MXVQazhFN1FoNG5aYVB3UlJJaw?oc=5": "2026-12-21T22:09:16.190251+09:00",
     "http://wemakenews.co.kr/news/view.php?no=27143": "2026-12-21T22:09:16.190251+09:00",
     "https://www.smartbizn.com/news/articleView.html?idxno=163060": "2026-12-21T23:06:06.948301+09:00",
-    "https://www.segye.com/newsView/20261221517939?OutUrl=naver": "2026-12-21T23:06:06.948301+09:00"
+    "https://www.segye.com/newsView/20261221517939?OutUrl=naver": "2026-12-21T23:06:06.948301+09:00",
+    "http://www.fieldnews.kr/news/articleView.html?idxno=34110": "2026-12-22T09:06:11.162413+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=02774886645681144&mediaCodeNo=257": "2026-12-22T09:06:11.162413+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3788445": "2026-12-22T09:06:11.162413+09:00",
+    "https://www.press9.kr/news/articleView.html?idxno=90684": "2026-12-22T09:06:11.162413+09:00",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YZHNZTExJckQ1S1NkdU45Nkw5elhEWW5pR1drRzVpS1p1WTJXWkdKc2J1d056cTJyS3djREJHa2xpSlp5aWdJcTFwWUJEWTdaVFVpMnRsQW9lbnZXXzVEaWVR?oc=5": "2026-12-22T09:06:11.162413+09:00"
   },
   "titles": {
     "da0e4ca88821fc0fab6c0152996166b2a07d9fa4e892387d79d14367ed1daba7": "2026-12-08T09:08:47.929494+09:00",
@@ -1803,7 +1808,12 @@
     "ef68d9085fa8de354b53b05096d46557257f2ed8ce4915ba9802f9df225787c5": "2026-12-21T22:09:16.190251+09:00",
     "0dbd1fe55d417f097f6088551d50730a55e5b18a67f9b75c0e961173f4499ace": "2026-12-21T22:09:16.190251+09:00",
     "0a838b389482305641dfe71701f03a6692250de5a61a7645c29085875472e139": "2026-12-21T23:06:06.948301+09:00",
-    "c1b278f536752eeef788f5f2a58cfbb5b37f0ae21f420a05b20bd37501d67c29": "2026-12-21T23:06:06.948301+09:00"
+    "c1b278f536752eeef788f5f2a58cfbb5b37f0ae21f420a05b20bd37501d67c29": "2026-12-21T23:06:06.948301+09:00",
+    "2e3cf78d0952ea84a41f07d0371e019bd13976deeabfbcdf945e6c219c5642dc": "2026-12-22T09:06:11.162413+09:00",
+    "47cd2fd68cd45d66fdb2b575cb4d0ef5f7d552016d63f1196c4eec89f9ef79ed": "2026-12-22T09:06:11.162413+09:00",
+    "3c18a71e0b1e60f46d5ca5d2a892d81e8bab2a9e158e722c141c3b6b6563cfb8": "2026-12-22T09:06:11.162413+09:00",
+    "f46e8a9cb56697434647f845597ae4657e9a30d1744f40973ebbb30732ddd1cd": "2026-12-22T09:06:11.162413+09:00",
+    "16c67087c5c5c764d411f889d4f33fe0977dedc56157c3baea45cd936a7706f6": "2026-12-22T09:06:11.162413+09:00"
   },
   "pending": {},
   "ai": {
@@ -1817,19 +1827,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.joongangenews.com/news/articleView.html?idxno=572159": {
-      "title": "[주간 산업 나침반] 통합 대한항공 시대 개막... 포스코 차기 회장 인선...",
-      "summary": "포스코 그룹은 차기 회장 선임 절차에 돌입한 가운데 장인화 회장이 연임 도전을 공식화했다. 삼성전자는... 포스코 그룹은 차기 회장 선임 절차에 돌입한 가운데 장인화 회장이 연임 도전을 공식화했다. 삼성전자는...",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572159",
-      "date": "Sun, 20 Dec 2026 09:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://www.kbmaeil.com/article/20261220500073": {
       "title": "구미시, 4조3219억원 투자유치… 경북 도 평가 6년 연속 수상",
       "summary": "구미시는 18일 경북 도청 1층 다목적홀에서 열린 ‘2026년 경상북도 투자유치대상’ 시상식에서 시군... 구미시는 올해 9개 기업과 총 4조3219억원 규모의 투자양해각서( MOU )를 체결했다. 이를 통해 3267명의 신규 고용이...",
@@ -4706,6 +4703,71 @@
       "category": "세무 조사·혐의 관련",
       "priority": 100,
       "filter_version": 20
+    },
+    "http://www.fieldnews.kr/news/articleView.html?idxno=34110": {
+      "title": "안덕수 국세청 장, 서기관 승진자에 '직접 축하 전화'…\"현장 소통·사기...",
+      "summary": "국세청 이 21일 단행한 서기관 승진 인사 직후 안덕수 국세청 장이 승진자들에게 직접 축하 전화를 건 사실이 알려지며 관가의 이목이 쏠리고 있다. 그동안 서기관 승진자에 대한 축하 전화는 국세청 차장이 맡아왔던 관례와...",
+      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34110",
+      "date": "Tue, 22 Dec 2026 08:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=02774886645681144&mediaCodeNo=257": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억 도로공사 수주",
+      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5700억원 규모의 도로 건설사업을 따냈다. 필리핀 정부가 수도 마닐라 일대의 교통난 해소를 위해 추진하는 대형 인프라 사업이다. GS건설· 포스코 이앤씨가 수주한 필리핀...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02774886645681144&mediaCodeNo=257",
+      "date": "Tue, 22 Dec 2026 08:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.press9.kr/news/articleView.html?idxno=90684": {
+      "title": "포스코 인터내셔널, 내년 투자 성과 본격화-대신證",
+      "summary": "대신증권은 22일 포스코 인터내셔널에 대해 에너지와 팜 사업의 투자 성과가 내년부터 본격적으로 실적에 반영될 것으로 전망했다. 목표주가 8만원과 투자의견 '매수'를 신규 제시했다. 내년 매출액은 전년 대비 1...",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90684",
+      "date": "Tue, 22 Dec 2026 08:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3788445": {
+      "title": "'디지털 블랙아웃' 막는다…한수원, 위기관리 우수사례 '대통령상'",
+      "summary": "한국수력원자력 이 정보시스템 재난에 대비한 위기관리 역량을 인정받아 대통령상을 수상하며 국가 핵심 기반시설 운영기관으로서 디지털 재난 대응 경쟁력을 입증했다. 위기관리 매뉴얼 경진대회 대통령상 수상...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788445",
+      "date": "Tue, 22 Dec 2026 08:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YZHNZTExJckQ1S1NkdU45Nkw5elhEWW5pR1drRzVpS1p1WTJXWkdKc2J1d056cTJyS3djREJHa2xpSlp5aWdJcTFwWUJEWTdaVFVpMnRsQW9lbnZXXzVEaWVR?oc=5": {
+      "title": "POSCO Future M Signs Long-Term Supply Contract for EV Graphite Anodes - 재경일보",
+      "summary": "POSCO Future M Signs Long-Term Supply Contract for EV Graphite Anodes 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YZHNZTExJckQ1S1NkdU45Nkw5elhEWW5pR1drRzVpS1p1WTJXWkdKc2J1d056cTJyS3djREJHa2xpSlp5aWdJcTFwWUJEWTdaVFVpMnRsQW9lbnZXXzVEaWVR?oc=5",
+      "date": "Mon, 21 Dec 2026 23:20:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코 · 계약/가동/실적 발표",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4741,11 +4803,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-22",
   "sent_articles": [
-    {
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000794",
-      "title": "국세청 , \"2026 하반기 서기관 승진자 40명\"",
-      "date": "Tue, 08 Dec 2026 08:44:00 +0900"
-    },
     {
       "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850064.html",
       "title": "구미 시, 국가산단에 건립 한 이차전지 소재공정지원센터 개소식",
@@ -9245,6 +9302,31 @@
       "url": "https://www.segye.com/newsView/20261221517939?OutUrl=naver",
       "title": "포항 시, 경북도 투자 유치대상 시·군 부문 대상",
       "date": "Mon, 21 Dec 2026 22:02:00 +0900"
+    },
+    {
+      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34110",
+      "title": "안덕수 국세청 장, 서기관 승진자에 '직접 축하 전화'…\"현장 소통·사기...",
+      "date": "Tue, 22 Dec 2026 08:40:00 +0900"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02774886645681144&mediaCodeNo=257",
+      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억 도로공사 수주",
+      "date": "Tue, 22 Dec 2026 08:58:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788445",
+      "title": "'디지털 블랙아웃' 막는다…한수원, 위기관리 우수사례 '대통령상'",
+      "date": "Tue, 22 Dec 2026 08:38:00 +0900"
+    },
+    {
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90684",
+      "title": "포스코 인터내셔널, 내년 투자 성과 본격화-대신證",
+      "date": "Tue, 22 Dec 2026 08:28:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YZHNZTExJckQ1S1NkdU45Nkw5elhEWW5pR1drRzVpS1p1WTJXWkdKc2J1d056cTJyS3djREJHa2xpSlp5aWdJcTFwWUJEWTdaVFVpMnRsQW9lbnZXXzVEaWVR?oc=5",
+      "title": "POSCO Future M Signs Long-Term Supply Contract for EV Graphite Anodes - 재경일보",
+      "date": "Mon, 21 Dec 2026 23:20:00 GMT"
     }
   ],
   "brief_articles": [
