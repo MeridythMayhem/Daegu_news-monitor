@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512037": "2026-12-08T13:09:06.204969+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6379644": "2026-12-08T13:09:06.204969+09:00",
-    "https://www.etoday.co.kr/news/view/2658208": "2026-12-08T13:09:06.204969+09:00",
     "https://www.theguru.co.kr/news/article.html?no=110742": "2026-12-08T14:02:06.892847+09:00",
     "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/": "2026-12-08T14:02:06.892847+09:00",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lTFRBYVV4LWhEejg4QXo2MzBLdVlvQ1NZU2pta1o3NW5YY2RiOGNucGZuaHhfWUxTbHBzZXh6TEE1eHNjVzIwMU1RX1VlTVg1UHh2MFVjRDNsTzZRdm5wUWR3?oc=5": "2026-12-08T15:09:35.735618+09:00",
@@ -926,12 +923,13 @@
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098001": "2026-12-22T13:09:18.508652+09:00",
     "https://www.newspim.com/news/view/20261222000709": "2026-12-22T13:09:18.508652+09:00",
     "https://www.arunews.com/news/articleView.html?idxno=71105": "2026-12-22T13:09:18.508652+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098011": "2026-12-22T13:09:18.508652+09:00"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098011": "2026-12-22T13:09:18.508652+09:00",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSmc4WE5PRzlLTFhZZldocElkMjVFaWhTUmVMZnNfYjYzTS1WdEZsRWR4cUtxMXBzY0xYeGtxV2FTcHVMX2xoQjdqX3JUYnVrRDlHWVZSOHpHbDMzc0hGSklDVWNVbkJEUFE?oc=5": "2026-12-22T14:09:02.982918+09:00",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000096153": "2026-12-22T14:09:02.982918+09:00",
+    "https://www.newspim.com/news/view/20261222000672": "2026-12-22T14:09:02.982918+09:00",
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250212.html": "2026-12-22T14:09:02.982918+09:00"
   },
   "titles": {
-    "5dbf7d4de270cd2b95559b9d14074e639c3eeea7977a3f329b3ab98e7cf2a0ac": "2026-12-08T13:09:06.204969+09:00",
-    "4bb6d8f6c581b7020053ee24451b2e50d4fa43c5a782deb6199b73e87f1b4ec2": "2026-12-08T13:09:06.204969+09:00",
-    "40d8ead1d691e7955110de4c925454f59f20bdce0b55f20b15eba196ebe26794": "2026-12-08T13:09:06.204969+09:00",
     "490c27ed2cf52b7b6dba3588e38690255b93e869b4d95bec5c38cdb8d92a9291": "2026-12-08T14:02:06.892847+09:00",
     "8b09e83d65792fbd53e05ec20a084985c64264a34677f171034252c61b82bdc5": "2026-12-08T14:02:06.892847+09:00",
     "78304dbbc57468b254b18590c34729e22519438050759ab7c704b7c04896e2af": "2026-12-08T15:09:35.735618+09:00",
@@ -1855,7 +1853,11 @@
     "07249e1585b5dfb3fa1cb4fa4b24624d5e7b686fd82887bbc3ffd74331432b28": "2026-12-22T13:09:18.508652+09:00",
     "cfc656f79414aa721cf18377048471f2291ad6e56130a6c5b3462311a7e80b5b": "2026-12-22T13:09:18.508652+09:00",
     "455e1a4aa6301aae84242b14fabcd8311fe0414c7ac8d03c95eea850dc9efbbd": "2026-12-22T13:09:18.508652+09:00",
-    "3a8eefd7742c3055a54d792b69d2b8125127391330991699d5632c64267b9a9c": "2026-12-22T13:09:18.508652+09:00"
+    "3a8eefd7742c3055a54d792b69d2b8125127391330991699d5632c64267b9a9c": "2026-12-22T13:09:18.508652+09:00",
+    "59867d02580bd2431deb5bb9233c3ecf966ba0f8662c1e9972b8fd223864d636": "2026-12-22T14:09:02.982918+09:00",
+    "0fc4f433f650bea6c1269b93cb669e9adf70a7733460f61a1e351e0a044edd60": "2026-12-22T14:09:02.982918+09:00",
+    "8fecac89ce8caececf21b50550f839d31221d2430038403d4273605b1668ac5e": "2026-12-22T14:09:02.982918+09:00",
+    "268012804f283d22fc79dfae5e64497b20c7c5eafd6aff45fe1fe5afb490b0d7": "2026-12-22T14:09:02.982918+09:00"
   },
   "pending": {},
   "ai": {
@@ -1866,7 +1868,7 @@
     "2026-12-19": 2,
     "2026-12-20": 5,
     "2026-12-21": 14,
-    "2026-12-22": 7
+    "2026-12-22": 8
   },
   "cursor": 0,
   "archive": {
@@ -1875,136 +1877,6 @@
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
       "date": "Mon, 21 Dec 2026 22:45:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261220_0003916391": {
-      "title": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
-      "summary": "포항시는 ‘2026년 경북 도 투자 유치 대상 시상식'에서 시군부문 대상, 정성민 주무관이 공무원부문 대상... 기업과 투자 업무 협약 (MOU)을 맺었다. 네오AI클라우드 등 8개 기업과 데이터 센터 구축을 위한 투자 업무 협약 을...",
-      "url": "https://www.newsis.com/view/NISX20261220_0003916391",
-      "date": "Sun, 20 Dec 2026 13:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026121813224193792": {
-      "title": "영주시, 2026 경북 투자유치대상 2년 연속 '전 부문' 수상",
-      "summary": "경북 영주시가 '2026 경상북도 투자유치대상'에서 2년 연속 전 부문 수상이라는 성과를 거뒀다. 영주시는... 투자양해각서( MOU )를 체결하는 등 총 5개 기업으로부터 2천680억 원의 투자와 740명의 고용 창출 성과를 거뒀다....",
-      "url": "https://www.imaeil.com/page/view/2026121813224193792",
-      "date": "Sun, 20 Dec 2026 13:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026122010330933854": {
-      "title": "구미시, 경북 도 투자유치대상 6년 연속 수상…올해 4조3천억 투자유치",
-      "summary": "경북 구미시가 '2026년 경상북도 투자유치대상'에서 6년 연속 수상하며 기업하기 좋은 대표 산업도시로서의... 구미시는 2026년 한 해 동안 9개 기업과 총 4조 3천219억 원 규모의 투자양해각서( MOU )를 체결했으며, 이를 통해...",
-      "url": "https://www.imaeil.com/page/view/2026122010330933854",
-      "date": "Sun, 20 Dec 2026 13:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026121917264240146": {
-      "title": "경북 도 투자 유치대상에 의성군…4년 연속 대상 수상",
-      "summary": "경북 도는 도내 22개 시·군을 대상으로 지난해 11월부터 올해 10월까지의 투자 유치 업무 협약 체결 및 일자리 창출 실적, 투자 유치 특수시책 발굴, 투자 기반 조성 노력 등을 종합적으로 평가했다. 의성군은 바이오산업...",
-      "url": "https://www.imaeil.com/page/view/2026121917264240146",
-      "date": "Sun, 20 Dec 2026 13:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026122011254943959": {
-      "title": "포항 , 업황 부진 뚫고 투자 유치 3년 만에 정상 탈환",
-      "summary": "경북 포항 시가 철강·2차전지 업황 부진 속에서도 5천억원 규모 양극재 공장과 인공지능(AI) 데이터센터 등... 제조기업과 투자협약 을 맺었고, 네오AI클라우드 등 8개 기업과는 데이터센터 구축 투자 업무 협약 을...",
-      "url": "https://www.imaeil.com/page/view/2026122011254943959",
-      "date": "Sun, 20 Dec 2026 13:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.getnews.co.kr/news/articleView.html?idxno=891347": {
-      "title": "포항시, 투자 유치 경쟁력 빛났다… 경북 도 평가 3개 부문 석권",
-      "summary": "독보적인 투자 유치 경쟁력과 기업 친화적 행정 역량을 다시 한번 입증했다. 포항시는 지난 18일 경북 도청에... 연이어 투자협약 을 체결했다. 아울러 네오AI클라우드 등 8개 기업과 데이터센터 구축을 위한 투자 업무 협약 을...",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891347",
-      "date": "Sun, 20 Dec 2026 13:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2662829": {
-      "title": "미분양 75% 줄었지만 경매는 역대 최대⋯ 대구 주택시장 여전한 한파",
-      "summary": "온 대구 주택시장이 미분양 감소에도 좀처럼 회복하지 못하고 있다. 신규 공급을 줄이면서 미분양 물량은... 최근 경매 물량 급증에는 달성군 테크노폴리스 일대의 법인 소유 민간임대아파트 약 200건이 무더기로...",
-      "url": "https://www.etoday.co.kr/news/view/2662829",
-      "date": "Sun, 20 Dec 2026 13:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOUZzODM0YXJ5RkJiSUdxRWxyUlc5dnFsSHFWbWN0OWtTcGU2dzBjLXJ3cXVLQjJqOVdDV2JtWnZZeGxEck5DYVZITzVtc1BxSVl3aktobThqc045OW5kS3Jn?oc=5": {
-      "title": "영주시, 2026 경북 투자유치대상 2년 연속 `전 부문` 수상 - 매일신문",
-      "summary": "영주시, 2026 경북 투자유치대상 2년 연속 `전 부문` 수상 매일신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zOUZzODM0YXJ5RkJiSUdxRWxyUlc5dnFsSHFWbWN0OWtTcGU2dzBjLXJ3cXVLQjJqOVdDV2JtWnZZeGxEck5DYVZITzVtc1BxSVl3aktobThqc045OW5kS3Jn?oc=5",
-      "date": "Sun, 20 Dec 2026 04:39:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdkdmY25NX19NZzZMNVZ1aHZSRHhxdV9nbm9jbnZsdjRKLTRjeUY0MXlYU1IzZGI0aTMtMnU1LTMxeGg1MHdHbWVYTWNKeVVuclowY0hJeTdvZHlEdEFhcVFyU0llUzQwT2RTUkNid1A?oc=5": {
-      "title": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 - 산경일보",
-      "summary": "영주시, 2026 경북 투자유치대상 2년 연속 ‘전 부문’ 석권 쾌거 산경일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VdkdmY25NX19NZzZMNVZ1aHZSRHhxdV9nbm9jbnZsdjRKLTRjeUY0MXlYU1IzZGI0aTMtMnU1LTMxeGg1MHdHbWVYTWNKeVVuclowY0hJeTdvZHlEdEFhcVFyU0llUzQwT2RTUkNid1A?oc=5",
-      "date": "Sun, 20 Dec 2026 04:11:10 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsWHNmVUoyTWtIQTJWdkN1VEJ1ZGJvb3RQa1U2T0RrX3BPV2R2MDBWNnZ3RGt3cHIzZF9NMWFPVHdrLWx6aktXWGJTejg0VHBQOW9aRHA0Rmp4MlBkR3A5U0xiR0E1RTRBUmxPaG1WdXA?oc=5": {
-      "title": "포항시, 경북도 투자유치대상 시·군 부문 대상…3개 부문 수상 쾌거 - www.contentskoreas.com",
-      "summary": "포항시, 경북도 투자유치대상 시·군 부문 대상…3개 부문 수상 쾌거 www.contentskoreas.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsWHNmVUoyTWtIQTJWdkN1VEJ1ZGJvb3RQa1U2T0RrX3BPV2R2MDBWNnZ3RGt3cHIzZF9NMWFPVHdrLWx6aktXWGJTejg0VHBQOW9aRHA0Rmp4MlBkR3A5U0xiR0E1RTRBUmxPaG1WdXA?oc=5",
-      "date": "Sun, 20 Dec 2026 04:53:25 GMT",
       "channels": [
         "domestic"
       ],
@@ -5564,6 +5436,71 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250212.html": {
+      "title": "대경경자청, 대구 테크노폴리스 ‘로봇·피지컬 AI 산업 거점’ 조성 본...",
+      "summary": "본격화되면서 대구 · 경북 로봇 산업 의 성장 기반이 구체화되고 있다. 22일 대구경북 경제자유구역청에... 달성군 유가읍과 현풍읍 일원에 725만 9000㎡ 규모로 조성되는 대구 테크노폴리스는 일반 산업단지 와 경제자유구역...",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250212.html",
+      "date": "Tue, 22 Dec 2026 13:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.naeil.com/news/read/613215?ref=naver": {
+      "title": "GS건설· 포스코 이앤씨 필리핀 도로공사 수주",
+      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 도로 건설공사(조감도)를 수주했다. GS건설은 필리핀... 포스코 이앤씨는 45%(2573억원)다. 라구나호 호반도로 사업은 필리핀 정부가 마닐라 수도권 남부의 교통...",
+      "url": "https://www.naeil.com/news/read/613215?ref=naver",
+      "date": "Tue, 22 Dec 2026 13:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000096153": {
+      "title": "문책 걱정 덜어준다…부동산원·한수원 감사 맞손",
+      "summary": "한국부동산원과 한국수력원자력 감사실이 손잡고 공공기관 직원들이 문책 걱정 없이 소신껏 일할 수 있도록 뒷받침하기로 했다. 한국부동산원은 최근 경북 경주 한수원 본사에서 한수원과 '적극행정 지원제도 활성화 및...",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096153",
+      "date": "Tue, 22 Dec 2026 13:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newspim.com/news/view/20261222000672": {
+      "title": "한국 부동산원·한수원, 감사업무 협력…적극행정·내부통제 강화",
+      "summary": "한국부동산원이 한국수력원자력 과 감사업무 협력체계를 구축해 임직원들의 적극행정을 지원하고 내부통제 역량을 강화한다. 지난 17일 한국수력원자력 본사에서 진행된 '적극행정 지원제도 활성화 및 내부통제 역량...",
+      "url": "https://www.newspim.com/news/view/20261222000672",
+      "date": "Tue, 22 Dec 2026 13:41:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSmc4WE5PRzlLTFhZZldocElkMjVFaWhTUmVMZnNfYjYzTS1WdEZsRWR4cUtxMXBzY0xYeGtxV2FTcHVMX2xoQjdqX3JUYnVrRDlHWVZSOHpHbDMzc0hGSklDVWNVbkJEUFE?oc=5": {
+      "title": "[프로필] 2026 국세청 하반기 서기관 승진자 - www.intn.co.kr",
+      "summary": "[프로필] 2026 국세청 하반기 서기관 승진자 www.intn.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSmc4WE5PRzlLTFhZZldocElkMjVFaWhTUmVMZnNfYjYzTS1WdEZsRWR4cUtxMXBzY0xYeGtxV2FTcHVMX2xoQjdqX3JUYnVrRDlHWVZSOHpHbDMzc0hGSklDVWNVbkJEUFE?oc=5",
+      "date": "Tue, 22 Dec 2026 04:57:46 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5599,16 +5536,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-22",
   "sent_articles": [
-    {
-      "url": "https://www.theguru.co.kr/news/article.html?no=110742",
-      "title": "판가 오르고 시너지↑… 포스코 인터 인니 팜유 법인 SGRO '실적 훈풍'",
-      "date": "Tue, 08 Dec 2026 13:22:00 +0900"
-    },
-    {
-      "url": "https://biz.chosun.com/topics/topics_social/2026/12/08/PYQI4IRUPFDD5AQPJ52B2TCDUQ/",
-      "title": "추경호 대구 시장, SK에 투자 요청…최태원 회장과 경제 간담회",
-      "date": "Tue, 08 Dec 2026 13:21:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lTFRBYVV4LWhEejg4QXo2MzBLdVlvQ1NZU2pta1o3NW5YY2RiOGNucGZuaHhfWUxTbHBzZXh6TEE1eHNjVzIwMU1RX1VlTVg1UHh2MFVjRDNsTzZRdm5wUWR3?oc=5",
       "title": "추경호, 최태원에 `영남권 제조 AI 인재육성센터` 대구 건립 제안 - 매일신문",
@@ -10218,6 +10145,26 @@
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098011",
       "title": "청도군, 필리핀서 농특산물 수출 판로 개척…계절근로자 250여명 확보",
       "date": "Tue, 22 Dec 2026 12:32:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSmc4WE5PRzlLTFhZZldocElkMjVFaWhTUmVMZnNfYjYzTS1WdEZsRWR4cUtxMXBzY0xYeGtxV2FTcHVMX2xoQjdqX3JUYnVrRDlHWVZSOHpHbDMzc0hGSklDVWNVbkJEUFE?oc=5",
+      "title": "[프로필] 2026 국세청 하반기 서기관 승진자 - www.intn.co.kr",
+      "date": "Tue, 22 Dec 2026 04:57:46 GMT"
+    },
+    {
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096153",
+      "title": "문책 걱정 덜어준다…부동산원·한수원 감사 맞손",
+      "date": "Tue, 22 Dec 2026 13:50:00 +0900"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261222000672",
+      "title": "한국 부동산원·한수원, 감사업무 협력…적극행정·내부통제 강화",
+      "date": "Tue, 22 Dec 2026 13:41:00 +0900"
+    },
+    {
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250212.html",
+      "title": "대경경자청, 대구 테크노폴리스 ‘로봇·피지컬 AI 산업 거점’ 조성 본...",
+      "date": "Tue, 22 Dec 2026 13:30:00 +0900"
     }
   ],
   "brief_articles": [
@@ -10295,7 +10242,7 @@
     "2026-12-19": 2,
     "2026-12-20": 4,
     "2026-12-21": 9,
-    "2026-12-22": 4
+    "2026-12-22": 5
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
