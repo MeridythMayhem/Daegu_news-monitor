@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.taxtimes.co.kr/news/article.html?no=278145": "2026-12-08T11:02:40.209174+09:00",
-    "https://www.safetynews.co.kr/news/articleView.html?idxno=251998": "2026-12-08T11:02:40.209174+09:00",
-    "http://www.inews24.com/view/2034970": "2026-12-08T11:02:40.209174+09:00",
-    "https://biz.heraldcorp.com/article/10962236?ref=naver": "2026-12-08T11:02:40.209174+09:00",
-    "https://www.ekn.kr/web/view.php?key=20261208020440123": "2026-12-08T11:02:40.209174+09:00",
     "https://www.joongang.co.kr/article/25485587": "2026-12-08T12:09:30.946387+09:00",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512037": "2026-12-08T13:09:06.204969+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6379644": "2026-12-08T13:09:06.204969+09:00",
@@ -919,14 +914,15 @@
     "https://www.newspost.kr/news/articleView.html?idxno=228713": "2026-12-22T11:09:17.634546+09:00",
     "https://www.fnnews.com/news/202612221032231509": "2026-12-22T11:09:17.634546+09:00",
     "https://www.bizwork.co.kr/news/articleView.html?idxno=422012": "2026-12-22T11:09:17.634546+09:00",
-    "https://www.thepublic.kr/news/articleView.html?idxno=332575": "2026-12-22T11:09:17.634546+09:00"
+    "https://www.thepublic.kr/news/articleView.html?idxno=332575": "2026-12-22T11:09:17.634546+09:00",
+    "https://www.newsis.com/view/NISX20261222_0003918977": "2026-12-22T12:09:00.245731+09:00",
+    "https://www.mdtoday.co.kr/news/articleView.html?idxno=633103": "2026-12-22T12:09:00.245731+09:00",
+    "https://www.etoday.co.kr/news/view/2663883": "2026-12-22T12:09:00.245731+09:00",
+    "https://www.newsmin.co.kr/news/140052/": "2026-12-22T12:09:00.245731+09:00",
+    "http://www.newsdream.kr/news/articleView.html?idxno=124972": "2026-12-22T12:09:00.245731+09:00",
+    "http://www.financialreview.co.kr/news/articleView.html?idxno=47388": "2026-12-22T12:09:00.245731+09:00"
   },
   "titles": {
-    "7d6fd11fdfdd64bba60d5b561424d4fb01ec2391147f6cc222efb182993dac65": "2026-12-08T11:02:40.209174+09:00",
-    "9ef2734a686ea967f0e524774145ed8a44deab7a26c767bdc85514a50402b3f2": "2026-12-08T11:02:40.209174+09:00",
-    "284cd56ddc8920eef8e97a1468b29cbc4b1d2e02bfc0767118b345fa65ae67f9": "2026-12-08T11:02:40.209174+09:00",
-    "489211c8c62f8b9447569d2bdf07f736bd5b42650858f5353aefeef17f4feb12": "2026-12-08T11:02:40.209174+09:00",
-    "9da1e8567b3b03f1527753d69c16ae73b3f17dcad9ebb0bf3442dcfce35f8947": "2026-12-08T11:02:40.209174+09:00",
     "80fdd57b3f5a8f0ff451f7633c4b245d87d07081ace9f1d1cfc14acbf2d64f18": "2026-12-08T12:09:30.946387+09:00",
     "5dbf7d4de270cd2b95559b9d14074e639c3eeea7977a3f329b3ab98e7cf2a0ac": "2026-12-08T13:09:06.204969+09:00",
     "4bb6d8f6c581b7020053ee24451b2e50d4fa43c5a782deb6199b73e87f1b4ec2": "2026-12-08T13:09:06.204969+09:00",
@@ -1841,75 +1837,15 @@
     "bfdbfedd23977f2f45e5d84d56a8a87f08216edfbe91a03763f77e03a9162850": "2026-12-22T11:09:17.634546+09:00",
     "0bde1fa9a051b759734b1f473cac584543c0488197f2756fd5d4667331236bba": "2026-12-22T11:09:17.634546+09:00",
     "405af4b90fa95686e54760fded7606bf4330f4c0d52bde059d0ccf9d59ea7ee1": "2026-12-22T11:09:17.634546+09:00",
-    "04f1a862575050d8dcabc4a8ed4222da8d22fb7694bfdf7ba91b67689c0f0be5": "2026-12-22T11:09:17.634546+09:00"
+    "04f1a862575050d8dcabc4a8ed4222da8d22fb7694bfdf7ba91b67689c0f0be5": "2026-12-22T11:09:17.634546+09:00",
+    "1ab5a09564e5af7d4cb72cc9889a5f4e928dbacbeaafb5f74e073acbd68adcc7": "2026-12-22T12:09:00.245731+09:00",
+    "56359bbf4a6207815ad307f9b0ea582661fd2617ce700b4cdafd9ba56abce3eb": "2026-12-22T12:09:00.245731+09:00",
+    "ee06d4cf77ec5951adf75541217ba2afac38b1dc6ff57fd70f6e8ea1466f995b": "2026-12-22T12:09:00.245731+09:00",
+    "eb8979e8325d9d9cdc34b1663ff58289ef9b977d3e878f4075ee0db617fd27d2": "2026-12-22T12:09:00.245731+09:00",
+    "3563bb9aefcff3d0326b2979ab3ea7a35b386ee6283460dce763f76001f1ec4d": "2026-12-22T12:09:00.245731+09:00",
+    "dbe9870197ad2b9de00f8e25015a7d40bf26c8f0f16ed1420f91cebafbf26a6b": "2026-12-22T12:09:00.245731+09:00"
   },
-  "pending": {
-    "http://www.newsprime.co.kr/news/article.html?no=760224": {
-      "title": "프리딕티브AGI, 임상시험수탁기관 드림 씨아이에스 와 전략적 투자 계약",
-      "summary": "드림 씨아이에스 와 지난 4일 전략적 투자 계약을 체결했다고 22일 밝혔다. 회사는 이번 투자를 계기로... 드림 씨아이에스 는 지난 2020년 국내 CRO 가운데 처음으로 코스닥에 상장했다. 임상시험 수탁부터 시판 후 조사...",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=760224",
-      "date": "Tue, 22 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 씨아이에스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ziksir.com/news/articleView.html?idxno=157950": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 공동 수주",
-      "summary": "GS건설· 포스코 이앤씨가 수주한 필리핀 라구나호 호반도로(LLRN) 건설공사 일부 구간 조감도. [GS건설] GS건설이 포스코 이앤씨와 함께 필리핀 라구나호 연안 도로 건설사업을 수주하며 동남아시아 인프라 시장...",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=157950",
-      "date": "Tue, 22 Dec 2026 10:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.sisafocus.co.kr/news/articleView.html?idxno=369337": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 5719억원 수주",
-      "summary": "GS건설과 포스코 이앤씨가 공동 수주한 필리핀 라구나호 호반도로 건설공사 일부 구간 조감도. (사진 / GS건설) GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 국책 인프라 사업을 공동 수주했다. GS건설은...",
-      "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369337",
-      "date": "Tue, 22 Dec 2026 10:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.4th.kr/news/articleView.html?idxno=2124650": {
-      "title": "필리핀 인프라 투자 확대..K건설 수주전 본격화",
-      "summary": "22일 건설업계에 따르면 GS건설(대표 허윤홍)과 포스코 이앤씨(대표 송치영)는 18일 필리핀 공공사업도로부... 주관사인 GS건설의 지분은 55%로 3146억원, 포스코 이앤씨는 45%로 2573억원이다. GS건설이 11월 낙찰 당시...",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2124650",
-      "date": "Tue, 22 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fc3czcUZPYXBES1VURWNHWDFhajlGSmZmZ2ZqaWRobE5OemRpMmI0ZHN6eU84eFk1RU5JLV9OaHYwNEFEUXQzRmk2RFRXSXVVRFJjN3ln?oc=5": {
-      "title": "GS Engineering & Construction and POSCO E&C Jointly Win Philippines Road Construction Contract Worth 571.9 Billion Won - 매일경제",
-      "summary": "GS Engineering & Construction and POSCO E&C Jointly Win Philippines Road Construction Contract Worth 571.9 Billion Won 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fc3czcUZPYXBES1VURWNHWDFhajlGSmZmZ2ZqaWRobE5OemRpMmI0ZHN6eU84eFk1RU5JLV9OaHYwNEFEUXQzRmk2RFRXSXVVRFJjN3ln?oc=5",
-      "date": "Tue, 22 Dec 2026 01:30:35 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    }
-  },
+  "pending": {},
   "ai": {
     "2026-12-15": 16,
     "2026-12-16": 18,
@@ -1918,106 +1854,15 @@
     "2026-12-19": 2,
     "2026-12-20": 5,
     "2026-12-21": 14,
-    "2026-12-22": 4
+    "2026-12-22": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.pressian.com/pages/articles/2026122010153786467": {
-      "title": "구미시, 생명안전망부터 기업 투자까지...행정 성과 잇따라",
-      "summary": "경북 을 대표하는 산업도시로서 기업 유치와 투자환경 조성에 기울여 온 노력이 대외적으로 평가받은 셈이다. 올해 투자유치 실적도 눈에 띈다. 구미시는 9개 기업과 총 4조3219억 원 규모의 투자양해각서( MOU )를 체결했으며...",
-      "url": "https://www.pressian.com/pages/articles/2026122010153786467",
-      "date": "Sun, 20 Dec 2026 11:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506359": {
-      "title": "\"기업의 발걸음이 멈추지 않는다\"… 영주시, 경북 투자 유치대상 '2년 연...",
-      "summary": "'미래산업 경제도시' 도약을 기치로 내걸고 현장 중심의 발 빠른 투자 유치 행보를 펼쳐온 경북 영주시가... ㈜베어링아트는 지난 2019년 영주시와 투자협약 을 맺은 이후 영주 반구전문농공단지에서 자동차 및 산업용...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506359",
-      "date": "Sun, 20 Dec 2026 12:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.wikitree.co.kr/articles/1184771": {
-      "title": "포항시, 경북 도 투자 유치대상 3개 부문 수상...공무원 부문 정성민 주무...",
-      "summary": "투자 유치대상 시상식에서 3개 부문 수상의 쾌거를 이루며 투자 유치 경쟁력을 입증했다. 지난 18일 경북 도청... 포항시는 지난 1년간 투자협약 을 통해 미래산업 분야로의 투자 유치 범위를 크게 넓혔다....",
-      "url": "https://www.wikitree.co.kr/articles/1184771",
-      "date": "Sun, 20 Dec 2026 11:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2663064": {
-      "title": "포항시, 경북 도 투자유치대상 3개 부문 석권…미래 신 산업 중심지 부상",
-      "summary": "이투데이= 대구경북 취재본부 최종태 기자 | 이차전지·바이오·수소등 신성장 산업 중심 체질 개선과 밀착... 기업 부문 우수상을 받은 씨앤피신소재테크놀로지㈜는 2030년까지 영일만4일반 산업단지 에 5,000억 원을...",
-      "url": "https://www.etoday.co.kr/news/view/2663064",
-      "date": "Sun, 20 Dec 2026 11:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbsm.net/news/view.php?idx=546579": {
-      "title": "포항시, 경북 도 투자 유치대상 3개 부문 수상",
-      "summary": "받고 투자 기업 부문에서도 수상 기업을 배출했다.포항시는 18일 경북 도청에서 열린 시상식에서 시·군 부문... 제조기업과 투자협약 을 체결했다.이달 1일에는 네오AI클라우드 등 8개 기업과 건축비 3조2000억원이 투입될...",
-      "url": "https://www.kbsm.net/news/view.php?idx=546579",
-      "date": "Sun, 20 Dec 2026 11:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5": {
       "title": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 - 경북신문",
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
       "date": "Mon, 21 Dec 2026 22:45:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02d1BCODI3anJyYkdUMjNTZ0dGZ0x5WHVjMElEbW5VNlhGWFVNUnN1eldZdHEzNGxpYzhWWjc5R19NSEkwa3ptNkdXM1JNSUZCa1hRZ1Btc1hlZw?oc=5": {
-      "title": "영주시, 경상북도 투자유치대상 2년 연속 전 부문 수상 - 경북매일",
-      "summary": "영주시, 경상북도 투자유치대상 2년 연속 전 부문 수상 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02d1BCODI3anJyYkdUMjNTZ0dGZ0x5WHVjMElEbW5VNlhGWFVNUnN1eldZdHEzNGxpYzhWWjc5R19NSEkwa3ptNkdXM1JNSUZCa1hRZ1Btc1hlZw?oc=5",
-      "date": "Sun, 20 Dec 2026 02:51:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hZTA3V1V3aWdBazFOTXJiUWhrbFNwMHRqd243bEZjSGpCV0lGVFhQUnlEZDYzMjRJZGJfaFFmT1hwZ0dWWk52Nk1pVzdSRzVWQzlCYjdn?oc=5": {
-      "title": "포항시, 경북도 투자유치대상 3개 부문 수상...공무원 부문 정성민 주무관 - 위키트리",
-      "summary": "포항시, 경북도 투자유치대상 3개 부문 수상...공무원 부문 정성민 주무관 위키트리",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hZTA3V1V3aWdBazFOTXJiUWhrbFNwMHRqd243bEZjSGpCV0lGVFhQUnlEZDYzMjRJZGJfaFFmT1hwZ0dWWk52Nk1pVzdSRzVWQzlCYjdn?oc=5",
-      "date": "Sun, 20 Dec 2026 02:41:00 GMT",
       "channels": [
         "domestic"
       ],
@@ -5512,6 +5357,162 @@
       "category": "해외기업 동향",
       "priority": 50,
       "filter_version": 20
+    },
+    "https://www.newsmin.co.kr/news/140052/": {
+      "title": "청암재단지회 부분파업에 대구 장차연, 민주노총에 사회적 대화 개최 촉...",
+      "summary": "청암재단지회가 21일부터 2차 부분파업에 나서자 대구 장애인차별철폐연대는 파업이 장애인 생존권을... 앞서 청암재단지회는 재단 체불임금 해결, 회계 비리 등을 주장하며 21일부터 파업에 나섰다. 파업에 따라 발생하는...",
+      "url": "https://www.newsmin.co.kr/news/140052/",
+      "date": "Tue, 22 Dec 2026 11:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.mdtoday.co.kr/news/articleView.html?idxno=633103": {
+      "title": "대동 발 유동성 위기 계열사로 확산… 대동 기어, 280억 회사채 미지급",
+      "summary": "국내 농기계 업계 선두 주자인 대동 의 회생절차 개시 신청 여파가 그룹 계열사 전반으로 확산하고 있다.... 금융감독원 전자공시시스템에 따르면, 대동 기어는 연대보증인인 대동 의 회생절차 개시 신청으로 인해...",
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633103",
+      "date": "Tue, 22 Dec 2026 11:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.newsdream.kr/news/articleView.html?idxno=124972": {
+      "title": "'농기계 명가' 대동 그룹의 위기, 오너家 승계 작업과 무관했나",
+      "summary": "국내 농기계 시장 1위 '농슬라' 대동 그룹이 존립의 기로에 섰다. 그룹 내 지주사격인 ㈜ 대동 이 회생절차 개시를 신청한 가운데 핵심 계열사인 대동 기어에서도 채무불이행이 발생했다. 불과 1년여 전만 해도 대동 그룹...",
+      "url": "http://www.newsdream.kr/news/articleView.html?idxno=124972",
+      "date": "Tue, 22 Dec 2026 11:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2663883": {
+      "title": "파라투스인베, 국민성장펀드 투자 속도…'L&F·PS일렉' 자금 투입",
+      "summary": "활용 엘앤에프 이어 두 번째 투자…약정액 20% 소진 국내 사모펀드(PEF) 운용사 파라투스인베스트먼트가 국민성장펀드를 활용한 투자에 속도를 낸다. 이차전지 양극재 제조업체 엘앤에프 에 200억원을 투자한 데 이어...",
+      "url": "https://www.etoday.co.kr/news/view/2663883",
+      "date": "Tue, 22 Dec 2026 11:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261222_0003918977": {
+      "title": "장인화 포스코 홀딩스 회장, 올해 취임 후 첫 연간 영업익 3조 '유력'…\"...",
+      "summary": "포스코 그룹이 차기 회장 선임 절차에 본격 돌입한 가운데, 현(現) 장인화 회장이 올해 지난 2024년 취임 이후... 22일 금융정보업체 에프앤가이드에 따르면 포스코 그룹 지주사 포스코 홀딩스의 올해 연간 영업이익 컨센서스...",
+      "url": "https://www.newsis.com/view/NISX20261222_0003918977",
+      "date": "Tue, 22 Dec 2026 11:43:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "http://www.smedaily.co.kr/news/articleView.html?idxno=367879": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억원 도로공사 수주",
+      "summary": "GS건설· 포스코 이앤씨가 수주한 필리핀 라구나호 호반도로(LLRN) 건설공사 일부 구간 조감도 GS건설과 포스코 이앤씨가 필리핀에서 5700억원 규모의 대형 국책 인프라 사업을 공동 수주했다. GS건설은 필리핀...",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367879",
+      "date": "Tue, 22 Dec 2026 11:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516711": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀 호반도로 수주…5719억원 규모",
+      "summary": "GS건설· 포스코 이앤씨가 수주한 필리핀 라구나호 호반도로(LLRN) 건설공사 일부 구간 조감도. GS건설 제공. GS건설과 포스코 이앤씨가 필리핀 대형 국책 인프라 사업을 공동 수주했다. 교량형 도로를 포함한 라구나호...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516711",
+      "date": "Tue, 22 Dec 2026 11:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.joseilbo.com/news/news_read.php?uid=582374&class=17&grp=": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀서 5700억원 규모 도로공사 공동 수주",
+      "summary": "GS건설과 포스코 이앤씨가 필리핀 수도권의 교통난 해소를 위해 추진되는 5700억원대 도로 건설사업을... 주관사인 GS건설이 55%에 해당하는 3146억원, 포스코 이앤씨가 나머지 45%인 2573억원을 각각 확보했다. GS건설의...",
+      "url": "http://www.joseilbo.com/news/news_read.php?uid=582374&class=17&grp=",
+      "date": "Tue, 22 Dec 2026 11:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.datanews.co.kr/news/article.html?no=148302": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억 원 규모 도로공사 수주",
+      "summary": "GS건설이 포스코 이앤씨와 함께 필리핀에서 5700억 원 규모의 국책 도로사업을 수주하며 동남아시아 인프라... GS건설이 주관사로 참여해 포스코 이앤씨와 공동 수주한 이번 사업의 총공사비는 부가가치세 제외 기준 약...",
+      "url": "http://www.datanews.co.kr/news/article.html?no=148302",
+      "date": "Tue, 22 Dec 2026 11:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.finomy.com/news/articleView.html?idxno=270702": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀 5719억원 규모 도로 건설공사 수주",
+      "summary": "현대경제신문 강동현 기자 | GS건설과 포스코 이앤씨가 필리핀 정부가 추진하는 대규모 도로 건설공사를... GS건설이 주관사로 포스코 이앤씨와 공동 수주한 이번 사업의 전체 공사금액은 부가가치세 제외 기준 약...",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=270702",
+      "date": "Tue, 22 Dec 2026 11:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://view.asiae.co.kr/article/2026122211034622235": {
+      "title": "GS건설· 포스코 이앤씨, 5719억 규모 필리핀 도로공사 공동 수주",
+      "summary": "GS건설은 포스코 이앤씨와 함께 필리핀 공공사업도로부가 발주한 라구나호 호반도로 건설공사를... 이 가운데 주관사인 GS건설의 지분은 55%(3146억원), 포스코 이앤씨는 45%(2573억원)다. 라구나호 호반도로 사업은 필리핀...",
+      "url": "https://view.asiae.co.kr/article/2026122211034622235",
+      "date": "Tue, 22 Dec 2026 11:03:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.financialreview.co.kr/news/articleView.html?idxno=47388": {
+      "title": "한국 부동산원·한수원, 감사업무 협약…적극행정·내부통제 강화",
+      "summary": "지난 17일, 한국수력원자력 본사에서 진행된 '적극행정 지원제도 활성화 및 내부통제 역량 강화를 위한 감사업무 협약식'에서 김한나 한국부동산원 감사(왼쪽)와 강민구 한국수력원자력 상임감사위원이 기념촬영을 하고...",
+      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47388",
+      "date": "Tue, 22 Dec 2026 11:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5547,11 +5548,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-22",
   "sent_articles": [
-    {
-      "url": "https://www.joongang.co.kr/article/25485587",
-      "title": "최태원 2년 만에 대구 찾는다…추경호 시장, SK에 투자 요청",
-      "date": "Tue, 08 Dec 2026 11:30:00 +0900"
-    },
     {
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512037",
       "title": "공장 자동화 투자 확대 기대… 포스코 DX·이삭엔지니어링 '훨훨'",
@@ -10121,6 +10117,36 @@
       "url": "https://www.thepublic.kr/news/articleView.html?idxno=332575",
       "title": "대구 미분양에 발목 잡힌 동부건설…공사 중단 장기화에 재무 부담",
       "date": "Tue, 22 Dec 2026 10:26:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261222_0003918977",
+      "title": "장인화 포스코 홀딩스 회장, 올해 취임 후 첫 연간 영업익 3조 '유력'…\"...",
+      "date": "Tue, 22 Dec 2026 11:43:00 +0900"
+    },
+    {
+      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633103",
+      "title": "대동 발 유동성 위기 계열사로 확산… 대동 기어, 280억 회사채 미지급",
+      "date": "Tue, 22 Dec 2026 11:34:00 +0900"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2663883",
+      "title": "파라투스인베, 국민성장펀드 투자 속도…'L&F·PS일렉' 자금 투입",
+      "date": "Tue, 22 Dec 2026 11:14:00 +0900"
+    },
+    {
+      "url": "https://www.newsmin.co.kr/news/140052/",
+      "title": "청암재단지회 부분파업에 대구 장차연, 민주노총에 사회적 대화 개최 촉...",
+      "date": "Tue, 22 Dec 2026 11:08:00 +0900"
+    },
+    {
+      "url": "http://www.newsdream.kr/news/articleView.html?idxno=124972",
+      "title": "'농기계 명가' 대동 그룹의 위기, 오너家 승계 작업과 무관했나",
+      "date": "Tue, 22 Dec 2026 11:02:00 +0900"
+    },
+    {
+      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47388",
+      "title": "한국 부동산원·한수원, 감사업무 협약…적극행정·내부통제 강화",
+      "date": "Tue, 22 Dec 2026 11:02:00 +0900"
     }
   ],
   "brief_articles": [
@@ -10198,7 +10224,7 @@
     "2026-12-19": 2,
     "2026-12-20": 4,
     "2026-12-21": 9,
-    "2026-12-22": 2
+    "2026-12-22": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
