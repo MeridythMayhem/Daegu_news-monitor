@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.sisajournal.com/news/articleView.html?idxno=396739": "2026-12-08T18:02:02.692971+09:00",
-    "https://www.etnews.com/20261208000462": "2026-12-08T18:02:02.692971+09:00",
-    "https://www.kbmaeil.com/article/20261208500602": "2026-12-08T18:02:02.692971+09:00",
-    "https://www.sedaily.com/article/20124216?ref=naver": "2026-12-08T18:02:02.692971+09:00",
-    "https://www.yna.co.kr/view/AKR20261208156100053?input=1195m": "2026-12-08T18:02:02.692971+09:00",
     "https://www.mhns.co.kr/news/articleView.html?idxno=772076": "2026-12-08T19:04:12.420973+09:00",
     "https://www.eroun.net/news/articleView.html?idxno=98161": "2026-12-08T19:04:12.420973+09:00",
     "https://www.khan.co.kr/article/202612081942001": "2026-12-08T20:10:04.187264+09:00",
@@ -938,14 +933,17 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095281": "2026-12-22T18:10:24.858448+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=565571": "2026-12-22T18:10:24.858448+09:00",
     "http://news.lghellovision.net/news/articleView.html?idxno=567063": "2026-12-22T18:10:24.858448+09:00",
-    "https://www.insightkorea.co.kr/news/articleView.html?idxno=261992": "2026-12-22T18:10:24.858448+09:00"
+    "https://www.insightkorea.co.kr/news/articleView.html?idxno=261992": "2026-12-22T18:10:24.858448+09:00",
+    "http://www.gndomin.com/news/articleView.html?idxno=502152": "2026-12-22T19:10:14.882709+09:00",
+    "https://www.eroun.net/news/articleView.html?idxno=100062": "2026-12-22T19:10:14.882709+09:00",
+    "https://www.eroun.net/news/articleView.html?idxno=100059": "2026-12-22T19:10:14.882709+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=05421846645681144&mediaCodeNo=257": "2026-12-22T19:10:14.882709+09:00",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXp1VmFsbVp2WWI3RUdIU1l2S2pocllNQzNCbmpYZTNjTkxScTZTTGMzT01vWGpmd1F3dWEzN2FpZzlJeDRfaGZXckFEN21jYklXRjZIa2I5YjlXOE9VVi1KU1JjYWN4WlNhcjR5WHhHcFRkc1ppVWNxVTNuTDN1Mg?oc=5": "2026-12-22T19:10:14.882709+09:00",
+    "https://www.thedailypost.kr/news/articleView.html?idxno=118182": "2026-12-22T19:10:14.882709+09:00",
+    "https://www.dt.co.kr/article/12102041?ref=naver": "2026-12-22T19:10:14.882709+09:00",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=638432": "2026-12-22T19:10:14.882709+09:00"
   },
   "titles": {
-    "53938f4ab385d58c3287bc763b2c2675aaeeeefb175db0863924076f92d3feb1": "2026-12-08T18:02:02.692971+09:00",
-    "70720e6d75530c7d15b029636ca3b5dbe9526fecb20dd8ea9c8872e8b87c2615": "2026-12-08T18:02:02.692971+09:00",
-    "95394cf599f34ba7db0ddd10e434c0524ab7d0b41e59a4b51899642b14fef6fe": "2026-12-08T18:02:02.692971+09:00",
-    "f82d1e657b96710c3cb6011e57e8144715076d6bf891c65faa8be5e654bd0207": "2026-12-08T18:02:02.692971+09:00",
-    "c24d47bcfb9b379dc98bff28a2434d33d2e767d2f65fb596d8c217a5f2973579": "2026-12-08T18:02:02.692971+09:00",
     "ba4f2311290862e909e196f20c8b92b7273b7d5d8ee0ea692c1797c5a54db496": "2026-12-08T19:04:12.420973+09:00",
     "d53928ee61110643cf2ff3feb552fe999981809d1eff9b0183b9de3354f67fc4": "2026-12-08T19:04:12.420973+09:00",
     "763f1b85d39000d5707dcba628dbc52e6bd7fc004ba83339f083daf11ea93a5f": "2026-12-08T20:10:04.187264+09:00",
@@ -1879,7 +1877,15 @@
     "68e4b609695dd32c9b1fff98e8aa8a78af01ff28b9b3729435b050ef7c7965ad": "2026-12-22T18:10:24.858448+09:00",
     "d104aa182a23edd8b1900113caec02716adfbd471eb27a1ed3b8c6010af19b2c": "2026-12-22T18:10:24.858448+09:00",
     "fd89c36daa3cbc71abd91f01c7fb42d546203ed34e7f33a83cac5eec51dfc7f2": "2026-12-22T18:10:24.858448+09:00",
-    "ad914fb89ca202ac5f9752bdd5e0e73cfa37e031d3c0cf431ab8e60bcc6175c1": "2026-12-22T18:10:24.858448+09:00"
+    "ad914fb89ca202ac5f9752bdd5e0e73cfa37e031d3c0cf431ab8e60bcc6175c1": "2026-12-22T18:10:24.858448+09:00",
+    "3faddf7e664d5696a4c2a1115a5bb872080467c7b1b6d566e71e356c9ee03328": "2026-12-22T19:10:14.882709+09:00",
+    "a5a419f07f568f9673441b02f74e601212368303c539440e19021a517acbf9b3": "2026-12-22T19:10:14.882709+09:00",
+    "faa8ae230198680a10c9b5b9053afcae2d0a9de1dae8269366470b493952324c": "2026-12-22T19:10:14.882709+09:00",
+    "38852c51c738c045639b3606252c951f1d4042739c67b920eac82034d368ec5b": "2026-12-22T19:10:14.882709+09:00",
+    "1612b313834e4642db69f241e8be81a37bbb79658974a6325f40b1ea4edca7ee": "2026-12-22T19:10:14.882709+09:00",
+    "1481522acbde2ea7e031cfe39e41f6e0f877c574457704def57c10cbc9e73968": "2026-12-22T19:10:14.882709+09:00",
+    "b0f15db905499b31fea98ec1d74b83c21eef870bb93f08524815510306f7d883": "2026-12-22T19:10:14.882709+09:00",
+    "d84d4f24f6de1f243517d55613b6605898ee30962a5500ca2aef616b66169812": "2026-12-22T19:10:14.882709+09:00"
   },
   "pending": {},
   "ai": {
@@ -1890,7 +1896,7 @@
     "2026-12-19": 2,
     "2026-12-20": 5,
     "2026-12-21": 14,
-    "2026-12-22": 15
+    "2026-12-22": 17
   },
   "cursor": 0,
   "archive": {
@@ -1899,32 +1905,6 @@
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
       "date": "Mon, 21 Dec 2026 22:45:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sedaily.com/article/20128947?ref=naver": {
-      "title": "AI·첨단산업 품은 경북, 올해 13조 원 투자 확보",
-      "summary": "포항 시는 이달 1일 네오AI클라우드 등 8개 기업과 건축비 3조 2000억 원 규모의 2단계 투자협약 도 체결했다. 260㎿급 데이터센터를 추가 건립하는 사업으로 2028년 6월 준공이 목표다. 미래차와 2차전지 분야의 투자 도...",
-      "url": "https://www.sedaily.com/article/20128947?ref=naver",
-      "date": "Sun, 20 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=01908966645680488&mediaCodeNo=257": {
-      "title": "포항시, 경북 투자 유치대상 수상…기업·공무원까지 3개 부문 성과",
-      "summary": "포항시가 경북 도 투자 유치 평가에서 시·군 부문 대상을 받았다. 이차전지와 첨단소재, 친환경 에너지... 시는 지난 1년간 씨앤피신소재테크놀로지와 현대중공업터보기계, 케이엠엠아이 등 첨단 제조기업과 투자협약 을...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01908966645680488&mediaCodeNo=257",
-      "date": "Sun, 20 Dec 2026 18:58:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -6058,6 +6038,123 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=100059": {
+      "title": "경북 도, 13조 투자에 33조 교통망까지…대한민국 산업·경제지도 바꾼다",
+      "summary": "45년 숙원 국립의대 신설…지역 필수의료 기반 강화 경북 도민의 오랜 숙원이었던 국립경국대학교 의과대학 신설도 확정됐다. 국립경국대 의대는 오는 2030년 3월 첫 신입생 40명을 선발해 개교할 계획이다. 의대 건립 ...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100059",
+      "date": "Tue, 22 Dec 2026 18:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=05421846645681144&mediaCodeNo=257": {
+      "title": "13조 투자 유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는...",
+      "summary": "구미· 포항 은 전국 AX 실증산단 3곳 가운데 2곳으로 선정됐다. 도는 이곳에서 축적한 기술과 운영 경험을 중소기업에 확산하고, 기업·대학과 함께 첨단산업 인재 4만2000명을 양성할 계획이다. 올해의 투자협약 과 특구...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=05421846645681144&mediaCodeNo=257",
+      "date": "Tue, 22 Dec 2026 18:45:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.gndomin.com/news/articleView.html?idxno=502152": {
+      "title": "국세청 , 2026년 하반기 서기관 승진 인사 단행",
+      "summary": "국세청 관계자는 \"이번 인사 는 조직 내에서 책임감과 역량을 겸비한 핵심 인재를 적극 선발해 조직 경쟁력을 강화하고 미래지향적 국세행정을 실현하기 위한 것이다\"며 \"본청과 지방 모두에서 조화로운 인사 를 통해...",
+      "url": "http://www.gndomin.com/news/articleView.html?idxno=502152",
+      "date": "Tue, 22 Dec 2026 18:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095313": {
+      "title": "대구 시, 내년 상반기 달성군에 모빌리티 부품 제조 AI 확산센터 착공",
+      "summary": "대구 시는 22일 내년 상반기 중으로 제조 AI 확산센터 건립 공사에 착수하고, 핵심 공용 장비 2종을 추가 구축하는 등 지역 부품기업의 제조 AI 도입과 생산 공정 혁신을 위해 적극 나서겠다고 밝혔다. 지난 4월...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095313",
+      "date": "Tue, 22 Dec 2026 18:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=100062": {
+      "title": "경북 도, 공직사회부터 AI로 확 바꾼다…2조원 투자·첨단인재 4만2000명 ...",
+      "summary": "투포트(P)…신공항 건설과 영일만항 경쟁력 강화 경상북도는 대구경북 신공항 건설사업의 돌파구를... 영일만 횡단대교 건설에도 속도를 내 배후 산업단지 의 물류 경쟁력을 높일 방침이다. 울릉도에는 여객과 화물을...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100062",
+      "date": "Tue, 22 Dec 2026 18:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.cbci.co.kr/news/articleView.html?idxno=638432": {
+      "title": "에코프로 비엠, 4732억원 규모 시설투자 기간 2년 연장…2028년 말까지",
+      "summary": "에코프로 비엠 로고. [단박에 - CBC뉴스 | CBCNEWS] 에코프로 비엠이 4732억원 규모의 신규 시설투자 기간을 2년 연장한다고 22일 정정공시를 통해 밝혔다. 공시에 따르면 기존 2026년 12월 31일까지였던 투자 종료일은...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638432",
+      "date": "Tue, 22 Dec 2026 18:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.thedailypost.kr/news/articleView.html?idxno=118182": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 5719억원 공동 수주",
+      "summary": "\" (GS건설 관계자) GS건설과 포스코 이앤씨가 필리핀 정부가 발주한 5719억원 규모 라구나호 호반도로... 주관사인 GS건설의 지분은 55%, 포스코 이앤씨는 45%이며 공사 기간은 착공일로부터 36개월이다. LLRN은 마닐라 수도권...",
+      "url": "https://www.thedailypost.kr/news/articleView.html?idxno=118182",
+      "date": "Tue, 22 Dec 2026 18:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dt.co.kr/article/12102041?ref=naver": {
+      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 수주",
+      "summary": "GS건설은 포스코 이앤씨와 함께 필리핀 공공사업도로부가 발주한 5719억원 규모 라구나호 호반도로 건설공사를 수주했다고 22일 밝혔다. 전체 공사비 가운데 주관사인 GS건설의 지분은 55%(3146억원), 포스코 이앤씨는 45...",
+      "url": "https://www.dt.co.kr/article/12102041?ref=naver",
+      "date": "Tue, 22 Dec 2026 18:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코이앤씨",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXp1VmFsbVp2WWI3RUdIU1l2S2pocllNQzNCbmpYZTNjTkxScTZTTGMzT01vWGpmd1F3dWEzN2FpZzlJeDRfaGZXckFEN21jYklXRjZIa2I5YjlXOE9VVi1KU1JjYWN4WlNhcjR5WHhHcFRkc1ppVWNxVTNuTDN1Mg?oc=5": {
+      "title": "13조 투자유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는다 - 이데일리",
+      "summary": "13조 투자유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는다 이데일리",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXp1VmFsbVp2WWI3RUdIU1l2S2pocllNQzNCbmpYZTNjTkxScTZTTGMzT01vWGpmd1F3dWEzN2FpZzlJeDRfaGZXckFEN21jYklXRjZIa2I5YjlXOE9VVi1KU1JjYWN4WlNhcjR5WHhHcFRkc1ppVWNxVTNuTDN1Mg?oc=5",
+      "date": "Tue, 22 Dec 2026 09:43:59 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6093,16 +6190,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-22",
   "sent_articles": [
-    {
-      "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772076",
-      "title": "대구 광역시, 최태원 회장 만나 'AI 중심 산업 대전환' 투자 유치 승부수",
-      "date": "Tue, 08 Dec 2026 18:48:00 +0900"
-    },
-    {
-      "url": "https://www.eroun.net/news/articleView.html?idxno=98161",
-      "title": "포항상공회의소, AI 활용해 지역 수출기업 해외 판로 개척 지원 나선다",
-      "date": "Tue, 08 Dec 2026 18:16:00 +0900"
-    },
     {
       "url": "https://www.khan.co.kr/article/202612081942001",
       "title": "조직폭력계 인사 조창조씨 대구 서 사망···경찰, 빈소에 형사 투입",
@@ -10762,6 +10849,46 @@
       "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261992",
       "title": "GS건설· 포스코 이앤씨 해킹·유출…보안 투자·인력 확충 '제자리'",
       "date": "Tue, 22 Dec 2026 17:06:00 +0900"
+    },
+    {
+      "url": "http://www.gndomin.com/news/articleView.html?idxno=502152",
+      "title": "국세청 , 2026년 하반기 서기관 승진 인사 단행",
+      "date": "Tue, 22 Dec 2026 18:06:00 +0900"
+    },
+    {
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100062",
+      "title": "경북 도, 공직사회부터 AI로 확 바꾼다…2조원 투자·첨단인재 4만2000명 ...",
+      "date": "Tue, 22 Dec 2026 18:56:00 +0900"
+    },
+    {
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100059",
+      "title": "경북 도, 13조 투자에 33조 교통망까지…대한민국 산업·경제지도 바꾼다",
+      "date": "Tue, 22 Dec 2026 18:48:00 +0900"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=05421846645681144&mediaCodeNo=257",
+      "title": "13조 투자 유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는...",
+      "date": "Tue, 22 Dec 2026 18:45:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXp1VmFsbVp2WWI3RUdIU1l2S2pocllNQzNCbmpYZTNjTkxScTZTTGMzT01vWGpmd1F3dWEzN2FpZzlJeDRfaGZXckFEN21jYklXRjZIa2I5YjlXOE9VVi1KU1JjYWN4WlNhcjR5WHhHcFRkc1ppVWNxVTNuTDN1Mg?oc=5",
+      "title": "13조 투자유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는다 - 이데일리",
+      "date": "Tue, 22 Dec 2026 09:43:59 GMT"
+    },
+    {
+      "url": "https://www.thedailypost.kr/news/articleView.html?idxno=118182",
+      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 5719억원 공동 수주",
+      "date": "Tue, 22 Dec 2026 18:38:00 +0900"
+    },
+    {
+      "url": "https://www.dt.co.kr/article/12102041?ref=naver",
+      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 수주",
+      "date": "Tue, 22 Dec 2026 18:28:00 +0900"
+    },
+    {
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638432",
+      "title": "에코프로 비엠, 4732억원 규모 시설투자 기간 2년 연장…2028년 말까지",
+      "date": "Tue, 22 Dec 2026 18:16:00 +0900"
     }
   ],
   "brief_articles": [
@@ -10839,7 +10966,7 @@
     "2026-12-19": 2,
     "2026-12-20": 4,
     "2026-12-21": 9,
-    "2026-12-22": 9
+    "2026-12-22": 10
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
