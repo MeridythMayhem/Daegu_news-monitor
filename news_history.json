@@ -1,12 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0LXZvNHppVF9vTFYyQUd1bjAyazFYN3FzU2ZZSGlxTUZBSW5MQWxHb09GN0s2dkdkOGxpWk01SjQyS2RQeXhoaWVvN0ZaMW5sVDE2NFc3aWk5bTBvTVI3ckIwMUNBRFZq?oc=5": "2026-12-09T14:13:27.869377+09:00",
-    "https://www.kukinews.com/article/view/kuk202612090104?mtm_campaign=naver": "2026-12-09T14:13:27.869377+09:00",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUjlYVllLRlgtMU1iNXBIc1YxdFhMMkxFaE1kaEJaS3FzVUNDRjhWM2dWbzhNaWFtREM1dFE2Y3VIV0tMQVJCSnZGclhpeEduTnIwTGhueDg5ellpWjdCNmR1bmVFT0c4VUM1YUVaSFM1SlFjMWdVZnNUeXJsaDhkY01hRi1zUVpXX2fSAZ4BQVVfeXFMUEtLQ25Vcy1oRC1wejk4QjdjU21IT2FBVXVBM2JPM0pUZk5HM0J1ckFVWlEtLVV1UDhNd1drQmc3MVFUNThJVThsX280UWNHdVNqYlRIUnFTbE96dXBudW13OV9RdHhLOW9nbHVPTVVUVF80eTRGaDBBSmZ4SnUyUy1ZVFFwLVpKSHp1c3Z2Z3BEclJXMTFqYmdDamdFdEE?oc=5": "2026-12-09T14:13:27.869377+09:00",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=890096": "2026-12-09T14:13:27.869377+09:00",
-    "https://www.kmib.co.kr/article/20261209500578": "2026-12-09T14:13:27.869377+09:00",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512489": "2026-12-09T14:13:27.869377+09:00",
-    "http://www.ferrotimes.com/news/articleView.html?idxno=51962": "2026-12-09T14:13:27.869377+09:00",
     "https://www.job-post.co.kr/news/articleView.html?idxno=244127": "2026-12-09T15:03:30.864210+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567793": "2026-12-09T15:03:30.864210+09:00",
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071405484120108078": "2026-12-09T15:03:30.864210+09:00",
@@ -958,16 +951,19 @@
     "https://view.asiae.co.kr/article/2026122313431790542": "2026-12-23T14:09:04.710024+09:00",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HUVBfaXBIUmhtRHpWZFl1TWgxODZIR3lDVUZrZVQ3R19xQVgxNFpxQ3dLeVRoRGZhbGtSQ1h6bFJ3dlBTMlAybS11YkpiLVRxVGUxMkJyZTE0Ql9jMWhxR3dyZUN0Tkk?oc=5": "2026-12-23T14:09:04.710024+09:00",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80NXphQzUxVDZlc25ZVDNWN29sM3hoVi05dVZKa25FUGx6ZWZDWkFZVFhRNnJETGZBc0VWRmY2QWFHc3VCNGNveXVIbw?oc=5": "2026-12-23T14:09:04.710024+09:00",
-    "https://www.thepublic.kr/news/articleView.html?idxno=332878": "2026-12-23T14:09:04.710024+09:00"
+    "https://www.thepublic.kr/news/articleView.html?idxno=332878": "2026-12-23T14:09:04.710024+09:00",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16307786": "2026-12-23T15:09:50.460486+09:00",
+    "https://biz.sbs.co.kr/article_hub/20000354651?division=NAVER": "2026-12-23T15:09:50.460486+09:00",
+    "https://www.m-i.kr/news/articleView.html?idxno=2034724": "2026-12-23T15:09:50.460486+09:00",
+    "https://www.etoday.co.kr/news/view/2664645": "2026-12-23T15:09:50.460486+09:00",
+    "https://www.chosun.com/economy/economy_general/2026/12/23/IGR2Q7ET2RCOLEYDWFNHMHKANY/": "2026-12-23T15:09:50.460486+09:00",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=247445": "2026-12-23T15:09:50.460486+09:00",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517277": "2026-12-23T15:09:50.460486+09:00",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lU0NoR1dFTlZ1VlpVRVVGYlpWRnRwOHhGMTc4d1d1S0RFTFVabWtXMVVWVTNZYzlqOFFDRk5pNkFScVVZenFDdUUtSVVqTnBuUXZtNXpZdnlYZmc4SGQyMXR2cVR1cGJFUmdwZkpB0gFzQVVfeXFMUEJxbEpOd1dIUmZlUGRLNy1fbE4wZWJOM1ZpVW9Qc2Itd2YxVjltMk1yNW9JRUJOR25RZzlDVWxReklwSElyZ0hKc3lGOXhHUjZsNzlvM25FZ0VJMENWcUxRYXN2WnptbGtxT2pMMkdFWHpkZw?oc=5": "2026-12-23T15:09:50.460486+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kOEdONUtZY3lhTUVfSkhiWG94Sl9aVl90OGJ4ckJXb1VZS0tpSExGZnhqLXBNOUlxbENHZ3BDY3A2ODVsVjJkOVVmT3JuaUhPaWRrV1RyTklKUTc3OHBCRkRpRkVWZw?oc=5": "2026-12-23T15:09:50.460486+09:00",
+    "https://www.newswhoplus.com/news/articleView.html?idxno=77911": "2026-12-23T15:09:50.460486+09:00"
   },
   "titles": {
-    "b32bb4812ed5177e94ffd8183b241eb6d85623641b347135c72f55976276d74f": "2026-12-09T14:13:27.869377+09:00",
-    "11dbe6173da76e418dde48ee3629b5b2b5dbff9aeb89a532d2e5fd82c8654257": "2026-12-09T14:13:27.869377+09:00",
-    "10b521f686a7967f8dfc6fa21a0a204f26985260b8736c786598a35e5cd0f17e": "2026-12-09T14:13:27.869377+09:00",
-    "657ab71c1a47b8214738252e2a3f4498e6512e75f706d431d0a65dba9a212f52": "2026-12-09T14:13:27.869377+09:00",
-    "bc8cce7c9ba6681990d3b33ea12ac070c7463b275f4bc56e9294fa352b4a2a23": "2026-12-09T14:13:27.869377+09:00",
-    "2e7734dcc0baeb0968e2589e1e261c3b13c9f53a0d63ec3635ca9d0809b119ab": "2026-12-09T14:13:27.869377+09:00",
-    "3e3817643364d18be04fc904d09b83b80fc8e428c3ce972f14b27a4bf59bf467": "2026-12-09T14:13:27.869377+09:00",
     "d9d74fcd53ec3bb2cc9b388b9b01fb424184376f2e6027b4d262db17cf68113d": "2026-12-09T15:03:30.864210+09:00",
     "f0a2ac194a3eae615444ccca6913c86a1700b2b73342dd4175291c81e77a10a9": "2026-12-09T15:03:30.864210+09:00",
     "d21cd5c1ff2ee8bf785d558cc30a697c6330f4ea27e10408487a80e92f699c00": "2026-12-09T15:03:30.864210+09:00",
@@ -1919,9 +1915,293 @@
     "81c49df080cf777d35b60e6624c5cab82d26cc6b2d9a02fc3748805631b46469": "2026-12-23T14:09:04.710024+09:00",
     "1a2a269f9799bb41f59273a4401c899ca7cac8f5cb787473df9dcd8e1cafaebd": "2026-12-23T14:09:04.710024+09:00",
     "adee0a61383ecbeff601e6f045ed2be35747b979ce36e98f152930c97e3bfab8": "2026-12-23T14:09:04.710024+09:00",
-    "70fe315408125f483e75908116c457ab9ef0a4d6c9586fab7e81f5e070fc8a24": "2026-12-23T14:09:04.710024+09:00"
+    "70fe315408125f483e75908116c457ab9ef0a4d6c9586fab7e81f5e070fc8a24": "2026-12-23T14:09:04.710024+09:00",
+    "4432db22eb99876c31af2595c11e590e236c119cf1f0d3e0a97eed7a223d09b3": "2026-12-23T15:09:50.460486+09:00",
+    "83b10665b5a12c15fc35cda364503a7a29da6dd7424422b04eb71b6014c2ff29": "2026-12-23T15:09:50.460486+09:00",
+    "87960bf0471ae8bd9fceac549dfeb2853835e0ba562b8aea0a2cba0a7f8bb76d": "2026-12-23T15:09:50.460486+09:00",
+    "8e5aec6c09b5ec9cc3d2f2d7732a13aea6bc88418ed3ba7399505ae8e8ed1973": "2026-12-23T15:09:50.460486+09:00",
+    "0ec7e1b250766de9b073b4e96ec21f5fc7213f61e290658613a9879546c4a62a": "2026-12-23T15:09:50.460486+09:00",
+    "7bbfb552f9406b6bf4ab4413596d1a016fcea1a762e56bc89ec49f1d0c60cba1": "2026-12-23T15:09:50.460486+09:00",
+    "e57875d0d1df6a26665171b8497d4309f02bc25dd6c78f38d0f5e678508bcd6d": "2026-12-23T15:09:50.460486+09:00",
+    "df178b3360364d566f30b3a8b045aa628ff442515f77015b0ce29646c28f6659": "2026-12-23T15:09:50.460486+09:00",
+    "a6c7a2c48a8206d03ff92502cd62abe5a3702bc401bb62a5726e8b7f9b7975d2": "2026-12-23T15:09:50.460486+09:00",
+    "6bf3f7539a8d117c1956c3ed3e6870efcdffef10351946bf4b524f4b62ded484": "2026-12-23T15:09:50.460486+09:00"
   },
-  "pending": {},
+  "pending": {
+    "https://www.nocutnews.co.kr/news/6626168": {
+      "title": "자동차 부품에서 AI로봇으로… 대구 제조업 대전환 1.2조 투자",
+      "summary": "산업부와 대구 시, 로봇기업 5곳은 이날 대구 엑스코에서 1조 2천억원 규모의 로봇산업 투자 협력 업무 협약 (MOU)을 체결할 예정이다. 대구 시와 경북대, 지역 로봇기업 등도 현장 맞춤형 전문인력 양성을 위한 협약 을...",
+      "url": "https://www.nocutnews.co.kr/news/6626168",
+      "date": "Wed, 23 Dec 2026 14:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dailian.co.kr/news/view/1731021/?sc=Naver": {
+      "title": "대구 에 1조2000억원 로봇투자…정부 내년 공공구매 착수",
+      "summary": "정부가 국내 첫 로봇 국가첨단전략 산업 특화 단지 인 대구 · 경북 을 로봇 산업 의 핵심축으로 육성한다. 5개 기업이 참여하는 1조2000억원 규모의 투자협력을 추진하고 내년부터 범부처 로봇 공공구매에도 나선다....",
+      "url": "https://www.dailian.co.kr/news/view/1731021/?sc=Naver",
+      "date": "Wed, 23 Dec 2026 14:21:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261223_0003920576": {
+      "title": "대구 로봇산업에 1.2조 투자협약 …정부, 내년 로봇 1400대 공공구매",
+      "summary": "산업부와 대구 시, 기업 5개는 로봇 생산설비 증설과 핵심부품 개발 등에 총 1조2000억원을 투자 하는 내용의 업무 협약 (MOU)을 체결했다. 대구 시와 경북대, 지역 로봇기업 등은 지난 8월 로봇 분야 특성화대학원으로 지정된...",
+      "url": "https://www.newsis.com/view/NISX20261223_0003920576",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.yna.co.kr/view/AKR20261223104900003?input=1195m": {
+      "title": "대구 로봇 성장엔진 육성 박차…산업부·업계, 1.2조 투자협약",
+      "summary": "업무 협약 (MOU)이 체결됐다고 밝혔다. 산업부와 대구시, HD현대로보틱스를 포함한 5개 기업은 대구에 총 1조2천억원 규모를 투자 해 로봇 생산설비 증설과 핵심부품을 개발하는 투자 협력 MOU를 맺었다. 대구시와 경북 대, 지역...",
+      "url": "https://www.yna.co.kr/view/AKR20261223104900003?input=1195m",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2664495": {
+      "title": "대구 에 1.2조 로봇 투자⋯정부, AI로봇 신속육성 가동",
+      "summary": "이날 대구 엑스코(EXCO)에서 산업부와 대구 시, 5개 로봇 기업은 대구 에 총 1조2000억원을 투자해 로봇 생산설비 증설과 핵심부품 개발에 나서는 투자협력 업무협약( MOU )을 체결했다. 대구 시와 경북대, 지역 로봇 기업 등은...",
+      "url": "https://www.etoday.co.kr/news/view/2664495",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=100206": {
+      "title": "경상북도, 올해 최고 공무원에 최지영 사무관…국립경국대 의대 신설 기...",
+      "summary": "로봇 특화 단지 지정 등 도정 성과 이끈 우수부서 4곳 선정 시책추진 유공 공무원 9명 시상…MVP 포상금... 첨단 산업 과, 해양레저관광과가 이름을 올렸다. 기업지원과는 1300억원 규모의 대구경북 통합 지역성장펀드를...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100206",
+      "date": "Wed, 23 Dec 2026 14:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=735124": {
+      "title": "경북 항운노조 전 위원장, 현 위원장 명예훼손 혐의 고소",
+      "summary": "경북 항운노동조합 전 위원장 A씨가 현 위원장 B씨를 명예훼손 혐의 로 고소했다. 방송에서 제기된 노조 내 금품 수수 의혹을 둘러싼 갈등이 법적 분쟁으로 번지는 양상이다. 지난 13일 MBC 시사프로그램 '스트레이트'에서...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735124",
+      "date": "Wed, 23 Dec 2026 14:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.fnnews.com/news/202612231058445171": {
+      "title": "정부가 국산 로봇 1400대 직접 산다… 대구 엔 1.2조 로봇 투자",
+      "summary": "지난 9월 대구 · 경북 이 국내 첫 로봇 국가첨단전략 산업 특화 단지 로 지정된 뒤 정부가 내놓은 후속 지원책이다. 김 장관의 '5극3특' 권역별 현장행보는 이번이 10번째다. 간담회에 앞서 산업 부와 대구 시, 로봇기업 5곳은...",
+      "url": "https://www.fnnews.com/news/202612231058445171",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.job-post.co.kr/news/articleView.html?idxno=247406": {
+      "title": "에코프로 7만원대 초반 약세…ESS 소재 판매는 늘어",
+      "summary": "에코프로 는 11월 5일 3분기 연결 매출 8107억원과 영업이익 112억원을 발표했다. 전기차 관련 수요가 둔화된 가운데 에너지저장장치(ESS) 관련 매출은 증가했다고 밝혔다. 23일 오후 2시 6분 기준 코스닥 시장에서...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247406",
+      "date": "Wed, 23 Dec 2026 14:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.metroseoul.co.kr/article/20261223500521": {
+      "title": "에코프로 에이치엔, 마이크론에 허니컴 촉매 공급…신규 소재 사업 매출...",
+      "summary": "에코프로 에이치엔이 반도체 공정에서 나오는 온실가스를 분해하는 차세대 촉매를 글로벌 반도체 기업 마이크론에 처음 공급하면서 해외 탄소중립 시장 공략에 속도를 내고 있다. 에코프로 에이치엔은 충북 진천...",
+      "url": "https://www.metroseoul.co.kr/article/20261223500521",
+      "date": "Wed, 23 Dec 2026 14:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.mtnews.net/news/articleView.html?idxno=26920": {
+      "title": "포스코 DX, AX·피지컬AI 조직 신설 및 RX센터 구축… 내년 대외 사업화 ...",
+      "summary": "포스코 DX가 'AX사업센터'와 'PhysicalAI사업추진센터'를 사장 직속 조직으로 신설하고, 판교사옥에 RX(Robot... 올해 초 'AI 네이티브 컴퍼니(AI Native Company)'로 전환을 선언한 포스코 DX는 산업현장 AX를 추진하는 '피지컬...",
+      "url": "https://www.mtnews.net/news/articleView.html?idxno=26920",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.mk.co.kr/article/12241201": {
+      "title": "포스코 DX, AI 기술 수익화 나선다…사장 직속 센터 신설",
+      "summary": "피지컬·에이전틱 AI 양대 사업 축 그룹 내부서 검증하고 사업화 판교에 로봇 기술 검증센터 구축 포스코 DX가 인공지능(AI) 사업을 전담하는 사장 직속 조직 2곳을 신설하고 내년부터 대외 사업화에 본격 나선다. 포스코 ...",
+      "url": "https://www.mk.co.kr/article/12241201",
+      "date": "Wed, 23 Dec 2026 14:21:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=735114": {
+      "title": "포항 환동해 호국역사문화관 건립 본격화…2028년 4월 준공",
+      "summary": "포항 시는 2024년 건립 계획 수립과 공공건축 심의를 시작으로 건축설계 공모와 설계업체 선정 등 사업 추진을 위한 절차를 밟아왔다. 한편, 포항 시는 실시계획 확정에 따른 후속 절차를 거쳐 내년 상반기(3~4월) 착공할...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735114",
+      "date": "Wed, 23 Dec 2026 14:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.yna.co.kr/view/AKR20261223115200003?input=1195m": {
+      "title": "한수원, 성주 소성리 주민태양광 사업 착공…30년간 수익공유",
+      "summary": "3.5㎿ 규모 발전소 건설…내년 하반기 준공 목표 한국수력원자력 이 경북 성주군 소성리 일원에 주민 참여형 태양광발전소를 건설하고 30년간 발전 수익을 마을 주민들과 공유한다. 한수원은 23일 성주군청에서 성주군...",
+      "url": "https://www.yna.co.kr/view/AKR20261223115200003?input=1195m",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsquest.co.kr/news/articleView.html?idxno=307683": {
+      "title": "한수원, 성주 소성리 주민태양광 착공…발전 수익 30년간 마을과 공유",
+      "summary": "한국수력원자력 이 경북 성주군 소성리에서 주민이 참여하고 발전 수익을 마을과 나누는 태양광발전소 건설에 나섰다. 한수원은 '성주 소성리 주민태양광 사업' 착공식과 안전·상생 협약식을 성주군청에서 열었다고...",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307683",
+      "date": "Wed, 23 Dec 2026 14:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dailian.co.kr/news/view/1731158/?sc=Naver": {
+      "title": "한수원, 성주 소성리 주민태양광 사업 착공…주민과 30년 수익 공유",
+      "summary": "한국수력원자력 이 경북 성주군 소성리 일원에 주민 참여형 태양광발전소를 건설한다. 발전소는 3.5㎿ 내외 규모로 조성되며 준공 후 30년간 발전 수익을 마을과 공유할 예정이다. 한수원은 23일 성주군청에서 성주군...",
+      "url": "https://www.dailian.co.kr/news/view/1731158/?sc=Naver",
+      "date": "Wed, 23 Dec 2026 14:33:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.news1.kr/economy/trend/6396624": {
+      "title": "한수원, 성주 소성리 주민태양광 착공…30년간 발전 수익 공유",
+      "summary": "한국수력원자력 이 경북 성주군 소성리에 주민 참여형 태양광발전소를 짓는다. 3.5메가와트(㎿) 안팎 규모로, 준공 후 30년간 발전 수익은 마을 주민들과 나눈다. 한수원은 23일 성주군청에서 성주군, 한국산업단지공단...",
+      "url": "https://www.news1.kr/economy/trend/6396624",
+      "date": "Wed, 23 Dec 2026 14:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284523": {
+      "title": "한수원, 성주 소성리 3.5MW 주민태양광 착공",
+      "summary": "한국수력원자력 은 23일 성주군청에서 성주군, 한국산업단지공단, 소성리 협동조합 등과 주민 60여명이 참석한 가운데 '소성리 주민태양광 발전사업 착공식 및 안전·상생 협약식'을 개최했다. 발전소는 3.5MW 내외 규모로...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284523",
+      "date": "Wed, 23 Dec 2026 14:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaU1NTGE3X3d4NllSZXBnM3RqRWhZLXdSRUtGNnFMMFQ1Yk13S2VLNC04NHFDUlFlNHlMMjU4UzNRMUx2S3BuNTlaNkcxSUhYSFRlOFNnWVp4X3lLaGUzdFVUUFNLb3dhY3Fr?oc=5": {
+      "title": "대구 로봇산업 육성에 1조2000억원 투자…정부, 초기 시장 확보 지원 - 서울뉴스통신",
+      "summary": "대구 로봇산업 육성에 1조2000억원 투자…정부, 초기 시장 확보 지원 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaU1NTGE3X3d4NllSZXBnM3RqRWhZLXdSRUtGNnFMMFQ1Yk13S2VLNC04NHFDUlFlNHlMMjU4UzNRMUx2S3BuNTlaNkcxSUhYSFRlOFNnWVp4X3lLaGUzdFVUUFNLb3dhY3Fr?oc=5",
+      "date": "Wed, 23 Dec 2026 05:35:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoRmwyaGxmZ1BIN1UySmtoUTd5Rm8zVk1vbHBzZk51LW1waDU2SUhjLXpkc25SUVVSaHh1TkU0RFVKUFJkeDJWbkwyMGM4LU1laF9wNTlCaVN2bDFPQi1ZUERuSE1lUQ?oc=5": {
+      "title": "성주군, 소성리 태양광 발전사업 추진 착공 - 데일리대구경북뉴스",
+      "summary": "성주군, 소성리 태양광 발전사업 추진 착공 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoRmwyaGxmZ1BIN1UySmtoUTd5Rm8zVk1vbHBzZk51LW1waDU2SUhjLXpkc25SUVVSaHh1TkU0RFVKUFJkeDJWbkwyMGM4LU1laF9wNTlCaVN2bDFPQi1ZUERuSE1lUQ?oc=5",
+      "date": "Wed, 23 Dec 2026 05:33:04 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByd3dNbGVIeE55TUdMenB4YTU5VUZCNXlGYU13X3FEMDdmRjRuY0RLXzBsc2dnclRDRDEyb3FnSTJJNUlUNUFlOXZrem1JdVlZNjEyNnVTZWRpS0N2N0RpS2FEdjdWUQ?oc=5": {
+      "title": "김천시, 건설공사 조기 발주 통한 지역경제 활력 - 데일리대구경북뉴스",
+      "summary": "김천시, 건설공사 조기 발주 통한 지역경제 활력 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByd3dNbGVIeE55TUdMenB4YTU5VUZCNXlGYU13X3FEMDdmRjRuY0RLXzBsc2dnclRDRDEyb3FnSTJJNUlUNUFlOXZrem1JdVlZNjEyNnVTZWRpS0N2N0RpS2FEdjdWUQ?oc=5",
+      "date": "Wed, 23 Dec 2026 05:11:01 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    }
+  },
   "ai": {
     "2026-12-16": 18,
     "2026-12-17": 14,
@@ -1930,7 +2210,7 @@
     "2026-12-20": 5,
     "2026-12-21": 14,
     "2026-12-22": 17,
-    "2026-12-23": 4
+    "2026-12-23": 7
   },
   "cursor": 0,
   "archive": {
@@ -1939,136 +2219,6 @@
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
       "date": "Mon, 21 Dec 2026 22:45:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2663494": {
-      "title": "대구 경북 경제자유구역청, ‘국가로봇테스트필드’ 착공 속도낸다",
-      "summary": "이투데이=대구 경북 취재본부 이종팔 기자 | 27년 4월 착공, 약 5만평 규모...로봇제품 개발ㆍ실증ㆍ인증 등 인프라 구축 대구 경북 경제자유구역청(이하 대경경자청)은 대구 달성군 테크노폴리스 에 조성되는...",
-      "url": "https://www.etoday.co.kr/news/view/2663494",
-      "date": "Mon, 21 Dec 2026 14:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbsm.net/news/view.php?idx=546933": {
-      "title": "대구 테크노폴리스 , 국가로봇테스트필드 품고 첨단산업 거점 도약",
-      "summary": "대구· 경북 의 AI 기술과 로봇 연구개발 역량, 실증 인프라를 연계해 대경권을 로봇·피지컬 AI 산업의 핵심 거점으로 육성할 계획이라고 21일 밝혔다. 테크노폴리스 4단계 구역의 핵심 부지인 연구 7-1블록(16만4545...",
-      "url": "https://www.kbsm.net/news/view.php?idx=546933",
-      "date": "Mon, 21 Dec 2026 14:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026122111372084160": {
-      "title": "안동시, '2026 경상북도 투자 유치대상' 대상 수상",
-      "summary": "안동시가 지난 18일 경북 도청 다목적홀에서 열린 '2026 경상북도 투자 유치대상' 시상식에서 투자 유치 대상을... 안동시는 분야별 전문성을 바탕으로 한 전략적인 투자 유치 활동과 투자협약 체결 등의 성과를 인정받았다....",
-      "url": "https://www.imaeil.com/page/view/2026122111372084160",
-      "date": "Mon, 21 Dec 2026 14:59:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.pressian.com/pages/articles/2026122114062644575": {
-      "title": "안동시, 경북 도 투자 유치대상 ‘대상’ … 4,539억 원 투자협약 성과",
-      "summary": "바이오·식품 제조업 넘어 관광·서비스산업으로 투자 유치 다변화 경북 안동시가 올해 4,539억 원 규모의 투자협약 을 이끌어내며 경상북도 투자 유치 평가에서 최고상을 받았다. 안동시는 지난 18일 경북 도청 다목적홀에서...",
-      "url": "https://www.pressian.com/pages/articles/2026122114062644575",
-      "date": "Mon, 21 Dec 2026 14:13:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9856": {
-      "title": "[위기추적] 법정관리신청 대동 관련 금융권 대출 등 모두 1조660억원.......",
-      "summary": "최근 회생절차(법정관리)를 신청한 대동 관련 대출 등 익스포저(위험노출액)가 가장 많은 금융권은 지난... 나이스신용평가(이하 나신평)는 최근 보고서에서 대동 및 종속기업에 대한 직접 신용공여(대출 등)와 관련...",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9856",
-      "date": "Mon, 21 Dec 2026 14:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.job-post.co.kr/news/articleView.html?idxno=246795": {
-      "title": "에코프로 비엠 10만원선 밑돌아…3분기 영업이익 120억원",
-      "summary": "21일 오후 2시34분 기준 코스닥 시장에서 에코프로 비엠은 전 거래일 대비 700원(0.71%) 오른 9만9900원에 거래됐다. 에코프로 비엠은 11월 공개한 3분기 연결 잠정실적에서 매출 5579억원과 영업이익 120억원을...",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246795",
-      "date": "Mon, 21 Dec 2026 14:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newspost.kr/news/articleView.html?idxno=228682": {
-      "title": "한수원, '위기관리 매뉴얼 우수사례 경진대회' 대통령상 수상",
-      "summary": "한국수력원자력 이 지난 15일 행정안전부가 주최한 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 대통령상을 받았다고 21일 밝혔다. 이번 대회에는 1차 심사를 거쳐 선발된 12개 지자체와 공공기관이 참여해 각종...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=228682",
-      "date": "Mon, 21 Dec 2026 14:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.bizwork.co.kr/news/articleView.html?idxno=421975": {
-      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상",
-      "summary": "한국수력원자력 이 정보시스템 재난 대비 매뉴얼의 실효성을 인정받아 지난 15일 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 받았다고 21일 밝혔다. 예선을 통과한 12개...",
-      "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421975",
-      "date": "Mon, 21 Dec 2026 14:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZGtyanlnXzFJdXpLVVdMbmJsU1ctblhSNUlRTk5vX2w3NVJnV1RTd0paQk5Gd0gzTTB3ZExfTlpEVVVETWJuTlBCRnJXUzF5dVJlX2xhZlRJaVVHQVoxbm81alNiaEhRUFc2QUJCN00?oc=5": {
-      "title": "국세청, 역외탈세 세무조사…해외 황제사택·비자금·법인·개인·배우·가수까지 - 산경일보",
-      "summary": "국세청, 역외탈세 세무조사…해외 황제사택·비자금·법인·개인·배우·가수까지 산경일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyZGtyanlnXzFJdXpLVVdMbmJsU1ctblhSNUlRTk5vX2w3NVJnV1RTd0paQk5Gd0gzTTB3ZExfTlpEVVVETWJuTlBCRnJXUzF5dVJlX2xhZlRJaVVHQVoxbm81alNiaEhRUFc2QUJCN00?oc=5",
-      "date": "Mon, 21 Dec 2026 05:48:50 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hbjZfWTRHSWxuNXpUTWdoR2p1ZDhLVmRhSWNUcnRxZ2U4dTBldFNpVTdvMndFSDV0WENtTGJrR2tkQXF6NGlELUU5Z20zVXZPSmdvUGdaeW5lVjVDQVBZeTU5MkV6NlRJaVFvSVFPQTRNSGs?oc=5": {
-      "title": "국가로봇테스트필드 건축허가 신청…대구 달성서 내년 4월 착공 목표 - 오늘경제",
-      "summary": "국가로봇테스트필드 건축허가 신청…대구 달성서 내년 4월 착공 목표 오늘경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hbjZfWTRHSWxuNXpUTWdoR2p1ZDhLVmRhSWNUcnRxZ2U4dTBldFNpVTdvMndFSDV0WENtTGJrR2tkQXF6NGlELUU5Z20zVXZPSmdvUGdaeW5lVjVDQVBZeTU5MkV6NlRJaVFvSVFPQTRNSGs?oc=5",
-      "date": "Mon, 21 Dec 2026 05:14:45 GMT",
       "channels": [
         "domestic"
       ],
@@ -6500,6 +6650,435 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.nocutnews.co.kr/news/6626168": {
+      "title": "자동차 부품에서 AI로봇으로… 대구 제조업 대전환 1.2조 투자",
+      "summary": "산업부와 대구 시, 로봇기업 5곳은 이날 대구 엑스코에서 1조 2천억원 규모의 로봇산업 투자 협력 업무 협약 (MOU)을 체결할 예정이다. 대구 시와 경북대, 지역 로봇기업 등도 현장 맞춤형 전문인력 양성을 위한 협약 을...",
+      "url": "https://www.nocutnews.co.kr/news/6626168",
+      "date": "Wed, 23 Dec 2026 14:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dailian.co.kr/news/view/1731021/?sc=Naver": {
+      "title": "대구 에 1조2000억원 로봇투자…정부 내년 공공구매 착수",
+      "summary": "정부가 국내 첫 로봇 국가첨단전략 산업 특화 단지 인 대구 · 경북 을 로봇 산업 의 핵심축으로 육성한다. 5개 기업이 참여하는 1조2000억원 규모의 투자협력을 추진하고 내년부터 범부처 로봇 공공구매에도 나선다....",
+      "url": "https://www.dailian.co.kr/news/view/1731021/?sc=Naver",
+      "date": "Wed, 23 Dec 2026 14:21:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261223_0003920576": {
+      "title": "대구 로봇산업에 1.2조 투자협약 …정부, 내년 로봇 1400대 공공구매",
+      "summary": "산업부와 대구 시, 기업 5개는 로봇 생산설비 증설과 핵심부품 개발 등에 총 1조2000억원을 투자 하는 내용의 업무 협약 (MOU)을 체결했다. 대구 시와 경북대, 지역 로봇기업 등은 지난 8월 로봇 분야 특성화대학원으로 지정된...",
+      "url": "https://www.newsis.com/view/NISX20261223_0003920576",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.yna.co.kr/view/AKR20261223104900003?input=1195m": {
+      "title": "대구 로봇 성장엔진 육성 박차…산업부·업계, 1.2조 투자협약",
+      "summary": "업무 협약 (MOU)이 체결됐다고 밝혔다. 산업부와 대구시, HD현대로보틱스를 포함한 5개 기업은 대구에 총 1조2천억원 규모를 투자 해 로봇 생산설비 증설과 핵심부품을 개발하는 투자 협력 MOU를 맺었다. 대구시와 경북 대, 지역...",
+      "url": "https://www.yna.co.kr/view/AKR20261223104900003?input=1195m",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2664495": {
+      "title": "대구 에 1.2조 로봇 투자⋯정부, AI로봇 신속육성 가동",
+      "summary": "이날 대구 엑스코(EXCO)에서 산업부와 대구 시, 5개 로봇 기업은 대구 에 총 1조2000억원을 투자해 로봇 생산설비 증설과 핵심부품 개발에 나서는 투자협력 업무협약( MOU )을 체결했다. 대구 시와 경북대, 지역 로봇 기업 등은...",
+      "url": "https://www.etoday.co.kr/news/view/2664495",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newswhoplus.com/news/articleView.html?idxno=77911": {
+      "title": "[경북의 변화와 도전①] 13조 투자 유치·국립의대 신설…지역 성장기반...",
+      "summary": "약 6,325억 원의 국비를 투입해 의대를 건립 하고 2030년 첫 신입생 40명을 선발할 계획이다. 계약형 지역필수의사제 시범사업을 통해 필수과목 전문의 20명도 확보했다. 민생 안정을 위해 포항 의 고용위기 선제대응지역...",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77911",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=100206": {
+      "title": "경상북도, 올해 최고 공무원에 최지영 사무관…국립경국대 의대 신설 기...",
+      "summary": "로봇 특화 단지 지정 등 도정 성과 이끈 우수부서 4곳 선정 시책추진 유공 공무원 9명 시상…MVP 포상금... 첨단 산업 과, 해양레저관광과가 이름을 올렸다. 기업지원과는 1300억원 규모의 대구경북 통합 지역성장펀드를...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100206",
+      "date": "Wed, 23 Dec 2026 14:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=735124": {
+      "title": "경북 항운노조 전 위원장, 현 위원장 명예훼손 혐의 고소",
+      "summary": "경북 항운노동조합 전 위원장 A씨가 현 위원장 B씨를 명예훼손 혐의 로 고소했다. 방송에서 제기된 노조 내 금품 수수 의혹을 둘러싼 갈등이 법적 분쟁으로 번지는 양상이다. 지난 13일 MBC 시사프로그램 '스트레이트'에서...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735124",
+      "date": "Wed, 23 Dec 2026 14:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.fnnews.com/news/202612231058445171": {
+      "title": "정부가 국산 로봇 1400대 직접 산다… 대구 엔 1.2조 로봇 투자",
+      "summary": "지난 9월 대구 · 경북 이 국내 첫 로봇 국가첨단전략 산업 특화 단지 로 지정된 뒤 정부가 내놓은 후속 지원책이다. 김 장관의 '5극3특' 권역별 현장행보는 이번이 10번째다. 간담회에 앞서 산업 부와 대구 시, 로봇기업 5곳은...",
+      "url": "https://www.fnnews.com/news/202612231058445171",
+      "date": "Wed, 23 Dec 2026 14:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.job-post.co.kr/news/articleView.html?idxno=247445": {
+      "title": "에코프로 비엠 9만6600원, ESS용 양극재 매출 늘어",
+      "summary": "에코프로 비엠 주가는 23일 오후 2시 32분 기준 코스닥 시장에서 9만6600원이었다. 전 거래일 대비 300원 상승해 등락률은 +0.31%였다. 이날 최저 9만4600원에서 최고 9만8300원 사이에서 거래됐다. 에코프로 비엠이 11월...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247445",
+      "date": "Wed, 23 Dec 2026 14:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.job-post.co.kr/news/articleView.html?idxno=247406": {
+      "title": "에코프로 7만원대 초반 약세…ESS 소재 판매는 늘어",
+      "summary": "에코프로 는 11월 5일 3분기 연결 매출 8107억원과 영업이익 112억원을 발표했다. 전기차 관련 수요가 둔화된 가운데 에너지저장장치(ESS) 관련 매출은 증가했다고 밝혔다. 23일 오후 2시 6분 기준 코스닥 시장에서...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247406",
+      "date": "Wed, 23 Dec 2026 14:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.metroseoul.co.kr/article/20261223500521": {
+      "title": "에코프로 에이치엔, 마이크론에 허니컴 촉매 공급…신규 소재 사업 매출...",
+      "summary": "에코프로 에이치엔이 반도체 공정에서 나오는 온실가스를 분해하는 차세대 촉매를 글로벌 반도체 기업 마이크론에 처음 공급하면서 해외 탄소중립 시장 공략에 속도를 내고 있다. 에코프로 에이치엔은 충북 진천...",
+      "url": "https://www.metroseoul.co.kr/article/20261223500521",
+      "date": "Wed, 23 Dec 2026 14:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.topstarnews.net/news/articleView.html?idxno=16307786": {
+      "title": "포스코 인터내셔널 주가 11% 급등…안다만 가스전 인수 지급보증 2607억원",
+      "summary": "(사진= 포스코 인터내셔널) 포스코 인터내셔널 주가가 23일 11.27% 급등했다. 포스코 인터내셔널 주가는 가스전 인수 계약 발표 당일 5만4800원을 기록했다. 이날 오후 2시 23분 기준 포스코 인터내셔널(047050)은 전 거래일...",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307786",
+      "date": "Wed, 23 Dec 2026 14:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://biz.sbs.co.kr/article_hub/20000354651?division=NAVER": {
+      "title": "포스코 인터, 1.2억달러 규모 인니 가스전 지분 인수",
+      "summary": "포스코 인터내셔널이 인도네시아 안다만 해상 가스전 인수를 통해 포스코 그룹 ‘트리플 코어(Triple Core)’ 전략의 한 축인 에너지자원 사업 확대에 속도를 내고 있습니다. 포스코 인터내셔널은 23일 영국의...",
+      "url": "https://biz.sbs.co.kr/article_hub/20000354651?division=NAVER",
+      "date": "Wed, 23 Dec 2026 14:39:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2034724": {
+      "title": "포스코 인터, 1.2억달러에 인니 가스전 지분 인수 계약",
+      "summary": "포스코 인터내셔널이 미얀마에 이어 인도네시아 해상 가스전 직접 개발에 나선다. 미얀마·호주·미국에 걸친 천연가스 사업 거점을 인도네시아로 넓히고 에너지자원 사업의 수익 기반을 강화한다는 전략이다. 포스코 인...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2034724",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.mtnews.net/news/articleView.html?idxno=26920": {
+      "title": "포스코 DX, AX·피지컬AI 조직 신설 및 RX센터 구축… 내년 대외 사업화 ...",
+      "summary": "포스코 DX가 'AX사업센터'와 'PhysicalAI사업추진센터'를 사장 직속 조직으로 신설하고, 판교사옥에 RX(Robot... 올해 초 'AI 네이티브 컴퍼니(AI Native Company)'로 전환을 선언한 포스코 DX는 산업현장 AX를 추진하는 '피지컬...",
+      "url": "https://www.mtnews.net/news/articleView.html?idxno=26920",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.mk.co.kr/article/12241201": {
+      "title": "포스코 DX, AI 기술 수익화 나선다…사장 직속 센터 신설",
+      "summary": "피지컬·에이전틱 AI 양대 사업 축 그룹 내부서 검증하고 사업화 판교에 로봇 기술 검증센터 구축 포스코 DX가 인공지능(AI) 사업을 전담하는 사장 직속 조직 2곳을 신설하고 내년부터 대외 사업화에 본격 나선다. 포스코 ...",
+      "url": "https://www.mk.co.kr/article/12241201",
+      "date": "Wed, 23 Dec 2026 14:21:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=735114": {
+      "title": "포항 환동해 호국역사문화관 건립 본격화…2028년 4월 준공",
+      "summary": "포항 시는 2024년 건립 계획 수립과 공공건축 심의를 시작으로 건축설계 공모와 설계업체 선정 등 사업 추진을 위한 절차를 밟아왔다. 한편, 포항 시는 실시계획 확정에 따른 후속 절차를 거쳐 내년 상반기(3~4월) 착공할...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735114",
+      "date": "Wed, 23 Dec 2026 14:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2664645": {
+      "title": "한수원, 성주 소성리 주민태양광 착공⋯30년간 수익 공유",
+      "summary": "이투데이=세종=서병곤 기자 | 3.5MW 내외 규모 태양광 건설⋯2027년 하반기 준공·발전 목표 한국수력원자력 이 경북 성주군 소성리에 3.5메가와트(MW) 내외 규모의 주민 참여형 태양광발전소 건설에 착수했다. 준공 이후...",
+      "url": "https://www.etoday.co.kr/news/view/2664645",
+      "date": "Wed, 23 Dec 2026 14:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.chosun.com/economy/economy_general/2026/12/23/IGR2Q7ET2RCOLEYDWFNHMHKANY/": {
+      "title": "체코 원전 수출, 기자재 조달 단계 진입…한수원, 200여 품목 순차 입찰",
+      "summary": "한국수력원자력 이 체코 두코바니 신규 원전 건설에 필요한 기자재를 공급할 업체를 선정하는 절차에 착수했다. 지난해 체코 원전 건설 계약을 체결한 데 이어 실제 공사에 들어갈 기계·전기 설비 등을 구매하기 위한...",
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/23/IGR2Q7ET2RCOLEYDWFNHMHKANY/",
+      "date": "Wed, 23 Dec 2026 14:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517277": {
+      "title": "한수원, 성주 주민태양광 착공…30년간 발전 수익 공유",
+      "summary": "한국수력원자력 (한수원)이 23일 개최한 경북 성주군 소성리 주민태양광 사업 착공식 참석자들이 안전·상생 협약서를 들고 기념촬영하고 있다. 한수원. 한국수력원자력 (한수원)이 경북 성주군 소성리에 주민 참여형...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517277",
+      "date": "Wed, 23 Dec 2026 14:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.yna.co.kr/view/AKR20261223115200003?input=1195m": {
+      "title": "한수원, 성주 소성리 주민태양광 사업 착공…30년간 수익공유",
+      "summary": "3.5㎿ 규모 발전소 건설…내년 하반기 준공 목표 한국수력원자력 이 경북 성주군 소성리 일원에 주민 참여형 태양광발전소를 건설하고 30년간 발전 수익을 마을 주민들과 공유한다. 한수원은 23일 성주군청에서 성주군...",
+      "url": "https://www.yna.co.kr/view/AKR20261223115200003?input=1195m",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsquest.co.kr/news/articleView.html?idxno=307683": {
+      "title": "한수원, 성주 소성리 주민태양광 착공…발전 수익 30년간 마을과 공유",
+      "summary": "한국수력원자력 이 경북 성주군 소성리에서 주민이 참여하고 발전 수익을 마을과 나누는 태양광발전소 건설에 나섰다. 한수원은 '성주 소성리 주민태양광 사업' 착공식과 안전·상생 협약식을 성주군청에서 열었다고...",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307683",
+      "date": "Wed, 23 Dec 2026 14:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dailian.co.kr/news/view/1731158/?sc=Naver": {
+      "title": "한수원, 성주 소성리 주민태양광 사업 착공…주민과 30년 수익 공유",
+      "summary": "한국수력원자력 이 경북 성주군 소성리 일원에 주민 참여형 태양광발전소를 건설한다. 발전소는 3.5㎿ 내외 규모로 조성되며 준공 후 30년간 발전 수익을 마을과 공유할 예정이다. 한수원은 23일 성주군청에서 성주군...",
+      "url": "https://www.dailian.co.kr/news/view/1731158/?sc=Naver",
+      "date": "Wed, 23 Dec 2026 14:33:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.news1.kr/economy/trend/6396624": {
+      "title": "한수원, 성주 소성리 주민태양광 착공…30년간 발전 수익 공유",
+      "summary": "한국수력원자력 이 경북 성주군 소성리에 주민 참여형 태양광발전소를 짓는다. 3.5메가와트(㎿) 안팎 규모로, 준공 후 30년간 발전 수익은 마을 주민들과 나눈다. 한수원은 23일 성주군청에서 성주군, 한국산업단지공단...",
+      "url": "https://www.news1.kr/economy/trend/6396624",
+      "date": "Wed, 23 Dec 2026 14:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284523": {
+      "title": "한수원, 성주 소성리 3.5MW 주민태양광 착공",
+      "summary": "한국수력원자력 은 23일 성주군청에서 성주군, 한국산업단지공단, 소성리 협동조합 등과 주민 60여명이 참석한 가운데 '소성리 주민태양광 발전사업 착공식 및 안전·상생 협약식'을 개최했다. 발전소는 3.5MW 내외 규모로...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284523",
+      "date": "Wed, 23 Dec 2026 14:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=100239": {
+      "title": "경주시, 787억원 규모 복합문화도서관 건립 본격화…오는 2027년 3월 착공",
+      "summary": "이날 보고회에는 주낙영 경주시장과 임활 경주시의회 의장, 시의원, 한국수력원자력 관계자 등 50여명이 참석해 최종 설계안과 향후 사업 추진계획을 점검했다. 복합문화도서관 건립은 한국수력원자력 의 자율형...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100239",
+      "date": "Wed, 23 Dec 2026 14:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vSDhkNzV2UmdFUTBqOElMcU5IeWszaUlyVkV6MjRISllmM1pSUUhKVjdVUnBjNlNyUHQ2aktLX0ZhU3pzSkgyRUNISWU1ekhSMHowTGJEMERfaDByTUhLc2NYQVI3cGZWUl9yNWxWdFnSAXRBVV95cUxQY2VaUFVjdnZrVFlySG04bElVOVNRVHRYYkg4NXhJSDB3TjhEZE52YU1sTVNqc3FySlVlaldac1ZWYUtzQTVva2lfYk5LTGNnRHlYRlhMV0hWTFRQRHJWZHluck1sbXVlOUhpeWV6RXpjNTdZdA?oc=5": {
+      "title": "경주시, 황성공원 품은 '경주서화' 닻 올린다… 복합문화도서관 설계 완료, 내년 3월 착공 - 이뉴스투데이",
+      "summary": "경주시, 황성공원 품은 '경주서화' 닻 올린다… 복합문화도서관 설계 완료, 내년 3월 착공 이뉴스투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vSDhkNzV2UmdFUTBqOElMcU5IeWszaUlyVkV6MjRISllmM1pSUUhKVjdVUnBjNlNyUHQ2aktLX0ZhU3pzSkgyRUNISWU1ekhSMHowTGJEMERfaDByTUhLc2NYQVI3cGZWUl9yNWxWdFnSAXRBVV95cUxQY2VaUFVjdnZrVFlySG04bElVOVNRVHRYYkg4NXhJSDB3TjhEZE52YU1sTVNqc3FySlVlaldac1ZWYUtzQTVva2lfYk5LTGNnRHlYRlhMV0hWTFRQRHJWZHluck1sbXVlOUhpeWV6RXpjNTdZdA?oc=5",
+      "date": "Wed, 23 Dec 2026 05:08:42 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lU0NoR1dFTlZ1VlpVRVVGYlpWRnRwOHhGMTc4d1d1S0RFTFVabWtXMVVWVTNZYzlqOFFDRk5pNkFScVVZenFDdUUtSVVqTnBuUXZtNXpZdnlYZmc4SGQyMXR2cVR1cGJFUmdwZkpB0gFzQVVfeXFMUEJxbEpOd1dIUmZlUGRLNy1fbE4wZWJOM1ZpVW9Qc2Itd2YxVjltMk1yNW9JRUJOR25RZzlDVWxReklwSElyZ0hKc3lGOXhHUjZsNzlvM25FZ0VJMENWcUxRYXN2WnptbGtxT2pMMkdFWHpkZw?oc=5": {
+      "title": "구미에 비메모리반도체 파운드리 들어선다…5000억 투자 - 한국일보",
+      "summary": "구미에 비메모리반도체 파운드리 들어선다…5000억 투자 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lU0NoR1dFTlZ1VlpVRVVGYlpWRnRwOHhGMTc4d1d1S0RFTFVabWtXMVVWVTNZYzlqOFFDRk5pNkFScVVZenFDdUUtSVVqTnBuUXZtNXpZdnlYZmc4SGQyMXR2cVR1cGJFUmdwZkpB0gFzQVVfeXFMUEJxbEpOd1dIUmZlUGRLNy1fbE4wZWJOM1ZpVW9Qc2Itd2YxVjltMk1yNW9JRUJOR25RZzlDVWxReklwSElyZ0hKc3lGOXhHUjZsNzlvM25FZ0VJMENWcUxRYXN2WnptbGtxT2pMMkdFWHpkZw?oc=5",
+      "date": "Wed, 23 Dec 2026 05:45:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaU1NTGE3X3d4NllSZXBnM3RqRWhZLXdSRUtGNnFMMFQ1Yk13S2VLNC04NHFDUlFlNHlMMjU4UzNRMUx2S3BuNTlaNkcxSUhYSFRlOFNnWVp4X3lLaGUzdFVUUFNLb3dhY3Fr?oc=5": {
+      "title": "대구 로봇산업 육성에 1조2000억원 투자…정부, 초기 시장 확보 지원 - 서울뉴스통신",
+      "summary": "대구 로봇산업 육성에 1조2000억원 투자…정부, 초기 시장 확보 지원 서울뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QaU1NTGE3X3d4NllSZXBnM3RqRWhZLXdSRUtGNnFMMFQ1Yk13S2VLNC04NHFDUlFlNHlMMjU4UzNRMUx2S3BuNTlaNkcxSUhYSFRlOFNnWVp4X3lLaGUzdFVUUFNLb3dhY3Fr?oc=5",
+      "date": "Wed, 23 Dec 2026 05:35:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kOEdONUtZY3lhTUVfSkhiWG94Sl9aVl90OGJ4ckJXb1VZS0tpSExGZnhqLXBNOUlxbENHZ3BDY3A2ODVsVjJkOVVmT3JuaUhPaWRrV1RyTklKUTc3OHBCRkRpRkVWZw?oc=5": {
+      "title": "칠곡군, 2026년 경상북도 지역경제 활성화 평가‘우수상’수상 - 데일리대구경북뉴스",
+      "summary": "칠곡군, 2026년 경상북도 지역경제 활성화 평가‘우수상’수상 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kOEdONUtZY3lhTUVfSkhiWG94Sl9aVl90OGJ4ckJXb1VZS0tpSExGZnhqLXBNOUlxbENHZ3BDY3A2ODVsVjJkOVVmT3JuaUhPaWRrV1RyTklKUTc3OHBCRkRpRkVWZw?oc=5",
+      "date": "Wed, 23 Dec 2026 05:44:35 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoRmwyaGxmZ1BIN1UySmtoUTd5Rm8zVk1vbHBzZk51LW1waDU2SUhjLXpkc25SUVVSaHh1TkU0RFVKUFJkeDJWbkwyMGM4LU1laF9wNTlCaVN2bDFPQi1ZUERuSE1lUQ?oc=5": {
+      "title": "성주군, 소성리 태양광 발전사업 추진 착공 - 데일리대구경북뉴스",
+      "summary": "성주군, 소성리 태양광 발전사업 추진 착공 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoRmwyaGxmZ1BIN1UySmtoUTd5Rm8zVk1vbHBzZk51LW1waDU2SUhjLXpkc25SUVVSaHh1TkU0RFVKUFJkeDJWbkwyMGM4LU1laF9wNTlCaVN2bDFPQi1ZUERuSE1lUQ?oc=5",
+      "date": "Wed, 23 Dec 2026 05:33:04 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByd3dNbGVIeE55TUdMenB4YTU5VUZCNXlGYU13X3FEMDdmRjRuY0RLXzBsc2dnclRDRDEyb3FnSTJJNUlUNUFlOXZrem1JdVlZNjEyNnVTZWRpS0N2N0RpS2FEdjdWUQ?oc=5": {
+      "title": "김천시, 건설공사 조기 발주 통한 지역경제 활력 - 데일리대구경북뉴스",
+      "summary": "김천시, 건설공사 조기 발주 통한 지역경제 활력 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByd3dNbGVIeE55TUdMenB4YTU5VUZCNXlGYU13X3FEMDdmRjRuY0RLXzBsc2dnclRDRDEyb3FnSTJJNUlUNUFlOXZrem1JdVlZNjEyNnVTZWRpS0N2N0RpS2FEdjdWUQ?oc=5",
+      "date": "Wed, 23 Dec 2026 05:11:01 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6533,51 +7112,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-23",
   "sent_articles": [
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244127",
-      "title": "엘앤에프 7만9,700원…2억달러 해외 전환사채 조건 확정",
-      "date": "Wed, 09 Dec 2026 14:04:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567793",
-      "title": "경북 도, 미래산업 투자 유치·산업거점 확충으로 성장동력 확보",
-      "date": "Wed, 09 Dec 2026 14:54:00 +0900"
-    },
-    {
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071405484120108078",
-      "title": "[더벨][ 포스코 차기 회장 경쟁] 자율적 지배구조 선진화, 소유분산기업...",
-      "date": "Wed, 09 Dec 2026 14:52:00 +0900"
-    },
-    {
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892127",
-      "title": "[사이렌]'농슬라' 대동 , M&A 매물설...\"확정 사항 없다\"",
-      "date": "Wed, 09 Dec 2026 14:50:00 +0900"
-    },
-    {
-      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630459",
-      "title": "대동 , M&A 매물설에 \"확정된 바 없다\"…비상경영 속 자구책 검토",
-      "date": "Wed, 09 Dec 2026 14:38:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244163",
-      "title": "포스코 퓨처엠 18만5,100원…분기 매출 감소에도 영업이익 개선",
-      "date": "Wed, 09 Dec 2026 14:24:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381223",
-      "title": "대구 수성못 인근 연립주택 건립 불허에 소송 낸 건축주들 '패소'",
-      "date": "Wed, 09 Dec 2026 14:20:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244119",
-      "title": "에코프로 비엠 9만8,000원…ESS용 양극재 판매 확대",
-      "date": "Wed, 09 Dec 2026 14:02:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093171",
-      "title": "경북 도, 중소 기업 판로 지원 성과…올해 매출 1400억원 달성",
-      "date": "Wed, 09 Dec 2026 14:26:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12WGtrLXJEVFlnZjBubVJTMG5QUTlEUHBqVDVTSlp3SHpHOVRhbmVIZ1E2aVBNdUdhM3V3TTU2QTNfX3BEempuOXltTUU4UlJDWExyekJDUmVVeDdYdFY3Q01tUTZBM0U4Y2c?oc=5",
       "title": "주택공급 막는 알박기·기획부동산…국세청, 탈세혐의자 84명 세무조사 - 경북구미신문",
@@ -11292,6 +11826,56 @@
       "url": "https://www.thepublic.kr/news/articleView.html?idxno=332878",
       "title": "포스코 인터의 거침없는 가스전 투자…외형 확대 넘어 내실 확보 관건",
       "date": "Wed, 23 Dec 2026 13:10:00 +0900"
+    },
+    {
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307786",
+      "title": "포스코 인터내셔널 주가 11% 급등…안다만 가스전 인수 지급보증 2607억원",
+      "date": "Wed, 23 Dec 2026 14:40:00 +0900"
+    },
+    {
+      "url": "https://biz.sbs.co.kr/article_hub/20000354651?division=NAVER",
+      "title": "포스코 인터, 1.2억달러 규모 인니 가스전 지분 인수",
+      "date": "Wed, 23 Dec 2026 14:39:00 +0900"
+    },
+    {
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2034724",
+      "title": "포스코 인터, 1.2억달러에 인니 가스전 지분 인수 계약",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2664645",
+      "title": "한수원, 성주 소성리 주민태양광 착공⋯30년간 수익 공유",
+      "date": "Wed, 23 Dec 2026 14:56:00 +0900"
+    },
+    {
+      "url": "https://www.chosun.com/economy/economy_general/2026/12/23/IGR2Q7ET2RCOLEYDWFNHMHKANY/",
+      "title": "체코 원전 수출, 기자재 조달 단계 진입…한수원, 200여 품목 순차 입찰",
+      "date": "Wed, 23 Dec 2026 14:54:00 +0900"
+    },
+    {
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247445",
+      "title": "에코프로 비엠 9만6600원, ESS용 양극재 매출 늘어",
+      "date": "Wed, 23 Dec 2026 14:50:00 +0900"
+    },
+    {
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517277",
+      "title": "한수원, 성주 주민태양광 착공…30년간 발전 수익 공유",
+      "date": "Wed, 23 Dec 2026 14:48:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lU0NoR1dFTlZ1VlpVRVVGYlpWRnRwOHhGMTc4d1d1S0RFTFVabWtXMVVWVTNZYzlqOFFDRk5pNkFScVVZenFDdUUtSVVqTnBuUXZtNXpZdnlYZmc4SGQyMXR2cVR1cGJFUmdwZkpB0gFzQVVfeXFMUEJxbEpOd1dIUmZlUGRLNy1fbE4wZWJOM1ZpVW9Qc2Itd2YxVjltMk1yNW9JRUJOR25RZzlDVWxReklwSElyZ0hKc3lGOXhHUjZsNzlvM25FZ0VJMENWcUxRYXN2WnptbGtxT2pMMkdFWHpkZw?oc=5",
+      "title": "구미에 비메모리반도체 파운드리 들어선다…5000억 투자 - 한국일보",
+      "date": "Wed, 23 Dec 2026 05:45:00 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kOEdONUtZY3lhTUVfSkhiWG94Sl9aVl90OGJ4ckJXb1VZS0tpSExGZnhqLXBNOUlxbENHZ3BDY3A2ODVsVjJkOVVmT3JuaUhPaWRrV1RyTklKUTc3OHBCRkRpRkVWZw?oc=5",
+      "title": "칠곡군, 2026년 경상북도 지역경제 활성화 평가‘우수상’수상 - 데일리대구경북뉴스",
+      "date": "Wed, 23 Dec 2026 05:44:35 GMT"
+    },
+    {
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77911",
+      "title": "[경북의 변화와 도전①] 13조 투자 유치·국립의대 신설…지역 성장기반...",
+      "date": "Wed, 23 Dec 2026 14:36:00 +0900"
     }
   ],
   "brief_articles": [
@@ -11364,7 +11948,7 @@
     "2026-12-20": 4,
     "2026-12-21": 9,
     "2026-12-22": 10,
-    "2026-12-23": 3
+    "2026-12-23": 4
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
