@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.jasm.co.kr/news/view/327796/?sc=Naver": "2026-12-09T10:08:32.181855+09:00",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16297078": "2026-12-09T10:08:32.181855+09:00",
-    "http://www.sisafocus.co.kr/news/articleView.html?idxno=368663": "2026-12-09T10:08:32.181855+09:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CTng1UnhCLUthYThTeHhqMmV4cnJvM21CeVJPS2RkQnFheUVBRGhPOTQ1b1NkdERpeHZILVNrNkRTRWJ0ZGpTV244c2ZoT0Vwa1JN?oc=5": "2026-12-09T10:08:32.181855+09:00",
-    "https://www.kukinews.com/article/view/kuk202612090018?mtm_campaign=naver": "2026-12-09T10:08:32.181855+09:00",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61496": "2026-12-09T11:09:11.909536+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wT3ROWDRJb0pWczhldU9CX3hBNkFYd2Q1ZFRCS05HdFhITjdWbUVCTHJBWldTQ0ZLTmdKd1FEaDhXUzN2RXFGU1ROUEhKeHFreHZvMVVJNXEyZ2pudkZ4SThCRlBPcW5zdnBVUw?oc=5": "2026-12-09T11:09:11.909536+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwbTlOcVptV3FHRTBoZ0xwRnQtVXBBbklnbWZZVGFqd3kyUmtyV1o2WTNWeGdpSWRHc3p5Tnk5YzJ1QVlZYXl0Nko5LVg4YmNtc0F6c0M5Y0ZySXFOUzI0M1RocjM3ZzZISzRj?oc=5": "2026-12-09T11:09:11.909536+09:00",
@@ -950,14 +945,19 @@
     "https://biz.chosun.com/it-science/ict/2026/12/23/GFHMNJNEVJBXXNNSNA74S3ZEEI/": "2026-12-23T10:08:59.717332+09:00",
     "https://www.bloter.net/news/articleView.html?idxno=682163": "2026-12-23T10:08:59.717332+09:00",
     "https://www.ajunews.com/view/20261223094118470": "2026-12-23T10:08:59.717332+09:00",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=318375": "2026-12-23T10:08:59.717332+09:00"
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318375": "2026-12-23T10:08:59.717332+09:00",
+    "https://www.huffingtonpost.kr/article/263188": "2026-12-23T11:09:38.403827+09:00",
+    "https://sateconomy.co.kr/news/view/1065572652869896": "2026-12-23T11:09:38.403827+09:00",
+    "https://www.livebiz.today/news/articleView.html?idxno=207979": "2026-12-23T11:09:38.403827+09:00",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318386": "2026-12-23T11:09:38.403827+09:00",
+    "https://www.nocutnews.co.kr/news/6625979": "2026-12-23T11:09:38.403827+09:00",
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1qZlBiSmFoS3E5Yi1BQXBoc0Q5alNqNnl5WHd5Wkk0WTRGa1Npc3Y4c2hxY2trTHRJaEVmZUhNaGpuYS1w?oc=5": "2026-12-23T11:09:38.403827+09:00",
+    "https://www.dailian.co.kr/news/view/1730997/?sc=Naver": "2026-12-23T11:09:38.403827+09:00",
+    "https://www.thelec.kr/news/articleView.html?idxno=67290": "2026-12-23T11:09:38.403827+09:00",
+    "https://zdnet.co.kr/view/?no=20261223102847": "2026-12-23T11:09:38.403827+09:00",
+    "https://zdnet.co.kr/view/?no=20261223102650": "2026-12-23T11:09:38.403827+09:00"
   },
   "titles": {
-    "4af050b63505dd16e85e4052778a031adc2031abb31cdd4498c3cd19bf34881f": "2026-12-09T10:08:32.181855+09:00",
-    "3f2571e87ae0fcd8676286e34718ce9c47d0d4a503f7f105d2ecd41e5891a13a": "2026-12-09T10:08:32.181855+09:00",
-    "160ce92de0a32d95cb18cdd0c95af499a6b1844f50fecb6854a3479934fbadd6": "2026-12-09T10:08:32.181855+09:00",
-    "8f5121cd31f29c8e366d36ca5564c78f3ff145fc2652e073af3963a18cac2237": "2026-12-09T10:08:32.181855+09:00",
-    "9f761b73e8b6cd87163c677ef3902a19514b16ef0b748ce59f1e0e3165599a33": "2026-12-09T10:08:32.181855+09:00",
     "b08bc1e36d2beeaba27dc445897bef8f93893bc84538384c88e61e10fb8ee9df": "2026-12-09T11:09:11.909536+09:00",
     "c8c8c1c5715d3d392f0d196f7262b8caa8c3d60d53bcc013550f3aee96952d0f": "2026-12-09T11:09:11.909536+09:00",
     "b69e3ba651790f7bd56ffcb3e4ca935362842cc4f59ac5112b60f4b139241a0f": "2026-12-09T11:09:11.909536+09:00",
@@ -1903,150 +1903,30 @@
     "a5fb77b723ae0ed50547aec1bd68893c5f78694584aa823901d8e773a58955be": "2026-12-23T10:08:59.717332+09:00",
     "5008ecb15d39eb31b064f3378957e82005c8fb6ea208267a21e69f4f05192ff0": "2026-12-23T10:08:59.717332+09:00",
     "37437f4f2143888758a90374c0a8fa1483b87e2792f02d476822e35d19b471a9": "2026-12-23T10:08:59.717332+09:00",
-    "11319c6ea84c961f0fce30818a9de7e9fcc1b4c9db05e4a5c9569318af5a64c8": "2026-12-23T10:08:59.717332+09:00"
+    "11319c6ea84c961f0fce30818a9de7e9fcc1b4c9db05e4a5c9569318af5a64c8": "2026-12-23T10:08:59.717332+09:00",
+    "0a77ab77ef9cd2f8bdbd60856d667562c6dd584d1fd2d2721eeaa359861e172e": "2026-12-23T11:09:38.403827+09:00",
+    "4f913aa4fe716622073a9504bcb7abdca8d577de188f5f811230ba0b92d10edf": "2026-12-23T11:09:38.403827+09:00",
+    "3fbd2f5421fcdff9e391f5f2b69a003bbe6caf4d714e65430b656eb46becf51d": "2026-12-23T11:09:38.403827+09:00",
+    "346bbe1662bd388537b095277514e9347bd56247df59059834a407d1e6a8a0e5": "2026-12-23T11:09:38.403827+09:00",
+    "d6f409ff985c8007f79650b4926abdc24950dabfd70be6c5f22fe86fd086cae9": "2026-12-23T11:09:38.403827+09:00",
+    "b41829e755f132bf943e1568582225e901b924354399d49f3e8b217029e3c27c": "2026-12-23T11:09:38.403827+09:00",
+    "87fe2a6d6181e81f9ddfe71079eaf5ab3e36990f5f2f70d1c68c17d33b54dbe8": "2026-12-23T11:09:38.403827+09:00",
+    "f82baa83a2ba607c312067aefdc7992362b09539af2a6433631b7a17117d4f88": "2026-12-23T11:09:38.403827+09:00",
+    "b04aac7c4ac6e2d68343e717c7e39cd836b4b4d8fb6a6576da890b588a8e80c8": "2026-12-23T11:09:38.403827+09:00",
+    "1cc7927e5419bb4ef3026ba63d97e388dbe6e18c0d057c38850cdc418db0b066": "2026-12-23T11:09:38.403827+09:00"
   },
   "pending": {
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=372694": {
-      "title": "포스코 DX, AI 전담 조직 2곳 신설…대외 사업 속도",
-      "summary": "포스코 DX가 'AX사업센터'와 '피지컬AI사업추진센터'를 사장 직속 조직으로 신설하고 RX센터를 구축해... 올해 초 AI 네이티브 컴퍼니(AI Native Company)로 전환을 선언한 포스코 DX는 산업현장의 AX를 추진하는 피지컬AI와...",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372694",
-      "date": "Wed, 23 Dec 2026 09:44:00 +0900",
+    "https://www.etoday.co.kr/news/view/2664431": {
+      "title": "포스코 DX, 피지컬·에이전틱 AI 사업 본격화…사장 직속 조직 신설",
+      "summary": "이투데이=김연진 기자 | 포스코 DX가 포스코 그룹 산업현장에서 검증한 피지컬 AI와 에이전틱 AI 기술을 기반으로 대외 사업 확대에 나선다. 철강을 넘어 비철금속·조선 등으로 사업 영역을 넓히고 AI를 새로운...",
+      "url": "https://www.etoday.co.kr/news/view/2664431",
+      "date": "Wed, 23 Dec 2026 10:10:00 +0900",
       "channels": [
         "domestic"
       ],
       "basis": "관심기업: 포스코",
       "category": "경제·투자",
       "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.cwn.kr/news/articleView.html?idxno=64897": {
-      "title": "포스코 DX, 피지컬·에이전틱 AI로 혁신 박차…신설 조직 앞세워 신시장...",
-      "summary": "포스코 DX가 피지컬 인공지능(AI)과 에이전틱 AI 분야에 특화된 전담 조직을 새롭게 마련하며 오는 해 시장 공략에 속도를 높이기로 했다. 23일, 포스코 DX는 사장 직속 조직으로 'AX사업센터'와 '피지컬AI사업추진센터'를...",
-      "url": "https://www.cwn.kr/news/articleView.html?idxno=64897",
-      "date": "Wed, 23 Dec 2026 09:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=243168": {
-      "title": "포스코 DX, 피지컬·에이전틱 AI 사업 본격화…사장 직속 조직 2곳 신설",
-      "summary": "포스코 DX가 피지컬 인공지능(AI)과 에이전틱 AI 전담 조직을 신설하고 내년부터 본격적인 대외 사업화에 나선다. 포스코 DX는 'AX사업센터'와 'PhysicalAI사업추진센터'를 사장 직속 조직으로 신설하고 로봇 기술개발 및...",
-      "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243168",
-      "date": "Wed, 23 Dec 2026 09:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.news2day.co.kr/article/20261223500090": {
-      "title": "포스코 인터내셔널, 인니 안다만 가스전 인수 계약…1억2천만달러 규모",
-      "summary": "해상 광구 3곳 지분 인수 2029년 천연가스 생산 목표 글로벌 에너지 사업 확대 포스코 인터내셔널 송도 본사 전경. [사진= 포스코 인터내셔널] [뉴스투데이=이예주 기자] 포스코 인터내셔널이 인도네시아 해상 가스전...",
-      "url": "https://www.news2day.co.kr/article/20261223500090",
-      "date": "Wed, 23 Dec 2026 09:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sedaily.com/article/20130057?ref=naver": {
-      "title": "포스코 DX, 사장 직속 피지컬AI 조직 신설…RX 사업 강화",
-      "summary": "포스코 DX(022100)가 ‘AX사업센터’와 ‘PhysicalAI사업추진센터’를 사장 직속 조직으로 신설한다고 23일 밝혔다. 내년 로봇 전환(RX) 사업에 본격적으로 속도를 내겠다는 전략이다. 포스코 DX는 산업현장의 인공지능 전환...",
-      "url": "https://www.sedaily.com/article/20130057?ref=naver",
-      "date": "Wed, 23 Dec 2026 09:29:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.chosun.com/economy/tech_it/2026/12/23/4NWEEP74PBAYFBMW5TSIDQ6HTE/": {
-      "title": "포스코 DX, 사장 직속 AI 전담 조직 신설…대외 사업화 본격화",
-      "summary": "확보 포스코 DX가 인공지능(AI) 전담 조직을 신설하고 산업 현장과 사무 업무에 적용하는 AI 기술의 대외 사업화를 본격 추진한다. 포스코 DX는 사장 직속으로 AI 전환을 담당하는 AX사업센터와 산업 현장 AI 적용을...",
-      "url": "https://www.chosun.com/economy/tech_it/2026/12/23/4NWEEP74PBAYFBMW5TSIDQ6HTE/",
-      "date": "Wed, 23 Dec 2026 09:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://daily.hankooki.com/news/articleView.html?idxno=1438266": {
-      "title": "포스코 DX, 'AX·피지컬 AI' 사장 직속 사업 신설",
-      "summary": "포스코 DX가 피지컬 AI 구현을 위해 구축한 후판 크레인 자동화 시스템이 후판 제품을 트레일러에 자동 상차하고 있다. 사진= 포스코 DX 제공 포스코 DX가 사장 직속으로 'AX사업센터', 'PhysicalAI사업추진센터'를 신설하고...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438266",
-      "date": "Wed, 23 Dec 2026 09:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.joongangenews.com/news/articleView.html?idxno=573034": {
-      "title": "포스코 DX, 피지컬·에이전틱 AI 조직 신설…내년 대외시장 공략 본격화",
-      "summary": "|중앙이코노미뉴스 윤남웅 기자| 포스코 DX가 피지컬 인공지능(AI) 구현을 위해 구축한 후판 크레인 자동화 시스템이 후판 제품을 트레일러에 자동 상차하고 있다. [사진= 포스코 DX] 포스코 DX가 산업 현장의 설비를 직접...",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=573034",
-      "date": "Wed, 23 Dec 2026 09:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.yna.co.kr/view/AKR20261223035500017?input=1195m": {
-      "title": "포스코 DX, AI 전담조직 신설…피지컬·에이전틱 AI 공략",
-      "summary": "사장 직속 조직 2곳 신설…내년 대외 사업 본격화 포스코 DX가 피지컬 인공지능(AI)과 에이전틱 AI 사업을 전담하는 조직을 신설해 내년 대외 시장 공략을 본격화한다. 포스코 DX는 'AX사업센터'와...",
-      "url": "https://www.yna.co.kr/view/AKR20261223035500017?input=1195m",
-      "date": "Wed, 23 Dec 2026 09:11:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=02879846645681472&mediaCodeNo=257": {
-      "title": "포스코 DX, 사장 직속 AI 조직 2곳 신설…신사업 속도",
-      "summary": "포스코 DX(022100)가 사장 직속 인공지능(AI) 전담 조직 2곳을 신설하고 내년부터 피지컬 AI와 에이전틱 AI 대외사업을 본격화한다. 포스코 DX는 ‘AX사업센터’와 ‘피지컬AI사업추진센터’를 사장 직속 조직으로 신설하고...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02879846645681472&mediaCodeNo=257",
-      "date": "Wed, 23 Dec 2026 09:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUFtbF84QW5xQ2o4alpzeW04YjcwY0Mxd3F6MzBuUzhZeXlTSnRldk1HWDRYQlNiaHRpRWlESGRENUFBUm1WTkRfY3NPdUtUQ19WZFhIS1dYTmRYeWtDelFZX25DRF9fUnVkYXlDSnlDbnFranVrVF9fZ2tjeV9zei1QYVA1cjNJejQ2WlhWQVBfTGFiMUpMemNqbGRkZFhqakJtWnAzU3c3N3c4TV9XOHdBWTJNRF9Y?oc=5": {
-      "title": "Isu Petasys stock faces KRW 16 billion hit in JEIO lawsuit - AD HOC NEWS",
-      "summary": "Isu Petasys stock faces KRW 16 billion hit in JEIO lawsuit AD HOC NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUFtbF84QW5xQ2o4alpzeW04YjcwY0Mxd3F6MzBuUzhZeXlTSnRldk1HWDRYQlNiaHRpRWlESGRENUFBUm1WTkRfY3NPdUtUQ19WZFhIS1dYTmRYeWtDelFZX25DRF9fUnVkYXlDSnlDbnFranVrVF9fZ2tjeV9zei1QYVA1cjNJejQ2WlhWQVBfTGFiMUpMemNqbGRkZFhqakJtWnAzU3c3N3c4TV9XOHdBWTJNRF9Y?oc=5",
-      "date": "Wed, 23 Dec 2026 00:17:39 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "해외기업 동향",
-      "priority": 50,
       "filter_version": 20
     }
   },
@@ -2057,7 +1937,8 @@
     "2026-12-19": 2,
     "2026-12-20": 5,
     "2026-12-21": 14,
-    "2026-12-22": 17
+    "2026-12-22": 17,
+    "2026-12-23": 2
   },
   "cursor": 0,
   "archive": {
@@ -2066,175 +1947,6 @@
       "summary": "구미시, 경북도 투자유치대상 6년 연속 수상...4조 3천억 투자협약 경북신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aWNFYjMydlZNRkpGcnVUTnBkV3FHLWZuMk94cDBqNGZWeXhwbEo2dWtLNmtsc3FiWnJ2M1BlOFNTSWJLTF84RHlQM01UVW90RjFyZlZ1YUo?oc=5",
       "date": "Mon, 21 Dec 2026 22:45:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577031326729": {
-      "title": "[중대재해 사각지대] 매달 안전대책 논의한 일성건설, 노동자 추락 사에...",
-      "summary": "정확한 사고 경위와 산업안전보건법 및 중대재해처벌법(중처법) 위반 여부에 대한 조사에 착수했다. 앞서 일성건설은 지난 2022년 7월에도 경북 포항 아파트 신축현장에서 타워크레인 인상 작업 중 근로자 3명이 추락 해...",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577031326729",
-      "date": "Mon, 21 Dec 2026 10:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "산재·사업장 사고",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sidae.com/article/2026122110132375147": {
-      "title": "안동시, 2026 경북 도 투자 유치대상 '대상' 수상",
-      "summary": "안동시가 지난 18일 경북 도청 다목적홀에서 열린 '2026 경상북도 투자 유치대상' 시상식에서 대상을... 규모의 투자협약 을 체결한 성과를 인정받았다. 시는 기존 제조업 중심의 투자 유치 분야를 호텔·리조트 등 관광...",
-      "url": "https://www.sidae.com/article/2026122110132375147",
-      "date": "Mon, 21 Dec 2026 10:37:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026122110183217101": {
-      "title": "대구 경북 기업 매출·수익성 동반 악화… 대구 매출 3년 연속 감소",
-      "summary": "7%p 낮아 상대적으로 양호한 수준을 보였다. 이번 조사는 국세청 법인세 신고자료를 바탕으로 대구 경북에 본사를 둔 비금융 영리법인기업 6만7천825곳을 대상으로 이뤄졌다.",
-      "url": "https://www.imaeil.com/page/view/2026122110183217101",
-      "date": "Mon, 21 Dec 2026 10:20:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=94172": {
-      "title": "한수원, 정보시스템 재난 대응 역량 인정…위기관리 매뉴얼 대통령상 수...",
-      "summary": "한국수력원자력 이 지난 15일 정부세종청사에서 진행된 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다. 사진=한수원 제공 한국수력원자력 (한수원)이 정보시스템 장애와...",
-      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94172",
-      "date": "Mon, 21 Dec 2026 10:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newspim.com/news/view/20261221000313": {
-      "title": "한수원, 위기관리 경진대회 대통령상…디지털 재난 대응 역량 인정",
-      "summary": "한국수력원자력 (사장 김회천)이 정보시스템 마비 등 디지털 재난에 대비한 위기관리 매뉴얼의 우수성과 현장 대응 역량을 인정받아 대통령상을 수상했다. 한수원은 지난 15일 행정안전부가 주관한 '2026년 위기관리...",
-      "url": "https://www.newspim.com/news/view/20261221000313",
-      "date": "Mon, 21 Dec 2026 10:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.todayenergy.kr/news/articleView.html?idxno=307284": {
-      "title": "한수원 '위기관리 매뉴얼 경진대회' 대통령상 수상",
-      "summary": "한국수력원자력 (사장 김회천, 이하 한수원)이 지난 15일 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다. 이번 경진대회에는 1차 예선심사를 통과한 12개 지자체 및...",
-      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307284",
-      "date": "Mon, 21 Dec 2026 10:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284245": {
-      "title": "한수원, 정보시스템 위기관리 역량 인정받아 '대통령상' 수상",
-      "summary": "한국수력원자력 이 국가 핵심 기반시설을 위협하는 디지털 재난 대응 역량을 인정받아 정부로부터 최고 수준의 평가를 받았다. 정보시스템 마비가 사회 기능을 마비시키는 '디지털 블랙아웃' 우려가 커지는 가운데 거둔...",
-      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284245",
-      "date": "Mon, 21 Dec 2026 10:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516212": {
-      "title": "한수원, 정보시스템 위기관리 역량 인정…대통령상 수상",
-      "summary": "한국수력원자력 (한수원) 관계자가 지난 15일 정부세종청사에서 진행된 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에 참석, 최우수상인 대통령상을 수상한 뒤 기념촬영하고 있다. 한수원....",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516212",
-      "date": "Mon, 21 Dec 2026 10:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ajunews.com/view/20261221100833483": {
-      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상…디지털 재난 대응 역량 인...",
-      "summary": "[사진= 한국수력원자력 ] 한국수력원자력 이 정보시스템 재난에 대비한 위기관리 역량을 인정받아 대통령상을 수상했다. 한수원은 지난 15일 행정안전부가 주관한 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서...",
-      "url": "https://www.ajunews.com/view/20261221100833483",
-      "date": "Mon, 21 Dec 2026 10:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.dailian.co.kr/news/view/1729750/?sc=Naver": {
-      "title": "한수원, 위기관리 매뉴얼 경진대회 대통령상 수상",
-      "summary": "한국수력원자력 이 정보시스템 재난 대비 매뉴얼의 우수성과와 현장 대응 역량을 인정받았다. 한수원은 지난 15일 행정안전부 주관 '2026년 위기관리 매뉴얼 우수사례 경진대회'에서 최우수상인 대통령상을 수상했다고 21일...",
-      "url": "https://www.dailian.co.kr/news/view/1729750/?sc=Naver",
-      "date": "Mon, 21 Dec 2026 10:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUkI2Z20yOFFRY3hnWGdnTVp3WkQxb21yb2dXRnNQQmlldGJyM1pKSlktU2FZdUFYM0txVkFJVllvX3JDNTVzdzJtZmw5UDI0TUtrRXNzU21GQkhkTVE?oc=5": {
-      "title": "대구·경북 기업, 지난해 매출·수익성 동반 하락 - sidae.com",
-      "summary": "대구·경북 기업, 지난해 매출·수익성 동반 하락 sidae.com",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nUkI2Z20yOFFRY3hnWGdnTVp3WkQxb21yb2dXRnNQQmlldGJyM1pKSlktU2FZdUFYM0txVkFJVllvX3JDNTVzdzJtZmw5UDI0TUtrRXNzU21GQkhkTVE?oc=5",
-      "date": "Mon, 21 Dec 2026 01:07:17 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMVpVeEJ3eDM3TWZONjlGcUJ6RG9NSERscFh0dkgzMVhpdEQ5MDRZbGZtLTJub0hySE9YcDVVdGpESlhPMVJmYW9QS0x6d3hNQnRjQkt2Nlk?oc=5": {
-      "title": "안동시, 4개 기업서 4539억 투자 유치…경북 투자유치대상 '대상' - 경북신문",
-      "summary": "안동시, 4개 기업서 4539억 투자 유치…경북 투자유치대상 '대상' 경북신문",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMVpVeEJ3eDM3TWZONjlGcUJ6RG9NSERscFh0dkgzMVhpdEQ5MDRZbGZtLTJub0hySE9YcDVVdGpESlhPMVJmYW9QS0x6d3hNQnRjQkt2Nlk?oc=5",
-      "date": "Mon, 21 Dec 2026 01:52:32 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBvZ1VXN1BEQTItbW5mUl9INS1lM1IzeUl2YmMzbFJQWEQweXktc2dhdUx5UzQycGFrUm40RWx1RkwyR3ozSzRQUGxGSFdVaUJySk9FcHA5MTVVMlBZM2ppU1RabUdWSTNabTdPQWdzb0JrQQ?oc=5": {
-      "title": "안동시, 2026 경상북도 투자유치대상 대상 수상 - 웹이코노미",
-      "summary": "안동시, 2026 경상북도 투자유치대상 대상 수상 웹이코노미",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvZ1VXN1BEQTItbW5mUl9INS1lM1IzeUl2YmMzbFJQWEQweXktc2dhdUx5UzQycGFrUm40RWx1RkwyR3ozSzRQUGxGSFdVaUJySk9FcHA5MTVVMlBZM2ppU1RabUdWSTNabTdPQWdzb0JrQQ?oc=5",
-      "date": "Mon, 21 Dec 2026 01:48:51 GMT",
       "channels": [
         "domestic"
       ],
@@ -6628,6 +6340,175 @@
       "category": "해외기업 동향",
       "priority": 50,
       "filter_version": 20
+    },
+    "https://www.nocutnews.co.kr/news/6625979": {
+      "title": "첨성대 형상화 '별담터' 들어선다…경주 복합문화도서관 내년 착공",
+      "summary": "경북 경주시가 황성공원에 독서와 문화, 시민 소통 기능을 갖춘 대규모 복합문화도서관 건립 에 나선다. 설계가 모두 마무리됨에 따라 내년 3월 착공해 2028년 말 개관할 것으로 예상된다. 경주시는 지난 22일 시청...",
+      "url": "https://www.nocutnews.co.kr/news/6625979",
+      "date": "Wed, 23 Dec 2026 10:35:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.mtnews.net/news/articleView.html?idxno=26912": {
+      "title": "대구 시, 모빌리티부품 제조 AI 확산센터 내년 상반기 착공",
+      "summary": "대구 시는 올해 센터 건립 을 위한 설계에 착수하고, 가상환경 기반 시스템 발주 및 기업 기술 컨설팅 등을 추진해 제조 AI 확산 기반을 마련했다. 내년에는 달성군 국가산업단지 내 지능형자동차부품진흥원에 연면적 700...",
+      "url": "https://www.mtnews.net/news/articleView.html?idxno=26912",
+      "date": "Wed, 23 Dec 2026 10:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://zdnet.co.kr/view/?no=20261223102650": {
+      "title": "에코프로 에이치엔, 마이크론에 허니컴 촉매 출하 개시",
+      "summary": "에코프로 에이치엔이 글로벌 반도체 기업 마이크론 테크놀로지(마이크론) 대상으로 온실가스 저감용 차세대 촉매인 ‘허니컴’ 촉매 출하를 개시했다. 에코프로 에이치엔은 충북 진천 초평사업장에서 생산한 허니컴 촉매...",
+      "url": "https://zdnet.co.kr/view/?no=20261223102650",
+      "date": "Wed, 23 Dec 2026 10:29:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.huffingtonpost.kr/article/263188": {
+      "title": "포스코 인터내셔널 1억2천만 달러 규모 인도네시아 가스전 지분 인수 계...",
+      "summary": "포스코 인터내셔널이 인도네시아 해상 가스전 인수 계약 체결로 에너지 사업 확대에 나선다. 먼저 2029년... 포스코 인터내셔널은 23일 영국 에너지기업 하버에너지와 인도네시아 안다만 해상 3개 광구의 참여지분을...",
+      "url": "https://www.huffingtonpost.kr/article/263188",
+      "date": "Wed, 23 Dec 2026 10:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.livebiz.today/news/articleView.html?idxno=207979": {
+      "title": "포스코 DX, AI 전담 센터 2곳 신설…피지컬·에이전틱 AI 공략",
+      "summary": "포스코 DX(옛 포스코 ICT)는 피지컬 인공지능(AI)과 에이전틱 AI 사업을 전담하는 조직 'AX사업센터'와 '피지컬 AI사업추진센터'를 신설해 사장 직속에 두고 내년 대외 시장 공략을 본격화한다고 23일 밝혔다. 올해 초 'AI...",
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=207979",
+      "date": "Wed, 23 Dec 2026 10:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318386": {
+      "title": "포스코 DX, 사장 직속 AI 사업 전담조직 신설…내년 대외 사업화 본격 추...",
+      "summary": "포스코 DX 연구원들이 RX센터에서 로봇 테스트를 진행하고 있다. [사진= 포스코 DX] 포스코 DX가 산업현장과 사무업무에 적용해 온 인공지능(AI) 기술의 대외 사업화를 본격화한다. AI 사업 전담조직을 신설하고 차세대...",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318386",
+      "date": "Wed, 23 Dec 2026 10:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dailian.co.kr/news/view/1730997/?sc=Naver": {
+      "title": "포스코 DX, 사장 직속 AI 사업조직 신설…대외 시장 공략 본격화",
+      "summary": "포스코 DX가 피지컬 AI와 에이전틱 AI를 양대 성장축으로 삼고 대외 사업 확대에 나선다. 포스코 그룹 제조 현장과 사무 업무에서 검증한 AI 기술을 솔루션화하고 전담 조직을 통해 외부 고객사 확보에 속도를 낸다는...",
+      "url": "https://www.dailian.co.kr/news/view/1730997/?sc=Naver",
+      "date": "Wed, 23 Dec 2026 10:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.thelec.kr/news/articleView.html?idxno=67290": {
+      "title": "포스코 DX, AI 사업조직 2곳 신설...조선·비철금속 분야 확대",
+      "summary": "포스코 DX가 피지컬 인공지능(AI) 기술을 내년부터 조선·비철금속 산업으로 확대한다. 그룹 내부에서 활용해 온 사무용 AI 에이전트도 외부 기업에 공급한다. 포스코 DX는 이를 위해 23일 사장 직속으로...",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67290",
+      "date": "Wed, 23 Dec 2026 10:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://zdnet.co.kr/view/?no=20261223102847": {
+      "title": "포스코 DX, 사장 직속 AI 조직 신설...내년 대외 사업화",
+      "summary": "포스코 DX가 사장 직속 인공지능(AI) 전담 조직을 신설하고 내년도 대외 사업화를 추진한다. 포스코 DX는 심민석 대표 직속으로 '인공지능전환(AX)사업센터'와 '피지컬AI사업추진센터'를 신설하고 판교사옥에 로봇경험...",
+      "url": "https://zdnet.co.kr/view/?no=20261223102847",
+      "date": "Wed, 23 Dec 2026 10:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2664431": {
+      "title": "포스코 DX, 피지컬·에이전틱 AI 사업 본격화…사장 직속 조직 신설",
+      "summary": "이투데이=김연진 기자 | 포스코 DX가 포스코 그룹 산업현장에서 검증한 피지컬 AI와 에이전틱 AI 기술을 기반으로 대외 사업 확대에 나선다. 철강을 넘어 비철금속·조선 등으로 사업 영역을 넓히고 AI를 새로운...",
+      "url": "https://www.etoday.co.kr/news/view/2664431",
+      "date": "Wed, 23 Dec 2026 10:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://sateconomy.co.kr/news/view/1065572652869896": {
+      "title": "포스코 인터내셔널, 인도네시아 해상가스전 3개 광구 지분 인수",
+      "summary": "2개 광구는 운영권 포함 인니 정부 승인 거쳐 2029년 천연가스 생산 목표 ▲ 포스코 인터내셔널이 지분 인수 계약을 체결한 인도네시아 안다만 해상 가스전 3개 광구의 위치와 참여지분. [ 포스코 인터내셔널]...",
+      "url": "https://sateconomy.co.kr/news/view/1065572652869896",
+      "date": "Wed, 23 Dec 2026 10:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWmR1cDkyVFhkcHJCeUljTG1Ea0kxTFdyd3oyQkdvbEtILWw0LWhHVDg1eVc5RDdqcWloNWU5TlJSQ3doOVV6aWt0RXVzXzh2YUhVNDljUVRkVnZhaG52SFhLcnhrUQ?oc=5": {
+      "title": "경주 복합문화도서관 설계 완료… 내년 3월 착공 - 데일리대구경북뉴스",
+      "summary": "경주 복합문화도서관 설계 완료… 내년 3월 착공 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWmR1cDkyVFhkcHJCeUljTG1Ea0kxTFdyd3oyQkdvbEtILWw0LWhHVDg1eVc5RDdqcWloNWU5TlJSQ3doOVV6aWt0RXVzXzh2YUhVNDljUVRkVnZhaG52SFhLcnhrUQ?oc=5",
+      "date": "Wed, 23 Dec 2026 01:49:51 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1qZlBiSmFoS3E5Yi1BQXBoc0Q5alNqNnl5WHd5Wkk0WTRGa1Npc3Y4c2hxY2trTHRJaEVmZUhNaGpuYS1w?oc=5": {
+      "title": "안동지역 경제·시민사회단체, 세종·오송~경북도청~안동 고속철도 국가계획 반영 강력 촉구 - 다경뉴스",
+      "summary": "안동지역 경제·시민사회단체, 세종·오송~경북도청~안동 고속철도 국가계획 반영 강력 촉구 다경뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1qZlBiSmFoS3E5Yi1BQXBoc0Q5alNqNnl5WHd5Wkk0WTRGa1Npc3Y4c2hxY2trTHRJaEVmZUhNaGpuYS1w?oc=5",
+      "date": "Wed, 23 Dec 2026 01:35:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6661,51 +6542,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-23",
   "sent_articles": [
-    {
-      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61496",
-      "title": "\"체납관리팀은 격무부서\"… 국세청 , `27년 6급 이하 정기전보 '우대' 명문...",
-      "date": "Wed, 09 Dec 2026 10:30:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wT3ROWDRJb0pWczhldU9CX3hBNkFYd2Q1ZFRCS05HdFhITjdWbUVCTHJBWldTQ0ZLTmdKd1FEaDhXUzN2RXFGU1ROUEhKeHFreHZvMVVJNXEyZ2pudkZ4SThCRlBPcW5zdnBVUw?oc=5",
-      "title": "“체납관리팀은 격무부서”…국세청, `27년 6급 이하 정기전보 ‘우대’ 명문화 - 세정일보",
-      "date": "Wed, 09 Dec 2026 01:27:37 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwbTlOcVptV3FHRTBoZ0xwRnQtVXBBbklnbWZZVGFqd3kyUmtyV1o2WTNWeGdpSWRHc3p5Tnk5YzJ1QVlZYXl0Nko5LVg4YmNtc0F6c0M5Y0ZySXFOUzI0M1RocjM3ZzZISzRj?oc=5",
-      "title": "구미, 경북 미래산업 투자유치 핵심 거점으로…수소·희토류·반도체·K-푸드 산업 확장 - 미디어디펜스",
-      "date": "Wed, 09 Dec 2026 02:00:22 GMT"
-    },
-    {
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305812",
-      "title": "대동 , 재무개선 주관사 선정했지만…\"M&A 등 구체적 결정 없어\"",
-      "date": "Wed, 09 Dec 2026 10:52:00 +0900"
-    },
-    {
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306783",
-      "title": "체코 원전, 수주 넘어 성공적 완수로…한수원, '팀코리아' 역량 결집",
-      "date": "Wed, 09 Dec 2026 10:34:00 +0900"
-    },
-    {
-      "url": "https://www.kbsm.net/news/view.php?idx=545182",
-      "title": "경북 도, 첨단산업 투자 유치와 산업용지 확충으로 성장 기반 넓혀",
-      "date": "Wed, 09 Dec 2026 10:30:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CblZ4QVowcW9lbGFYMEhZOTdXOGtqd1hXY1R0cGJlbkEtVlVscm1GZUNDTXlkeElIbXYzUTlMdFM2RUNhVmtuSFltdW9mUm56dGdHcy1zdms4MTJhZ0Y5ZHR6eWtvUktBOHNSZWUyeFpYQQ?oc=5",
-      "title": "‘기업은 경북으로, 경북은 내일로’ 경북도, 투자유치와 산업거점 조성으로 미래 성장 기반 다졌다 - 웹이코노미",
-      "date": "Wed, 09 Dec 2026 01:23:49 GMT"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10963605?ref=naver",
-      "title": "대동 , M&A 매물설에 “확정된 사항 없어” 해명 공시",
-      "date": "Wed, 09 Dec 2026 10:12:00 +0900"
-    },
-    {
-      "url": "https://www.wikitree.co.kr/articles/1181575",
-      "title": "[2026 경북 도정 결산] 투자 유치와 산업거점 조성...미래 성장 기반 다졌다",
-      "date": "Wed, 09 Dec 2026 10:06:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sa0ctWm1tbUI2XzBrUUphNjRMRHRENVNOV1RZSEo2T3BucWlleDRqZmNjd2NqeEFTYkFIVDF0dE1vb1BBWUFNaUYxQUwwRjgzZXVZR1VPWjluN0puQXJ0OHZ2STBDdw?oc=5",
       "title": "의성군, ‘글로벌 수출농식품 온라인관’ 결과보고회 개최 - 데일리대구경북뉴스",
@@ -11390,6 +11226,56 @@
       "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318375",
       "title": "상주시 신청사 건립 , 주민투표로 마침표…시민 갈등 해소 시험대",
       "date": "Wed, 23 Dec 2026 09:44:00 +0900"
+    },
+    {
+      "url": "https://www.huffingtonpost.kr/article/263188",
+      "title": "포스코 인터내셔널 1억2천만 달러 규모 인도네시아 가스전 지분 인수 계...",
+      "date": "Wed, 23 Dec 2026 10:58:00 +0900"
+    },
+    {
+      "url": "https://sateconomy.co.kr/news/view/1065572652869896",
+      "title": "포스코 인터내셔널, 인도네시아 해상가스전 3개 광구 지분 인수",
+      "date": "Wed, 23 Dec 2026 10:10:00 +0900"
+    },
+    {
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=207979",
+      "title": "포스코 DX, AI 전담 센터 2곳 신설…피지컬·에이전틱 AI 공략",
+      "date": "Wed, 23 Dec 2026 10:50:00 +0900"
+    },
+    {
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318386",
+      "title": "포스코 DX, 사장 직속 AI 사업 전담조직 신설…내년 대외 사업화 본격 추...",
+      "date": "Wed, 23 Dec 2026 10:44:00 +0900"
+    },
+    {
+      "url": "https://www.nocutnews.co.kr/news/6625979",
+      "title": "첨성대 형상화 '별담터' 들어선다…경주 복합문화도서관 내년 착공",
+      "date": "Wed, 23 Dec 2026 10:35:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1qZlBiSmFoS3E5Yi1BQXBoc0Q5alNqNnl5WHd5Wkk0WTRGa1Npc3Y4c2hxY2trTHRJaEVmZUhNaGpuYS1w?oc=5",
+      "title": "안동지역 경제·시민사회단체, 세종·오송~경북도청~안동 고속철도 국가계획 반영 강력 촉구 - 다경뉴스",
+      "date": "Wed, 23 Dec 2026 01:35:00 GMT"
+    },
+    {
+      "url": "https://www.dailian.co.kr/news/view/1730997/?sc=Naver",
+      "title": "포스코 DX, 사장 직속 AI 사업조직 신설…대외 시장 공략 본격화",
+      "date": "Wed, 23 Dec 2026 10:34:00 +0900"
+    },
+    {
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67290",
+      "title": "포스코 DX, AI 사업조직 2곳 신설...조선·비철금속 분야 확대",
+      "date": "Wed, 23 Dec 2026 10:34:00 +0900"
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20261223102847",
+      "title": "포스코 DX, 사장 직속 AI 조직 신설...내년 대외 사업화",
+      "date": "Wed, 23 Dec 2026 10:30:00 +0900"
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20261223102650",
+      "title": "에코프로 에이치엔, 마이크론에 허니컴 촉매 출하 개시",
+      "date": "Wed, 23 Dec 2026 10:29:00 +0900"
     }
   ],
   "brief_articles": [
@@ -11461,7 +11347,8 @@
     "2026-12-19": 2,
     "2026-12-20": 4,
     "2026-12-21": 9,
-    "2026-12-22": 10
+    "2026-12-22": 10,
+    "2026-12-23": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
