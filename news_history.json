@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734365&ref=A": "2026-12-09T20:03:34.115604+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567833": "2026-12-09T20:03:34.115604+09:00",
-    "https://www.yeongnam.com/web/view.php?key=20261209026305740": "2026-12-09T20:03:34.115604+09:00",
-    "https://www.yeongnam.com/web/view.php?key=20261209025585732": "2026-12-09T20:03:34.115604+09:00",
     "https://dgmbc.com/NewsArticle/877910": "2026-12-09T21:09:15.546265+09:00",
     "https://www.news2day.co.kr/article/20261209500416": "2026-12-09T21:09:15.546265+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=632995": "2026-12-09T21:09:15.546265+09:00",
@@ -953,13 +949,10 @@
     "https://www.gukjenews.com/news/articleView.html?idxno=3791463": "2026-12-23T19:12:14.722896+09:00",
     "http://www.epj.co.kr/news/articleView.html?idxno=40099": "2026-12-23T19:12:14.722896+09:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ybTMxbEtOelY1ME5wUk5EYTZfSkhILThub2lWYzkydUprX2ZEZ2M4UmhVTC0wVmVPTHc3ZWExbjdWTWhrbDZ0NVRPOEhPU3YzZzlUTVoyZ3lCU0F2aTN4enktSU5TRnpYQkEzR0VEVQ?oc=5": "2026-12-23T19:12:14.722896+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6397099": "2026-12-23T19:12:14.722896+09:00"
+    "https://www.news1.kr/local/daegu-gyeongbuk/6397099": "2026-12-23T19:12:14.722896+09:00",
+    "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view": "2026-12-23T21:09:50.697005+09:00"
   },
   "titles": {
-    "aa714bad9b4c5e98367d13636b8d06df40d56d04d9ffd71860b2aacd630bb11e": "2026-12-09T20:03:34.115604+09:00",
-    "11957eecf72015ba7419919e95475f08ee02e973ed0d1cd2ad78277d9ab5b14f": "2026-12-09T20:03:34.115604+09:00",
-    "5ed9930b4e9e352e0822e4edbbc4b2143518e351b0e6c232ecea9f44e96667a8": "2026-12-09T20:03:34.115604+09:00",
-    "07e8bb75f782de8f357672e515427bab9df0c5494e5809a096fbdf0298000447": "2026-12-09T20:03:34.115604+09:00",
     "aa8e7fbb650b7f42b41bb765607bc6d80bb021a3d6625f51a1c4932631dd837e": "2026-12-09T21:09:15.546265+09:00",
     "31baf030594432a4208489f572fca8795b6949eccb5ec3fa5f53b979603e99ed": "2026-12-09T21:09:15.546265+09:00",
     "9f78bd0dc9a34ab1e125543bd66bb7a53c224d56744327ddeae9de3af9847060": "2026-12-09T21:09:15.546265+09:00",
@@ -1909,7 +1902,8 @@
     "484e9ac1b45c8190e7d5294ad3ade651c96a880c1c492be844a50547640d3667": "2026-12-23T19:12:14.722896+09:00",
     "e2971466a63509840a9f7c1a0a6c32593ddd616cdabea17c254f3529648ed7f5": "2026-12-23T19:12:14.722896+09:00",
     "bd78dcd54639afd741aea5564b4cb4b3fc6818fbc2996e4c2642cc7b0d8b39f8": "2026-12-23T19:12:14.722896+09:00",
-    "81aa5cfde8a27841f7dcb24d75b309acf66c8a46553984e95349e9fb19895885": "2026-12-23T19:12:14.722896+09:00"
+    "81aa5cfde8a27841f7dcb24d75b309acf66c8a46553984e95349e9fb19895885": "2026-12-23T19:12:14.722896+09:00",
+    "b05470f9adda4eea16ab84c70224e4dce3b9379e4e4edd36bf1976914144d7d2": "2026-12-23T21:09:50.697005+09:00"
   },
   "pending": {},
   "ai": {
@@ -1920,7 +1914,7 @@
     "2026-12-20": 5,
     "2026-12-21": 14,
     "2026-12-22": 17,
-    "2026-12-23": 17
+    "2026-12-23": 19
   },
   "cursor": 0,
   "archive": {
@@ -1935,19 +1929,6 @@
       "basis": "제목의 관내 지명/기관",
       "category": "경제·투자",
       "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.segye.com/newsView/20261221514927?OutUrl=naver": {
-      "title": "[ 인사 ] 국세청 외",
-      "summary": "김지윤 △ 인사 기획과 이준영 △운영지원과 정성훈 △서울지방 국세청 부가가치세과 표삼미 △〃 조사1국 조사1과 황지원 △〃 조사2국 조사관리과 김태욱 △〃 조사2국 조사2과 신용범 △〃 조사3국 조사관리과 김대철...",
-      "url": "https://www.segye.com/newsView/20261221514927?OutUrl=naver",
-      "date": "Mon, 21 Dec 2026 20:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
       "filter_version": 20
     },
     "http://wemakenews.co.kr/news/view.php?no=27143": {
@@ -7088,6 +7069,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view": {
+      "title": "포항 바이오매스 특혜 의혹..공익 감사 청구 추진",
+      "summary": "공익 감사 를 청구 하겠다고 밝혔습니다. 이들은 포항 시가 특정 업체를 사업시행자로 지정한 뒤 부지를 공개 분양하고, 사업자의 부지 확보 전부터 건축허가 협의에 나선 경위 등 위법과 특혜 의혹을 명백히 밝혀야 한다고...",
+      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view",
+      "date": "Wed, 23 Dec 2026 20:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.phmbc.co.kr/www/news/desk_news?idx=206043&mode=view": {
+      "title": "포스코 노조, 차기 회장 선임 과정 직접 참여 요구",
+      "summary": "내년 3월 포스코 그룹 차기 회장 선임을 앞두고, 포스코 노동조합이 후보 심사와 검증에 노조의 직접 참여를 보장하라고 요구했습니다. 노조는 오늘(23일) 포항 포스코 본사 앞에서 기자회견을 열고, 노동자 대표가...",
+      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=206043&mode=view",
+      "date": "Wed, 23 Dec 2026 20:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "http://www.smedaily.co.kr/news/articleView.html?idxno=367997": {
+      "title": "EU 집행위 한수원 수주 체코 원전 2기 보조금 승인",
+      "summary": "/AI생성이미지=ChatGPT 유럽연합(EU) 집행위원회가 한국수력원자력 이 수주한 체코 두코바니 원전 5·6호기의 국가보조금 지원계획을 22일(현지시간) 최종 승인했다. 체코 정부는 230억~300억 유로(약 32조 9000억~42조 9000억...",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367997",
+      "date": "Wed, 23 Dec 2026 20:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -7121,26 +7141,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-23",
   "sent_articles": [
-    {
-      "url": "https://dgmbc.com/NewsArticle/877910",
-      "title": "대구 '스토킹 범죄' 증가···피해자 지원 실적 '부족'",
-      "date": "Wed, 09 Dec 2026 20:55:00 +0900"
-    },
-    {
-      "url": "https://www.news2day.co.kr/article/20261209500416",
-      "title": "포스코 노조, 임단협 결실 지역사회와 나눈다…포항사랑상품권 45억 구매...",
-      "date": "Wed, 09 Dec 2026 20:52:00 +0900"
-    },
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=632995",
-      "title": "경북, 첨단산업부터 K-푸드·관광까지… 미래 성장동력 투자 유치 확대",
-      "date": "Wed, 09 Dec 2026 20:50:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788",
-      "title": "\"'대체불가' 대구· 경북 , 정부 투자 당위성 키운다\"",
-      "date": "Wed, 09 Dec 2026 20:18:00 +0900"
-    },
     {
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567868",
       "title": "11월 대구·경북 투자자 거래 12.6% 급감",
@@ -11870,6 +11870,11 @@
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6397099",
       "title": "상주시 \"통합청사 건립 갈등 끝낸다\"…내년 4월 주민투표로 결정",
       "date": "Wed, 23 Dec 2026 18:18:00 +0900"
+    },
+    {
+      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view",
+      "title": "포항 바이오매스 특혜 의혹..공익 감사 청구 추진",
+      "date": "Wed, 23 Dec 2026 20:42:00 +0900"
     }
   ],
   "brief_articles": [
@@ -11942,7 +11947,7 @@
     "2026-12-20": 4,
     "2026-12-21": 9,
     "2026-12-22": 10,
-    "2026-12-23": 8
+    "2026-12-23": 9
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
