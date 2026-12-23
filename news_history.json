@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://dgmbc.com/NewsArticle/877910": "2026-12-09T21:09:15.546265+09:00",
-    "https://www.news2day.co.kr/article/20261209500416": "2026-12-09T21:09:15.546265+09:00",
-    "https://www.ksmnews.co.kr/news/view.php?idx=632995": "2026-12-09T21:09:15.546265+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093788": "2026-12-09T21:09:15.546265+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=567868": "2026-12-09T22:08:36.459758+09:00",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tbUw1NWRsbmdvdTJPWlh4dTQxOThYYkM3ay0tTEZfZXdTcjJZMGxaQy0zdnJldjJrS3dQby1OSF9XN19GNTZiMFMtVDE1TU9HY2Z5TUIzQVJ5ODZDZkkzNWZkV3d6X25Cc1E?oc=5": "2026-12-09T23:09:30.887458+09:00",
     "https://www.newscj.com/news/articleView.html?idxno=3456156": "2026-12-09T23:09:30.887458+09:00",
@@ -950,13 +946,13 @@
     "http://www.epj.co.kr/news/articleView.html?idxno=40099": "2026-12-23T19:12:14.722896+09:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ybTMxbEtOelY1ME5wUk5EYTZfSkhILThub2lWYzkydUprX2ZEZ2M4UmhVTC0wVmVPTHc3ZWExbjdWTWhrbDZ0NVRPOEhPU3YzZzlUTVoyZ3lCU0F2aTN4enktSU5TRnpYQkEzR0VEVQ?oc=5": "2026-12-23T19:12:14.722896+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6397099": "2026-12-23T19:12:14.722896+09:00",
-    "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view": "2026-12-23T21:09:50.697005+09:00"
+    "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view": "2026-12-23T21:09:50.697005+09:00",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE42TWgtaWlkRm9oRHdJajQ1SjZDTUFUSXhCb29ya3pLZFZIS1NJWS0wYW4wVC1aYnpGdkVESmdjVHNUajdsTW1pakpWTG85WGQwNnd0c1Rkcm1rNC0wVThaUGRBSUdEWENFUFk4b2VR?oc=5": "2026-12-23T22:09:50.901562+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569306": "2026-12-23T22:09:50.901562+09:00",
+    "https://www.ksmnews.co.kr/news/view.php?idx=634700": "2026-12-23T22:09:50.901562+09:00",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWd6eGtfYy1pbXhQVVlhOXdTOUN1eWtYa29xMkxhN3BneThvdExEUEd3WEpVdWZTMkhPSzRaQ19lRGRybHh1ZlY5cVYtQXgzNTNPSkluWXhSRGxQcEgyNjhzQXZLaG51dGJ1Zg?oc=5": "2026-12-23T22:09:50.901562+09:00"
   },
   "titles": {
-    "aa8e7fbb650b7f42b41bb765607bc6d80bb021a3d6625f51a1c4932631dd837e": "2026-12-09T21:09:15.546265+09:00",
-    "31baf030594432a4208489f572fca8795b6949eccb5ec3fa5f53b979603e99ed": "2026-12-09T21:09:15.546265+09:00",
-    "9f78bd0dc9a34ab1e125543bd66bb7a53c224d56744327ddeae9de3af9847060": "2026-12-09T21:09:15.546265+09:00",
-    "382bfa9c61fee02334f8cd32cdf357b1fb0073c9dbbc912dc80572f76c87086e": "2026-12-09T21:09:15.546265+09:00",
     "f88ffc37925a84e67a4ebab43f342f361543f1b3acbf01684fff1c1dccd75398": "2026-12-09T22:08:36.459758+09:00",
     "903ae09d47fbf9cdeba064fa262e24a82585ecb410fec9cdbb1999f9b5c8a596": "2026-12-09T23:09:30.887458+09:00",
     "ae327aebde604ee85e674d821c74399b25bbc974580ca08d2ced70e44aca1db0": "2026-12-09T23:09:30.887458+09:00",
@@ -1903,7 +1899,11 @@
     "e2971466a63509840a9f7c1a0a6c32593ddd616cdabea17c254f3529648ed7f5": "2026-12-23T19:12:14.722896+09:00",
     "bd78dcd54639afd741aea5564b4cb4b3fc6818fbc2996e4c2642cc7b0d8b39f8": "2026-12-23T19:12:14.722896+09:00",
     "81aa5cfde8a27841f7dcb24d75b309acf66c8a46553984e95349e9fb19895885": "2026-12-23T19:12:14.722896+09:00",
-    "b05470f9adda4eea16ab84c70224e4dce3b9379e4e4edd36bf1976914144d7d2": "2026-12-23T21:09:50.697005+09:00"
+    "b05470f9adda4eea16ab84c70224e4dce3b9379e4e4edd36bf1976914144d7d2": "2026-12-23T21:09:50.697005+09:00",
+    "801e8d7dd923c54f547aa12487cd370064dcc1e57a619b858468a9e1f88961f8": "2026-12-23T22:09:50.901562+09:00",
+    "0489040f51e08d7f1d1af66aa99f3b210b8750b72587c3fcd29e4fd179a6ca2b": "2026-12-23T22:09:50.901562+09:00",
+    "532b35505fba2c3ac0289f70f0ec19692a4dea6093d613e75812ce784a04094a": "2026-12-23T22:09:50.901562+09:00",
+    "494ef2df825c9c51c6eba6da338949e634c8e0c2f6d56b98a0b9b58b0411efb8": "2026-12-23T22:09:50.901562+09:00"
   },
   "pending": {},
   "ai": {
@@ -1914,7 +1914,7 @@
     "2026-12-20": 5,
     "2026-12-21": 14,
     "2026-12-22": 17,
-    "2026-12-23": 19
+    "2026-12-23": 20
   },
   "cursor": 0,
   "archive": {
@@ -1929,32 +1929,6 @@
       "basis": "제목의 관내 지명/기관",
       "category": "경제·투자",
       "priority": 70,
-      "filter_version": 20
-    },
-    "http://wemakenews.co.kr/news/view.php?no=27143": {
-      "title": "국세청 , 서기관급 41명 승진 인사 …조사·AI 인력 강화",
-      "summary": "국세청 승진 인사 명단 ◇ 서기관 승진(40명)△ 국세청 기획재정담당관실 조민성 △국세데이터담당관실 김미나 △인공지능혁신담당관실 심은진 △빅데이터센터 서용석 △감사담당관실 오세정 △감찰담당관실 박종성...",
-      "url": "http://wemakenews.co.kr/news/view.php?no=27143",
-      "date": "Mon, 21 Dec 2026 21:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybzgyLVJHZzgtSU1peXBacF9TcXA1bEE0QUFlWTRCNHo4ekw2Y3JiNlJPYVRfalowY1lQQkcxSG9SWndRODIwamFTcWNOVVJpdkI1T2tkR3lCbHg5MXVQazhFN1FoNG5aYVB3UlJJaw?oc=5": {
-      "title": "국세청, 2026년 하반기 서기관 41명 승진 인사…성과·역량 중심 발탁 - 여성종합뉴스",
-      "summary": "국세청, 2026년 하반기 서기관 41명 승진 인사…성과·역량 중심 발탁 여성종합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ybzgyLVJHZzgtSU1peXBacF9TcXA1bEE0QUFlWTRCNHo4ekw2Y3JiNlJPYVRfalowY1lQQkcxSG9SWndRODIwamFTcWNOVVJpdkI1T2tkR3lCbHg5MXVQazhFN1FoNG5aYVB3UlJJaw?oc=5",
-      "date": "Mon, 21 Dec 2026 12:11:15 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
       "filter_version": 20
     },
     "https://www.smartbizn.com/news/articleView.html?idxno=163060": {
@@ -7108,6 +7082,71 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://sports.donga.com/region/article/all/20261223/135257171/1": {
+      "title": "대구시·산업부·로봇기업 5곳, 로봇산업 투자협약 체결",
+      "summary": "이번 협약에는 HD현대로보틱스, 에스엘 , 평화홀딩스, 에이로봇, 도구로보틱스 등 5개 기업이 참여해 대구... 대구시와 경북대, 한국로봇산업진흥원, 한국산업기술진흥원, HD현대로보틱스, 에스엘 , 평화발레오, 삼익THK 등 8개...",
+      "url": "https://sports.donga.com/region/article/all/20261223/135257171/1",
+      "date": "Wed, 23 Dec 2026 21:19:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.ksmnews.co.kr/news/view.php?idx=634700": {
+      "title": "대구 교육청 ‘간부·하위직 6일 시차’ 발령 논란…공무원노조 “정실인...",
+      "summary": "실정이다. 대구 시교육청공무원노동조합 관계자는 “12월 11일 인사발령 일정을 사전예고해 놓고도 간부와 하위직 간 비정상적인 발표 시차를 둔 것은 정실 인사와 특혜 의혹 을 자초하고 행정 공백을 키우는 주범”이라며...",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=634700",
+      "date": "Wed, 23 Dec 2026 21:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569306": {
+      "title": "\"대구 미래신산업 전환·지역경제 대개조 기폭제 될 것\"",
+      "summary": "한국가스공사 등 1차 이전기관들의 지역인재 의무채용 제도를 통해 지역 청년 800명 이상을 채용한 바 있다. 대구시는 이전기관의 지역인재 채용 확대를 유도하고 관련 민간기업 유치를 추진해 지역 일자리 창출 효과가...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569306",
+      "date": "Wed, 23 Dec 2026 21:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWd6eGtfYy1pbXhQVVlhOXdTOUN1eWtYa29xMkxhN3BneThvdExEUEd3WEpVdWZTMkhPSzRaQ19lRGRybHh1ZlY5cVYtQXgzNTNPSkluWXhSRGxQcEgyNjhzQXZLaG51dGJ1Zg?oc=5": {
+      "title": "구미 KEC, 최대 5000억 투자 ‘전력반도체 파운드리’ 구축 - 공뉴스",
+      "summary": "구미 KEC, 최대 5000억 투자 ‘전력반도체 파운드리’ 구축 공뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWd6eGtfYy1pbXhQVVlhOXdTOUN1eWtYa29xMkxhN3BneThvdExEUEd3WEpVdWZTMkhPSzRaQ19lRGRybHh1ZlY5cVYtQXgzNTNPSkluWXhSRGxQcEgyNjhzQXZLaG51dGJ1Zg?oc=5",
+      "date": "Wed, 23 Dec 2026 12:11:50 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE42TWgtaWlkRm9oRHdJajQ1SjZDTUFUSXhCb29ya3pLZFZIS1NJWS0wYW4wVC1aYnpGdkVESmdjVHNUajdsTW1pakpWTG85WGQwNnd0c1Rkcm1rNC0wVThaUGRBSUdEWENFUFk4b2VR?oc=5": {
+      "title": "경북도, 5천억 원 규모 반도체 파운드리 직접 투자… 구미에 '비메모리 반도체' 생산기지 구축 - 폴리뉴스 Polinews",
+      "summary": "경북도, 5천억 원 규모 반도체 파운드리 직접 투자… 구미에 '비메모리 반도체' 생산기지 구축 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42TWgtaWlkRm9oRHdJajQ1SjZDTUFUSXhCb29ya3pLZFZIS1NJWS0wYW4wVC1aYnpGdkVESmdjVHNUajdsTW1pakpWTG85WGQwNnd0c1Rkcm1rNC0wVThaUGRBSUdEWENFUFk4b2VR?oc=5",
+      "date": "Wed, 23 Dec 2026 12:59:59 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -7141,11 +7180,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-23",
   "sent_articles": [
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567868",
-      "title": "11월 대구·경북 투자자 거래 12.6% 급감",
-      "date": "Wed, 09 Dec 2026 21:24:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tbUw1NWRsbmdvdTJPWlh4dTQxOThYYkM3ay0tTEZfZXdTcjJZMGxaQy0zdnJldjJrS3dQby1OSF9XN19GNTZiMFMtVDE1TU9HY2Z5TUIzQVJ5ODZDZkkzNWZkV3d6X25Cc1E?oc=5",
       "title": "경북, 올해 4가지 투자유치로 성장 기반 마련 - 천지일보",
@@ -11875,6 +11909,26 @@
       "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view",
       "title": "포항 바이오매스 특혜 의혹..공익 감사 청구 추진",
       "date": "Wed, 23 Dec 2026 20:42:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42TWgtaWlkRm9oRHdJajQ1SjZDTUFUSXhCb29ya3pLZFZIS1NJWS0wYW4wVC1aYnpGdkVESmdjVHNUajdsTW1pakpWTG85WGQwNnd0c1Rkcm1rNC0wVThaUGRBSUdEWENFUFk4b2VR?oc=5",
+      "title": "경북도, 5천억 원 규모 반도체 파운드리 직접 투자… 구미에 '비메모리 반도체' 생산기지 구축 - 폴리뉴스 Polinews",
+      "date": "Wed, 23 Dec 2026 12:59:59 GMT"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569306",
+      "title": "\"대구 미래신산업 전환·지역경제 대개조 기폭제 될 것\"",
+      "date": "Wed, 23 Dec 2026 21:34:00 +0900"
+    },
+    {
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=634700",
+      "title": "대구 교육청 ‘간부·하위직 6일 시차’ 발령 논란…공무원노조 “정실인...",
+      "date": "Wed, 23 Dec 2026 21:14:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWd6eGtfYy1pbXhQVVlhOXdTOUN1eWtYa29xMkxhN3BneThvdExEUEd3WEpVdWZTMkhPSzRaQ19lRGRybHh1ZlY5cVYtQXgzNTNPSkluWXhSRGxQcEgyNjhzQXZLaG51dGJ1Zg?oc=5",
+      "title": "구미 KEC, 최대 5000억 투자 ‘전력반도체 파운드리’ 구축 - 공뉴스",
+      "date": "Wed, 23 Dec 2026 12:11:50 GMT"
     }
   ],
   "brief_articles": [
@@ -11947,7 +12001,7 @@
     "2026-12-20": 4,
     "2026-12-21": 9,
     "2026-12-22": 10,
-    "2026-12-23": 9
+    "2026-12-23": 10
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
