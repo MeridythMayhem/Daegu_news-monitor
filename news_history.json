@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=317444": "2026-12-10T18:09:38.320849+09:00",
-    "https://www.catchnews.kr/news/articleView.html?idxno=131541": "2026-12-10T18:09:38.320849+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=564021": "2026-12-10T18:09:38.320849+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=564041": "2026-12-10T18:09:38.320849+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=98587": "2026-12-10T18:09:38.320849+09:00",
-    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321225": "2026-12-10T18:09:38.320849+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093876": "2026-12-10T19:08:24.548845+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093893": "2026-12-10T19:08:24.548845+09:00",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206860": "2026-12-10T19:08:24.548845+09:00",
@@ -961,15 +955,11 @@
     "https://www.gukjenews.com/news/articleView.html?idxno=3792671": "2026-12-24T18:08:59.409615+09:00",
     "https://www.topstarnews.net/news/articleView.html?idxno=16308764": "2026-12-24T18:08:59.409615+09:00",
     "http://www.finomy.com/news/articleView.html?idxno=271074": "2026-12-24T18:08:59.409615+09:00",
-    "https://www.imaeil.com/page/view/2026122417042937589": "2026-12-24T18:08:59.409615+09:00"
+    "https://www.imaeil.com/page/view/2026122417042937589": "2026-12-24T18:08:59.409615+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261224029126579": "2026-12-24T19:02:01.201991+09:00",
+    "https://www.ibabynews.com/news/articleView.html?idxno=158923": "2026-12-24T19:02:01.201991+09:00"
   },
   "titles": {
-    "25e186ee7d7bd6f1949677c2b664647476156462b71e3747621710efd497dced": "2026-12-10T18:09:38.320849+09:00",
-    "b8a2f3555712d1dd38d1c7075ed4cf992f161111d5f8b5bdd4e9dcc92fd9f9fc": "2026-12-10T18:09:38.320849+09:00",
-    "e1d3e5303a279f6c0e62d7c5be5fb4e0ac672d598f9ebed3bd42c8db3ece6dc5": "2026-12-10T18:09:38.320849+09:00",
-    "d50edfb33b2a56f3a7fca9561639c625f5d4d20bf30524286fe4909ee5711b09": "2026-12-10T18:09:38.320849+09:00",
-    "19cd9a71a7030ff97293661fd209c234bd67a0bd8d7cb1e9001d71bb97b14193": "2026-12-10T18:09:38.320849+09:00",
-    "a8a21c9b02f4f9c26d75d0131f96c4a74b5e1773abac43593b2e7c3d2bb104b6": "2026-12-10T18:09:38.320849+09:00",
     "d06fbd020f17c3f274e56c1ce9788886826543fdc517d74f2f45aa624664ae4c": "2026-12-10T19:08:24.548845+09:00",
     "6b25333a865bffbe942de40baf3c5ac00645df36ff0f2c63e8a6c9a6292c7dcc": "2026-12-10T19:08:24.548845+09:00",
     "4f3caf31f48a53d48487548f1cf0d121b54840cec51418e95bebfa3b6eb3bc63": "2026-12-10T19:08:24.548845+09:00",
@@ -1925,7 +1915,9 @@
     "2884b5f47cb9563912bdfb12d59c9299f0085fc5ae8097b89b49a4a7164b20d4": "2026-12-24T18:08:59.409615+09:00",
     "cb4168cea50ef74edd2df5d76499e7fe812913099d38eed232e67b9b5b20b244": "2026-12-24T18:08:59.409615+09:00",
     "c1b62c23f447526e4f7da8ec1cc203eb07c3e4ae86f0409d66e36637326bd1ec": "2026-12-24T18:08:59.409615+09:00",
-    "f4b5fe636ad35fad94fb5bad69a76af284c458a50604c6791c35f57a3ea80e86": "2026-12-24T18:08:59.409615+09:00"
+    "f4b5fe636ad35fad94fb5bad69a76af284c458a50604c6791c35f57a3ea80e86": "2026-12-24T18:08:59.409615+09:00",
+    "b08ee6d7281336daa28981198d4cce3d329aa3693c15c3e577a788756b906fdb": "2026-12-24T19:02:01.201991+09:00",
+    "dfe7fb54409909b4cc3b378bbd195b0163d1373ddee91785dbd20c3a3657d453": "2026-12-24T19:02:01.201991+09:00"
   },
   "pending": {},
   "ai": {
@@ -1940,123 +1932,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.eroun.net/news/articleView.html?idxno=100059": {
-      "title": "경북 도, 13조 투자에 33조 교통망까지…대한민국 산업·경제지도 바꾼다",
-      "summary": "45년 숙원 국립의대 신설…지역 필수의료 기반 강화 경북 도민의 오랜 숙원이었던 국립경국대학교 의과대학 신설도 확정됐다. 국립경국대 의대는 오는 2030년 3월 첫 신입생 40명을 선발해 개교할 계획이다. 의대 건립 ...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=100059",
-      "date": "Tue, 22 Dec 2026 18:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=05421846645681144&mediaCodeNo=257": {
-      "title": "13조 투자 유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는...",
-      "summary": "구미· 포항 은 전국 AX 실증산단 3곳 가운데 2곳으로 선정됐다. 도는 이곳에서 축적한 기술과 운영 경험을 중소기업에 확산하고, 기업·대학과 함께 첨단산업 인재 4만2000명을 양성할 계획이다. 올해의 투자협약 과 특구...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=05421846645681144&mediaCodeNo=257",
-      "date": "Tue, 22 Dec 2026 18:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.gndomin.com/news/articleView.html?idxno=502152": {
-      "title": "국세청 , 2026년 하반기 서기관 승진 인사 단행",
-      "summary": "국세청 관계자는 \"이번 인사 는 조직 내에서 책임감과 역량을 겸비한 핵심 인재를 적극 선발해 조직 경쟁력을 강화하고 미래지향적 국세행정을 실현하기 위한 것이다\"며 \"본청과 지방 모두에서 조화로운 인사 를 통해...",
-      "url": "http://www.gndomin.com/news/articleView.html?idxno=502152",
-      "date": "Tue, 22 Dec 2026 18:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095313": {
-      "title": "대구 시, 내년 상반기 달성군에 모빌리티 부품 제조 AI 확산센터 착공",
-      "summary": "대구 시는 22일 내년 상반기 중으로 제조 AI 확산센터 건립 공사에 착수하고, 핵심 공용 장비 2종을 추가 구축하는 등 지역 부품기업의 제조 AI 도입과 생산 공정 혁신을 위해 적극 나서겠다고 밝혔다. 지난 4월...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095313",
-      "date": "Tue, 22 Dec 2026 18:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=100062": {
-      "title": "경북 도, 공직사회부터 AI로 확 바꾼다…2조원 투자·첨단인재 4만2000명 ...",
-      "summary": "투포트(P)…신공항 건설과 영일만항 경쟁력 강화 경상북도는 대구경북 신공항 건설사업의 돌파구를... 영일만 횡단대교 건설에도 속도를 내 배후 산업단지 의 물류 경쟁력을 높일 방침이다. 울릉도에는 여객과 화물을...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=100062",
-      "date": "Tue, 22 Dec 2026 18:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.cbci.co.kr/news/articleView.html?idxno=638432": {
-      "title": "에코프로 비엠, 4732억원 규모 시설투자 기간 2년 연장…2028년 말까지",
-      "summary": "에코프로 비엠 로고. [단박에 - CBC뉴스 | CBCNEWS] 에코프로 비엠이 4732억원 규모의 신규 시설투자 기간을 2년 연장한다고 22일 정정공시를 통해 밝혔다. 공시에 따르면 기존 2026년 12월 31일까지였던 투자 종료일은...",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638432",
-      "date": "Tue, 22 Dec 2026 18:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.thedailypost.kr/news/articleView.html?idxno=118182": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 5719억원 공동 수주",
-      "summary": "\" (GS건설 관계자) GS건설과 포스코 이앤씨가 필리핀 정부가 발주한 5719억원 규모 라구나호 호반도로... 주관사인 GS건설의 지분은 55%, 포스코 이앤씨는 45%이며 공사 기간은 착공일로부터 36개월이다. LLRN은 마닐라 수도권...",
-      "url": "https://www.thedailypost.kr/news/articleView.html?idxno=118182",
-      "date": "Tue, 22 Dec 2026 18:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.dt.co.kr/article/12102041?ref=naver": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 수주",
-      "summary": "GS건설은 포스코 이앤씨와 함께 필리핀 공공사업도로부가 발주한 5719억원 규모 라구나호 호반도로 건설공사를 수주했다고 22일 밝혔다. 전체 공사비 가운데 주관사인 GS건설의 지분은 55%(3146억원), 포스코 이앤씨는 45...",
-      "url": "https://www.dt.co.kr/article/12102041?ref=naver",
-      "date": "Tue, 22 Dec 2026 18:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXp1VmFsbVp2WWI3RUdIU1l2S2pocllNQzNCbmpYZTNjTkxScTZTTGMzT01vWGpmd1F3dWEzN2FpZzlJeDRfaGZXckFEN21jYklXRjZIa2I5YjlXOE9VVi1KU1JjYWN4WlNhcjR5WHhHcFRkc1ppVWNxVTNuTDN1Mg?oc=5": {
-      "title": "13조 투자유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는다 - 이데일리",
-      "summary": "13조 투자유치한 경북, 내년엔 ‘AI 행정’…산업 성과를 민생으로 잇는다 이데일리",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXp1VmFsbVp2WWI3RUdIU1l2S2pocllNQzNCbmpYZTNjTkxScTZTTGMzT01vWGpmd1F3dWEzN2FpZzlJeDRfaGZXckFEN21jYklXRjZIa2I5YjlXOE9VVi1KU1JjYWN4WlNhcjR5WHhHcFRkc1ppVWNxVTNuTDN1Mg?oc=5",
-      "date": "Tue, 22 Dec 2026 09:43:59 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://zdnet.co.kr/view/?no=20261222182806": {
       "title": "에코프로 비엠, 포항 양극재 공장 증설 2년 더 연기",
       "summary": "에코프로 비엠이 경북 포항 양극재 공장 증설 계획을 2년 더 연기했다. 에코프로 비엠은 22일 포항 제4캠퍼스 양극재 9공장 신증설 투자 기간을 오는 31일에서 2028년 12월31일로 정정 공시했다. 전방시장 수요 변동성...",
@@ -6049,6 +5924,33 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261224029126579": {
+      "title": "[ 경북 기획] 청도자연드림파크 410억 투입…아이쿱 2천500억 투자 약속 지...",
+      "summary": "2024년 4월에는 경북 도 산업단지 지정계획에 청도자연드림파크가 반영됐다.군은 토지 보상비를 편성한 지 한... 영남 일보 가 자연드림의 감사보고서를 확인한 결과, 이 회사는 2024년 아이쿱생협으로부터 120억원 규모의...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261224029126579",
+      "date": "Thu, 24 Dec 2026 18:52:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.ibabynews.com/news/articleView.html?idxno=158923": {
+      "title": "포스코 기술투자·서울적십자, 아동·청소년 11명에 장학금 480만 원",
+      "summary": "회장)는 포스코 기술투자(김근환 사장)와 함께 서울지역 아동복지시설에 거주하는 아동·청소년 11명에게 총 480만 원 규모의 '희망드림 장학금'을 전달했다고 24일 밝혔다. 이번 장학금은 포스코 기술투자 임직원들이 매월...",
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158923",
+      "date": "Thu, 24 Dec 2026 18:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6080,26 +5982,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-24",
   "sent_articles": [
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093876",
-      "title": "한국가스공사 , 의성 산불 대응 성과로 재난관리 대통령상",
-      "date": "Thu, 10 Dec 2026 18:38:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093893",
-      "title": "대구 군위군, 민선 9기 공약에 2030년 상반기까지 2293억 원 투자 계획",
-      "date": "Thu, 10 Dec 2026 18:56:00 +0900"
-    },
-    {
-      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206860",
-      "title": "체코 두코바니 원전 수주전 막 올랐다…한수원, 첫 사전설명회 개최",
-      "date": "Thu, 10 Dec 2026 18:40:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=667658",
-      "title": "수출로 외형 키운 대동, 왜 비상경영에 들어갔나",
-      "date": "Thu, 10 Dec 2026 18:26:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5",
       "title": "송준섭 전 대구경찰청 수사부장, TBN 부산교통방송 본부장 취임 - 국제신문",
@@ -10859,6 +10741,16 @@
       "url": "https://www.imaeil.com/page/view/2026122417042937589",
       "title": "' 건립 10주년' iM뱅크 제2본점 \"금융+문화 복합 플랫폼으로\"",
       "date": "Thu, 24 Dec 2026 17:05:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261224029126579",
+      "title": "[ 경북 기획] 청도자연드림파크 410억 투입…아이쿱 2천500억 투자 약속 지...",
+      "date": "Thu, 24 Dec 2026 18:52:00 +0900"
+    },
+    {
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158923",
+      "title": "포스코 기술투자·서울적십자, 아동·청소년 11명에 장학금 480만 원",
+      "date": "Thu, 24 Dec 2026 18:16:00 +0900"
     }
   ],
   "brief_articles": [
