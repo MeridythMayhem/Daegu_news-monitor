@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093876": "2026-12-10T19:08:24.548845+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093893": "2026-12-10T19:08:24.548845+09:00",
-    "https://www.sisaon.co.kr/news/articleView.html?idxno=206860": "2026-12-10T19:08:24.548845+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=667658": "2026-12-10T19:08:24.548845+09:00",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5": "2026-12-10T20:09:14.053081+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": "2026-12-10T20:09:14.053081+09:00",
     "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": "2026-12-10T21:08:55.973462+09:00",
@@ -957,13 +953,13 @@
     "http://www.finomy.com/news/articleView.html?idxno=271074": "2026-12-24T18:08:59.409615+09:00",
     "https://www.imaeil.com/page/view/2026122417042937589": "2026-12-24T18:08:59.409615+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261224029126579": "2026-12-24T19:02:01.201991+09:00",
-    "https://www.ibabynews.com/news/articleView.html?idxno=158923": "2026-12-24T19:02:01.201991+09:00"
+    "https://www.ibabynews.com/news/articleView.html?idxno=158923": "2026-12-24T19:02:01.201991+09:00",
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/24/2026122450345.html": "2026-12-24T20:08:22.427496+09:00",
+    "http://www.e2news.com/news/articleView.html?idxno=337520": "2026-12-24T20:08:22.427496+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569512": "2026-12-24T20:08:22.427496+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569511": "2026-12-24T20:08:22.427496+09:00"
   },
   "titles": {
-    "d06fbd020f17c3f274e56c1ce9788886826543fdc517d74f2f45aa624664ae4c": "2026-12-10T19:08:24.548845+09:00",
-    "6b25333a865bffbe942de40baf3c5ac00645df36ff0f2c63e8a6c9a6292c7dcc": "2026-12-10T19:08:24.548845+09:00",
-    "4f3caf31f48a53d48487548f1cf0d121b54840cec51418e95bebfa3b6eb3bc63": "2026-12-10T19:08:24.548845+09:00",
-    "73adde824f9c2635306f92de22b19a9040f21672593bf980175670acafff75b6": "2026-12-10T19:08:24.548845+09:00",
     "8a5ecbadcc3b95114bb6bf832058e729fc3863338d1e3d282a7678955c093cd8": "2026-12-10T20:09:14.053081+09:00",
     "6b042e9b5b46ea18997883f837b8fdb536e037dfec5cfc0b8da63d241705c97d": "2026-12-10T20:09:14.053081+09:00",
     "7c29457709af607ad80b5af60eacce4dd5aee20c9331258d768a6865d1174bb8": "2026-12-10T21:08:55.973462+09:00",
@@ -1917,7 +1913,11 @@
     "c1b62c23f447526e4f7da8ec1cc203eb07c3e4ae86f0409d66e36637326bd1ec": "2026-12-24T18:08:59.409615+09:00",
     "f4b5fe636ad35fad94fb5bad69a76af284c458a50604c6791c35f57a3ea80e86": "2026-12-24T18:08:59.409615+09:00",
     "b08ee6d7281336daa28981198d4cce3d329aa3693c15c3e577a788756b906fdb": "2026-12-24T19:02:01.201991+09:00",
-    "dfe7fb54409909b4cc3b378bbd195b0163d1373ddee91785dbd20c3a3657d453": "2026-12-24T19:02:01.201991+09:00"
+    "dfe7fb54409909b4cc3b378bbd195b0163d1373ddee91785dbd20c3a3657d453": "2026-12-24T19:02:01.201991+09:00",
+    "64d6e13ba8fa4d97b8b9c136788d861ddf92d5714effc5efd936ac3cf4cd5637": "2026-12-24T20:08:22.427496+09:00",
+    "b2a0ff60df51fc09df2a17d76acbdde96eab1f90777ddd03f154f4db484b6593": "2026-12-24T20:08:22.427496+09:00",
+    "4fc3d66c5f9e299c60514265f128e9613998134ff8d90deca93076d32c111caf": "2026-12-24T20:08:22.427496+09:00",
+    "4dab81097623fd4ce76918d39f53de62be7abf684c03110a316491a7290e4f27": "2026-12-24T20:08:22.427496+09:00"
   },
   "pending": {},
   "ai": {
@@ -1932,58 +1932,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://zdnet.co.kr/view/?no=20261222182806": {
-      "title": "에코프로 비엠, 포항 양극재 공장 증설 2년 더 연기",
-      "summary": "에코프로 비엠이 경북 포항 양극재 공장 증설 계획을 2년 더 연기했다. 에코프로 비엠은 22일 포항 제4캠퍼스 양극재 9공장 신증설 투자 기간을 오는 31일에서 2028년 12월31일로 정정 공시했다. 전방시장 수요 변동성...",
-      "url": "https://zdnet.co.kr/view/?no=20261222182806",
-      "date": "Tue, 22 Dec 2026 19:01:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.khan.co.kr/article/202612221956001": {
-      "title": "포스코 인터내셔널, 인도네시아 가스전 지분 인수 초읽기",
-      "summary": "포스코 인터내셔널이 인도네시아 가스전 지분 인수를 추진한다. 22일 업계에 따르면 포스코 인터내셔널은 영국 에너지 기업 하버에너지가 보유한 인도네시아 남부 ‘안다만 광구’ 지분 20% 인수 절차를 밟고 있다....",
-      "url": "https://www.khan.co.kr/article/202612221956001",
-      "date": "Tue, 22 Dec 2026 19:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310": {
-      "title": "포스코 인터, 인니 가스전 지분 인수 추진...해외 생산거점 확대",
-      "summary": "포스코 인터내셔널이 인도네시아 남부 안다만 가스전 지분 인수를 추진한다. 미얀마와 호주, 미국에 이어 인도네시아로 천연가스 생산 거점을 확대한다는 전략이다. 22일 관련 업계에 따르면 포스코 인터내셔널은...",
-      "url": "https://www.mt.co.kr/industry/2026/12/22/2026122218295254310",
-      "date": "Tue, 22 Dec 2026 19:25:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aHgwQVJXLTFVWUJwelBXU0ZSaFhUcDB6OVBWbXpKQXhWcDY5b2VWTmxvd2ZsU2ZzTEhjb0l2aFdMRXJwaXJZakpHVC1TWU5wckF6amFvSlNqcllmRlBLclpZLWktTkppbVE?oc=5": {
-      "title": "임종식 경상북도교육청 교육감, 직업교육 수출 - 의정일보",
-      "summary": "임종식 경상북도교육청 교육감, 직업교육 수출 의정일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80aHgwQVJXLTFVWUJwelBXU0ZSaFhUcDB6OVBWbXpKQXhWcDY5b2VWTmxvd2ZsU2ZzTEhjb0l2aFdMRXJwaXJZakpHVC1TWU5wckF6amFvSlNqcllmRlBLclpZLWktTkppbVE?oc=5",
-      "date": "Tue, 22 Dec 2026 10:20:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250372.html": {
       "title": "포스코 인터, 인니 가스전 지분 인수 추진 … 글로벌 가스 거점 확장",
       "summary": "뉴데일리 김수한 기자 = 포스코 인터내셔널이 인도네시아 가스전 지분 인수를 추진한다. 지난달 미국... 22일 업계에 따르면 포스코 인터내셔널은 영국 에너지기업 하버에너지가 보유한 인도네시아 수마트라섬 북부...",
@@ -5951,6 +5899,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569512": {
+      "title": "' 건립 10주년' iM뱅크 제2본점, 시민 일상에 스며들다",
+      "summary": "지난 2016년 대구 북구 칠성동에 건립 된 iM뱅크 제2본점은 대지면적 9천638.9㎡, 연면적 3만7천55.34㎡, 지하 3층·지상 10층, 높이 약 55.94m 규모다. 과거 제일모직과 대한방직이 지역 산업을 이끌었던 부지의 역사 위에...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569512",
+      "date": "Thu, 24 Dec 2026 19:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569511": {
+      "title": "경북 형 직업교육 모델, 우즈벡 공식 수출",
+      "summary": "경북 교육청은 지난 23일 우즈베키스탄 타슈켄트에서 우즈베키스탄 직업교육청과 경북 형 직업교육 모델의 현지 적용 및 우수 기술인재 양성을 위한 업무협약( MOU )을 체결했다. 경북 교육청이 우즈베키스탄과 직업교육 분야...",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569511",
+      "date": "Thu, 24 Dec 2026 19:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/24/2026122450345.html": {
+      "title": "경산시, 경영안정부터 미래산업 투자유치까지…‘중소기업 육성’ 4년 ...",
+      "summary": "경산시가 경북 도 중소기업 육성시책 평가에서 4년 연속 수상했다. 경산시는 지난 23일 열린 ‘2026년 경상북도... 산업단지 다목적체육관 건립 과 아름다운거리 조성사업을 비롯해 노후 기반시설 정비, 근로자 편의·문화 공간...",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/24/2026122450345.html",
+      "date": "Thu, 24 Dec 2026 19:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.e2news.com/news/articleView.html?idxno=337520": {
+      "title": "한수원, 체코 신규원전 보조기기 입찰 내달부터 본격화",
+      "summary": "한국수력원자력 (사장 김회천)이 체코 두코바니 신규원전 보조기기에 대한 입찰을 내달부터 본격화한다. 예비 공급사업자들이 입찰을 준비할 수 있도록 관련 정보를 미리 공개하는 사전공고를 23일 냈다고 24일 밝혔다....",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337520",
+      "date": "Thu, 24 Dec 2026 19:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5982,16 +5982,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-24",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5",
-      "title": "송준섭 전 대구경찰청 수사부장, TBN 부산교통방송 본부장 취임 - 국제신문",
-      "date": "Thu, 10 Dec 2026 10:37:00 GMT"
-    },
-    {
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A",
-      "title": "김천 버스, 대표 가족 고액 급여 논란…식자재 부풀리기 의혹 도",
-      "date": "Thu, 10 Dec 2026 19:10:00 +0900"
-    },
     {
       "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view",
       "title": "경북도, 경제분야 국비 1990억 확보.. 포항 에 중소기업 연구타운 신설",
@@ -10751,6 +10741,26 @@
       "url": "https://www.ibabynews.com/news/articleView.html?idxno=158923",
       "title": "포스코 기술투자·서울적십자, 아동·청소년 11명에 장학금 480만 원",
       "date": "Thu, 24 Dec 2026 18:16:00 +0900"
+    },
+    {
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/24/2026122450345.html",
+      "title": "경산시, 경영안정부터 미래산업 투자유치까지…‘중소기업 육성’ 4년 ...",
+      "date": "Thu, 24 Dec 2026 19:44:00 +0900"
+    },
+    {
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337520",
+      "title": "한수원, 체코 신규원전 보조기기 입찰 내달부터 본격화",
+      "date": "Thu, 24 Dec 2026 19:16:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569512",
+      "title": "' 건립 10주년' iM뱅크 제2본점, 시민 일상에 스며들다",
+      "date": "Thu, 24 Dec 2026 19:14:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569511",
+      "title": "경북 형 직업교육 모델, 우즈벡 공식 수출",
+      "date": "Thu, 24 Dec 2026 19:14:00 +0900"
     }
   ],
   "brief_articles": [
