@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ2NwalpVUS1vbDNtNFZzVG15bjFqaE9icEVlc2Izd1ItUXN3X1dfblJxV01pMUFuOWdsZ19qeGV6VlQ4Y3g5a3JpY2FLOE9NaS1HdGVuSVo2NWFwV3A1T203alllaDRkMF9XMlJFdVlYa294YUFWcFpuWkNwMHAxRG51aVZCbnVCZG9iWlJLRHhFajhZYUVuWA?oc=5": "2026-12-10T20:09:14.053081+09:00",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735535&ref=A": "2026-12-10T20:09:14.053081+09:00",
     "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": "2026-12-10T21:08:55.973462+09:00",
     "https://www.sportsworldi.com/newsView/20261210519977": "2026-12-10T22:06:09.612673+09:00",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61497": "2026-12-11T09:06:26.023573+09:00",
@@ -960,8 +958,6 @@
     "https://www.idaegu.co.kr/news/articleView.html?idxno=569511": "2026-12-24T20:08:22.427496+09:00"
   },
   "titles": {
-    "8a5ecbadcc3b95114bb6bf832058e729fc3863338d1e3d282a7678955c093cd8": "2026-12-10T20:09:14.053081+09:00",
-    "6b042e9b5b46ea18997883f837b8fdb536e037dfec5cfc0b8da63d241705c97d": "2026-12-10T20:09:14.053081+09:00",
     "7c29457709af607ad80b5af60eacce4dd5aee20c9331258d768a6865d1174bb8": "2026-12-10T21:08:55.973462+09:00",
     "0a49468946034e65221d4bbad3f925bb36b79ce7b002915f77f29dbbab8e1403": "2026-12-10T22:06:09.612673+09:00",
     "2a9afdefa80068e134ceb26cedeb10f574f822fa2ec04250a3e9b40394674026": "2026-12-11T09:06:26.023573+09:00",
@@ -1932,19 +1928,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250372.html": {
-      "title": "포스코 인터, 인니 가스전 지분 인수 추진 … 글로벌 가스 거점 확장",
-      "summary": "뉴데일리 김수한 기자 = 포스코 인터내셔널이 인도네시아 가스전 지분 인수를 추진한다. 지난달 미국... 22일 업계에 따르면 포스코 인터내셔널은 영국 에너지기업 하버에너지가 보유한 인도네시아 수마트라섬 북부...",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250372.html",
-      "date": "Tue, 22 Dec 2026 20:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
     "https://www.yeongnam.com/web/view.php?key=20261222022477739": {
       "title": "[ 경북 기획] 영주, 2천200억 투자할 방산기업 KDI 이어 협력사도 유치 나...",
       "summary": "경북 영주시가 영주에 2천200억원을 투자하기로 한 방산기업 코리아디펜스인더스트리(KDI)의... 국가산단 전체 면적의 59%인 70만1천226㎡(약 21만평) 가 공 장을 지을 산업시설용지다. 이 땅 전체에 3.3㎡당...",
@@ -5982,11 +5965,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-24",
   "sent_articles": [
-    {
-      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view",
-      "title": "경북도, 경제분야 국비 1990억 확보.. 포항 에 중소기업 연구타운 신설",
-      "date": "Thu, 10 Dec 2026 20:42:00 +0900"
-    },
     {
       "url": "https://www.sportsworldi.com/newsView/20261210519977",
       "title": "위기마다 라건아가 있었다… 한국가스공사 , 7위서 단숨에 공동 3위로",
