@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.sportsworldi.com/newsView/20261210519977": "2026-12-10T22:06:09.612673+09:00",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61497": "2026-12-11T09:06:26.023573+09:00",
     "https://www.mhns.co.kr/news/articleView.html?idxno=772358": "2026-12-11T09:06:26.023573+09:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZ3V4NUp0Tkdzb2x1WFc2MjNUeHR1ZllXM1pzNWNtZTJlMkdxenBubm95MEVfWE5VX09rVnFqRlJKQnc3LW1ZUnVWS0dsUXkzcDd0Z0M2T2ZDRUJzdkxtTGtaZ0U?oc=5": "2026-12-11T10:09:00.751328+09:00",
@@ -954,10 +953,11 @@
     "https://tk.newdaily.co.kr/site/data/html/2026/12/24/2026122450345.html": "2026-12-24T20:08:22.427496+09:00",
     "http://www.e2news.com/news/articleView.html?idxno=337520": "2026-12-24T20:08:22.427496+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=569512": "2026-12-24T20:08:22.427496+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=569511": "2026-12-24T20:08:22.427496+09:00"
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569511": "2026-12-24T20:08:22.427496+09:00",
+    "https://www.kbsm.net/news/view.php?idx=547464": "2026-12-24T23:09:31.555753+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261224024448957": "2026-12-24T23:09:31.555753+09:00"
   },
   "titles": {
-    "0a49468946034e65221d4bbad3f925bb36b79ce7b002915f77f29dbbab8e1403": "2026-12-10T22:06:09.612673+09:00",
     "2a9afdefa80068e134ceb26cedeb10f574f822fa2ec04250a3e9b40394674026": "2026-12-11T09:06:26.023573+09:00",
     "625e2d7c9fe13d8658748dfccabcf89c2148c09a83c30187ab0e752eb9c18612": "2026-12-11T09:06:26.023573+09:00",
     "4b68b9df94eeb60c68531e6d5fdf888678a48304eb18da1d4b70506930c24f19": "2026-12-11T10:09:00.751328+09:00",
@@ -1911,7 +1911,9 @@
     "64d6e13ba8fa4d97b8b9c136788d861ddf92d5714effc5efd936ac3cf4cd5637": "2026-12-24T20:08:22.427496+09:00",
     "b2a0ff60df51fc09df2a17d76acbdde96eab1f90777ddd03f154f4db484b6593": "2026-12-24T20:08:22.427496+09:00",
     "4fc3d66c5f9e299c60514265f128e9613998134ff8d90deca93076d32c111caf": "2026-12-24T20:08:22.427496+09:00",
-    "4dab81097623fd4ce76918d39f53de62be7abf684c03110a316491a7290e4f27": "2026-12-24T20:08:22.427496+09:00"
+    "4dab81097623fd4ce76918d39f53de62be7abf684c03110a316491a7290e4f27": "2026-12-24T20:08:22.427496+09:00",
+    "6b8497ccea4d0b6b0f06a66e91aa6b47d9b23f2a04c219afae089f1c8101a2f8": "2026-12-24T23:09:31.555753+09:00",
+    "d28e641d46e8a9114c2942ca3d3200c249d37cc13426590fb1c7bf7980283774": "2026-12-24T23:09:31.555753+09:00"
   },
   "pending": {},
   "ai": {
@@ -5891,6 +5893,33 @@
       ],
       "basis": "관심기업: 한국수력원자력",
       "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261224024448957": {
+      "title": "[단독] 나이트클럽 부지 70억·노래방 14억…울릉군, 부동산부터 사들였...",
+      "summary": "24일 영남일보 가 단독 확보한 울릉군의 '2024~2026년 공유재산 취득 현황'에 따르면 최근 3년간... 전체 토지 매입비를 현재 주차면 수로 단순 환산하면 자동차 한 대를 주차하는 데 들어간 땅값만 3억3천218만원에 이른다....",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261224024448957",
+      "date": "Thu, 24 Dec 2026 22:50:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 20
+    },
+    "https://www.kbsm.net/news/view.php?idx=547464": {
+      "title": "한수원, 성주 소성리 주민태양광발전소 착공",
+      "summary": "한국 산업단지 공단, 신한자산운용이 참여한다.올해 3월 소성리협동조합 주민총회에서 사업 추진이 결정됐으며 국방부와 대구 지방환경청, 경북 도, 성주군 등의 협력을 통해 6월 주요 행정절차를 마쳤다.사업 시행을 맡은...",
+      "url": "https://www.kbsm.net/news/view.php?idx=547464",
+      "date": "Thu, 24 Dec 2026 22:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
     }
@@ -10693,6 +10722,16 @@
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569511",
       "title": "경북 형 직업교육 모델, 우즈벡 공식 수출",
       "date": "Thu, 24 Dec 2026 19:14:00 +0900"
+    },
+    {
+      "url": "https://www.kbsm.net/news/view.php?idx=547464",
+      "title": "한수원, 성주 소성리 주민태양광발전소 착공",
+      "date": "Thu, 24 Dec 2026 22:30:00 +0900"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261224024448957",
+      "title": "[단독] 나이트클럽 부지 70억·노래방 14억…울릉군, 부동산부터 사들였...",
+      "date": "Thu, 24 Dec 2026 22:50:00 +0900"
     }
   ],
   "brief_articles": [
