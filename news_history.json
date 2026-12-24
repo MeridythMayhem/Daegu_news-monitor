@@ -950,7 +950,10 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWd6eGtfYy1pbXhQVVlhOXdTOUN1eWtYa29xMkxhN3BneThvdExEUEd3WEpVdWZTMkhPSzRaQ19lRGRybHh1ZlY5cVYtQXgzNTNPSkluWXhSRGxQcEgyNjhzQXZLaG51dGJ1Zg?oc=5": "2026-12-23T22:09:50.901562+09:00",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KSV96QUdCcVRZN2ZHS1pDd0tHVFdRbkxob0dwQVZQektnVWdnWGhNZ1BRZzN2alBmVGN5SUg3NnhtODhYZXFES3NUUFVxWUNTM0tnOVlpS0Z4QXJod2FmaQ?oc=5": "2026-12-23T23:09:43.771599+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3791623": "2026-12-23T23:09:43.771599+09:00",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1RSMXM2TV95REhVU2xlSGdwYS1nWXJtc213T2FOOEozQzRmQjB6dHM0TWo5QUh5MExzVnBhckIyT1hQU0l3WWpweW5JWVFIN0tFLXlRNkJldDhsclJEMjZ3NWdiR2RBSzFEam41UFNkUHN1dkpVUFFPd0ozVHdSV2N6UzVadFdtUkpyd3BUUVNpcUNyN0UxSEJR?oc=5": "2026-12-23T23:09:43.771599+09:00"
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1RSMXM2TV95REhVU2xlSGdwYS1nWXJtc213T2FOOEozQzRmQjB6dHM0TWo5QUh5MExzVnBhckIyT1hQU0l3WWpweW5JWVFIN0tFLXlRNkJldDhsclJEMjZ3NWdiR2RBSzFEam41UFNkUHN1dkpVUFFPd0ozVHdSV2N6UzVadFdtUkpyd3BUUVNpcUNyN0UxSEJR?oc=5": "2026-12-23T23:09:43.771599+09:00",
+    "https://www.kbmaeil.com/article/20261223500244": "2026-12-24T09:09:15.266017+09:00",
+    "https://www.etoday.co.kr/news/view/2664903": "2026-12-24T09:09:15.266017+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6397335": "2026-12-24T09:09:15.266017+09:00"
   },
   "titles": {
     "2acf1f7de750285c7060416dd0b7bf82b3e81055785d8bc9668476153628d34a": "2026-12-10T09:09:07.719590+09:00",
@@ -1903,7 +1906,10 @@
     "494ef2df825c9c51c6eba6da338949e634c8e0c2f6d56b98a0b9b58b0411efb8": "2026-12-23T22:09:50.901562+09:00",
     "5625c72920c82cd06889655fbd768317d5f90918aff1cead481d8a2d4f7455d7": "2026-12-23T23:09:43.771599+09:00",
     "eb715de2d4ada51bdb2673539b34ee4f14a2c96bc12bbec2e641edbf45e8b398": "2026-12-23T23:09:43.771599+09:00",
-    "33a36b8379b6f1b6844e141c665b737078fa22d5f74a0f5487123780391135d4": "2026-12-23T23:09:43.771599+09:00"
+    "33a36b8379b6f1b6844e141c665b737078fa22d5f74a0f5487123780391135d4": "2026-12-23T23:09:43.771599+09:00",
+    "fa0bc97db9fe9795d4ebc6c02a57f080081537ca0e99a0f85aad2d3f438120e8": "2026-12-24T09:09:15.266017+09:00",
+    "2a429bdb34d062560b05f6e6c332b9e0ad69bd8bc0bf0a92f620f7ea5573067c": "2026-12-24T09:09:15.266017+09:00",
+    "63932915f1a83c5d842320eb116bfefbc03e99a2afe35d58bb04d9bf4c9a539d": "2026-12-24T09:09:15.266017+09:00"
   },
   "pending": {},
   "ai": {
@@ -1914,75 +1920,10 @@
     "2026-12-21": 14,
     "2026-12-22": 17,
     "2026-12-23": 20,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "cursor": 0,
   "archive": {
-    "http://www.fieldnews.kr/news/articleView.html?idxno=34110": {
-      "title": "안덕수 국세청 장, 서기관 승진자에 '직접 축하 전화'…\"현장 소통·사기...",
-      "summary": "국세청 이 21일 단행한 서기관 승진 인사 직후 안덕수 국세청 장이 승진자들에게 직접 축하 전화를 건 사실이 알려지며 관가의 이목이 쏠리고 있다. 그동안 서기관 승진자에 대한 축하 전화는 국세청 차장이 맡아왔던 관례와...",
-      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34110",
-      "date": "Tue, 22 Dec 2026 08:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=02774886645681144&mediaCodeNo=257": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억 도로공사 수주",
-      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5700억원 규모의 도로 건설사업을 따냈다. 필리핀 정부가 수도 마닐라 일대의 교통난 해소를 위해 추진하는 대형 인프라 사업이다. GS건설· 포스코 이앤씨가 수주한 필리핀...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02774886645681144&mediaCodeNo=257",
-      "date": "Tue, 22 Dec 2026 08:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.press9.kr/news/articleView.html?idxno=90684": {
-      "title": "포스코 인터내셔널, 내년 투자 성과 본격화-대신證",
-      "summary": "대신증권은 22일 포스코 인터내셔널에 대해 에너지와 팜 사업의 투자 성과가 내년부터 본격적으로 실적에 반영될 것으로 전망했다. 목표주가 8만원과 투자의견 '매수'를 신규 제시했다. 내년 매출액은 전년 대비 1...",
-      "url": "https://www.press9.kr/news/articleView.html?idxno=90684",
-      "date": "Tue, 22 Dec 2026 08:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3788445": {
-      "title": "'디지털 블랙아웃' 막는다…한수원, 위기관리 우수사례 '대통령상'",
-      "summary": "한국수력원자력 이 정보시스템 재난에 대비한 위기관리 역량을 인정받아 대통령상을 수상하며 국가 핵심 기반시설 운영기관으로서 디지털 재난 대응 경쟁력을 입증했다. 위기관리 매뉴얼 경진대회 대통령상 수상...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788445",
-      "date": "Tue, 22 Dec 2026 08:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YZHNZTExJckQ1S1NkdU45Nkw5elhEWW5pR1drRzVpS1p1WTJXWkdKc2J1d056cTJyS3djREJHa2xpSlp5aWdJcTFwWUJEWTdaVFVpMnRsQW9lbnZXXzVEaWVR?oc=5": {
-      "title": "POSCO Future M Signs Long-Term Supply Contract for EV Graphite Anodes - 재경일보",
-      "summary": "POSCO Future M Signs Long-Term Supply Contract for EV Graphite Anodes 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YZHNZTExJckQ1S1NkdU45Nkw5elhEWW5pR1drRzVpS1p1WTJXWkdKc2J1d056cTJyS3djREJHa2xpSlp5aWdJcTFwWUJEWTdaVFVpMnRsQW9lbnZXXzVEaWVR?oc=5",
-      "date": "Mon, 21 Dec 2026 23:20:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코 · 계약/가동/실적 발표",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
     "https://www.taxtimes.co.kr/news/article.html?no=278368": {
       "title": "국세청 , 최대 규모 41명 서기관 승진인데…광주청·대구청은 0명",
       "summary": "짧은 지방청 근무경력, 승진소요기간 등 고려 국세청 이 하반기 서기관 승진 인사 를 최대 규모로 단행하면서도 광주청과 대구청에는 승진 인원을 배정하지 않았다. 국세청 은 41명의 서기관 승진 인사 를 28일자로...",
@@ -7147,6 +7088,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2034867": {
+      "title": "경주시, 복합문화도서관 설계 완료…2027년 3월 착공",
+      "summary": "매일일보 = 김태호 기자 | 경북 경주시가 황성공원 내 복합문화도서관 건립 설계를 마무리하고 2027년 3월 착공에 나선다. 경주시는 지난 22일 시청 대회의실에서 주낙영 경주시장과 임활 경주시의회 의장, 시의원...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2034867",
+      "date": "Thu, 24 Dec 2026 08:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kbmaeil.com/article/20261223500244": {
+      "title": "대구 산업재해 사고 사망 자 62.5% 줄었다",
+      "summary": "대구 지역 산업재해 사고 사망 자가 지난해보다 60% 이상 감소한 가운데 대구 시가 정부로부터 산업재해 예방... 추경호 대구 시장은 “이번 수상은 산업현장의 안전을 위해 함께 노력해 주신 노동자 와 기업, 관계기관 모두가...",
+      "url": "https://www.kbmaeil.com/article/20261223500244",
+      "date": "Thu, 24 Dec 2026 08:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6397335": {
+      "title": "'회생 신청' 대동 , 매출 절반인 북미 거래처 이탈 막기 안간힘",
+      "summary": "기업회생 절차 개시를 신청한 국내 최대 농기계 제조업체 대동 이 전체 매출의 절반 이상을 차지하는 북미 시장의 거래처 이탈을 막기 위해 나섰다. 24일 조선비즈에 따르면 대동 북미법인은 최근 현지 농기계...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6397335",
+      "date": "Thu, 24 Dec 2026 08:15:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.etoday.co.kr/news/view/2664903": {
+      "title": "IBK투자증권 \" 포스코 인터내셔널, 인니 가스전 투자 긍정적…잔여 물량 ...",
+      "summary": "이투데이=심영주 기자 | IBK투자증권은 24일 포스코 인터내셔널에 대해 인도네시아 해상 가스전 투자를 통해... 포스코 인터내셔널은 하버에너지와 인도네시아 안다만 해상 광구 3곳의 참여지분을 보유한 사업회사 지분...",
+      "url": "https://www.etoday.co.kr/news/view/2664903",
+      "date": "Thu, 24 Dec 2026 08:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -7178,36 +7171,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-24",
   "sent_articles": [
-    {
-      "url": "https://www.greened.kr/news/articleView.html?idxno=357007",
-      "title": "218억원 횡령 사태 겪은 아진산업 …회계처리 위반으로 과징금까지",
-      "date": "Thu, 10 Dec 2026 08:51:00 +0900"
-    },
-    {
-      "url": "https://dealsite.co.kr/articles/174403",
-      "title": "대동 , 추가 자금 조달 카드 막혀…매각 과정도 ‘첩첩산중’",
-      "date": "Thu, 10 Dec 2026 08:04:00 +0900"
-    },
-    {
-      "url": "http://www.newsprime.co.kr/news/article.html?no=758532",
-      "title": "[기자수첩] 지역경제 살리겠다던 포항시, 공공건축 설계는 잇따라 외지...",
-      "date": "Thu, 10 Dec 2026 08:58:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381993",
-      "title": "\"경기 회복 동참\"… 포스코 노조, 포항사랑상품권 45억원어치 구매",
-      "date": "Thu, 10 Dec 2026 08:50:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381916",
-      "title": "빚 1조에 경영권 매각설… 대구 농기계기업 대동 위기",
-      "date": "Thu, 10 Dec 2026 08:35:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381889",
-      "title": "경북 포항항에 제철용 LNG 터미널 신설…에너지 거점 육성",
-      "date": "Thu, 10 Dec 2026 08:06:00 +0900"
-    },
     {
       "url": "http://www.press9.kr/news/articleView.html?idxno=88100",
       "title": "신한은행, 대구 시와 공공배달앱 '땡겨요' MOU",
@@ -11932,6 +11895,21 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ1RSMXM2TV95REhVU2xlSGdwYS1nWXJtc213T2FOOEozQzRmQjB6dHM0TWo5QUh5MExzVnBhckIyT1hQU0l3WWpweW5JWVFIN0tFLXlRNkJldDhsclJEMjZ3NWdiR2RBSzFEam41UFNkUHN1dkpVUFFPd0ozVHdSV2N6UzVadFdtUkpyd3BUUVNpcUNyN0UxSEJR?oc=5",
       "title": "Battery materials production at Posco, GM plant in Quebec delayed again - Automotive News",
       "date": "Wed, 23 Dec 2026 13:28:00 GMT"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261223500244",
+      "title": "대구 산업재해 사고 사망 자 62.5% 줄었다",
+      "date": "Thu, 24 Dec 2026 08:18:00 +0900"
+    },
+    {
+      "url": "https://www.etoday.co.kr/news/view/2664903",
+      "title": "IBK투자증권 \" 포스코 인터내셔널, 인니 가스전 투자 긍정적…잔여 물량 ...",
+      "date": "Thu, 24 Dec 2026 08:34:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6397335",
+      "title": "'회생 신청' 대동 , 매출 절반인 북미 거래처 이탈 막기 안간힘",
+      "date": "Thu, 24 Dec 2026 08:15:00 +0900"
     }
   ],
   "brief_articles": [
@@ -11999,7 +11977,7 @@
     "2026-12-21": 9,
     "2026-12-22": 10,
     "2026-12-23": 10,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
