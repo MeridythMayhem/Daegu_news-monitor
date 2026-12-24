@@ -1,6 +1,5 @@
 {
   "sent": {
-    "http://www.phmbc.co.kr/www/news/desk_news?idx=205847&mode=view": "2026-12-10T21:08:55.973462+09:00",
     "https://www.sportsworldi.com/newsView/20261210519977": "2026-12-10T22:06:09.612673+09:00",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61497": "2026-12-11T09:06:26.023573+09:00",
     "https://www.mhns.co.kr/news/articleView.html?idxno=772358": "2026-12-11T09:06:26.023573+09:00",
@@ -958,7 +957,6 @@
     "https://www.idaegu.co.kr/news/articleView.html?idxno=569511": "2026-12-24T20:08:22.427496+09:00"
   },
   "titles": {
-    "7c29457709af607ad80b5af60eacce4dd5aee20c9331258d768a6865d1174bb8": "2026-12-10T21:08:55.973462+09:00",
     "0a49468946034e65221d4bbad3f925bb36b79ce7b002915f77f29dbbab8e1403": "2026-12-10T22:06:09.612673+09:00",
     "2a9afdefa80068e134ceb26cedeb10f574f822fa2ec04250a3e9b40394674026": "2026-12-11T09:06:26.023573+09:00",
     "625e2d7c9fe13d8658748dfccabcf89c2148c09a83c30187ab0e752eb9c18612": "2026-12-11T09:06:26.023573+09:00",
@@ -1928,45 +1926,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.yeongnam.com/web/view.php?key=20261222022477739": {
-      "title": "[ 경북 기획] 영주, 2천200억 투자할 방산기업 KDI 이어 협력사도 유치 나...",
-      "summary": "경북 영주시가 영주에 2천200억원을 투자하기로 한 방산기업 코리아디펜스인더스트리(KDI)의... 국가산단 전체 면적의 59%인 70만1천226㎡(약 21만평) 가 공 장을 지을 산업시설용지다. 이 땅 전체에 3.3㎡당...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261222022477739",
-      "date": "Tue, 22 Dec 2026 21:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://mbcgn.kr/01_new/new01_view.asp?idx=413111": {
-      "title": "진주에서 자란 ‘ 대동 ’ 회생 신청…지역 공장들 멈출 위기",
-      "summary": "MBC경남)◀ 앵 커 ▶국내 대표 농기계 제조업체인 대동 의 회생 절차 신청으로 진주지역 협력업체들의... ◀ 리포트 ▶30년 가까이 대동 에 농기계 부품을 납품해 온 진주의 한 중소기업.한창 바쁜 낮 시간이지만 공장엔...",
-      "url": "https://mbcgn.kr/01_new/new01_view.asp?idx=413111",
-      "date": "Tue, 22 Dec 2026 21:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHRpb3NFRVlVS3RtQmVfTExzNUZOZXhER3NkcmpqMmdkdDdVSnRuaXRaS19yejdUZFl5aTJtT0lTT3lHTjI5ZG9VbzlKWmlGUWJrb3JQclBoaEFudHhJTUltYktubDh5OXlvRmJpMC1KVkt2Y0xJc1hUc3F2TGdQMDN0VktjWUlyNEdybE5VNllFYXNQVnBmZTNCUkZ0NmFkOFVoQmM4dVhpdm1pSDJn?oc=5": {
-      "title": "POSCO Holdings: Profit Is Rising, But Shareholders Keep Less Of It - Sell - Seeking Alpha",
-      "summary": "POSCO Holdings: Profit Is Rising, But Shareholders Keep Less Of It - Sell Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHRpb3NFRVlVS3RtQmVfTExzNUZOZXhER3NkcmpqMmdkdDdVSnRuaXRaS19yejdUZFl5aTJtT0lTT3lHTjI5ZG9VbzlKWmlGUWJrb3JQclBoaEFudHhJTUltYktubDh5OXlvRmJpMC1KVkt2Y0xJc1hUc3F2TGdQMDN0VktjWUlyNEdybE5VNllFYXNQVnBmZTNCUkZ0NmFkOFVoQmM4dVhpdm1pSDJn?oc=5",
-      "date": "Tue, 22 Dec 2026 12:49:25 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
     "https://www.kado.net/news/articleView.html?idxno=2093347": {
       "title": "중부 국세청 황영희·빅데이터센터 서용석 서기관 승진",
       "summary": "국세청 은 지난 21일 서기관 40명과 과학기술서기관 1명 등 총 41명에 대한 올해 하반기 승진 인사 를 발표했다. 황영희 사무관은 1978년생으로 충남대 출신이며 7급 공채로 공직에 입문해 화성세무서 체납징세과장을...",
@@ -5965,11 +5924,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-24",
   "sent_articles": [
-    {
-      "url": "https://www.sportsworldi.com/newsView/20261210519977",
-      "title": "위기마다 라건아가 있었다… 한국가스공사 , 7위서 단숨에 공동 3위로",
-      "date": "Thu, 10 Dec 2026 21:15:00 +0900"
-    },
     {
       "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61497",
       "title": "[세미콜론] 안덕수 국세청 장의 첫 인사 …'서울'에 '인천'까지?",
