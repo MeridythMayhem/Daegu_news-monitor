@@ -1,6 +1,5 @@
 {
   "sent": {
-    "http://www.press9.kr/news/articleView.html?idxno=88100": "2026-12-10T10:09:26.843398+09:00",
     "https://www.news2day.co.kr/article/20261210500132": "2026-12-10T11:07:35.368133+09:00",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bl9PTlJnV2syVGdwWGxxbVZsc011Q2NGS2x6ZXNXc0JDV0tiWTRlVHU2aFd4SndFenhhOENXaEFJVFQ2RXpxUGVld21XQzNyNFRIZ2R6TjFCV1RNNnc?oc=5": "2026-12-10T11:07:35.368133+09:00",
     "https://www.mk.co.kr/article/12230767": "2026-12-10T11:07:35.368133+09:00",
@@ -956,10 +955,19 @@
     "https://www.newsis.com/view/NISX20261224_0003922432": "2026-12-24T10:09:16.805527+09:00",
     "https://www.newsis.com/view/NISX20261224_0003922423": "2026-12-24T10:09:16.805527+09:00",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=322660": "2026-12-24T10:09:16.805527+09:00",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747210&ref=A": "2026-12-24T10:09:16.805527+09:00"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747210&ref=A": "2026-12-24T10:09:16.805527+09:00",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450093.html": "2026-12-24T11:08:58.053531+09:00",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnNWRSTkFhMGFEVjJQSTNkTkVZUUVWVmFJQm5uLXF4VkV5dFd2V2tOWjR6VzRKWHNiM2RLcWF0dy1tRzZyRDNLcXo0aWhzRVBUQ2FZbmlJTnNuX0VX?oc=5": "2026-12-24T11:08:58.053531+09:00",
+    "http://www.queen.co.kr/news/articleView.html?idxno=468492": "2026-12-24T11:08:58.053531+09:00",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFBjaTZ2eE9naUNZeVF3LWE4d1RrcW5XS3ZqX1BpTVpGZnRlZ19zdW5GRVhqTzZjWHg0ZzlodUl3am5RRlNWZ1J6anh6QUdMQ005dkpPZ0NaY0lacXh5aXUtZ0xnOW9CWEdfa1k1dWRBRjI3ekJIamd5NVFRbXpTWQ?oc=5": "2026-12-24T11:08:58.053531+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRjIyZVVaVmE1TzJhbVpGSWVIdXhGNG51SFVidXh1U2EtbE1LWWY1UnZLY3JqeE9BZFMxZWJwcVdIZDBZSExDNDQ4bDlMT09rbmdlTUphOUE0TXhFQ3JnbWF6RUF1M2di?oc=5": "2026-12-24T11:08:58.053531+09:00",
+    "https://www.sentv.co.kr/article/view/sentv202612240063": "2026-12-24T11:08:58.053531+09:00",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612240909316440721": "2026-12-24T11:08:58.053531+09:00",
+    "https://www.newsmap.co.kr/news/articleView.html?idxno=7319": "2026-12-24T11:08:58.053531+09:00",
+    "http://www.popcornnews.net/news/articleView.html?idxno=145439": "2026-12-24T11:08:58.053531+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6397622": "2026-12-24T11:08:58.053531+09:00"
   },
   "titles": {
-    "9d8daca9e7d468cab279bc281e224d801092750b594dbc47918f88c3ab1e7f95": "2026-12-10T10:09:26.843398+09:00",
     "ed885ad7494b197b7c91b458c4754c7543dad842c7913230eb7c062bebd9b66a": "2026-12-10T11:07:35.368133+09:00",
     "d841d1a331b24b48c2e06d746fa7d049d49391013e8e4678bdf85371d618cb3d": "2026-12-10T11:07:35.368133+09:00",
     "41756b6391736a5f9733c74782c3fbe17531e63c17e0505a0811a5fa1bf944ef": "2026-12-10T11:07:35.368133+09:00",
@@ -1915,9 +1923,85 @@
     "aa21e77572361713a79e6a2bd5b43cce953204162bd9ae4b2f565c9e35be6624": "2026-12-24T10:09:16.805527+09:00",
     "86a2db5d31ee5133c7c3aa904b3fcda1f6c4dd06fec18e03f6f798d3f5361664": "2026-12-24T10:09:16.805527+09:00",
     "ab70bd62dfad2a3905987147d9c43c54242be6575baf852f4d476d04612deecd": "2026-12-24T10:09:16.805527+09:00",
-    "35c562901db9703a875ec468eee9c630de07f8e61ed5f1240fc8949f1990c1eb": "2026-12-24T10:09:16.805527+09:00"
+    "35c562901db9703a875ec468eee9c630de07f8e61ed5f1240fc8949f1990c1eb": "2026-12-24T10:09:16.805527+09:00",
+    "bc455a28bd4c7853a13bc12419dc04222754001eed664549c35ddefda6c3d274": "2026-12-24T11:08:58.053531+09:00",
+    "0bd3ec0b223c6d607d96f5513f0bcd06850d06b04802de43a3e948b00c0546c7": "2026-12-24T11:08:58.053531+09:00",
+    "b333d57c01454ab96c6ff53c42f853de62f0d39b2166fe70ef35d5c29bb99158": "2026-12-24T11:08:58.053531+09:00",
+    "7d0feccdefa7bda75ad7439ba9febca3b7fbec6e241562e6f6d410f933fb2a2f": "2026-12-24T11:08:58.053531+09:00",
+    "40c776f6606e54ed82d08558afc113ec45bcdfc6530b89b3fae14111ae2c4694": "2026-12-24T11:08:58.053531+09:00",
+    "facbfbc609eb5965a57f2f3e7518476ef8e52abcb0b045a5f6f7364e53b7dcc8": "2026-12-24T11:08:58.053531+09:00",
+    "0599655073e3182d04db02c8420318a1617c568b48868d04c77ba43d5d25e688": "2026-12-24T11:08:58.053531+09:00",
+    "55dd546b8ba0e59887f4395cbb9b58585950df0c345394dca91442777743cc38": "2026-12-24T11:08:58.053531+09:00",
+    "a5cff0f8384e37ee04a16b1c8e53c65ea60a727df7617c172c5425245161df28": "2026-12-24T11:08:58.053531+09:00",
+    "d6e8430be908c5af4e50dec28b573f51b5ac10767196821a3a61a800d85d889a": "2026-12-24T11:08:58.053531+09:00"
   },
-  "pending": {},
+  "pending": {
+    "https://www.kukinews.com/article/view/kuk202612240045?mtm_campaign=naver": {
+      "title": "영주시, 베트남서 풍기인삼 100만달러 수출·계절근로자 1000명 유치 추진",
+      "summary": "쿠키뉴스=최재용 기자 | 경북 영주시가 지역 대표 특산물인 풍기인삼의 해외 판로를 넓히고 농번기... 업무협약( MOU )을 체결했다. 22일에는 라이쩌우성 인민위원회와 농업 분야 교류 협력 회담을 가졌으며 마지막 날인...",
+      "url": "https://www.kukinews.com/article/view/kuk202612240045?mtm_campaign=naver",
+      "date": "Thu, 24 Dec 2026 10:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.viva100.com/article/20261224500144": {
+      "title": "경북 영주시, 장례문화 혁신 위한 종합장사시설 건립 추진",
+      "summary": "건립 할 계획이라고 23일 밝혔다. 이 시설은 2032년 준공을 목표로 하며, 화장로 4기와 봉안시설, 자연장지 등을 포함한 10만 제곱미터 규모로 조성된다. 영주시는 이날 시청 제1회의실에서 종합장사시설 건립 추진위원회를...",
+      "url": "https://www.viva100.com/article/20261224500144",
+      "date": "Thu, 24 Dec 2026 10:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099032": {
+      "title": "청도군, 필리핀 농특산물 시장 공략…현지 유통업체와 수출 협력 강화",
+      "summary": "경북 청도군이 필리핀 현지 유통망 확보와 농특산물 홍보를 통해 동남아시아 수출시장 확대에 나섰다.... 앞서 군은 지난 21일 필리핀 카빈티시 및 현지 기업 타이거멀티 엔터프라이즈사와 3자 업무협약을 체결하는 등 현지...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099032",
+      "date": "Thu, 24 Dec 2026 10:38:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YXzhhckgwWmZ1QjNrXzhKMmx3dFlHZ1JUYTRDcllmVFFnZFBLSXRZVFpfTFF0dExiM2JodllJcmVDZ0IxS2o4WklyT3FZQUZIbWRGZFQzQjEyNTQ?oc=5": {
+      "title": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! - 누리일보",
+      "summary": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! 누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YXzhhckgwWmZ1QjNrXzhKMmx3dFlHZ1JUYTRDcllmVFFnZFBLSXRZVFpfTFF0dExiM2JodllJcmVDZ0IxS2o4WklyT3FZQUZIbWRGZFQzQjEyNTQ?oc=5",
+      "date": "Thu, 24 Dec 2026 01:10:01 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PdTRMb0JSZDQxUGlYRnJyWU9Kdld0NnNBRDVtNDczanZ5eEQzcFh2OGpZc2c0anZwWnRGaDBwcmZxY1pxT3Q3YndXRURaekF3VzZoV1hsdVBwVFotb2xYRnY0VkhKTjRobUE?oc=5": {
+      "title": "상주시, '통합청사 건립 여부' 시민 의견 수렴 주민투표 추진 - 골든타임뉴스",
+      "summary": "상주시, '통합청사 건립 여부' 시민 의견 수렴 주민투표 추진 골든타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PdTRMb0JSZDQxUGlYRnJyWU9Kdld0NnNBRDVtNDczanZ5eEQzcFh2OGpZc2c0anZwWnRGaDBwcmZxY1pxT3Q3YndXRURaekF3VzZoV1hsdVBwVFotb2xYRnY0VkhKTjRobUE?oc=5",
+      "date": "Thu, 24 Dec 2026 01:03:57 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    }
+  },
   "ai": {
     "2026-12-17": 14,
     "2026-12-18": 10,
@@ -1926,465 +2010,10 @@
     "2026-12-21": 14,
     "2026-12-22": 17,
     "2026-12-23": 20,
-    "2026-12-24": 4
+    "2026-12-24": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.nocutnews.co.kr/news/6625404": {
-      "title": "\"APEC 성과 지역경제 잇는다\"…경주, 체류형 관광·미래산업 육성",
-      "summary": "경북 경주시가 APEC 정상회의 개최 성과를 지역경제의 성장으로 이어가기 위한 후속 사업에 힘을 쏟는다.... 시는 지역 기업이 대회 현장에서 제품과 기술을 소개하고, 수출 상담을 통해 해외 거래 처와 투자 파트너를 만날...",
-      "url": "https://www.nocutnews.co.kr/news/6625404",
-      "date": "Tue, 22 Dec 2026 10:53:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.thepublic.kr/news/articleView.html?idxno=332575": {
-      "title": "대구 미분양에 발목 잡힌 동부건설…공사 중단 장기화에 재무 부담",
-      "summary": "사업 재개가 늦어지는 가운데 시행사에 대한 자금 지원은 계속되고 있어 동부건설의 재무 부담도 커지고 있다. 22일자 땅집고 보도에 따르면 동부건설이 대구 수성구 파동 일대에서 추진한 '수성 센트레빌 어반포레...",
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=332575",
-      "date": "Tue, 22 Dec 2026 10:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.newsprime.co.kr/news/article.html?no=760224": {
-      "title": "프리딕티브AGI, 임상시험수탁기관 드림 씨아이에스 와 전략적 투자 계약",
-      "summary": "드림 씨아이에스 와 지난 4일 전략적 투자 계약을 체결했다고 22일 밝혔다. 회사는 이번 투자를 계기로... 드림 씨아이에스 는 지난 2020년 국내 CRO 가운데 처음으로 코스닥에 상장했다. 임상시험 수탁부터 시판 후 조사...",
-      "url": "http://www.newsprime.co.kr/news/article.html?no=760224",
-      "date": "Tue, 22 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 씨아이에스",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.smartbizn.com/news/articleView.html?idxno=163149": {
-      "title": "GS건설, 포스코 이앤씨와 필리핀 5700억 도로공사 수주···동남아 인프...",
-      "summary": "국내 건설사인 포스코 이앤씨와 공동으로 5700억원 규모의 도로 건설사업을 확보한 것으로, 현지 교통 인프라... 이번 사업은 GS건설이 주관사로 참여하고 포스코 이앤씨가 공동 시공사로 나서는 프로젝트다. 전체...",
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=163149",
-      "date": "Tue, 22 Dec 2026 10:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.fnnews.com/news/202612221036148842": {
-      "title": "GS건설- 포스코 이앤씨, 5700억 규모 필리핀 인프라 사업 수주",
-      "summary": "GS건설이 포스코 이앤씨와 필리핀 대형 국책 인프라 사업을 수주했다. 총 공사금액 5719억원으로 GS건설 지분이 55%, 포스코 이앤씨가 45%다. GS건설은 필리핀 공공사업도로부(DPWH)가 발주한 '라구나호 호반도로(LLRN)...",
-      "url": "https://www.fnnews.com/news/202612221036148842",
-      "date": "Tue, 22 Dec 2026 10:47:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.lawissue.co.kr/view.php?ud=20261222104434472667191f6c6e_12": {
-      "title": "GS건설· 포스코 이앤씨, 5719억원 규모 필리핀 호반도로 건설공사 수주",
-      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 도로 건설공사를 공동 수주했다. 이번 사업을 통해... 주관사인 GS건설의 지분은 55%(3146억원), 포스코 이앤씨는 45%(2573억원)다. 라구나호 호반도로 건설사업은...",
-      "url": "https://www.lawissue.co.kr/view.php?ud=20261222104434472667191f6c6e_12",
-      "date": "Tue, 22 Dec 2026 10:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.whitepaper.co.kr/news/articleView.html?idxno=269963": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억 규모 도로공사 공동 수주",
-      "summary": "GS건설은 포스코 이앤씨와 함께 필리핀 공공사업도로부가 발주한 5719억 원 규모의 라구나호 호반도로 건설공사를 수주했다고 22일 밝혔다. 전체 공사비 가운데 주관사인 GS건설의 지분은 55%·3146억 원, 포스코 이앤씨 45...",
-      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269963",
-      "date": "Tue, 22 Dec 2026 10:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.newstomato.com/ReadNews.aspx?no=1325018&inflow=N": {
-      "title": "GS건설· 포스코 이앤씨, 5719억원 규모 필리핀 호반도로 공사 수주",
-      "summary": "뉴스토마토 = 이수정 기자 | GS건설· 포스코 이앤씨가 수주한 필리핀 라구나호 호반도로(LLRN) 건설공사 일부 구간 조감도. (사진=GS건설) GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 도로 공사를 공동...",
-      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325018&inflow=N",
-      "date": "Tue, 22 Dec 2026 10:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://biz.sbs.co.kr/article_hub/20000354319?division=NAVER": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로 공동 수주…5천719억원 규...",
-      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5천719억원 규모의 도로 건설공사를 공동 수주했습니다.... GS건설 지분은 55%인 3천146억원, 포스코 이앤씨 지분은 45%인 2천573억원입니다. 이번 공사는 필리핀 수도 마닐라 남부...",
-      "url": "https://biz.sbs.co.kr/article_hub/20000354319?division=NAVER",
-      "date": "Tue, 22 Dec 2026 10:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220062&t=NN": {
-      "title": "GS건설- 포스코 이앤씨, 필리핀 도로 공사 수주…공사비 5,700억",
-      "summary": "GS건설이 주관사로 포스코 이앤씨와 공동 수주한 이번 사업의 전체 공사금액은 부가세 제외 기준 약 4억2,361만 달러(한화 약 5,719억 원)로, 두 회사의 지분은 GS건설 55%(한화 약 3,146억 원), 포스코 이앤씨 45%(한화 약 2...",
-      "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220062&t=NN",
-      "date": "Tue, 22 Dec 2026 10:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261222_0003918883": {
-      "title": "GS건설· 포스코 이앤씨, 5719억 규모 필리핀 라구나호 도로공사 수주",
-      "summary": "GS건설이 포스코 이앤씨와 필리핀에서 5719억원 규모의 도로 건설사업을 수주했다. 마닐라 남부 라구나호... GS건설이 주관사를 맡고 포스코 이앤씨가 참여하는 이번 사업의 공사금액은 부가가치세를 제외하고 약...",
-      "url": "https://www.newsis.com/view/NISX20261222_0003918883",
-      "date": "Tue, 22 Dec 2026 10:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.businesspost.co.kr/BP?command=article_view&num=455019": {
-      "title": "GS건설 포스코 이앤씨와 필리핀 라구나호 호반도로 공사 수주, 5719억 규모",
-      "summary": "GS건설이 포스코 이앤씨와 손잡고 필리핀에서 5700억 원대 국책 도로 사업을 따냈다. GS건설은 22일 필리핀... 공사 지분은 주관사인 GS건설이 55%(약 3146억 원), 포스코 이앤씨가 45%(약 2573억 원)다. 이번 사업은 필리핀...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455019",
-      "date": "Tue, 22 Dec 2026 10:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097912": {
-      "title": "필리핀 향하는 GS건설· 포스코 이앤씨…5719억원 규모 도로공사 수주",
-      "summary": "GS건설과 포스코 이앤씨는 필리핀에서 5719억원 규모 도로 건설사업을 함께 수행한다. GS건설은 필리핀... GS건설이 주관사로 지분 55%(약 3146억원)를 맡고 포스코 이앤씨는 45%(약 2573억원)를 담당한다. 이 사업은...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097912",
-      "date": "Tue, 22 Dec 2026 10:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newspost.kr/news/articleView.html?idxno=228713": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 호반도로 건설사업 수주",
-      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 도로 건설사업을 공동 수주했다. 양사는 이번... GS건설이 주관사로 참여하고 포스코 이앤씨가 공동 수주한 이번 사업의 전체 공사금액은 부가가치세 제외 기준...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=228713",
-      "date": "Tue, 22 Dec 2026 10:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newspim.com/news/view/20261222000369": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 호반도로 공사 수주...5719억 규...",
-      "summary": "GS건설과 포스코 이앤씨는 필리핀 라구나호 호반도로 건설공사(LLRN) 수주에 성공했다고 22일 밝혔다.... 양사는 공동으로 수주에 참여했으며 지분은 GS건설 55%, 포스코 이앤씨 45%다. GS건설과 포스코 이앤씨가 수주한...",
-      "url": "https://www.newspim.com/news/view/20261222000369",
-      "date": "Tue, 22 Dec 2026 10:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.mk.co.kr/article/12240064": {
-      "title": "GS건설, 포스코 이앤씨와 5719억원 규모 필리핀 도로 건설공사 공동 수주",
-      "summary": "동남아시아 인프라 사업 확장 GS건설이 포스코 이앤씨와 함께 필리핀 라구나호 호반도로 건설공사 계약을 수주했다고 22일 밝혔다. 주관사는 GS건설이며, 양사의 지분은 GS건설 55%, 포스코 이앤씨 45%다. 전체 공사금액은...",
-      "url": "https://www.mk.co.kr/article/12240064",
-      "date": "Tue, 22 Dec 2026 10:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.mt.co.kr/estate/2026/12/22/2026122208495573365": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억원 규모 도로공사 수주",
-      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5700억원 규모의 도로 건설공사를 공동 수주했다. 이번 수주를... 주관사인 GS건설의 지분은 55%(약 3146억원), 포스코 이앤씨는 45%(약 2573억원)다. 라구나호 호반도로는 필리핀...",
-      "url": "https://www.mt.co.kr/estate/2026/12/22/2026122208495573365",
-      "date": "Tue, 22 Dec 2026 10:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsian.co.kr/news/articleView.html?idxno=103620": {
-      "title": "GS건설· 포스코 이앤씨 '팀코리아', '필리핀 5700억 국책 도로 공사' 수주",
-      "summary": "GS건설이 주관사를 맡아 포스코 이앤씨와 함께 필리핀에서 약 5719억 원 규모의 국책 도로 공사를 따냈다.... 원), 포스코 이앤씨 45%(약 2573억 원)다. LLRN은 필리핀 정부가 마닐라 수도권 남부의 교통 체증을 해소하고...",
-      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103620",
-      "date": "Tue, 22 Dec 2026 10:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.tf.co.kr/read/economy/2404097.htm": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억원 도로공사 수주",
-      "summary": "라구나호 연안 왕복 4~6차로 도로 10㎞ 신설 GS건설 3146억원· 포스코 이앤씨 2573억원 규모 GS건설과 포스코 이앤씨가 필리핀에서 5700억원대 대형 도로 건설공사를 따냈다. 필리핀 정부가 추진하는 국책 인프라 사업으로...",
-      "url": "https://news.tf.co.kr/read/economy/2404097.htm",
-      "date": "Tue, 22 Dec 2026 10:23:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ppss.kr/news/articleView.html?idxno=328002": {
-      "title": "GS건설, 포스코 이앤씨와 필리핀서 5719억원 규모 도로공사 수주",
-      "summary": "GS건설이 포스코 이앤씨와 함께 필리핀에서 5719억원 규모의 도로 건설공사를 수주했다. GS건설은 필리핀... 주관사인 GS건설의 지분은 55%로 약 3146억원이며, 포스코 이앤씨는 45%로 약 2573억원이다. 라구나호 호반도로...",
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=328002",
-      "date": "Tue, 22 Dec 2026 10:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ziksir.com/news/articleView.html?idxno=157950": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 공동 수주",
-      "summary": "GS건설· 포스코 이앤씨가 수주한 필리핀 라구나호 호반도로(LLRN) 건설공사 일부 구간 조감도. [GS건설] GS건설이 포스코 이앤씨와 함께 필리핀 라구나호 연안 도로 건설사업을 수주하며 동남아시아 인프라 시장...",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=157950",
-      "date": "Tue, 22 Dec 2026 10:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.sisafocus.co.kr/news/articleView.html?idxno=369337": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 5719억원 수주",
-      "summary": "GS건설과 포스코 이앤씨가 공동 수주한 필리핀 라구나호 호반도로 건설공사 일부 구간 조감도. (사진 / GS건설) GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 국책 인프라 사업을 공동 수주했다. GS건설은...",
-      "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369337",
-      "date": "Tue, 22 Dec 2026 10:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.jasm.co.kr/news/view/328868/?sc=Naver": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 도로 공사 수주…5719억 규모",
-      "summary": "GS건설은 포스코 이앤씨와 함께 필리핀 공공사업도로부가 발주한 5719억원 규모의 라구나호 호반도로 건설공사를 수주했다고 22일 밝혔다. 전체 공사비 가운데 주관사인 GS건설의 지분은 55%(3146억원), 포스코 이앤씨는 45...",
-      "url": "https://www.jasm.co.kr/news/view/328868/?sc=Naver",
-      "date": "Tue, 22 Dec 2026 10:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.e-science.co.kr/news/articleView.html?idxno=142806": {
-      "title": "GS건설, 필리핀 라구나호 도로공사 수주… 포스코 이앤씨와 공동 시공",
-      "summary": "GS건설과 포스코 이앤씨가 참여한다. GS건설은 필리핀 공공사업도로부(DPWH)가 발주한 라구나호 호반도로... 주관사인 GS건설의 지분은 55%(약 3146억 원), 포스코 이앤씨의 지분은 45%(약 2573억 원)다. 포스코 이앤씨는...",
-      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142806",
-      "date": "Tue, 22 Dec 2026 10:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.segyebiz.com/newsView/20261222505347?OutUrl=naver": {
-      "title": "GS건설· 포스코 이앤씨 5719억 규모 필리핀 대형 국책 인프라 사업 수주",
-      "summary": "GS건설· 포스코 이앤씨가 수주한 필리핀 라구나호 호반도로(LLRN) 건설공사 일부 구간 조감도. GS건설... GS건설이 주관사로 포스코 이앤씨와 공동 수주한 이번 사업의 전체 공사금액은 부가세 제외기준 약 4억2361만...",
-      "url": "http://www.segyebiz.com/newsView/20261222505347?OutUrl=naver",
-      "date": "Tue, 22 Dec 2026 10:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://biz.heraldcorp.com/article/10976861?ref=naver": {
-      "title": "GS건설· 포스코 이앤씨, 5719억원 규모 필리핀 도로공사 공동 수주",
-      "summary": "이번 사업은 GS건설이 주관사로 포스코 이앤씨와 공동 수주했다. 전체 공사금액은 부가가치세 제외 약 4억2361만달러(한화 약 5719억원)다. 이 가운데 GS건설 지분은 55%인 약 3146억원, 포스코 이앤씨 지분은 45%인 약...",
-      "url": "https://biz.heraldcorp.com/article/10976861?ref=naver",
-      "date": "Tue, 22 Dec 2026 10:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.4th.kr/news/articleView.html?idxno=2124650": {
-      "title": "필리핀 인프라 투자 확대..K건설 수주전 본격화",
-      "summary": "22일 건설업계에 따르면 GS건설(대표 허윤홍)과 포스코 이앤씨(대표 송치영)는 18일 필리핀 공공사업도로부... 주관사인 GS건설의 지분은 55%로 3146억원, 포스코 이앤씨는 45%로 2573억원이다. GS건설이 11월 낙찰 당시...",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2124650",
-      "date": "Tue, 22 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ajunews.com/view/20261222094613090": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀서 5719억원 규모 도로 수주",
-      "summary": "[사진=GS건설] GS건설이 포스코 이앤씨와 필리핀에서 5719억원 규모의 도로 건설공사를 공동 수주했다.... 주관사인 GS건설의 지분은 55%(3146억원)이며 포스코 이앤씨는 45%(2573억원)다. 라구나호 호반도로는 필리핀...",
-      "url": "https://www.ajunews.com/view/20261222094613090",
-      "date": "Tue, 22 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=330886": {
-      "title": "GS건설· 포스코 이앤씨, 필리핀 라구나호 도로공사 5719억원에 수주",
-      "summary": "GS건설· 포스코 이앤씨가 수주한 필리핀 라구나호 호반도로(LLRN) 건설공사 일부 구간 조감도. 사진=GS건설 제공 GS건설과 포스코 이앤씨가 필리핀 라구나호 연안을 따라 도로를 건설하는 5719억원 규모의 국책 인프라...",
-      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330886",
-      "date": "Tue, 22 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.cnbnews.com/news/articleView.html?idxno=1029721": {
-      "title": "GS건설, 포스코 이앤씨와 필리핀 도로공사 수주",
-      "summary": "GS건설에 따르면 주관사로 포스코 이앤씨와 공동 수주했으며, 총 공사금액은 부가세 제외 약 4억 2361만 달러(약 5719억 원)다. 지분은 GS건설 55%(약 3146억 원), 포스코 이앤씨 45%(약 2573억 원)다. 이번 사업은 마닐라...",
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029721",
-      "date": "Tue, 22 Dec 2026 10:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.tf.co.kr/read/economy/2404153.htm": {
-      "title": "부동산원·한수원, 적극행정 지원·내부통제 강화 맞손",
-      "summary": "취약 분야 정보 공유·감사 전문인력 교류 추진 한국부동산원과 한국수력원자력 (한수원)이 적극행정 활성화와 내부통제 강화를 위해 감사업무 협력에 나선다. 한국부동산원은 지난 17일 한수원 본사에서 '적극행정...",
-      "url": "https://news.tf.co.kr/read/economy/2404153.htm",
-      "date": "Tue, 22 Dec 2026 10:57:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261222_0003919049": {
-      "title": "부동산원·한수원, 감사 노하우 공유…내부통제 강화",
-      "summary": "한국부동산원(부동산원)이 한국수력원자력 과 함께 감사 업무 체계 강화에 나선다. 양 기관의 내부감사 경험과 노하우를 공유해 업무상 발생할 수 있는 위험을 사전에 예방하고 적극행정을 지원한다는 취지다. 부동산원은...",
-      "url": "https://www.newsis.com/view/NISX20261222_0003919049",
-      "date": "Tue, 22 Dec 2026 10:51:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.fnnews.com/news/202612221032231509": {
-      "title": "부동산원·한수원 감사실 손잡아…\"적극행정 직원 뒷받침\"",
-      "summary": "한국부동산원과 한국수력원자력 감사실이 직원들의 적극행정을 함께 뒷받침하기로 했다. 22일 부동산원에 따르면 두 기관은 지난 17일 한수원 본사에서 '적극행정 지원제도 활성화 및 내부통제 역량 강화를 위한 감사업무...",
-      "url": "https://www.fnnews.com/news/202612221032231509",
-      "date": "Tue, 22 Dec 2026 10:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.bizwork.co.kr/news/articleView.html?idxno=422012": {
-      "title": "부동산원·한수원, 감사 협력으로 내부통제 역량 강화",
-      "summary": "한국부동산원이 한국수력원자력 과 감사업무 협력체계를 구축해 적극행정 지원제도를 활성화하고 내부통제 역량을 강화한다. 부동산원은 지난 17일 한수원 본사에서 '적극행정 지원제도 활성화 및 내부통제 역량 강화를...",
-      "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=422012",
-      "date": "Tue, 22 Dec 2026 10:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fc3czcUZPYXBES1VURWNHWDFhajlGSmZmZ2ZqaWRobE5OemRpMmI0ZHN6eU84eFk1RU5JLV9OaHYwNEFEUXQzRmk2RFRXSXVVRFJjN3ln?oc=5": {
-      "title": "GS Engineering & Construction and POSCO E&C Jointly Win Philippines Road Construction Contract Worth 571.9 Billion Won - 매일경제",
-      "summary": "GS Engineering & Construction and POSCO E&C Jointly Win Philippines Road Construction Contract Worth 571.9 Billion Won 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Fc3czcUZPYXBES1VURWNHWDFhajlGSmZmZ2ZqaWRobE5OemRpMmI0ZHN6eU84eFk1RU5JLV9OaHYwNEFEUXQzRmk2RFRXSXVVRFJjN3ln?oc=5",
-      "date": "Tue, 22 Dec 2026 01:30:35 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
     "https://www.newsmin.co.kr/news/140052/": {
       "title": "청암재단지회 부분파업에 대구 장차연, 민주노총에 사회적 대화 개최 촉...",
       "summary": "청암재단지회가 21일부터 2차 부분파업에 나서자 대구 장애인차별철폐연대는 파업이 장애인 생존권을... 앞서 청암재단지회는 재단 체불임금 해결, 회계 비리 등을 주장하며 21일부터 파업에 나섰다. 파업에 따라 발생하는...",
@@ -6938,6 +6567,214 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "http://www.queen.co.kr/news/articleView.html?idxno=468492": {
+      "title": "iM뱅크 제2본점 건립 10주년…금융 넘어 지역 문화·창업 거점으로 자리...",
+      "summary": "M뱅크 제2본점 전경 iM금융그룹의 iM뱅크 제2본점이 건립 10주년을 맞아 금융 업무 공간을 넘어 지역 주민과 기업, 창업 생태계를 연결하는 복합 문화 플랫폼으로 자리 잡고 있다. iM금융그룹은 24일 대구 북구 칠성동에...",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=468492",
+      "date": "Thu, 24 Dec 2026 10:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.sentv.co.kr/article/view/sentv202612240063": {
+      "title": "iM뱅크 제2본점 건립 10주년…복합 문화 공간 활용",
+      "summary": "iM금융그룹은 대구 북구 칠성동 iM뱅크 제2본점이 건립 10주년을 맞아 업무시설과 지역 문화시설을 결합한 복합 문화 공간으로 활용되고 있다고 24일 밝혔다. 제2본점은 지난 2016년 과거 제일모직과 대한방직이 있던...",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612240063",
+      "date": "Thu, 24 Dec 2026 10:46:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsmap.co.kr/news/articleView.html?idxno=7319": {
+      "title": "iM뱅크 제2본점 건립 10주년…복합 문화 플랫폼 역할 수행",
+      "summary": "iM금융그룹이 대구 북구 칠성동 소재 iM뱅크 제2본점 건립 10주년을 맞아 복합 문화 플랫폼으로서의 역할 수행에 나섰다. iM금융그룹은 제2본점이 도시와 지역사회로 확장한 복합 문화 플랫폼의 사례로 평가받고 있다고...",
+      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7319",
+      "date": "Thu, 24 Dec 2026 10:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.popcornnews.net/news/articleView.html?idxno=145439": {
+      "title": "건립 10주년 iM뱅크 제2본점, 지역 문화·창업 거점으로",
+      "summary": "24일 iM금융그룹에 따르면 지난 2016년 대구 북구 칠성동에 조성된 iM뱅크 제2본점은 연면적 3만7055.34㎡, 지하 3층·지상 10층 규모로 건립 됐다. 제2본점은 은행과 지주의 업무공간에 지역사회와의 소통·교류 기능을...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=145439",
+      "date": "Thu, 24 Dec 2026 10:20:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6397622": {
+      "title": "iM뱅크 2본점 건립 10주년…'복합 문화 플랫폼' 자리매김",
+      "summary": "iM금융그룹은 24일 건립 10주년을 맞은 iM뱅크 제2본점이 도시와 지역사회로 확장한 복합 문화 플랫폼으로 자리매김하고 있다고 밝혔다. 대구 북구 칠성동에 자리한 2본점은 연면적 3만 7055㎡에 지하 3층, 지상 10층으로...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6397622",
+      "date": "Thu, 24 Dec 2026 10:19:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612240909316440721": {
+      "title": "경북 교육청, 우즈베키스탄에 직업교육 시스템 수출한다",
+      "summary": "경북 교육청은 23일 우즈베키스탄 타슈켄트에서 우즈베키스탄 직업교육청과 경북 형 직업교육 모델의 현지 확산 및 기술인재 양성을 위한 업무협약( MOU )을 체결했다고 밝혔다. 이번 협약은 경북 교육청이 추진해 온 K...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612240909316440721",
+      "date": "Thu, 24 Dec 2026 10:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kukinews.com/article/view/kuk202612240045?mtm_campaign=naver": {
+      "title": "영주시, 베트남서 풍기인삼 100만달러 수출·계절근로자 1000명 유치 추진",
+      "summary": "쿠키뉴스=최재용 기자 | 경북 영주시가 지역 대표 특산물인 풍기인삼의 해외 판로를 넓히고 농번기... 업무협약( MOU )을 체결했다. 22일에는 라이쩌우성 인민위원회와 농업 분야 교류 협력 회담을 가졌으며 마지막 날인...",
+      "url": "https://www.kukinews.com/article/view/kuk202612240045?mtm_campaign=naver",
+      "date": "Thu, 24 Dec 2026 10:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.viva100.com/article/20261224500144": {
+      "title": "경북 영주시, 장례문화 혁신 위한 종합장사시설 건립 추진",
+      "summary": "건립 할 계획이라고 23일 밝혔다. 이 시설은 2032년 준공을 목표로 하며, 화장로 4기와 봉안시설, 자연장지 등을 포함한 10만 제곱미터 규모로 조성된다. 영주시는 이날 시청 제1회의실에서 종합장사시설 건립 추진위원회를...",
+      "url": "https://www.viva100.com/article/20261224500144",
+      "date": "Thu, 24 Dec 2026 10:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099032": {
+      "title": "청도군, 필리핀 농특산물 시장 공략…현지 유통업체와 수출 협력 강화",
+      "summary": "경북 청도군이 필리핀 현지 유통망 확보와 농특산물 홍보를 통해 동남아시아 수출시장 확대에 나섰다.... 앞서 군은 지난 21일 필리핀 카빈티시 및 현지 기업 타이거멀티 엔터프라이즈사와 3자 업무협약을 체결하는 등 현지...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099032",
+      "date": "Thu, 24 Dec 2026 10:38:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 20
+    },
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450093.html": {
+      "title": "248억 쏟았는데 광산 착공도 못해 … LG엔솔· 에코프로 캐나다 리튬 투자...",
+      "summary": "뉴데일리 이미현 기자 = LG에너지솔루션과 에코프로 이노베이션이 북미 리튬 공급망 구축을 위해 약 3년 전 총 248억원을 투자한 캐나다 광산 개발 사업이 또다시 지연되고 있다. 양사가 보유한 투자 지분 가치는 올해...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450093.html",
+      "date": "Thu, 24 Dec 2026 11:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnNWRSTkFhMGFEVjJQSTNkTkVZUUVWVmFJQm5uLXF4VkV5dFd2V2tOWjR6VzRKWHNiM2RLcWF0dy1tRzZyRDNLcXo0aWhzRVBUQ2FZbmlJTnNuX0VX?oc=5": {
+      "title": "iM뱅크 제2본점 건립 10주년…지역 복합 문화 플랫폼 자리매김 - 뉴스핌",
+      "summary": "iM뱅크 제2본점 건립 10주년…지역 복합 문화 플랫폼 자리매김 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnNWRSTkFhMGFEVjJQSTNkTkVZUUVWVmFJQm5uLXF4VkV5dFd2V2tOWjR6VzRKWHNiM2RLcWF0dy1tRzZyRDNLcXo0aWhzRVBUQ2FZbmlJTnNuX0VX?oc=5",
+      "date": "Thu, 24 Dec 2026 01:51:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRjIyZVVaVmE1TzJhbVpGSWVIdXhGNG51SFVidXh1U2EtbE1LWWY1UnZLY3JqeE9BZFMxZWJwcVdIZDBZSExDNDQ4bDlMT09rbmdlTUphOUE0TXhFQ3JnbWF6RUF1M2di?oc=5": {
+      "title": "iM뱅크 제2본점 건립 10주년…금융 넘어 지역 문화·창업 거점으로 자리매김 - Queen 이코노미퀸",
+      "summary": "iM뱅크 제2본점 건립 10주년…금융 넘어 지역 문화·창업 거점으로 자리매김 Queen 이코노미퀸",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRjIyZVVaVmE1TzJhbVpGSWVIdXhGNG51SFVidXh1U2EtbE1LWWY1UnZLY3JqeE9BZFMxZWJwcVdIZDBZSExDNDQ4bDlMT09rbmdlTUphOUE0TXhFQ3JnbWF6RUF1M2di?oc=5",
+      "date": "Thu, 24 Dec 2026 01:47:20 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YXzhhckgwWmZ1QjNrXzhKMmx3dFlHZ1JUYTRDcllmVFFnZFBLSXRZVFpfTFF0dExiM2JodllJcmVDZ0IxS2o4WklyT3FZQUZIbWRGZFQzQjEyNTQ?oc=5": {
+      "title": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! - 누리일보",
+      "summary": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! 누리일보",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YXzhhckgwWmZ1QjNrXzhKMmx3dFlHZ1JUYTRDcllmVFFnZFBLSXRZVFpfTFF0dExiM2JodllJcmVDZ0IxS2o4WklyT3FZQUZIbWRGZFQzQjEyNTQ?oc=5",
+      "date": "Thu, 24 Dec 2026 01:10:01 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PdTRMb0JSZDQxUGlYRnJyWU9Kdld0NnNBRDVtNDczanZ5eEQzcFh2OGpZc2c0anZwWnRGaDBwcmZxY1pxT3Q3YndXRURaekF3VzZoV1hsdVBwVFotb2xYRnY0VkhKTjRobUE?oc=5": {
+      "title": "상주시, '통합청사 건립 여부' 시민 의견 수렴 주민투표 추진 - 골든타임뉴스",
+      "summary": "상주시, '통합청사 건립 여부' 시민 의견 수렴 주민투표 추진 골든타임뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PdTRMb0JSZDQxUGlYRnJyWU9Kdld0NnNBRDVtNDczanZ5eEQzcFh2OGpZc2c0anZwWnRGaDBwcmZxY1pxT3Q3YndXRURaekF3VzZoV1hsdVBwVFotb2xYRnY0VkhKTjRobUE?oc=5",
+      "date": "Thu, 24 Dec 2026 01:03:57 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFBjaTZ2eE9naUNZeVF3LWE4d1RrcW5XS3ZqX1BpTVpGZnRlZ19zdW5GRVhqTzZjWHg0ZzlodUl3am5RRlNWZ1J6anh6QUdMQ005dkpPZ0NaY0lacXh5aXUtZ0xnOW9CWEdfa1k1dWRBRjI3ekJIamd5NVFRbXpTWQ?oc=5": {
+      "title": "에스엘 등 5개 기업, 대구 로봇산업에 1조 2천억 원 투자 - Tbc.co.kr",
+      "summary": "에스엘 등 5개 기업, 대구 로봇산업에 1조 2천억 원 투자 Tbc.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFBjaTZ2eE9naUNZeVF3LWE4d1RrcW5XS3ZqX1BpTVpGZnRlZ19zdW5GRVhqTzZjWHg0ZzlodUl3am5RRlNWZ1J6anh6QUdMQ005dkpPZ0NaY0lacXh5aXUtZ0xnOW9CWEdfa1k1dWRBRjI3ekJIamd5NVFRbXpTWQ?oc=5",
+      "date": "Thu, 24 Dec 2026 01:48:41 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에스엘",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1COTNJb0VER0xubzBubWFNZ2xVM2VtQUVhTDhLZy1NX0haWjBXZU1IT0pDVXJESFRLMExoSGdGQy12bzBiVTJLdnhNdUJvbDRBRDJmendnUno5N2xLak01QTl0ZENJQQ?oc=5": {
+      "title": "한수원, 성주 소성리 주민태양광 사업 착공 - 데일리대구경북뉴스",
+      "summary": "한수원, 성주 소성리 주민태양광 사업 착공 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1COTNJb0VER0xubzBubWFNZ2xVM2VtQUVhTDhLZy1NX0haWjBXZU1IT0pDVXJESFRLMExoSGdGQy12bzBiVTJLdnhNdUJvbDRBRDJmendnUno5N2xLak01QTl0ZENJQQ?oc=5",
+      "date": "Thu, 24 Dec 2026 01:22:45 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6969,36 +6806,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-24",
   "sent_articles": [
-    {
-      "url": "https://www.news2day.co.kr/article/20261210500132",
-      "title": "경북 고령군, 450억 규모 국립고령박물관 건립 추진… 경북 도와 공동 대...",
-      "date": "Thu, 10 Dec 2026 10:46:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bl9PTlJnV2syVGdwWGxxbVZsc011Q2NGS2x6ZXNXc0JDV0tiWTRlVHU2aFd4SndFenhhOENXaEFJVFQ2RXpxUGVld21XQzNyNFRIZ2R6TjFCV1RNNnc?oc=5",
-      "title": "경북 고령군, 450억 규모 국립고령박물관 건립 추진…경북도와 공동 대응 모색 - 뉴스투데이",
-      "date": "Thu, 10 Dec 2026 01:45:00 GMT"
-    },
-    {
-      "url": "https://www.mk.co.kr/article/12230767",
-      "title": "대구 시, 첨단산업 유망기업 투자유치 총력…잠재투자기업 현장 설명회",
-      "date": "Thu, 10 Dec 2026 10:39:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11SVRqSl9JaTlBOUpVMHBWQnhVRnhsblFoYUtKWWkzY0lMOU9UZkMwTTJjbk9XUlZ5V0ZXM2MxeC01VTNpSVJaNjhaV1Q5TGsydFV3T1YwNU9kMXN3dDRNSDJhU2dLdw?oc=5",
-      "title": "고령군, 2026년 지역개발사업 추진실적 경북도 평가 우수기관 선정! - 데일리대구경북뉴스",
-      "date": "Thu, 10 Dec 2026 01:25:20 GMT"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093456",
-      "title": "대구 지역 공기업 4곳, 저출생·지방소멸 위기 극복 공동대응",
-      "date": "Thu, 10 Dec 2026 10:16:00 +0900"
-    },
-    {
-      "url": "https://www.joongang.co.kr/article/25486293",
-      "title": "지방의원·가족 업체 에 수의계약 2864건…78개 기관서 81억원 적발",
-      "date": "Thu, 10 Dec 2026 10:05:00 +0900"
-    },
     {
       "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101017171960748",
       "title": "고령군, 국립박물관 건립 에 경북 도 지원 요청…대가야 역사문화 거점 도...",
@@ -11748,6 +11555,56 @@
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747210&ref=A",
       "title": "로봇 기업 5곳, 대구 에 1조 2천억 투자 협약",
       "date": "Thu, 24 Dec 2026 09:17:00 +0900"
+    },
+    {
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450093.html",
+      "title": "248억 쏟았는데 광산 착공도 못해 … LG엔솔· 에코프로 캐나다 리튬 투자...",
+      "date": "Thu, 24 Dec 2026 11:00:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnNWRSTkFhMGFEVjJQSTNkTkVZUUVWVmFJQm5uLXF4VkV5dFd2V2tOWjR6VzRKWHNiM2RLcWF0dy1tRzZyRDNLcXo0aWhzRVBUQ2FZbmlJTnNuX0VX?oc=5",
+      "title": "iM뱅크 제2본점 건립 10주년…지역 복합 문화 플랫폼 자리매김 - 뉴스핌",
+      "date": "Thu, 24 Dec 2026 01:51:00 GMT"
+    },
+    {
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=468492",
+      "title": "iM뱅크 제2본점 건립 10주년…금융 넘어 지역 문화·창업 거점으로 자리...",
+      "date": "Thu, 24 Dec 2026 10:50:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFBjaTZ2eE9naUNZeVF3LWE4d1RrcW5XS3ZqX1BpTVpGZnRlZ19zdW5GRVhqTzZjWHg0ZzlodUl3am5RRlNWZ1J6anh6QUdMQ005dkpPZ0NaY0lacXh5aXUtZ0xnOW9CWEdfa1k1dWRBRjI3ekJIamd5NVFRbXpTWQ?oc=5",
+      "title": "에스엘 등 5개 기업, 대구 로봇산업에 1조 2천억 원 투자 - Tbc.co.kr",
+      "date": "Thu, 24 Dec 2026 01:48:41 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRjIyZVVaVmE1TzJhbVpGSWVIdXhGNG51SFVidXh1U2EtbE1LWWY1UnZLY3JqeE9BZFMxZWJwcVdIZDBZSExDNDQ4bDlMT09rbmdlTUphOUE0TXhFQ3JnbWF6RUF1M2di?oc=5",
+      "title": "iM뱅크 제2본점 건립 10주년…금융 넘어 지역 문화·창업 거점으로 자리매김 - Queen 이코노미퀸",
+      "date": "Thu, 24 Dec 2026 01:47:20 GMT"
+    },
+    {
+      "url": "https://www.sentv.co.kr/article/view/sentv202612240063",
+      "title": "iM뱅크 제2본점 건립 10주년…복합 문화 공간 활용",
+      "date": "Thu, 24 Dec 2026 10:46:00 +0900"
+    },
+    {
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612240909316440721",
+      "title": "경북 교육청, 우즈베키스탄에 직업교육 시스템 수출한다",
+      "date": "Thu, 24 Dec 2026 10:22:00 +0900"
+    },
+    {
+      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7319",
+      "title": "iM뱅크 제2본점 건립 10주년…복합 문화 플랫폼 역할 수행",
+      "date": "Thu, 24 Dec 2026 10:20:00 +0900"
+    },
+    {
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=145439",
+      "title": "건립 10주년 iM뱅크 제2본점, 지역 문화·창업 거점으로",
+      "date": "Thu, 24 Dec 2026 10:20:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6397622",
+      "title": "iM뱅크 2본점 건립 10주년…'복합 문화 플랫폼' 자리매김",
+      "date": "Thu, 24 Dec 2026 10:19:00 +0900"
     }
   ],
   "brief_articles": [
@@ -11815,7 +11672,7 @@
     "2026-12-21": 9,
     "2026-12-22": 10,
     "2026-12-23": 10,
-    "2026-12-24": 3
+    "2026-12-24": 4
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
