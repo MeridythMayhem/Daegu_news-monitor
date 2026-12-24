@@ -1917,7 +1917,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-17": 14,
     "2026-12-18": 10,
     "2026-12-19": 2,
     "2026-12-20": 5,
@@ -1928,162 +1927,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kado.net/news/articleView.html?idxno=2093347": {
-      "title": "중부 국세청 황영희·빅데이터센터 서용석 서기관 승진",
-      "summary": "국세청 은 지난 21일 서기관 40명과 과학기술서기관 1명 등 총 41명에 대한 올해 하반기 승진 인사 를 발표했다. 황영희 사무관은 1978년생으로 충남대 출신이며 7급 공채로 공직에 입문해 화성세무서 체납징세과장을...",
-      "url": "https://www.kado.net/news/articleView.html?idxno=2093347",
-      "date": "Wed, 23 Dec 2026 00:09:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://realty.chosun.com/site/data/html_dir/2026/12/22/2026122202680.html": {
-      "title": "대구서 0.6대 1 청약 참사, 포스코 이앤씨 공사비 2천억도 못 받을 위기",
-      "summary": "포스코 이앤씨가 이른바 ‘대구의 강남’으로 통하는 수성구 일대에서 고급 주상복합아파트 ‘어나드... 포스코 이앤씨는 2021년 8월 시행사와 공사 계약을 맺고 이 아파트 시공을 맡기로 했다. ▶이사·출장·여행갈 때...",
-      "url": "https://realty.chosun.com/site/data/html_dir/2026/12/22/2026122202680.html",
-      "date": "Wed, 23 Dec 2026 06:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/23/2026122350018.html": {
-      "title": "경북 도, 13조 투자유치·국립의대 신설 성과…2027년 ‘AI 도정 혁명’ ...",
-      "summary": "산업 분야에서는 전국 3곳의 AX 실증산단 가운데 2곳을 경북 에 유치한 데 이어 구미·포항이 로봇 특화 단지 ... 대구경북 신공항 이전지 토지·주택 매입을 추진하는 한편 영일만항은 북극항로 시대에 대비한 에너지...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/23/2026122350018.html",
-      "date": "Wed, 23 Dec 2026 07:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.asiatime.co.kr/article/20261222500497": {
-      "title": "‘국립의대·신규원전·13조 투자’ 싹쓸이한 경북 … 산업 지도 재편 시...",
-      "summary": "특화 단지 지정이 이어졌다. 이로써 경북 은 반도체(구미)·이차전지(포항)·바이오(안동·포항)·로봇(구미... 영덕~울진, 경주~포항 고속도로 등이 연결되면서 대구 · 경북 과 동남권을 하나의 산업 ·관광 경제권으로 묶는...",
-      "url": "https://www.asiatime.co.kr/article/20261222500497",
-      "date": "Wed, 23 Dec 2026 07:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.bloter.net/news/articleView.html?idxno=682072": {
-      "title": "[디깅노트] 포스코 회추위, 2024년의 결단을 기대한다",
-      "summary": "철강업계 관계자와 함께 한 식사자리에서 포스코 그룹의 회장 선임 절차를 놓고 열띤 대화가 오갔다. 한 관계자가 \"2024년 참 치열했다\"며 짧은 소회를 털어놓았고 모두 고개를 끄덕였다. 2024년 포스코 그룹 회장 선임 과정은...",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=682072",
-      "date": "Wed, 23 Dec 2026 07:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.segye.com/newsView/20261222516278?OutUrl=naver": {
-      "title": "GS건설· 포스코 이앤씨 필리핀 호반도로 건설 수주",
-      "summary": "5700억원 규모… 교량 포함 GS건설과 포스코 이앤씨가 필리핀에서 5700억원 규모의 도로 건설공사를 공동... 전체 공사비 5719억원 중 GS건설이 3146억원(55%), 포스코 이앤씨가 2573억원(45%)을 맡는다. GS건설이 수주한...",
-      "url": "https://www.segye.com/newsView/20261222516278?OutUrl=naver",
-      "date": "Wed, 23 Dec 2026 06:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097713": {
-      "title": "[2026결산-③철강] 포스코 ·현대제철 '고부가·현지화'…수출 반등, 11월...",
-      "summary": "포스코 는 AI 산업을 새로운 성장동력으로 삼았다. 지난 11월 GS그룹과 AI 데이터센터 사업 협력을 위한... 현대제철과 포스코 는 해외 생산거점 확보에도 속도를 냈다. 양사는 지난 9월 미국 루이지애나주에서 총사업비...",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097713",
-      "date": "Wed, 23 Dec 2026 05:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.asiatime.co.kr/article/20261222500501": {
-      "title": "포항 시 2027년 복지국 예산 1조1537억 원… “부정수급·보조금 비리 적...",
-      "summary": "퇴원 환자에게 방문의료·복약지도와 영양도시락·이동지원 등을 연계하는 포항 시 통합의료지원팀도 가동된다. “늘어난 복지예산, 부정수급·보조금 비리 적발 시 수사 의뢰” 이날 간담회 질의응답에서는...",
-      "url": "https://www.asiatime.co.kr/article/20261222500501",
-      "date": "Wed, 23 Dec 2026 07:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "관내 사건 확인 필요",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.kpinews.kr/newsView/1065564818727087": {
-      "title": "EU 집행위, '한수원 수주' 두코바니 원전 대상 체코 보조금 승인",
-      "summary": "한국수력원자력 (한수원)이 수주해 지난해 6월 두코바니Ⅱ 원자력발전소(EDUⅡ)와 건설 본계약을 체결한 체코 프라하 남부 두코바니 지역의 원전 5·6호기에 대해 체코 정부가 제공할 국가보조금 계획을 승인한 것이다....",
-      "url": "https://www.kpinews.kr/newsView/1065564818727087",
-      "date": "Wed, 23 Dec 2026 07:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3790336": {
-      "title": "한국 부동산원·한수원, 감사업무 협약…내부통제 강화",
-      "summary": "적극행정 지원제도 활성화 및 내부통제 역량 강화를 위한 감사업무 협약식(왼쪽부터 김한나 한국부동산원 감사, 강민구 한국수력원자력 상임감사위원) 한국부동산원(원장 이헌욱)은 지난 17일 한국수력원자력 본사에서...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790336",
-      "date": "Tue, 22 Dec 2026 23:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrajZfcDdxb0VES19tODFJMXowZ0VmRTR4cENLMnc3VGtYYXQ3cDNsVlAxd0tUbjVCdjNXbnhlLWZCbXpqd3MwN1E5ekxvNW1LOWRHVVJaZUF5OWRGRWVjWVlmeG9QZmRLWWtiRnBHRQ?oc=5": {
-      "title": "청도군, 필리핀서 계절근로자 250명 선발·수출 협약 - 프라임경북뉴스",
-      "summary": "청도군, 필리핀서 계절근로자 250명 선발·수출 협약 프라임경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrajZfcDdxb0VES19tODFJMXowZ0VmRTR4cENLMnc3VGtYYXQ3cDNsVlAxd0tUbjVCdjNXbnhlLWZCbXpqd3MwN1E5ekxvNW1LOWRHVVJaZUF5OWRGRWVjWVlmeG9QZmRLWWtiRnBHRQ?oc=5",
-      "date": "Tue, 22 Dec 2026 14:23:47 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzBNeXM5SGJMQzM0ZjlRTzFBbDZmUWdhekZzUzNvc0FfV1ZKaHlOVGhHTjBUMFdDMVBzTVFBWkJ6SUUzXzRfa20zaTRyOGhnU3FjNnN1WEppU2JwVHNXVGtyLVNZWWVwaGl4UmhUbmxDSWtXVnNBWDlwbDdUS1gycU52RTRtTjM4Y0pnNQ?oc=5": {
-      "title": "대구시. 대구권 광역철도 원대역 신설 - 데일리대구경북뉴스",
-      "summary": "대구시. 대구권 광역철도 원대역 신설 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzBNeXM5SGJMQzM0ZjlRTzFBbDZmUWdhekZzUzNvc0FfV1ZKaHlOVGhHTjBUMFdDMVBzTVFBWkJ6SUUzXzRfa20zaTRyOGhnU3FjNnN1WEppU2JwVHNXVGtyLVNZWWVwaGl4UmhUbmxDSWtXVnNBWDlwbDdUS1gycU52RTRtTjM4Y0pnNQ?oc=5",
-      "date": "Tue, 22 Dec 2026 14:58:27 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.fnnews.com/news/202612230807231490": {
       "title": "청년이 돌아오는 경북 만들기 총력…KEC와 5000억 MOU",
       "summary": "홍인기 경제혁신추진단장은 \"도는 민간과 사업을 함께 기획하고 직접 출자해 생산시설을 구축한다\"면서 \" 포항 로봇, 구미 양자시스템, 안동 바이오(의약품)에 이어 총 약 9150억원 규모의 '미래산업 4대 파운드리' 진용이...",
@@ -5922,36 +5765,44 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560": {
+      "title": "\"교육교류 넘어 시스템 통째로 수출\"… 경북 교육청, 우즈베키스탄에 'K...",
+      "summary": "업무협약( MOU )을 체결했다고 24일 밝혔다. 이번 협약은 경북 교육청이 역점 추진해 온 'K-직업교육 확산 사업'을 우즈베키스탄 중앙 교육당국과의 공식 협력체계로 격상시키고, 경북 형 직업교육 모델의 해외 진출을...",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560",
+      "date": "Fri, 25 Dec 2026 07:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318579": {
+      "title": "칠곡군, '2026년 경상북도 일자리대상' 추진실적 부문 대상 수상",
+      "summary": "[사진= 경북 도] 경상북도는 '2026년 경상북도 일자리대상' 추진실적 부문 대상에 칠곡군을 선정했다고... 경산시는 2254억 규모의 투자협약 을 체결하며 일자리 창출 기반을 마련했고 골목형 상점가 8곳을 추가 지정해...",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318579",
+      "date": "Fri, 25 Dec 2026 06:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
-    "https://www.the-today.com/news/articleView.html?idxno=95659": "2026-12-24T08:09:55.209074+09:00",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yOUdTY0xNNVFMWTN5OWExTXhjczRhUzVWV24tcFJsZ0hDTUszc0VENHhQVm1XRlZ1UzBUOU8tSXQxUWVWS2QzOXYtTlhnUUtiUmZMdDZfeFh3dzVBbFBnZ3ZFWQ?oc=5": "2026-12-24T08:09:55.209074+09:00",
-    "http://www.amnews.co.kr/news/articleView.html?idxno=76347": "2026-12-24T08:09:55.209074+09:00",
-    "http://www.inews24.com/view/2038801": "2026-12-24T08:09:55.209074+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMZVVFT2xkRWt0R3FDVGFPYXMtczQxcjg3U1pWck5FeUYxeEN2Q193UENtYUY3QS04SFhJTTMyRG0tNkRWZm5XN2dISFZ5TjE1dExxV3dRbEJvVEYzTXdSbGdIUWhIdw?oc=5": "2026-12-24T08:09:55.209074+09:00",
-    "https://www.cstimes.com/news/articleView.html?idxno=733217": "2026-12-24T08:09:55.209074+09:00",
-    "https://www.segye.com/newsView/20261223515977?OutUrl=naver": "2026-12-24T08:09:55.209074+09:00",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BRXc5dHhLQmNQN05LZzN0MkF6eHdaSmVWQ0FUaXFLMUxFc1FiNzhXTnlOLWtZaktMYnNSZmFUSjFZM0VPdEFGQ2VmV0dGSDdnRWlHN3hTazlMRVpzbGd0a0tOZ04?oc=5": "2026-12-24T08:09:55.209074+09:00",
-    "https://www.donga.com/news/Economy/article/all/20261223/135257104/2": "2026-12-24T08:09:55.209074+09:00",
-    "https://www.sentv.co.kr/article/view/sentv202612230236": "2026-12-24T08:09:55.209074+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE94VTNOZmpoTkhScXFBX28tY3laYzFwbU1Jai1lWFpsc094NjZNcE14U1VaSjNxY21NYWNCbXZrQjVhcjBHODJoMmJSXzRqd2hmckxQeXRKTHhQeE1YMkR6UUtSajA0dXpXR1E?oc=5": "2026-12-24T08:09:55.209074+09:00"
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560": "2026-12-25T08:08:55.618439+09:00",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318579": "2026-12-25T08:08:55.618439+09:00"
   },
   "brief_titles": {
-    "f6e086f575821d5b243463f3c0f3c12fc4c286dd40e6a712b3d2b7cdb6e3c3da": "2026-12-24T08:09:55.209074+09:00",
-    "064e9012de116b242e21bd644b827ca25edfc2397038162b1dd61b46db66d566": "2026-12-24T08:09:55.209074+09:00",
-    "58fffe98ba5afb137db39d6b100ccc9464b1c159475d6592736021b70d37083f": "2026-12-24T08:09:55.209074+09:00",
-    "010b02cd778c492fb5edaeea388015a2e9550f17c2efc097a15f4fa5587df047": "2026-12-24T08:09:55.209074+09:00",
-    "241c690a7ecfc414be960580bdaac1259c73990019fb2f695bec3d25b49de6f1": "2026-12-24T08:09:55.209074+09:00",
-    "8ab6086f234b5dca6d277dbf14d26042fe7ca926aef7877c54951e4a2b7ab577": "2026-12-24T08:09:55.209074+09:00",
-    "7a4d356cb3bab329974ed41c3cf57becce37b2133d91d775a33c74d3bffe4f19": "2026-12-24T08:09:55.209074+09:00",
-    "ff08a317b2490db57fd60fe4a25b2576c1a5792db8c60923ce9879c624e949b6": "2026-12-24T08:09:55.209074+09:00",
-    "62960ba80daf3d695fe4f624b9cfddf2de4a8059e04140725d47b7b52d08bb6d": "2026-12-24T08:09:55.209074+09:00",
-    "26690fd2b7806315a394a05ce5b970cd8cff205abab886a7ec484abfc829230d": "2026-12-24T08:09:55.209074+09:00",
-    "d14b5b9352507a0436a0d85e06ae2a002619aec22c7f5f0be728db37c7b974fe": "2026-12-24T08:09:55.209074+09:00"
+    "ead6ee862fae908e1afda894e0fd87072658a6f137ee5a826e7ef1903e48c493": "2026-12-25T08:08:55.618439+09:00",
+    "fe418cfe6d110663ce9e7f8ab44722378e54deea7c89fe0ba738edd9128b9a8f": "2026-12-25T08:08:55.618439+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-24",
+  "brief_date": "2026-12-25",
   "sent_articles": [
     {
       "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61497",
@@ -10736,63 +10587,17 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95659",
-      "title": "[시선집중] 포스코 인터 안다만 가스전, 지급보증은 최대 1억9300만달러…...",
-      "date": "Thu, 24 Dec 2026 05:54:00 +0900"
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560",
+      "title": "\"교육교류 넘어 시스템 통째로 수출\"… 경북 교육청, 우즈베키스탄에 'K...",
+      "date": "Fri, 25 Dec 2026 07:40:00 +0900"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yOUdTY0xNNVFMWTN5OWExTXhjczRhUzVWV24tcFJsZ0hDTUszc0VENHhQVm1XRlZ1UzBUOU8tSXQxUWVWS2QzOXYtTlhnUUtiUmZMdDZfeFh3dzVBbFBnZ3ZFWQ?oc=5",
-      "title": "구미시, 비메모리반도체 생산기지 도약…최대 5000억원 투자 추진 - 에너지경제신문",
-      "date": "Wed, 23 Dec 2026 22:56:32 GMT"
-    },
-    {
-      "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76347",
-      "title": "마사회 노조 \"본사 영천 분리 이전 철회하라\"",
-      "date": "Thu, 24 Dec 2026 07:52:00 +0900"
-    },
-    {
-      "url": "http://www.inews24.com/view/2038801",
-      "title": "[2026 건설실록⑧] 포스코 이앤씨, 실적 회복 속 안전경영 시험대",
-      "date": "Thu, 24 Dec 2026 07:01:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMZVVFT2xkRWt0R3FDVGFPYXMtczQxcjg3U1pWck5FeUYxeEN2Q193UENtYUY3QS04SFhJTTMyRG0tNkRWZm5XN2dISFZ5TjE1dExxV3dRbEJvVEYzTXdSbGdIUWhIdw?oc=5",
-      "title": "상주시, '통합청사 건립 여부' 시민 의견 수렴 주민투표 추진 - 포커스데일리",
-      "date": "Wed, 23 Dec 2026 21:23:33 GMT"
-    },
-    {
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=733217",
-      "title": "한수원, 성주군 소성리에 3.5MW 규모 주민태양광 착공…주민과 30년 수익...",
-      "date": "Thu, 24 Dec 2026 06:16:00 +0900"
-    },
-    {
-      "url": "https://www.segye.com/newsView/20261223515977?OutUrl=naver",
-      "title": "포스코 DX, AI 사업 전담조직 신설",
-      "date": "Thu, 24 Dec 2026 06:02:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BRXc5dHhLQmNQN05LZzN0MkF6eHdaSmVWQ0FUaXFLMUxFc1FiNzhXTnlOLWtZaktMYnNSZmFUSjFZM0VPdEFGQ2VmV0dGSDdnRWlHN3hTazlMRVpzbGd0a0tOZ04?oc=5",
-      "title": "대구시, 2천억 원 첨단전략산업펀드로 지역기업 투자 나선다 - OMATE 시니어",
-      "date": "Wed, 23 Dec 2026 20:51:25 GMT"
-    },
-    {
-      "url": "https://www.donga.com/news/Economy/article/all/20261223/135257104/2",
-      "title": "포스코 DX, 사장 직속 AI 사업 전담조직 신설",
-      "date": "Thu, 24 Dec 2026 00:32:00 +0900"
-    },
-    {
-      "url": "https://www.sentv.co.kr/article/view/sentv202612230236",
-      "title": "GS건설- 포스코 이앤씨, 필리핀서 5719억원 규모 도로공사 공동 수주",
-      "date": "Wed, 23 Dec 2026 23:42:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94VTNOZmpoTkhScXFBX28tY3laYzFwbU1Jai1lWFpsc094NjZNcE14U1VaSjNxY21NYWNCbXZrQjVhcjBHODJoMmJSXzRqd2hmckxQeXRKTHhQeE1YMkR6UUtSajA0dXpXR1E?oc=5",
-      "title": "청송군, 경북 지역개발사업 추진 실적 평가 우수기관 - 천지일보",
-      "date": "Wed, 23 Dec 2026 14:25:15 GMT"
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318579",
+      "title": "칠곡군, '2026년 경상북도 일자리대상' 추진실적 부문 대상 수상",
+      "date": "Fri, 25 Dec 2026 06:32:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-12-17": 10,
     "2026-12-18": 8,
     "2026-12-19": 2,
     "2026-12-20": 4,
