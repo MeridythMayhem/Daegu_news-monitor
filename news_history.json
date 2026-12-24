@@ -958,7 +958,10 @@
     "https://www.sidae.com/article/2026122409155278165": "2026-12-24T12:03:10.410628+09:00",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=898018": "2026-12-24T12:03:10.410628+09:00",
     "http://www.newsdream.kr/news/articleView.html?idxno=125152": "2026-12-24T12:03:10.410628+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2035105": "2026-12-24T13:09:38.760049+09:00"
+    "https://www.m-i.kr/news/articleView.html?idxno=2035105": "2026-12-24T13:09:38.760049+09:00",
+    "https://www.newsis.com/view/NISX20261224_0003923000": "2026-12-24T14:08:51.223306+09:00",
+    "http://www.newstown.co.kr/news/articleView.html?idxno=726682": "2026-12-24T14:08:51.223306+09:00",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS3VtMkwtYVZEZEtXbFRBclg5V0xIa0F6T1RCZTBaWWlOV2w5ZXlFUk5NZElzbi1YeXYxUExFN1JxZXpmSnE2aDdUVTBBUEpEVDBwdUF0S2Z3SjZFNUlFY2JpQUhZQQ?oc=5": "2026-12-24T14:08:51.223306+09:00"
   },
   "titles": {
     "923d6f3511f0fa579d32b3b9f2869ba0ac2622facb51704a0c566b72c30cf5e4": "2026-12-10T14:09:55.468843+09:00",
@@ -1919,7 +1922,10 @@
     "5db0be731d29464baace6f27067ebb316c8d7a2c7b9208ae20dc602d22db5974": "2026-12-24T12:03:10.410628+09:00",
     "d881cc5fcbd575c8128208ec2dd61e52303dbafd8464e57aecafa8cd2fd7b8b4": "2026-12-24T12:03:10.410628+09:00",
     "e686fdadfa599d5311a14da4ec0d0eeab03d00808c2c3b532fb536c559fbe0b0": "2026-12-24T12:03:10.410628+09:00",
-    "2c8969968b9af06cdf57f67c242672dbce2e729f20f4a8d8d0a9dfc107cd7335": "2026-12-24T13:09:38.760049+09:00"
+    "2c8969968b9af06cdf57f67c242672dbce2e729f20f4a8d8d0a9dfc107cd7335": "2026-12-24T13:09:38.760049+09:00",
+    "ad4daf836f40b7721f1647f2d9de7c83e1196fa3c4817333e5b0e4b233cd3298": "2026-12-24T14:08:51.223306+09:00",
+    "6b917b6554b673bc6b1bbd509a24cbbed559efe4bc6619562583e19f73c07f14": "2026-12-24T14:08:51.223306+09:00",
+    "cae7b91621cca6c2657a00ff684e6efbc6ec0b4fb86a686fac4e24b67ba6be39": "2026-12-24T14:08:51.223306+09:00"
   },
   "pending": {},
   "ai": {
@@ -1934,71 +1940,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250212.html": {
-      "title": "대경경자청, 대구 테크노폴리스 ‘로봇·피지컬 AI 산업 거점’ 조성 본...",
-      "summary": "본격화되면서 대구 · 경북 로봇 산업 의 성장 기반이 구체화되고 있다. 22일 대구경북 경제자유구역청에... 달성군 유가읍과 현풍읍 일원에 725만 9000㎡ 규모로 조성되는 대구 테크노폴리스는 일반 산업단지 와 경제자유구역...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250212.html",
-      "date": "Tue, 22 Dec 2026 13:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.naeil.com/news/read/613215?ref=naver": {
-      "title": "GS건설· 포스코 이앤씨 필리핀 도로공사 수주",
-      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 도로 건설공사(조감도)를 수주했다. GS건설은 필리핀... 포스코 이앤씨는 45%(2573억원)다. 라구나호 호반도로 사업은 필리핀 정부가 마닐라 수도권 남부의 교통...",
-      "url": "https://www.naeil.com/news/read/613215?ref=naver",
-      "date": "Tue, 22 Dec 2026 13:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.jnilbo.com/news/articleView.html?idxno=90000096153": {
-      "title": "문책 걱정 덜어준다…부동산원·한수원 감사 맞손",
-      "summary": "한국부동산원과 한국수력원자력 감사실이 손잡고 공공기관 직원들이 문책 걱정 없이 소신껏 일할 수 있도록 뒷받침하기로 했다. 한국부동산원은 최근 경북 경주 한수원 본사에서 한수원과 '적극행정 지원제도 활성화 및...",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000096153",
-      "date": "Tue, 22 Dec 2026 13:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newspim.com/news/view/20261222000672": {
-      "title": "한국 부동산원·한수원, 감사업무 협력…적극행정·내부통제 강화",
-      "summary": "한국부동산원이 한국수력원자력 과 감사업무 협력체계를 구축해 임직원들의 적극행정을 지원하고 내부통제 역량을 강화한다. 지난 17일 한국수력원자력 본사에서 진행된 '적극행정 지원제도 활성화 및 내부통제 역량...",
-      "url": "https://www.newspim.com/news/view/20261222000672",
-      "date": "Tue, 22 Dec 2026 13:41:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSmc4WE5PRzlLTFhZZldocElkMjVFaWhTUmVMZnNfYjYzTS1WdEZsRWR4cUtxMXBzY0xYeGtxV2FTcHVMX2xoQjdqX3JUYnVrRDlHWVZSOHpHbDMzc0hGSklDVWNVbkJEUFE?oc=5": {
-      "title": "[프로필] 2026 국세청 하반기 서기관 승진자 - www.intn.co.kr",
-      "summary": "[프로필] 2026 국세청 하반기 서기관 승진자 www.intn.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZSmc4WE5PRzlLTFhZZldocElkMjVFaWhTUmVMZnNfYjYzTS1WdEZsRWR4cUtxMXBzY0xYeGtxV2FTcHVMX2xoQjdqX3JUYnVrRDlHWVZSOHpHbDMzc0hGSklDVWNVbkJEUFE?oc=5",
-      "date": "Tue, 22 Dec 2026 04:57:46 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://www.yna.co.kr/view/AKR20261222124000053?input=1195m": {
       "title": "대구 모빌리티 부품산업에 AI 접목…제조 AI 확산센터 건립",
       "summary": "대구 시는 인공지능(AI)을 활용해 지역 모빌리티 부품산업의 경쟁력 강화에 나선다고 22일 밝혔다. 시는 우선 달성군 국가산업단지 내 지능형자동차부품진흥원에 연면적 700㎡, 지상 3층 규모의 제조 AI확산센터 건립 을...",
@@ -6501,6 +6442,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "http://www.newstown.co.kr/news/articleView.html?idxno=726682": {
+      "title": "영주시, 풍기인삼 베트남 수출 연간 100만 달러 목표",
+      "summary": "사진=영주시청 제공 경북 영주시가 풍기인삼의 베트남 수출액을 연간 100만 달러 이상으로 늘리기 위해 지난 23일 베트남 하노이에서 풍기인삼농협, 현지 유통기업 코자마트(Koja Mart)와 업무협약( MOU )을 체결했다. 이번...",
+      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726682",
+      "date": "Thu, 24 Dec 2026 13:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261224_0003923000": {
+      "title": "대동 기어, CB 전환가액 1만797원→9178원 하향 조정",
+      "summary": "대동 기어는 시가 하락에 따라 제6회차 전환사채(CB)의 전환가액이 기존 1만797원에서 9178원으로 하향 조정된다고 24일 공시했다. 이에 따라 전환가능 주식수는 기존 92만6183주에서 108만9561주로 증가했다.",
+      "url": "https://www.newsis.com/view/NISX20261224_0003923000",
+      "date": "Thu, 24 Dec 2026 13:53:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS3VtMkwtYVZEZEtXbFRBclg5V0xIa0F6T1RCZTBaWWlOV2w5ZXlFUk5NZElzbi1YeXYxUExFN1JxZXpmSnE2aDdUVTBBUEpEVDBwdUF0S2Z3SjZFNUlFY2JpQUhZQQ?oc=5": {
+      "title": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! - 데일리대구경북뉴스",
+      "summary": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! 데일리대구경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS3VtMkwtYVZEZEtXbFRBclg5V0xIa0F6T1RCZTBaWWlOV2w5ZXlFUk5NZElzbi1YeXYxUExFN1JxZXpmSnE2aDdUVTBBUEpEVDBwdUF0S2Z3SjZFNUlFY2JpQUhZQQ?oc=5",
+      "date": "Thu, 24 Dec 2026 04:10:20 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -6532,21 +6512,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-24",
   "sent_articles": [
-    {
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97243",
-      "title": "전국 5504㎞ 주배관·산불 현장까지 재난 방어선 입증…한국가스공사 재...",
-      "date": "Thu, 10 Dec 2026 13:34:00 +0900"
-    },
-    {
-      "url": "https://www.nocutnews.co.kr/news/6619977",
-      "title": "대구 달서구, 내년 구민운동장·한실숲속도서관 건립 사업 본격화",
-      "date": "Thu, 10 Dec 2026 13:51:00 +0900"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=563994",
-      "title": "영주시, 국비 1.8억 확보로 투자 기업 인력난 해소에 나선다",
-      "date": "Thu, 10 Dec 2026 13:26:00 +0900"
-    },
     {
       "url": "https://ysmbc.co.kr/NewsArticle/1549633",
       "title": "포스코 차기 회장 인선 돌입‥3월 선임 전망",
@@ -11326,6 +11291,21 @@
       "url": "https://www.m-i.kr/news/articleView.html?idxno=2035105",
       "title": "경북 교육청, 우즈베키스탄에 교육 시스템 수출",
       "date": "Thu, 24 Dec 2026 12:48:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261224_0003923000",
+      "title": "대동 기어, CB 전환가액 1만797원→9178원 하향 조정",
+      "date": "Thu, 24 Dec 2026 13:53:00 +0900"
+    },
+    {
+      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726682",
+      "title": "영주시, 풍기인삼 베트남 수출 연간 100만 달러 목표",
+      "date": "Thu, 24 Dec 2026 13:12:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS3VtMkwtYVZEZEtXbFRBclg5V0xIa0F6T1RCZTBaWWlOV2w5ZXlFUk5NZElzbi1YeXYxUExFN1JxZXpmSnE2aDdUVTBBUEpEVDBwdUF0S2Z3SjZFNUlFY2JpQUhZQQ?oc=5",
+      "title": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! - 데일리대구경북뉴스",
+      "date": "Thu, 24 Dec 2026 04:10:20 GMT"
     }
   ],
   "brief_articles": [
