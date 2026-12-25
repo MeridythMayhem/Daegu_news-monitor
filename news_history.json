@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.s-journal.co.kr/news/articleView.html?idxno=46271": "2026-12-11T20:10:01.071861+09:00",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFSl9CT1R0UlFKbjJ2dmZfbzhwVUhCUEZNQkw0QV9QUXNiVVIwU1Q3RVE4QjBTYzQ4V0E3YzZEempOUVdJblRiRU53MWozaEhZT2FJSEhXVU0?oc=5": "2026-12-11T20:10:01.071861+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=98411": "2026-12-11T20:10:01.071861+09:00",
-    "https://www.newscj.com/news/articleView.html?idxno=3456831": "2026-12-11T20:10:01.071861+09:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5": "2026-12-11T21:04:12.715847+09:00",
     "https://www.delighti.co.kr/news/articleView.html?idxno=126689": "2026-12-11T22:06:18.670327+09:00",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=55853": "2026-12-11T22:06:18.670327+09:00",
@@ -868,10 +864,6 @@
     "https://www.mk.co.kr/article/12242973": "2026-12-25T18:09:39.058167+09:00"
   },
   "titles": {
-    "403f7039a14bf871e1eb1d5836d5a8e11890a6bd631a74b689d7313ccc7a22ed": "2026-12-11T20:10:01.071861+09:00",
-    "963073b5960e9b7816ed8c3433398caeb265fcc61d59e2275566f186bb61facb": "2026-12-11T20:10:01.071861+09:00",
-    "e0aaf8ec096ad12080f4ae77f6ea9ce316da722dad26e5e4470211236959250f": "2026-12-11T20:10:01.071861+09:00",
-    "c699c774895bd438af39317d7aced21caa86f68aa00dbf22b5fcc9e9301c6885": "2026-12-11T20:10:01.071861+09:00",
     "30716db8c7acebaebc6aacf57935636556dbcafe12048e5221b47058119fb831": "2026-12-11T21:04:12.715847+09:00",
     "b6132dde75955dfa7b377073b0fc4e8d4cc381206f40884c26f0a880e0ee470d": "2026-12-11T22:06:18.670327+09:00",
     "7bd748aadd68bc6d9954bb7a4016bdaeb5a074a99a9b8656696bc66a11cdd2b7": "2026-12-11T22:06:18.670327+09:00",
@@ -1747,45 +1739,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view": {
-      "title": "포항 바이오매스 특혜 의혹..공익 감사 청구 추진",
-      "summary": "공익 감사 를 청구 하겠다고 밝혔습니다. 이들은 포항 시가 특정 업체를 사업시행자로 지정한 뒤 부지를 공개 분양하고, 사업자의 부지 확보 전부터 건축허가 협의에 나선 경위 등 위법과 특혜 의혹을 명백히 밝혀야 한다고...",
-      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=206046&mode=view",
-      "date": "Wed, 23 Dec 2026 20:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.phmbc.co.kr/www/news/desk_news?idx=206043&mode=view": {
-      "title": "포스코 노조, 차기 회장 선임 과정 직접 참여 요구",
-      "summary": "내년 3월 포스코 그룹 차기 회장 선임을 앞두고, 포스코 노동조합이 후보 심사와 검증에 노조의 직접 참여를 보장하라고 요구했습니다. 노조는 오늘(23일) 포항 포스코 본사 앞에서 기자회견을 열고, 노동자 대표가...",
-      "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=206043&mode=view",
-      "date": "Wed, 23 Dec 2026 20:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=367997": {
-      "title": "EU 집행위 한수원 수주 체코 원전 2기 보조금 승인",
-      "summary": "/AI생성이미지=ChatGPT 유럽연합(EU) 집행위원회가 한국수력원자력 이 수주한 체코 두코바니 원전 5·6호기의 국가보조금 지원계획을 22일(현지시간) 최종 승인했다. 체코 정부는 230억~300억 유로(약 32조 9000억~42조 9000억...",
-      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367997",
-      "date": "Wed, 23 Dec 2026 20:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://sports.donga.com/region/article/all/20261223/135257171/1": {
       "title": "대구시·산업부·로봇기업 5곳, 로봇산업 투자협약 체결",
       "summary": "이번 협약에는 HD현대로보틱스, 에스엘 , 평화홀딩스, 에이로봇, 도구로보틱스 등 5개 기업이 참여해 대구... 대구시와 경북대, 한국로봇산업진흥원, 한국산업기술진흥원, HD현대로보틱스, 에스엘 , 평화발레오, 삼익THK 등 8개...",
@@ -3192,11 +3145,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-25",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeGZ6ekFCSjVTWEFUWTN6bGRDREQzTXRTd01CVFJEVmxyWFBHdlVrSWlOMUJvQW51QTVWdzY5bUFEZ1A1NzdYM0ZsU1QwLVhxN0FoR01pYWtlMnFoNlYwd3dmM1g?oc=5",
-      "title": "경찰은 김천버스 보조금 비리 의혹을 성역 없이 수사하라! - 평화뉴스",
-      "date": "Fri, 11 Dec 2026 11:04:09 GMT"
-    },
     {
       "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126689",
       "title": "포스코 그룹, 차기 회장 선임 앞두고 실무진 중심 임원 인사 단행",
