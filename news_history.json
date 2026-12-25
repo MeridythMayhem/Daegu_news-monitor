@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWlKMExCN1JhN2RZcTZ0b1U4TmlLU2E0czdyMzZWVDRLRGU3cGNHa1RlbHNaZXNjM2xxUlJWbjBYS24xTkN2b3VIblN5bUdYRlQtc2dIT21JSHJKZ0dnbzJjTHQ3U0k5aFVrNm55ZVdDbDRWMnR4T3hDVjFQX1FwdEE4V3RUc2xuczVYbExuWlljcHV1aE02M2g3MWwzVFNxN1Q4S19MVDFDRVlZVWlULVVSNTA2TDlXeXF3cU5Ndw?oc=5": "2026-12-11T23:09:09.260558+09:00",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NM0tXSzNyNmdmMXVDS2RwSUFlM3NZUkU0U2dnb3ZBcjVwNEpvSUh6dFdzejlfSWY2SkNHTUk4cDZLNUxINnZoRHNMWTZ6TS14aEQxdHVOYmoyM283c3c?oc=5": "2026-12-12T12:10:33.771616+09:00",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2c1Njc1YWZKUndNcmNteFhIc3hZckt0VUFaX1RvUXNvc0hxZHIwSVpqZ0JUcmh0RTNGOEs1V25GZUY5Qkt1azdSX2c4YjJPeVhhLV94ZHFXbDdJX0NEc254ZjJFbFVBXzAzSE44cDZoS0dWdXBaYl9WVmRXRnk0QjhZeWNScVFjLWE4MnRzR3pNUQ?oc=5": "2026-12-12T12:10:33.771616+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE05V0VUcnNJT0ZIeXU1WWdVUF9nYnpWQXEwc0NUYUJMeFpHdUV3QU5NMXY4TmdmVmQ0WGd3bUJXQzlXNWJrYUI1LTlpMlY3ZXg1YkxVeE1JbnZja252QUZLMUt5RVIzb3BmeEJz?oc=5": "2026-12-12T14:09:06.524811+09:00",
@@ -859,7 +858,6 @@
     "https://www.mk.co.kr/article/12242973": "2026-12-25T18:09:39.058167+09:00"
   },
   "titles": {
-    "52692ac751d705f303fe92af6298586e8327ea5b243051fc446b42ef68f75219": "2026-12-11T23:09:09.260558+09:00",
     "9e969c867ef279c45153cb22089aa88af6bc6a62542ed20292a190a6752a4441": "2026-12-12T12:10:33.771616+09:00",
     "4e6bd478c271370dea921ab1072cfce50933b9cf3fe7ea6de84655d11e6ecbfa": "2026-12-12T12:10:33.771616+09:00",
     "bc251f85e4cf71ffcd2cc2d5b639a86cc752064d2450d9dd251ab1efe9fdd3db": "2026-12-12T14:09:06.524811+09:00",
@@ -1719,7 +1717,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-18": 10,
     "2026-12-19": 2,
     "2026-12-20": 5,
     "2026-12-21": 14,
@@ -1729,162 +1726,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.cstimes.com/news/articleView.html?idxno=733217": {
-      "title": "한수원, 성주군 소성리에 3.5MW 규모 주민태양광 착공…주민과 30년 수익...",
-      "summary": "태양광발전소 건립 에 나섰다. 이번 발전소는 3.5MW 내외 규모로 조성되며, 준공 이후 30년 동안 발전 수익을... 올해 3월 열린 소성리 협동조합 주민총회에서 사업 추진이 의결됐으며 주민 참여와 국방부, 대구 지방환경청...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=733217",
-      "date": "Thu, 24 Dec 2026 06:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.amnews.co.kr/news/articleView.html?idxno=76347": {
-      "title": "마사회 노조 \"본사 영천 분리 이전 철회하라\"",
-      "summary": "한국마사회노동조합이 정부의 한국마사회 본사 경북 영천 분리 이전 결정에 반발 하며 본사 이전 철회와... 아울러 이사회 에 대해서도 기존 결의가 본사와 경마공원의 수도권 내 동반 이전을 전제로 이뤄졌음을 분명히 하고...",
-      "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76347",
-      "date": "Thu, 24 Dec 2026 07:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.inews24.com/view/2038801": {
-      "title": "[2026 건설실록⑧] 포스코 이앤씨, 실적 회복 속 안전경영 시험대",
-      "summary": "[편집자] 올해 포스코 이앤씨는 지난해 잇따른 중대재해로 떨어진 신뢰를 회복하고 경영 정상화의 기반을... 24일 건설업계에 따르면 포스코 이앤씨는 신안산선 공사 현장에서 법정 기준에 따라 선임한 자사 소속...",
-      "url": "http://www.inews24.com/view/2038801",
-      "date": "Thu, 24 Dec 2026 07:01:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.segye.com/newsView/20261223515977?OutUrl=naver": {
-      "title": "포스코 DX, AI 사업 전담조직 신설",
-      "summary": "제철소서 검증한 AI·로봇 기술 다른 사업 확대… 성장동력 확보 포스코 DX가 피지컬 인공지능(AI)과... 포스코 DX는 최근 ‘AX사업센터’와 ‘피지컬AI사업추진센터’를 사장 직속 조직으로 신설했다고 23일 밝혔다. 올해...",
-      "url": "https://www.segye.com/newsView/20261223515977?OutUrl=naver",
-      "date": "Thu, 24 Dec 2026 06:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.the-today.com/news/articleView.html?idxno=95659": {
-      "title": "[시선집중] 포스코 인터 안다만 가스전, 지급보증은 최대 1억9300만달러…...",
-      "summary": "포스코 인터내셔널이 인도네시아 북수마트라 앞바다 안다만 해상 가스광구 3곳을 1억2000만달러에 사들이기로 했다. 다만 실제로 떠안는 금액은 이보다 크다. 매도자인 영국 하버에너지 공시를 보면 포스코 인터내셔...",
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95659",
-      "date": "Thu, 24 Dec 2026 05:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.donga.com/news/Economy/article/all/20261223/135257104/2": {
-      "title": "포스코 DX, 사장 직속 AI 사업 전담조직 신설",
-      "summary": "포스코 DX가 피지컬 인공지능(AI)과 AI 에이전트 사업을 전담하는 조직을 신설했다. 그동안 포스코 그룹 내 제철소 및 사무 현장에 적용해온 AI 기술을 토대로 외부 기업 시장을 본격적으로 공략할 예정이다. 포스코 DX는...",
-      "url": "https://www.donga.com/news/Economy/article/all/20261223/135257104/2",
-      "date": "Thu, 24 Dec 2026 00:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sentv.co.kr/article/view/sentv202612230236": {
-      "title": "GS건설- 포스코 이앤씨, 필리핀서 5719억원 규모 도로공사 공동 수주",
-      "summary": "GS건설과 포스코 이앤씨가 필리핀에서 5719억원 규모의 도로 건설공사를 공동 수주했다. GS건설은 필리핀... GS건설이 주관사로 지분 55%인 약 3146억원을, 포스코 이앤씨가 지분 45%인 약 2573억원을 각각 맡는다. 이번...",
-      "url": "https://www.sentv.co.kr/article/view/sentv202612230236",
-      "date": "Wed, 23 Dec 2026 23:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://daily.hankooki.com/news/articleView.html?idxno=1438647": {
-      "title": "성주군, 소성리 3.5MW 규모 태양광 발전사업 착공",
-      "summary": "이날 협약식에는 소성리 주민 30여명과 성주군, 한국수력원자력 , 한국산업단지공단 관계자 등이 참석했다. 참석자들은 사업의 성공적인 추진을 위한 상호 협력과 안전한 공사 환경 조성을 다짐했다. 소성리 주민들은...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438647",
-      "date": "Thu, 24 Dec 2026 07:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE94VTNOZmpoTkhScXFBX28tY3laYzFwbU1Jai1lWFpsc094NjZNcE14U1VaSjNxY21NYWNCbXZrQjVhcjBHODJoMmJSXzRqd2hmckxQeXRKTHhQeE1YMkR6UUtSajA0dXpXR1E?oc=5": {
-      "title": "청송군, 경북 지역개발사업 추진 실적 평가 우수기관 - 천지일보",
-      "summary": "청송군, 경북 지역개발사업 추진 실적 평가 우수기관 천지일보",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94VTNOZmpoTkhScXFBX28tY3laYzFwbU1Jai1lWFpsc094NjZNcE14U1VaSjNxY21NYWNCbXZrQjVhcjBHODJoMmJSXzRqd2hmckxQeXRKTHhQeE1YMkR6UUtSajA0dXpXR1E?oc=5",
-      "date": "Wed, 23 Dec 2026 14:25:15 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yOUdTY0xNNVFMWTN5OWExTXhjczRhUzVWV24tcFJsZ0hDTUszc0VENHhQVm1XRlZ1UzBUOU8tSXQxUWVWS2QzOXYtTlhnUUtiUmZMdDZfeFh3dzVBbFBnZ3ZFWQ?oc=5": {
-      "title": "구미시, 비메모리반도체 생산기지 도약…최대 5000억원 투자 추진 - 에너지경제신문",
-      "summary": "구미시, 비메모리반도체 생산기지 도약…최대 5000억원 투자 추진 에너지경제신문",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yOUdTY0xNNVFMWTN5OWExTXhjczRhUzVWV24tcFJsZ0hDTUszc0VENHhQVm1XRlZ1UzBUOU8tSXQxUWVWS2QzOXYtTlhnUUtiUmZMdDZfeFh3dzVBbFBnZ3ZFWQ?oc=5",
-      "date": "Wed, 23 Dec 2026 22:56:32 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BRXc5dHhLQmNQN05LZzN0MkF6eHdaSmVWQ0FUaXFLMUxFc1FiNzhXTnlOLWtZaktMYnNSZmFUSjFZM0VPdEFGQ2VmV0dGSDdnRWlHN3hTazlMRVpzbGd0a0tOZ04?oc=5": {
-      "title": "대구시, 2천억 원 첨단전략산업펀드로 지역기업 투자 나선다 - OMATE 시니어",
-      "summary": "대구시, 2천억 원 첨단전략산업펀드로 지역기업 투자 나선다 OMATE 시니어",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BRXc5dHhLQmNQN05LZzN0MkF6eHdaSmVWQ0FUaXFLMUxFc1FiNzhXTnlOLWtZaktMYnNSZmFUSjFZM0VPdEFGQ2VmV0dGSDdnRWlHN3hTazlMRVpzbGd0a0tOZ04?oc=5",
-      "date": "Wed, 23 Dec 2026 20:51:25 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMZVVFT2xkRWt0R3FDVGFPYXMtczQxcjg3U1pWck5FeUYxeEN2Q193UENtYUY3QS04SFhJTTMyRG0tNkRWZm5XN2dISFZ5TjE1dExxV3dRbEJvVEYzTXdSbGdIUWhIdw?oc=5": {
-      "title": "상주시, '통합청사 건립 여부' 시민 의견 수렴 주민투표 추진 - 포커스데일리",
-      "summary": "상주시, '통합청사 건립 여부' 시민 의견 수렴 주민투표 추진 포커스데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMZVVFT2xkRWt0R3FDVGFPYXMtczQxcjg3U1pWck5FeUYxeEN2Q193UENtYUY3QS04SFhJTTMyRG0tNkRWZm5XN2dISFZ5TjE1dExxV3dRbEJvVEYzTXdSbGdIUWhIdw?oc=5",
-      "date": "Wed, 23 Dec 2026 21:23:33 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.m-i.kr/news/articleView.html?idxno=2034867": {
       "title": "경주시, 복합문화도서관 설계 완료…2027년 3월 착공",
       "summary": "매일일보 = 김태호 기자 | 경북 경주시가 황성공원 내 복합문화도서관 건립 설계를 마무리하고 2027년 3월 착공에 나선다. 경주시는 지난 22일 시청 대회의실에서 주낙영 경주시장과 임활 경주시의회 의장, 시의원...",
@@ -3020,16 +2861,10 @@
       "filter_version": 20
     }
   },
-  "brief_sent": {
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560": "2026-12-25T08:08:55.618439+09:00",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=318579": "2026-12-25T08:08:55.618439+09:00"
-  },
-  "brief_titles": {
-    "ead6ee862fae908e1afda894e0fd87072658a6f137ee5a826e7ef1903e48c493": "2026-12-25T08:08:55.618439+09:00",
-    "fe418cfe6d110663ce9e7f8ab44722378e54deea7c89fe0ba738edd9128b9a8f": "2026-12-25T08:08:55.618439+09:00"
-  },
+  "brief_sent": {},
+  "brief_titles": {},
   "brief_pending": {},
-  "brief_date": "2026-12-25",
+  "brief_date": "2026-12-26",
   "sent_articles": [
     {
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NM0tXSzNyNmdmMXVDS2RwSUFlM3NZUkU0U2dnb3ZBcjVwNEpvSUh6dFdzejlfSWY2SkNHTUk4cDZLNUxINnZoRHNMWTZ6TS14aEQxdHVOYmoyM283c3c?oc=5",
@@ -7312,18 +7147,7 @@
       "date": "Fri, 25 Dec 2026 17:13:00 +0900"
     }
   ],
-  "brief_articles": [
-    {
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560",
-      "title": "\"교육교류 넘어 시스템 통째로 수출\"… 경북 교육청, 우즈베키스탄에 'K...",
-      "date": "Fri, 25 Dec 2026 07:40:00 +0900"
-    },
-    {
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318579",
-      "title": "칠곡군, '2026년 경상북도 일자리대상' 추진실적 부문 대상 수상",
-      "date": "Fri, 25 Dec 2026 06:32:00 +0900"
-    }
-  ],
+  "brief_articles": [],
   "gemini_ai": {
     "2026-12-18": 8,
     "2026-12-19": 2,
