@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiWFVLU3RQdnVyZ0pGVlVzYnQzVWNkWW40QkZmWFZlX1VIWmpHWHVFR0xqb0FlTFV6emIwVS1DM2NaY0EzZzJaZHBsZFNVMVdKNnBqenAxemhhdw?oc=5": "2026-12-12T15:09:41.663644+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261212026201014": "2026-12-12T17:08:10.998259+09:00",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbndsbmRfZDc3ZlhGODl4YktIRldrejZIN1NjNGxEbkFYbERETUdEbERJTlVzQm5PcXZ5NHNEcGYxaVRuelV5QkpCcUhWOGhNclRYa25jZw?oc=5": "2026-12-12T18:06:45.825381+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3780114": "2026-12-12T20:09:04.994373+09:00",
@@ -857,7 +856,6 @@
     "https://thetracker.co.kr/View.aspx?No=4374883": "2026-12-26T14:09:33.348622+09:00"
   },
   "titles": {
-    "0cdd9804e68932a8803da45aa8fa02be9248146e42f4787d00609b7a0a38d0dd": "2026-12-12T15:09:41.663644+09:00",
     "858adbb9f918df68fb821522c25793d847a72efc6f9505d2b2ba2a234a6caa2c": "2026-12-12T17:08:10.998259+09:00",
     "b5927afe554a00bd51850f4178a12861d9e8c416b1b00a48b93a1bdc266b1f79": "2026-12-12T18:06:45.825381+09:00",
     "0599b7822fb62c4f3cd3f6b880f742baddfbea8a5fd7cbe6dda0b8df66fc4cbb": "2026-12-12T20:09:04.994373+09:00",
@@ -1724,123 +1722,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.sisacast.kr/news/articleView.html?idxno=103607": {
-      "title": "iM금융그룹 iM뱅크 제 2본점 건립 10주년 맞이 도심 복합 문화 플랫폼으...",
-      "summary": "사진=iM금융그룹 iM금융그룹(회장 황병우)은 건립 10주년을 맞은 대구 북구 칠성동 소재 iM뱅크 제2본점이 도시와 지역사회로 확장한 복합 문화 플랫폼의 사례로 평가받고 있다고 24일 밝혔다. 지난 2016년 조성된 제...",
-      "url": "http://www.sisacast.kr/news/articleView.html?idxno=103607",
-      "date": "Thu, 24 Dec 2026 15:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.eroun.net/news/articleView.html?idxno=100439": {
-      "title": "경북 교육청, 우즈베키스탄에 직업교육 시스템 수출 나선다…중앙 교육...",
-      "summary": "직업교육청과 경북 형 직업교육 모델의 현지 확산과 기술인재 양성을 위한 업무협약( MOU )을 체결했다고 24일 밝혔다. 이 협약은 기존 학생 교류와 교육 프로그램 지원을 넘어 교육과정과 학교 운영, 산업체 연계 인재 양성 등...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=100439",
-      "date": "Thu, 24 Dec 2026 15:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898186": {
-      "title": "한국마사회 노조, 본사 영천 이전 반발 … \"노사 합의 없는 이전 없다\"",
-      "summary": "본사 경북 영천 이전 결정에 반발 했다. 본사와 서울경마공원의 동반 이전을 전제로 정부의 주택공급 정책에... 한국마사회 이사회 에도 기존 이전 관련 결의의 전제가 상실됐음을 공식화하라고 촉구했다. 기존 결의가 본사와...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898186",
-      "date": "Thu, 24 Dec 2026 15:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ceoscoredaily.com/page/view/2026122412575101538": {
-      "title": "에코프로 HN, 삼성전자 넘어 마이크론까지…반도체 환경설비 수주 ‘껑충...",
-      "summary": "에코프로 에이치엔( 에코프로 HN)이 반도체 환경설비 사업에서 잇따라 대형 수주를 확보하고 있다. 삼성전자 중심이던 고객사 포트폴리오를 글로벌 반도체 기업으로 확대하면서 수주잔고가 1년 새 두 배 이상 늘었다....",
-      "url": "https://www.ceoscoredaily.com/page/view/2026122412575101538",
-      "date": "Thu, 24 Dec 2026 15:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.news1.kr/industry/sb-founded/6398091": {
-      "title": "[단독] 로젠· 포스코 DX 전산 구축계약 종료…21억 손배소송은 취하",
-      "summary": "로젠(033290·로젠택배)이 차세대 전산 시스템 구축을 맡겼던 포스코 DX와의 계약을 이달 말 종료한다. 양사는 계약 종료를 앞두고 21억 원대 손해배상 소송까지 벌였으나 이달 중순 합의에 이르러 포스코 DX 측이 소송을...",
-      "url": "https://www.news1.kr/industry/sb-founded/6398091",
-      "date": "Thu, 24 Dec 2026 15:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.1conomynews.co.kr/news/articleView.html?idxno=52329": {
-      "title": "장인화 포스코 회장, 실적 반등에도 현장 우려 여전…연임 명분 흔들",
-      "summary": "인력 부족에 따른 안전 문제 해결과 포항 ·광양 제철소 설비투자를 요구하는 응답도 각각 85.6%, 83.7%에 달했다. 장 회장은 2024년 3월 취임 당시 철강사업 경쟁력 강화와 역동적인 기업문화 조성, 신뢰받는 ESG 경영체제...",
-      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52329",
-      "date": "Thu, 24 Dec 2026 15:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OMzhSZUxsSlBpRC1Ebmtrb3BGallwYWZqczFrZWF0M21XaEhGQVNWNVBkZXBScTZIU0tDbjJyTF9XRzd2SV9NT2ZEa2NxQjAyZks3d1BSTkNQTnRjUTVCRWN4eGhYVXF0?oc=5": {
-      "title": "iM금융그룹 iM뱅크 제 2본점 건립 10주년 맞이 도심 복합 문화 플랫폼으로 재조명 - 시사캐스트",
-      "summary": "iM금융그룹 iM뱅크 제 2본점 건립 10주년 맞이 도심 복합 문화 플랫폼으로 재조명 시사캐스트",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OMzhSZUxsSlBpRC1Ebmtrb3BGallwYWZqczFrZWF0M21XaEhGQVNWNVBkZXBScTZIU0tDbjJyTF9XRzd2SV9NT2ZEa2NxQjAyZks3d1BSTkNQTnRjUTVCRWN4eGhYVXF0?oc=5",
-      "date": "Thu, 24 Dec 2026 06:07:08 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVcGVvcmVtcW1zNk8xT0Z1RzlLMjVUMFNMb2lkNzg5VHdJa3NnWWIzdGs5b1hMdXJNa2NyZXJidUZiRHNMWjNVWG54VGlJbnpYUGFlR2k3cUo3WHJQSXplMGtjVzlsZXc?oc=5": {
-      "title": "경북교육청, 우즈베키스탄에 직업교육 시스템 수출 나선다…중앙 교육당국과 협약 체결 - 이로운넷",
-      "summary": "경북교육청, 우즈베키스탄에 직업교육 시스템 수출 나선다…중앙 교육당국과 협약 체결 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVcGVvcmVtcW1zNk8xT0Z1RzlLMjVUMFNMb2lkNzg5VHdJa3NnWWIzdGs5b1hMdXJNa2NyZXJidUZiRHNMWjNVWG54VGlJbnpYUGFlR2k3cUo3WHJQSXplMGtjVzlsZXc?oc=5",
-      "date": "Thu, 24 Dec 2026 06:17:58 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GQXVEVGJWSWRQSWVGU0hHdEVKektsZnJwWWpjQ29XMm5OUV9xbDdTaGNmeXNtMkNCdWJ3TEI0MkZMejNvMFZXTk1VcmpfTmpQMmJndzhaSmJLQ3JMQVBMbFpqQms2Zw?oc=5": {
-      "title": "영주시, 2026년 경북도 시·군 일자리 창출 추진실적 평가 우수상 수상 - 데일리대구경북뉴스",
-      "summary": "영주시, 2026년 경북도 시·군 일자리 창출 추진실적 평가 우수상 수상 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GQXVEVGJWSWRQSWVGU0hHdEVKektsZnJwWWpjQ29XMm5OUV9xbDdTaGNmeXNtMkNCdWJ3TEI0MkZMejNvMFZXTk1VcmpfTmpQMmJndzhaSmJLQ3JMQVBMbFpqQms2Zw?oc=5",
-      "date": "Thu, 24 Dec 2026 06:54:13 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.yeongnam.com/web/view.php?key=20261224025018861": {
       "title": "건립 10주년 iM뱅크 제2본점, 지역 복합문화공간으로 자리매김",
       "summary": "24일 iM금융그룹에 따르면, 대구 북구 칠성동에 위치한 iM뱅크 제2본점은 지난 2016년 건립 됐다. 대지면적 9천638.9㎡, 연면적 3만7천55.34㎡에 지하 3층·지상 10층 규모다. 과거 제일모직과 대한방직이 지역 섬유산업을...",
