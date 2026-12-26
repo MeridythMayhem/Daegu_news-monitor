@@ -850,7 +850,9 @@
     "https://www.mk.co.kr/article/12242973": "2026-12-25T18:09:39.058167+09:00",
     "https://www.fetv.co.kr/news/articleView.html?idxno=315948": "2026-12-26T09:08:15.474686+09:00",
     "https://thetracker.co.kr/View.aspx?No=4374883": "2026-12-26T14:09:33.348622+09:00",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSEk3RXNLUUktMGtXM1ZCMUdEN09NS051aGJEZ3FXTWt0cXBFTEg3N1ZEREIyTzhRLWFLaU1LcTV1SmZhTXJtZW5VMmF1b24xYUpFUnk1anRpbzlF?oc=5": "2026-12-26T17:09:04.958196+09:00"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSEk3RXNLUUktMGtXM1ZCMUdEN09NS051aGJEZ3FXTWt0cXBFTEg3N1ZEREIyTzhRLWFLaU1LcTV1SmZhTXJtZW5VMmF1b24xYUpFUnk1anRpbzlF?oc=5": "2026-12-26T17:09:04.958196+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5": "2026-12-26T23:11:01.697360+09:00",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5": "2026-12-26T23:11:01.697360+09:00"
   },
   "titles": {
     "ad336ea30f10029d20f8249e07a98052113fca37cdb3ac08b2f5940de4b3c5bd": "2026-12-13T09:08:28.757177+09:00",
@@ -1703,7 +1705,9 @@
     "f33473ef583afc5367d07a19ba57943603e474313bdbf40f8633273a9ba50ac3": "2026-12-25T18:09:39.058167+09:00",
     "524aa914a3884e854c322f1e32d41aa7b30c8477cf89e064d7cee171a096f161": "2026-12-26T09:08:15.474686+09:00",
     "d52216ee28f65a532bb7fcef8f8ae1f38fe357858076bc0dd9ab2be86c90f084": "2026-12-26T14:09:33.348622+09:00",
-    "be5a9468d274b806a6275b1554fe8f24620d7a1bf0cda18d5b542e6b621db030": "2026-12-26T17:09:04.958196+09:00"
+    "be5a9468d274b806a6275b1554fe8f24620d7a1bf0cda18d5b542e6b621db030": "2026-12-26T17:09:04.958196+09:00",
+    "cca71563b02f02f3856ff235dd4265885ced78174efb8c2cb7431a66314b3fb9": "2026-12-26T23:11:01.697360+09:00",
+    "0490e86b28b2152d2d756c7eb5d621a26329364d5fc61f49cc449c265ffdaadd": "2026-12-26T23:11:01.697360+09:00"
   },
   "pending": {},
   "ai": {
@@ -1716,33 +1720,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.yeongnam.com/web/view.php?key=20261224024448957": {
-      "title": "[단독] 나이트클럽 부지 70억·노래방 14억…울릉군, 부동산부터 사들였...",
-      "summary": "24일 영남일보 가 단독 확보한 울릉군의 '2024~2026년 공유재산 취득 현황'에 따르면 최근 3년간... 전체 토지 매입비를 현재 주차면 수로 단순 환산하면 자동차 한 대를 주차하는 데 들어간 땅값만 3억3천218만원에 이른다....",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261224024448957",
-      "date": "Thu, 24 Dec 2026 22:50:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 20
-    },
-    "https://www.kbsm.net/news/view.php?idx=547464": {
-      "title": "한수원, 성주 소성리 주민태양광발전소 착공",
-      "summary": "한국 산업단지 공단, 신한자산운용이 참여한다.올해 3월 소성리협동조합 주민총회에서 사업 추진이 결정됐으며 국방부와 대구 지방환경청, 경북 도, 성주군 등의 협력을 통해 6월 주요 행정절차를 마쳤다.사업 시행을 맡은...",
-      "url": "https://www.kbsm.net/news/view.php?idx=547464",
-      "date": "Thu, 24 Dec 2026 22:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560": {
       "title": "\"교육교류 넘어 시스템 통째로 수출\"… 경북 교육청, 우즈베키스탄에 'K...",
       "summary": "업무협약( MOU )을 체결했다고 24일 밝혔다. 이번 협약은 경북 교육청이 역점 추진해 온 'K-직업교육 확산 사업'을 우즈베키스탄 중앙 교육당국과의 공식 협력체계로 격상시키고, 경북 형 직업교육 모델의 해외 진출을...",
@@ -1896,6 +1873,32 @@
       ],
       "basis": "관심기업: iM뱅크",
       "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5": {
+      "title": "\"부지 조성부터 로봇 실증·인증까지\"…대구테크노폴리스, 미래 첨단산업 거점으로 도약 - 아시아뉴스통신",
+      "summary": "\"부지 조성부터 로봇 실증·인증까지\"…대구테크노폴리스, 미래 첨단산업 거점으로 도약 아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5",
+      "date": "Sat, 26 Dec 2026 13:16:54 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5": {
+      "title": "“한국은행이 대구와 어울립니까?”…대한민국 최고 지성 자처한 한은 노조위원장의 민낯 - 경북매일",
+      "summary": "“한국은행이 대구와 어울립니까?”…대한민국 최고 지성 자처한 한은 노조위원장의 민낯 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5",
+      "date": "Sat, 26 Dec 2026 13:28:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
     }
@@ -6159,6 +6162,16 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSEk3RXNLUUktMGtXM1ZCMUdEN09NS051aGJEZ3FXTWt0cXBFTEg3N1ZEREIyTzhRLWFLaU1LcTV1SmZhTXJtZW5VMmF1b24xYUpFUnk1anRpbzlF?oc=5",
       "title": "iM금융그룹, iM뱅크 제2본점 '건립 10주년'…복합 문화 플랫폼 조명 - 아시아뉴스통신",
       "date": "Sat, 26 Dec 2026 07:21:08 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5",
+      "title": "“한국은행이 대구와 어울립니까?”…대한민국 최고 지성 자처한 한은 노조위원장의 민낯 - 경북매일",
+      "date": "Sat, 26 Dec 2026 13:28:00 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5",
+      "title": "\"부지 조성부터 로봇 실증·인증까지\"…대구테크노폴리스, 미래 첨단산업 거점으로 도약 - 아시아뉴스통신",
+      "date": "Sat, 26 Dec 2026 13:16:54 GMT"
     }
   ],
   "brief_articles": [],
