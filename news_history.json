@@ -855,7 +855,8 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZ2dMMGFpcDEtU2NUMW1Kelh3dnNBdndSeWNMS295MXgyRzVXajBwV0VmMW5zNkJfbS1xcXRpaXNWZTdFV0pQZlhxQVMxWFEySFFGTF9WdU5IUQ?oc=5": "2026-12-25T16:09:20.495957+09:00",
     "https://www.kbmaeil.com/article/20261225500101": "2026-12-25T16:09:20.495957+09:00",
     "http://www.stoo.com/article.php?aid=110545825437": "2026-12-25T17:08:51.017781+09:00",
-    "https://www.mk.co.kr/article/12242973": "2026-12-25T18:09:39.058167+09:00"
+    "https://www.mk.co.kr/article/12242973": "2026-12-25T18:09:39.058167+09:00",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315948": "2026-12-26T09:08:15.474686+09:00"
   },
   "titles": {
     "9e969c867ef279c45153cb22089aa88af6bc6a62542ed20292a190a6752a4441": "2026-12-12T12:10:33.771616+09:00",
@@ -1713,7 +1714,8 @@
     "b1937fe6439dbf692e4c7faf02e60216b4c2be361cc76b9dd4835bc75db71cb3": "2026-12-25T16:09:20.495957+09:00",
     "657278eac9f16084cf0e43f88f52fa8023068b544f79994da49cf864b6af3ec8": "2026-12-25T16:09:20.495957+09:00",
     "7b539f24dfd7e42c21e754ba3757f9de1609f2a4a318106928ac10d7d0e14f02": "2026-12-25T17:08:51.017781+09:00",
-    "f33473ef583afc5367d07a19ba57943603e474313bdbf40f8633273a9ba50ac3": "2026-12-25T18:09:39.058167+09:00"
+    "f33473ef583afc5367d07a19ba57943603e474313bdbf40f8633273a9ba50ac3": "2026-12-25T18:09:39.058167+09:00",
+    "524aa914a3884e854c322f1e32d41aa7b30c8477cf89e064d7cee171a096f161": "2026-12-26T09:08:15.474686+09:00"
   },
   "pending": {},
   "ai": {
@@ -1726,58 +1728,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2034867": {
-      "title": "경주시, 복합문화도서관 설계 완료…2027년 3월 착공",
-      "summary": "매일일보 = 김태호 기자 | 경북 경주시가 황성공원 내 복합문화도서관 건립 설계를 마무리하고 2027년 3월 착공에 나선다. 경주시는 지난 22일 시청 대회의실에서 주낙영 경주시장과 임활 경주시의회 의장, 시의원...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2034867",
-      "date": "Thu, 24 Dec 2026 08:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbmaeil.com/article/20261223500244": {
-      "title": "대구 산업재해 사고 사망 자 62.5% 줄었다",
-      "summary": "대구 지역 산업재해 사고 사망 자가 지난해보다 60% 이상 감소한 가운데 대구 시가 정부로부터 산업재해 예방... 추경호 대구 시장은 “이번 수상은 산업현장의 안전을 위해 함께 노력해 주신 노동자 와 기업, 관계기관 모두가...",
-      "url": "https://www.kbmaeil.com/article/20261223500244",
-      "date": "Thu, 24 Dec 2026 08:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6397335": {
-      "title": "'회생 신청' 대동 , 매출 절반인 북미 거래처 이탈 막기 안간힘",
-      "summary": "기업회생 절차 개시를 신청한 국내 최대 농기계 제조업체 대동 이 전체 매출의 절반 이상을 차지하는 북미 시장의 거래처 이탈을 막기 위해 나섰다. 24일 조선비즈에 따르면 대동 북미법인은 최근 현지 농기계...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6397335",
-      "date": "Thu, 24 Dec 2026 08:15:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2664903": {
-      "title": "IBK투자증권 \" 포스코 인터내셔널, 인니 가스전 투자 긍정적…잔여 물량 ...",
-      "summary": "이투데이=심영주 기자 | IBK투자증권은 24일 포스코 인터내셔널에 대해 인도네시아 해상 가스전 투자를 통해... 포스코 인터내셔널은 하버에너지와 인도네시아 안다만 해상 광구 3곳의 참여지분을 보유한 사업회사 지분...",
-      "url": "https://www.etoday.co.kr/news/view/2664903",
-      "date": "Thu, 24 Dec 2026 08:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.kfenews.co.kr/news/articleView.html?idxno=670634": {
       "title": "iM뱅크 제2본점 ' 건립 10주년'…지역 복합문화 플랫폼으로",
       "summary": "24일 iM금융그룹에 따르면 2016년 대구 북구 칠성동에 건립 된 iM뱅크 제2본점은 대지면적 9638.9㎡, 연면적 3만7055.34㎡, 지하 3층~지상 10층 규모로 조성됐다. 과거 제일모직과 대한방직이 지역 산업을 이끌었던 부지에...",
@@ -2857,6 +2807,19 @@
       ],
       "basis": "관심기업: 대동",
       "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315948": {
+      "title": "iM뱅크 제2본점 건립 10주년, 지역사회 복합 문화공간으로 자리매김",
+      "summary": "iM금융그룹의 지주·은행 업무공간과 지역 문화시설을 결합한 iM뱅크 제2본점이 건립 10주년을 맞았다. 금융회사 사옥의 기능을 넘어 지역주민을 위한 문화·교육시설과 스타트업 육성 공간으로 활용되고 있다. 대구 ...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315948",
+      "date": "Sat, 26 Dec 2026 09:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
     }
@@ -7145,11 +7108,15 @@
       "url": "https://www.mk.co.kr/article/12242973",
       "title": "'농슬라' 대동 의 재무위기 … KT식 AI드라이브 탓?",
       "date": "Fri, 25 Dec 2026 17:13:00 +0900"
+    },
+    {
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315948",
+      "title": "iM뱅크 제2본점 건립 10주년, 지역사회 복합 문화공간으로 자리매김",
+      "date": "Sat, 26 Dec 2026 09:00:00 +0900"
     }
   ],
   "brief_articles": [],
   "gemini_ai": {
-    "2026-12-18": 8,
     "2026-12-19": 2,
     "2026-12-20": 4,
     "2026-12-21": 9,
