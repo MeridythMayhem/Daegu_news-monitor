@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NM0tXSzNyNmdmMXVDS2RwSUFlM3NZUkU0U2dnb3ZBcjVwNEpvSUh6dFdzejlfSWY2SkNHTUk4cDZLNUxINnZoRHNMWTZ6TS14aEQxdHVOYmoyM283c3c?oc=5": "2026-12-12T12:10:33.771616+09:00",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2c1Njc1YWZKUndNcmNteFhIc3hZckt0VUFaX1RvUXNvc0hxZHIwSVpqZ0JUcmh0RTNGOEs1V25GZUY5Qkt1azdSX2c4YjJPeVhhLV94ZHFXbDdJX0NEc254ZjJFbFVBXzAzSE44cDZoS0dWdXBaYl9WVmRXRnk0QjhZeWNScVFjLWE4MnRzR3pNUQ?oc=5": "2026-12-12T12:10:33.771616+09:00",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE05V0VUcnNJT0ZIeXU1WWdVUF9nYnpWQXEwc0NUYUJMeFpHdUV3QU5NMXY4TmdmVmQ0WGd3bUJXQzlXNWJrYUI1LTlpMlY3ZXg1YkxVeE1JbnZja252QUZLMUt5RVIzb3BmeEJz?oc=5": "2026-12-12T14:09:06.524811+09:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiWFVLU3RQdnVyZ0pGVlVzYnQzVWNkWW40QkZmWFZlX1VIWmpHWHVFR0xqb0FlTFV6emIwVS1DM2NaY0EzZzJaZHBsZFNVMVdKNnBqenAxemhhdw?oc=5": "2026-12-12T15:09:41.663644+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261212026201014": "2026-12-12T17:08:10.998259+09:00",
@@ -859,8 +857,6 @@
     "https://www.fetv.co.kr/news/articleView.html?idxno=315948": "2026-12-26T09:08:15.474686+09:00"
   },
   "titles": {
-    "9e969c867ef279c45153cb22089aa88af6bc6a62542ed20292a190a6752a4441": "2026-12-12T12:10:33.771616+09:00",
-    "4e6bd478c271370dea921ab1072cfce50933b9cf3fe7ea6de84655d11e6ecbfa": "2026-12-12T12:10:33.771616+09:00",
     "bc251f85e4cf71ffcd2cc2d5b639a86cc752064d2450d9dd251ab1efe9fdd3db": "2026-12-12T14:09:06.524811+09:00",
     "0cdd9804e68932a8803da45aa8fa02be9248146e42f4787d00609b7a0a38d0dd": "2026-12-12T15:09:41.663644+09:00",
     "858adbb9f918df68fb821522c25793d847a72efc6f9505d2b2ba2a234a6caa2c": "2026-12-12T17:08:10.998259+09:00",
@@ -1728,33 +1724,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2035105": {
-      "title": "경북 교육청, 우즈베키스탄에 교육 시스템 수출",
-      "summary": "경북 교육청은 지난 23일 우즈베키스탄 타슈켄트에서 임종식 교육감이 참석한 가운데 우즈베키스탄 직업교육청과 경북 형 직업교육 모델의 현지 확산을 위한 업무협약( MOU )을 체결했다. 기존 베트남·태국·말레이시아와의...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035105",
-      "date": "Thu, 24 Dec 2026 12:48:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 20
-    },
-    "https://www.metroseoul.co.kr/article/20261223501235": {
-      "title": "경주시, 복합문화도서관 설계 완료…787억 원 투입해 내년 3월 착공",
-      "summary": "이번 사업은 한국수력원자력 의 자율형 사립고 설립 대안사업으로 추진돼 왔다. 보고회에는 주낙영 경주시장과 임활 경주시의회 의장, 시의원, 한수원 관계자 등 50여 명이 참석했다. 주낙영 경주시장은 \"경주의...",
-      "url": "https://www.metroseoul.co.kr/article/20261223501235",
-      "date": "Thu, 24 Dec 2026 12:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "http://www.newstown.co.kr/news/articleView.html?idxno=726682": {
       "title": "영주시, 풍기인삼 베트남 수출 연간 100만 달러 목표",
       "summary": "사진=영주시청 제공 경북 영주시가 풍기인삼의 베트남 수출액을 연간 100만 달러 이상으로 늘리기 위해 지난 23일 베트남 하노이에서 풍기인삼농협, 현지 유통기업 코자마트(Koja Mart)와 업무협약( MOU )을 체결했다. 이번...",
