@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE05V0VUcnNJT0ZIeXU1WWdVUF9nYnpWQXEwc0NUYUJMeFpHdUV3QU5NMXY4TmdmVmQ0WGd3bUJXQzlXNWJrYUI1LTlpMlY3ZXg1YkxVeE1JbnZja252QUZLMUt5RVIzb3BmeEJz?oc=5": "2026-12-12T14:09:06.524811+09:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiWFVLU3RQdnVyZ0pGVlVzYnQzVWNkWW40QkZmWFZlX1VIWmpHWHVFR0xqb0FlTFV6emIwVS1DM2NaY0EzZzJaZHBsZFNVMVdKNnBqenAxemhhdw?oc=5": "2026-12-12T15:09:41.663644+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261212026201014": "2026-12-12T17:08:10.998259+09:00",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbndsbmRfZDc3ZlhGODl4YktIRldrejZIN1NjNGxEbkFYbERETUdEbERJTlVzQm5PcXZ5NHNEcGYxaVRuelV5QkpCcUhWOGhNclRYa25jZw?oc=5": "2026-12-12T18:06:45.825381+09:00",
@@ -858,7 +857,6 @@
     "https://thetracker.co.kr/View.aspx?No=4374883": "2026-12-26T14:09:33.348622+09:00"
   },
   "titles": {
-    "bc251f85e4cf71ffcd2cc2d5b639a86cc752064d2450d9dd251ab1efe9fdd3db": "2026-12-12T14:09:06.524811+09:00",
     "0cdd9804e68932a8803da45aa8fa02be9248146e42f4787d00609b7a0a38d0dd": "2026-12-12T15:09:41.663644+09:00",
     "858adbb9f918df68fb821522c25793d847a72efc6f9505d2b2ba2a234a6caa2c": "2026-12-12T17:08:10.998259+09:00",
     "b5927afe554a00bd51850f4178a12861d9e8c416b1b00a48b93a1bdc266b1f79": "2026-12-12T18:06:45.825381+09:00",
@@ -1726,84 +1724,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898095": {
-      "title": "경북 교육청, 우즈베키스탄과 협약…K-직업교육 시스템 수출",
-      "summary": "| 안동=한스경제 이유근 기자 | 경북 교육청(교육감 임종식)이 23일 우즈베키스탄 타슈켄트에서 우즈베키스탄 직업교육청과 업무협약( MOU )을 체결했다. 양 기관은 경북 형 직업교육 모델을 현지에 확산하고 기술인재를...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898095",
-      "date": "Thu, 24 Dec 2026 14:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026122410293945452": {
-      "title": "영주시 종합장사시설 장수면 화기리로…2032년 준공 목표",
-      "summary": "경북 영주시가 오랜 숙원사업으로 추진하던 종합장사시설 건립 사업 최종후보지가 선정돼 사업 추진에 탄력을 받게 됐다. 영주시는 지난 23일 시청 제1회의실에서 종합장사시설 건립 추진위원회를 열고 장수면 화기리...",
-      "url": "https://www.imaeil.com/page/view/2026122410293945452",
-      "date": "Thu, 24 Dec 2026 14:03:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.segye.com/newsView/20261224508910?OutUrl=naver": {
-      "title": "대구 테크노폴리스 ‘국가로봇테스트필드’ 건축 인허가 돌입…내년 4월...",
-      "summary": "24일 대구 경북 경제자유구역청(대경경자청)에 따르면 한국로봇산업진흥원은 최근 달성군 대구 테크노폴리스 내 연면적 1만6960㎡, 지하 1층~지상 3층, 5개 동 규모의 국가로봇테스트필드 건축허가를 신청했다. 정해용...",
-      "url": "https://www.segye.com/newsView/20261224508910?OutUrl=naver",
-      "date": "Thu, 24 Dec 2026 14:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=569405": {
-      "title": "칠곡군, 경북 일자리대상 추진실적 부문 '대상'···목표 122.2% 달성",
-      "summary": "칠곡군이 올해 경북 도 일자리 창출 평가에서 가장 높은 목표 달성률을 기록하며 대상을 차지했다.... 경산시는 2천254억원 규모의 기업 투자협약 을 체결하고 골목형 상점가 8곳을 추가 지정해 일자리 기반과 소상공인...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569405",
-      "date": "Thu, 24 Dec 2026 14:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898125": {
-      "title": "대동 기어, 주가 급락에 CB 전환가 하향…잠재 물량 16만주 늘어",
-      "summary": "| 서울=한스경제 곽호준 기자 | 대동 기어가 주가 하락으로 100억원 규모의 전환사채(CB) 전환가액을 15%가량 낮췄다. 대동 기어는 제6회차 비상장 전환사채의 전환가액을 기존 1만797원에서 9178원으로 조정했다고...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898125",
-      "date": "Thu, 24 Dec 2026 14:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.job-post.co.kr/news/articleView.html?idxno=247786": {
-      "title": "에코프로 비엠 약보합…3분기 ESS용 소재 매출 전분기보다 173% 늘어",
-      "summary": "24일 오후 2시43분 기준 코스닥 시장에서 에코프로 비엠은 전 거래일 대비 400원(0.42%) 내린 9만5100원에 거래됐다. 에코프로 비엠은 지난달 5일 3분기 연결 매출 5579억원, 영업이익 120억원을 발표했다. 영업 흑자는...",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247786",
-      "date": "Thu, 24 Dec 2026 14:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "http://www.sisacast.kr/news/articleView.html?idxno=103607": {
       "title": "iM금융그룹 iM뱅크 제 2본점 건립 10주년 맞이 도심 복합 문화 플랫폼으...",
       "summary": "사진=iM금융그룹 iM금융그룹(회장 황병우)은 건립 10주년을 맞은 대구 북구 칠성동 소재 iM뱅크 제2본점이 도시와 지역사회로 확장한 복합 문화 플랫폼의 사례로 평가받고 있다고 24일 밝혔다. 지난 2016년 조성된 제...",
@@ -2358,11 +2278,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-26",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiWFVLU3RQdnVyZ0pGVlVzYnQzVWNkWW40QkZmWFZlX1VIWmpHWHVFR0xqb0FlTFV6emIwVS1DM2NaY0EzZzJaZHBsZFNVMVdKNnBqenAxemhhdw?oc=5",
-      "title": "대구 달서구의회, 달서생태관 건립 중단에 국비 27억5000만원 반납…재검토 요구 - 경북매일",
-      "date": "Sat, 12 Dec 2026 05:38:00 GMT"
-    },
     {
       "url": "https://www.yeongnam.com/web/view.php?key=20261212026201014",
       "title": "[주말 인터뷰] 경산 차(茶) 제조업체 김익중 대본 대표 “베트남 수출,...",
