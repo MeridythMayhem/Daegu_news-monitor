@@ -854,7 +854,8 @@
     "https://www.kbmaeil.com/article/20261225500101": "2026-12-25T16:09:20.495957+09:00",
     "http://www.stoo.com/article.php?aid=110545825437": "2026-12-25T17:08:51.017781+09:00",
     "https://www.mk.co.kr/article/12242973": "2026-12-25T18:09:39.058167+09:00",
-    "https://www.fetv.co.kr/news/articleView.html?idxno=315948": "2026-12-26T09:08:15.474686+09:00"
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315948": "2026-12-26T09:08:15.474686+09:00",
+    "https://thetracker.co.kr/View.aspx?No=4374883": "2026-12-26T14:09:33.348622+09:00"
   },
   "titles": {
     "bc251f85e4cf71ffcd2cc2d5b639a86cc752064d2450d9dd251ab1efe9fdd3db": "2026-12-12T14:09:06.524811+09:00",
@@ -1711,7 +1712,8 @@
     "657278eac9f16084cf0e43f88f52fa8023068b544f79994da49cf864b6af3ec8": "2026-12-25T16:09:20.495957+09:00",
     "7b539f24dfd7e42c21e754ba3757f9de1609f2a4a318106928ac10d7d0e14f02": "2026-12-25T17:08:51.017781+09:00",
     "f33473ef583afc5367d07a19ba57943603e474313bdbf40f8633273a9ba50ac3": "2026-12-25T18:09:39.058167+09:00",
-    "524aa914a3884e854c322f1e32d41aa7b30c8477cf89e064d7cee171a096f161": "2026-12-26T09:08:15.474686+09:00"
+    "524aa914a3884e854c322f1e32d41aa7b30c8477cf89e064d7cee171a096f161": "2026-12-26T09:08:15.474686+09:00",
+    "d52216ee28f65a532bb7fcef8f8ae1f38fe357858076bc0dd9ab2be86c90f084": "2026-12-26T14:09:33.348622+09:00"
   },
   "pending": {},
   "ai": {
@@ -1724,45 +1726,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.newstown.co.kr/news/articleView.html?idxno=726682": {
-      "title": "영주시, 풍기인삼 베트남 수출 연간 100만 달러 목표",
-      "summary": "사진=영주시청 제공 경북 영주시가 풍기인삼의 베트남 수출액을 연간 100만 달러 이상으로 늘리기 위해 지난 23일 베트남 하노이에서 풍기인삼농협, 현지 유통기업 코자마트(Koja Mart)와 업무협약( MOU )을 체결했다. 이번...",
-      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726682",
-      "date": "Thu, 24 Dec 2026 13:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261224_0003923000": {
-      "title": "대동 기어, CB 전환가액 1만797원→9178원 하향 조정",
-      "summary": "대동 기어는 시가 하락에 따라 제6회차 전환사채(CB)의 전환가액이 기존 1만797원에서 9178원으로 하향 조정된다고 24일 공시했다. 이에 따라 전환가능 주식수는 기존 92만6183주에서 108만9561주로 증가했다.",
-      "url": "https://www.newsis.com/view/NISX20261224_0003923000",
-      "date": "Thu, 24 Dec 2026 13:53:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS3VtMkwtYVZEZEtXbFRBclg5V0xIa0F6T1RCZTBaWWlOV2w5ZXlFUk5NZElzbi1YeXYxUExFN1JxZXpmSnE2aDdUVTBBUEpEVDBwdUF0S2Z3SjZFNUlFY2JpQUhZQQ?oc=5": {
-      "title": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! - 데일리대구경북뉴스",
-      "summary": "경북교육청, 교육교류를 넘어 직업교육 시스템까지 수출한다! 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vS3VtMkwtYVZEZEtXbFRBclg5V0xIa0F6T1RCZTBaWWlOV2w5ZXlFUk5NZElzbi1YeXYxUExFN1JxZXpmSnE2aDdUVTBBUEpEVDBwdUF0S2Z3SjZFNUlFY2JpQUhZQQ?oc=5",
-      "date": "Thu, 24 Dec 2026 04:10:20 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=898095": {
       "title": "경북 교육청, 우즈베키스탄과 협약…K-직업교육 시스템 수출",
       "summary": "| 안동=한스경제 이유근 기자 | 경북 교육청(교육감 임종식)이 23일 우즈베키스탄 타슈켄트에서 우즈베키스탄 직업교육청과 업무협약( MOU )을 체결했다. 양 기관은 경북 형 직업교육 모델을 현지에 확산하고 기술인재를...",
@@ -2375,6 +2338,19 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://thetracker.co.kr/View.aspx?No=4374883": {
+      "title": "[단독] 에코프로 비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔...",
+      "summary": "더트래커 장진 기­자 jjin@thetracker.co.kr 더트래커 = 장진 기자 에코프로 비엠이 헝가리 데브레첸 공장에서 벌금과 생산 중단 처분을 받은 사실을 국내 공시와 유상증자 투자설명서에 기재하지 않은 것으로 확인됐다....",
+      "url": "https://thetracker.co.kr/View.aspx?No=4374883",
+      "date": "Sat, 26 Dec 2026 13:31:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {},
@@ -2382,11 +2358,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-26",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05V0VUcnNJT0ZIeXU1WWdVUF9nYnpWQXEwc0NUYUJMeFpHdUV3QU5NMXY4TmdmVmQ0WGd3bUJXQzlXNWJrYUI1LTlpMlY3ZXg1YkxVeE1JbnZja252QUZLMUt5RVIzb3BmeEJz?oc=5",
-      "title": "경산 진량119안전센터 준공…47억 투입해 소방관 28명 배치 - 한국사회복지저널",
-      "date": "Sat, 12 Dec 2026 04:26:24 GMT"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiWFVLU3RQdnVyZ0pGVlVzYnQzVWNkWW40QkZmWFZlX1VIWmpHWHVFR0xqb0FlTFV6emIwVS1DM2NaY0EzZzJaZHBsZFNVMVdKNnBqenAxemhhdw?oc=5",
       "title": "대구 달서구의회, 달서생태관 건립 중단에 국비 27억5000만원 반납…재검토 요구 - 경북매일",
@@ -6656,6 +6627,11 @@
       "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315948",
       "title": "iM뱅크 제2본점 건립 10주년, 지역사회 복합 문화공간으로 자리매김",
       "date": "Sat, 26 Dec 2026 09:00:00 +0900"
+    },
+    {
+      "url": "https://thetracker.co.kr/View.aspx?No=4374883",
+      "title": "[단독] 에코프로 비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔...",
+      "date": "Sat, 26 Dec 2026 13:31:00 +0900"
     }
   ],
   "brief_articles": [],
