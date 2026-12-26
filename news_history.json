@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.yeongnam.com/web/view.php?key=20261212026201014": "2026-12-12T17:08:10.998259+09:00",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbndsbmRfZDc3ZlhGODl4YktIRldrejZIN1NjNGxEbkFYbERETUdEbERJTlVzQm5PcXZ5NHNEcGYxaVRuelV5QkpCcUhWOGhNclRYa25jZw?oc=5": "2026-12-12T18:06:45.825381+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3780114": "2026-12-12T20:09:04.994373+09:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zQ1hpd3FlcEo0dFd1bUljakNYWlJYbjZva1FsWnY0YVN5UHNFOHZuSjlfXzBHMjhUM0R2NjhMZE5RQ2hTWGY5RFZIMmIxQUdFUUJwMUlLczg1Q19PTmJ1QWttRnFwZjFBTHJNR1VPUQ?oc=5": "2026-12-12T21:09:21.252690+09:00",
@@ -857,7 +856,6 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSEk3RXNLUUktMGtXM1ZCMUdEN09NS051aGJEZ3FXTWt0cXBFTEg3N1ZEREIyTzhRLWFLaU1LcTV1SmZhTXJtZW5VMmF1b24xYUpFUnk1anRpbzlF?oc=5": "2026-12-26T17:09:04.958196+09:00"
   },
   "titles": {
-    "858adbb9f918df68fb821522c25793d847a72efc6f9505d2b2ba2a234a6caa2c": "2026-12-12T17:08:10.998259+09:00",
     "b5927afe554a00bd51850f4178a12861d9e8c416b1b00a48b93a1bdc266b1f79": "2026-12-12T18:06:45.825381+09:00",
     "0599b7822fb62c4f3cd3f6b880f742baddfbea8a5fd7cbe6dda0b8df66fc4cbb": "2026-12-12T20:09:04.994373+09:00",
     "7275325752116c9368ccbff7bdcc80d9ac5e70a62d3c160c6e1a10e8b8d4d218": "2026-12-12T21:09:21.252690+09:00",
@@ -1724,71 +1722,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.finomy.com/news/articleView.html?idxno=271074": {
-      "title": "iM뱅크 제2본점 건립 10주년, 지역 복합문화공간으로 자리매김",
-      "summary": "iM금융그룹은 대구 북구 칠성동에 위치한 iM뱅크 제2본점이 건립 10주년을 맞았다고 24일 밝혔다. 지난 2016년 준공된 제2본점은 대지면적 9638.9㎡, 연면적 3만7055.34㎡에 지하 3층·지상 10층 규모로 조성됐다. 과거...",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=271074",
-      "date": "Thu, 24 Dec 2026 17:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026122417042937589": {
-      "title": "' 건립 10주년' iM뱅크 제2본점 \"금융+문화 복합 플랫폼으로\"",
-      "summary": "iM금융그룹은 24일 \" 대구 북구 칠성동에 있는 iM뱅크 제2본점이 올해로 건립 10주년을 맞았다\"고 밝혔다. iM뱅크 제2본점은 지하 3층~지상 10층, 연면적 3만7천55.34㎡ 규모로 지난 2016년 조성됐다. iM뱅크 제2본점은 은행...",
-      "url": "https://www.imaeil.com/page/view/2026122417042937589",
-      "date": "Thu, 24 Dec 2026 17:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.topstarnews.net/news/articleView.html?idxno=16308764": {
-      "title": "서한, 매출 28.49% 규모 대구 대명동 주상복합 신축공사 수주",
-      "summary": "서한(011370)이 대규모 주상복합건물 신축공사를 수주 했다. 2026년 12월 24일 한국거래소 공시에 따르면 서한은 어반에셋제삼차 주식회사와 대구 대명동 1226-6번지 일원 주상복합 신축공사에 대한 단일판매...",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16308764",
-      "date": "Thu, 24 Dec 2026 17:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3792671": {
-      "title": "포스코 기술투자 임직원 기부로 아동·청소년 11명 지원",
-      "summary": "포스코 기술투자 아동복지시설 아동·청소년 희망드림 장학금 전달식. [사진제공=대한적십자사 서울지사] 대한적십자사 서울특별시지사(회장 권영규)는 포스코 기술투자(사장 김근환)와 함께 아동복지시설 아동·청소년을...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792671",
-      "date": "Thu, 24 Dec 2026 18:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxZG5vYkpVbC1rci1LamxCbXFNaTZoQXNYUmJzTWYwbzlsZGVZS3pkZ1hIRTA0cU9DNjZlTUJ2OXhMYXNzbG9aR3R3RUxfcDRHX3hLa0NpVUNib1V5YVFNaFdB?oc=5": {
-      "title": "`건립 10주년` iM뱅크 제2본점 `금융+문화 복합 플랫폼으로` - 매일신문",
-      "summary": "`건립 10주년` iM뱅크 제2본점 `금융+문화 복합 플랫폼으로` 매일신문",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxZG5vYkpVbC1rci1LamxCbXFNaTZoQXNYUmJzTWYwbzlsZGVZS3pkZ1hIRTA0cU9DNjZlTUJ2OXhMYXNzbG9aR3R3RUxfcDRHX3hLa0NpVUNib1V5YVFNaFdB?oc=5",
-      "date": "Thu, 24 Dec 2026 08:04:45 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.yeongnam.com/web/view.php?key=20261224029126579": {
       "title": "[ 경북 기획] 청도자연드림파크 410억 투입…아이쿱 2천500억 투자 약속 지...",
       "summary": "2024년 4월에는 경북 도 산업단지 지정계획에 청도자연드림파크가 반영됐다.군은 토지 보상비를 편성한 지 한... 영남 일보 가 자연드림의 감사보고서를 확인한 결과, 이 회사는 2024년 아이쿱생협으로부터 120억원 규모의...",
@@ -2057,11 +1990,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-26",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbndsbmRfZDc3ZlhGODl4YktIRldrejZIN1NjNGxEbkFYbERETUdEbERJTlVzQm5PcXZ5NHNEcGYxaVRuelV5QkpCcUhWOGhNclRYa25jZw?oc=5",
-      "title": "iM Bank signs MOU with North Gyeongsang Province to build G-token payment infrastructure - 헤럴드경제",
-      "date": "Sat, 12 Dec 2026 08:03:02 GMT"
-    },
     {
       "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780114",
       "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…두 광산 15%씩 간접 보유",
