@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbndsbmRfZDc3ZlhGODl4YktIRldrejZIN1NjNGxEbkFYbERETUdEbERJTlVzQm5PcXZ5NHNEcGYxaVRuelV5QkpCcUhWOGhNclRYa25jZw?oc=5": "2026-12-12T18:06:45.825381+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3780114": "2026-12-12T20:09:04.994373+09:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zQ1hpd3FlcEo0dFd1bUljakNYWlJYbjZva1FsWnY0YVN5UHNFOHZuSjlfXzBHMjhUM0R2NjhMZE5RQ2hTWGY5RFZIMmIxQUdFUUJwMUlLczg1Q19PTmJ1QWttRnFwZjFBTHJNR1VPUQ?oc=5": "2026-12-12T21:09:21.252690+09:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BRE5ZM0x4Yy12NW5xQU9qczNmNUFnWkh6QWVJVUVlOEFXdHlWRlpIakt1aDMwc2dkc3J2QUwwYk5PVTZuM3FkR2NKRUgxbC1GV0RN?oc=5": "2026-12-13T09:08:28.757177+09:00",
@@ -856,7 +855,6 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSEk3RXNLUUktMGtXM1ZCMUdEN09NS051aGJEZ3FXTWt0cXBFTEg3N1ZEREIyTzhRLWFLaU1LcTV1SmZhTXJtZW5VMmF1b24xYUpFUnk1anRpbzlF?oc=5": "2026-12-26T17:09:04.958196+09:00"
   },
   "titles": {
-    "b5927afe554a00bd51850f4178a12861d9e8c416b1b00a48b93a1bdc266b1f79": "2026-12-12T18:06:45.825381+09:00",
     "0599b7822fb62c4f3cd3f6b880f742baddfbea8a5fd7cbe6dda0b8df66fc4cbb": "2026-12-12T20:09:04.994373+09:00",
     "7275325752116c9368ccbff7bdcc80d9ac5e70a62d3c160c6e1a10e8b8d4d218": "2026-12-12T21:09:21.252690+09:00",
     "ad336ea30f10029d20f8249e07a98052113fca37cdb3ac08b2f5940de4b3c5bd": "2026-12-13T09:08:28.757177+09:00",
@@ -1722,33 +1720,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.yeongnam.com/web/view.php?key=20261224029126579": {
-      "title": "[ 경북 기획] 청도자연드림파크 410억 투입…아이쿱 2천500억 투자 약속 지...",
-      "summary": "2024년 4월에는 경북 도 산업단지 지정계획에 청도자연드림파크가 반영됐다.군은 토지 보상비를 편성한 지 한... 영남 일보 가 자연드림의 감사보고서를 확인한 결과, 이 회사는 2024년 아이쿱생협으로부터 120억원 규모의...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261224029126579",
-      "date": "Thu, 24 Dec 2026 18:52:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ibabynews.com/news/articleView.html?idxno=158923": {
-      "title": "포스코 기술투자·서울적십자, 아동·청소년 11명에 장학금 480만 원",
-      "summary": "회장)는 포스코 기술투자(김근환 사장)와 함께 서울지역 아동복지시설에 거주하는 아동·청소년 11명에게 총 480만 원 규모의 '희망드림 장학금'을 전달했다고 24일 밝혔다. 이번 장학금은 포스코 기술투자 임직원들이 매월...",
-      "url": "https://www.ibabynews.com/news/articleView.html?idxno=158923",
-      "date": "Thu, 24 Dec 2026 18:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.idaegu.co.kr/news/articleView.html?idxno=569512": {
       "title": "' 건립 10주년' iM뱅크 제2본점, 시민 일상에 스며들다",
       "summary": "지난 2016년 대구 북구 칠성동에 건립 된 iM뱅크 제2본점은 대지면적 9천638.9㎡, 연면적 3만7천55.34㎡, 지하 3층·지상 10층, 높이 약 55.94m 규모다. 과거 제일모직과 대한방직이 지역 산업을 이끌었던 부지의 역사 위에...",
