@@ -1711,7 +1711,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-19": 2,
     "2026-12-20": 5,
     "2026-12-21": 14,
     "2026-12-22": 17,
@@ -1720,32 +1719,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560": {
-      "title": "\"교육교류 넘어 시스템 통째로 수출\"… 경북 교육청, 우즈베키스탄에 'K...",
-      "summary": "업무협약( MOU )을 체결했다고 24일 밝혔다. 이번 협약은 경북 교육청이 역점 추진해 온 'K-직업교육 확산 사업'을 우즈베키스탄 중앙 교육당국과의 공식 협력체계로 격상시키고, 경북 형 직업교육 모델의 해외 진출을...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508560",
-      "date": "Fri, 25 Dec 2026 07:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=318579": {
-      "title": "칠곡군, '2026년 경상북도 일자리대상' 추진실적 부문 대상 수상",
-      "summary": "[사진= 경북 도] 경상북도는 '2026년 경상북도 일자리대상' 추진실적 부문 대상에 칠곡군을 선정했다고... 경산시는 2254억 규모의 투자협약 을 체결하며 일자리 창출 기반을 마련했고 골목형 상점가 8곳을 추가 지정해...",
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318579",
-      "date": "Fri, 25 Dec 2026 06:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.kbmaeil.com/article/20261225500039": {
       "title": "에코프로 그룹, 연말 재무구조 선제 정비…CB 200억 조기상환·신종자본...",
       "summary": "포항 영일만산업단지에 양극재 생산 핵심 거점을 둔 에코프로 그룹이 연말을 맞아 재무구조 정비에 나섰다. 에코프로 비엠은 전환사채(CB)를 만기 전에 취득했고, 지주사인 에코프로 는 신종자본증권 발행을 결정했다....",
@@ -1901,12 +1874,44 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088593": {
+      "title": "[리더십] 장인화 연임 도전 공식화… 포스코 독립이사 7명 회추위 출범",
+      "summary": "포스코 회장,장인화 연임,국민연금 집중투표 장인화 포스코 그룹 회장(왼쪽)과 이주태 포스코 홀딩스 대표이사 사장. 사진= 포스코 홀딩스 장인화 포스코 그룹 회장이 연임에 도전한다. 포스코 홀딩스는 12월 16일...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088593",
+      "date": "Sun, 27 Dec 2026 07:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktoZ09mMkdRWlR5WlRybU12Y19tR0tTamNiOGlrQ1FCeVRpSExHVDVOa0dNLXd6N3NWdzM1R05hVDFCb1hZMXpCYkw1M0g2Q1o2bnFBZE91T0JjMUpiTVZRZDliWVdlenVuazZZSFdUeWNUc2I5MUd3WDh6RG1hOE9VRDZoUQ?oc=5": {
+      "title": "경북교육청, \"직업교육 시스템 수출\" > 뉴스 | 대구경북일보 - 대구경북일보",
+      "summary": "경북교육청, \"직업교육 시스템 수출\" > 뉴스 | 대구경북일보 대구경북일보",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktoZ09mMkdRWlR5WlRybU12Y19tR0tTamNiOGlrQ1FCeVRpSExHVDVOa0dNLXd6N3NWdzM1R05hVDFCb1hZMXpCYkw1M0g2Q1o2bnFBZE91T0JjMUpiTVZRZDliWVdlenVuazZZSFdUeWNUc2I5MUd3WDh6RG1hOE9VRDZoUQ?oc=5",
+      "date": "Sat, 26 Dec 2026 15:22:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
-  "brief_sent": {},
-  "brief_titles": {},
+  "brief_sent": {
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088593": "2026-12-27T08:08:41.283933+09:00",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktoZ09mMkdRWlR5WlRybU12Y19tR0tTamNiOGlrQ1FCeVRpSExHVDVOa0dNLXd6N3NWdzM1R05hVDFCb1hZMXpCYkw1M0g2Q1o2bnFBZE91T0JjMUpiTVZRZDliWVdlenVuazZZSFdUeWNUc2I5MUd3WDh6RG1hOE9VRDZoUQ?oc=5": "2026-12-27T08:08:41.283933+09:00"
+  },
+  "brief_titles": {
+    "68ddb306948b59f34e400cde786727d605f4884ad215372e4258e3ad393977c9": "2026-12-27T08:08:41.283933+09:00",
+    "aec6b41e2ea58ded3387c270e1b6572540b4612e59859badd8c452b7d7204fdd": "2026-12-27T08:08:41.283933+09:00"
+  },
   "brief_pending": {},
-  "brief_date": "2026-12-26",
+  "brief_date": "2026-12-27",
   "sent_articles": [
     {
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BRE5ZM0x4Yy12NW5xQU9qczNmNUFnWkh6QWVJVUVlOEFXdHlWRlpIakt1aDMwc2dkc3J2QUwwYk5PVTZuM3FkR2NKRUgxbC1GV0RN?oc=5",
@@ -6174,9 +6179,19 @@
       "date": "Sat, 26 Dec 2026 13:16:54 GMT"
     }
   ],
-  "brief_articles": [],
+  "brief_articles": [
+    {
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088593",
+      "title": "[리더십] 장인화 연임 도전 공식화… 포스코 독립이사 7명 회추위 출범",
+      "date": "Sun, 27 Dec 2026 07:34:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktoZ09mMkdRWlR5WlRybU12Y19tR0tTamNiOGlrQ1FCeVRpSExHVDVOa0dNLXd6N3NWdzM1R05hVDFCb1hZMXpCYkw1M0g2Q1o2bnFBZE91T0JjMUpiTVZRZDliWVdlenVuazZZSFdUeWNUc2I5MUd3WDh6RG1hOE9VRDZoUQ?oc=5",
+      "title": "경북교육청, \"직업교육 시스템 수출\" > 뉴스 | 대구경북일보 - 대구경북일보",
+      "date": "Sat, 26 Dec 2026 15:22:00 GMT"
+    }
+  ],
   "gemini_ai": {
-    "2026-12-19": 2,
     "2026-12-20": 4,
     "2026-12-21": 9,
     "2026-12-22": 10,
