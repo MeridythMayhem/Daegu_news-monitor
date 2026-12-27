@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094490": "2026-12-13T15:09:45.087278+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=564221": "2026-12-13T16:09:58.890897+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=733555": "2026-12-13T16:09:58.890897+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=564180": "2026-12-13T16:09:58.890897+09:00",
@@ -861,10 +860,14 @@
     "https://www.nocutnews.co.kr/news/6627451": "2026-12-27T15:08:18.219988+09:00",
     "https://www.sidae.com/article/2026122713385214091": "2026-12-27T15:08:18.219988+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=735502": "2026-12-27T15:08:18.219988+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099588": "2026-12-27T15:08:18.219988+09:00"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099588": "2026-12-27T15:08:18.219988+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6399457": "2026-12-27T16:08:26.773435+09:00",
+    "https://www.kbsm.net/news/view.php?idx=547636": "2026-12-27T16:08:26.773435+09:00",
+    "https://www.kbmaeil.com/article/20261227500366": "2026-12-27T16:08:26.773435+09:00",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099598": "2026-12-27T16:08:26.773435+09:00",
+    "https://www.imaeil.com/page/view/2026122715082641802": "2026-12-27T16:08:26.773435+09:00"
   },
   "titles": {
-    "a61ab02fbff2dc40ed860e37e1ac705abc5b65162f3de2dfccba133b2661bea4": "2026-12-13T15:09:45.087278+09:00",
     "9bf428a8ac874f5579036f1d1b6b9802e92cc5d2589353c06305c818a3d164c4": "2026-12-13T16:09:58.890897+09:00",
     "9573b7b554e07de8fcf58adaf4f4baf7d6534f81e0703e6c816d6c86b7b043c2": "2026-12-13T16:09:58.890897+09:00",
     "65e41ccc0191d6b39abf346b31822ff531d8b56c2805ad35941639565038cbb2": "2026-12-13T16:09:58.890897+09:00",
@@ -1725,7 +1728,12 @@
     "cb5a0c7d5013864236bd7d6450df45757d0c73885129944a91df3185d213bef7": "2026-12-27T15:08:18.219988+09:00",
     "f763230bcb035eaffcc95721f48c04269842b86937ad6b30d4f1902f90e787d5": "2026-12-27T15:08:18.219988+09:00",
     "57c1917b56f58ffa032709878f87ce4cb666707a56f2030abeee11341001fb77": "2026-12-27T15:08:18.219988+09:00",
-    "b5983926c1a217e0f5546f1a2dbe53b31d519f4bcbb3c1c705bbc6b5d012be7c": "2026-12-27T15:08:18.219988+09:00"
+    "b5983926c1a217e0f5546f1a2dbe53b31d519f4bcbb3c1c705bbc6b5d012be7c": "2026-12-27T15:08:18.219988+09:00",
+    "7b98ada1df92a8fa6c41c36f350947076b4c9c3e6660304015702250fb268553": "2026-12-27T16:08:26.773435+09:00",
+    "7f00cc541dd9fe85dd5d0cd4d8882e262f1bd43c479a5517313c2836b854da80": "2026-12-27T16:08:26.773435+09:00",
+    "f0ac127ccd959cd777a554a9275b3c33d43fc67f720d3d6b0a9ef03e21b53d3e": "2026-12-27T16:08:26.773435+09:00",
+    "6216456cca3e2504c3af504e5a2100f1f905a42d1c947ca86bec2a6eb09ed278": "2026-12-27T16:08:26.773435+09:00",
+    "11992ff88d20c3df2e7c78aa28fbee2215009f981fb2fdca26b73d48af7e6e75": "2026-12-27T16:08:26.773435+09:00"
   },
   "pending": {},
   "ai": {
@@ -1737,32 +1745,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261225500101": {
-      "title": "포스코 인터, 인니 안다만 3개 광구 인수계약…28일 IR",
-      "summary": "포스코 인터내셔널이 추진해 온 인도네시아 안다만 해상 가스전 지분 인수(본지 23일 자 6면 보도)가 3개... 25일 포스코 인터내셔널과 영국 에너지기업 하버에너지(Harbour Energy)의 발표에 따르면 양사는 지난 23일...",
-      "url": "https://www.kbmaeil.com/article/20261225500101",
-      "date": "Fri, 25 Dec 2026 15:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZ2dMMGFpcDEtU2NUMW1Kelh3dnNBdndSeWNMS295MXgyRzVXajBwV0VmMW5zNkJfbS1xcXRpaXNWZTdFV0pQZlhxQVMxWFEySFFGTF9WdU5IUQ?oc=5": {
-      "title": "성탄절 포항 남구서 잇단 화재…오천읍 반려동물용품점·괴동동 공장 컨테이너 전소 - 경북매일",
-      "summary": "성탄절 포항 남구서 잇단 화재…오천읍 반려동물용품점·괴동동 공장 컨테이너 전소 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZ2dMMGFpcDEtU2NUMW1Kelh3dnNBdndSeWNMS295MXgyRzVXajBwV0VmMW5zNkJfbS1xcXRpaXNWZTdFV0pQZlhxQVMxWFEySFFGTF9WdU5IUQ?oc=5",
-      "date": "Fri, 25 Dec 2026 06:16:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
     "http://www.stoo.com/article.php?aid=110545825437": {
       "title": "'이주영 29점 폭발' 한국가스공사 , 마레이 빠진 LG 잡고 4위 도약",
       "summary": "프로농구 대구 한국가스공사 가 창원 LG의 6연승 도전을 저지했다. 가스공사는 25일 창원 실내체육관에서 열린 2026-2027 KCC 프로농구 정규리그 LG와의 원정경기에서 77-72로 승리했다. 가스공사는 12승10패를 기록, LG...",
@@ -2204,6 +2186,72 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099598": {
+      "title": "안동시, 첫 과수거점산지유통센터 건립…150억원 투입",
+      "summary": "농촌 경제 진흥과장은 \"이번 공모 선정으로 안동 사과의 산지유통을 규모화할 발판을 마련했다\"며 \"사업을 내실 있게 추진해 농업인이 제값을 받고 사과를 출하할 수 있는 여건을 만들어 가겠다\"고 말했다. [신아 일보 ]...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099598",
+      "date": "Sun, 27 Dec 2026 15:26:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6399457": {
+      "title": "영천 폐기물 처리 공장 서 화재 …3시간 만에 큰 불 잡아",
+      "summary": "27일 오전 10시 50분쯤 경북 영천시 대창면 구지리의 폐기물 처리 공장 에서 원인을 알 수 없는 불이 났다.... 경찰과 소방 당국은 진화를 완료하는 대로 정확한 화재 원인과 피해 규모 등을 조사할 예정이다.",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399457",
+      "date": "Sun, 27 Dec 2026 15:01:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.kbsm.net/news/view.php?idx=547636": {
+      "title": "대구시, 민선 9기 출범 6개월에 9747억 투자 유치",
+      "summary": "대구시는 민선 9기 출범 6개월만에 9747억원의 투자를 유치해 1700여개의 직간접 일자리 창출을 기개할 수 있다고 27일 밝혔다.민선 9기 투자유치 기업은 ㈜ 이수페타시스 , ㈜티에스이, ㈜대동, ㈜신세계사이먼 등 4개사다....",
+      "url": "https://www.kbsm.net/news/view.php?idx=547636",
+      "date": "Sun, 27 Dec 2026 15:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kbmaeil.com/article/20261227500366": {
+      "title": "대구 민선 9기 출범 반년 만에 투자유치 1조원 육박",
+      "summary": "민선 9기 투자유치 기업은 이수페타시스, 티에스이, 대동 , 신세계사이먼 등 4곳이다. 특히 기업의 투자... 대동 은 중국 공장을 철수하고 달성1차산업단지에 800억원을 투자해 AI 생산라인과 로봇 도장라인을 구축하기로...",
+      "url": "https://www.kbmaeil.com/article/20261227500366",
+      "date": "Sun, 27 Dec 2026 15:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026122715082641802": {
+      "title": "'민선 9기' 대구시, 출범 6개월 만에 1조원 육박 투자 유치",
+      "summary": "27일 대구시에 따르면 지난 7월 민선 9기 출범 이후 이수페타시스와 티에스이, 대동 , 신세계사이먼 등... 대동 은 중국 공장을 철수하고 달성1차산업단지 내 대구공장에 800억원을 투자한다. 인공지능(AI) 생산라인과 로봇...",
+      "url": "https://www.imaeil.com/page/view/2026122715082641802",
+      "date": "Sun, 27 Dec 2026 15:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2217,21 +2265,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-27",
   "sent_articles": [
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564221",
-      "title": "포항 대동 고 총동문회, 제25대 허정 회장 취임… \"모교 발전과 동문 화합...",
-      "date": "Sun, 13 Dec 2026 15:06:00 +0900"
-    },
-    {
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=733555",
-      "title": "경산 진량119안전센터 신청사 준공…재난 대응력 강화",
-      "date": "Sun, 13 Dec 2026 15:18:00 +0900"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564180",
-      "title": "안동시, 풍산 신양리 의료폐기물 처리시설 소송 항소심도 승소",
-      "date": "Sun, 13 Dec 2026 15:06:00 +0900"
-    },
     {
       "url": "https://www.dkilbo.com/news/articleView.html?idxno=564278",
       "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…공급망 강화",
@@ -6521,6 +6554,31 @@
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099588",
       "title": "영주시, 경북 도 일자리 창출 추진실적 평가 우수상 수상",
       "date": "Sun, 27 Dec 2026 14:46:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399457",
+      "title": "영천 폐기물 처리 공장 서 화재 …3시간 만에 큰 불 잡아",
+      "date": "Sun, 27 Dec 2026 15:01:00 +0900"
+    },
+    {
+      "url": "https://www.kbsm.net/news/view.php?idx=547636",
+      "title": "대구시, 민선 9기 출범 6개월에 9747억 투자 유치",
+      "date": "Sun, 27 Dec 2026 15:52:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261227500366",
+      "title": "대구 민선 9기 출범 반년 만에 투자유치 1조원 육박",
+      "date": "Sun, 27 Dec 2026 15:32:00 +0900"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099598",
+      "title": "안동시, 첫 과수거점산지유통센터 건립…150억원 투입",
+      "date": "Sun, 27 Dec 2026 15:26:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026122715082641802",
+      "title": "'민선 9기' 대구시, 출범 6개월 만에 1조원 육박 투자 유치",
+      "date": "Sun, 27 Dec 2026 15:16:00 +0900"
     }
   ],
   "brief_articles": [
