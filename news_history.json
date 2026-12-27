@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.dkilbo.com/news/articleView.html?idxno=564221": "2026-12-13T16:09:58.890897+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=733555": "2026-12-13T16:09:58.890897+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=564180": "2026-12-13T16:09:58.890897+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=564278": "2026-12-13T17:09:35.755575+09:00",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RjE5NUI5SUFhUElBYUVXYlQ0ZWFlTTlWNkcxZUlRN0tvX2FYanVSemV2anZLOGpIcjd5RW5qeXRJaGZyc284bE42V011MlJpeFNBT1VzTE1idnlrZjNkSFVtSEdpdw?oc=5": "2026-12-13T17:09:35.755575+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094025": "2026-12-13T17:09:35.755575+09:00",
@@ -865,12 +862,11 @@
     "https://www.kbsm.net/news/view.php?idx=547636": "2026-12-27T16:08:26.773435+09:00",
     "https://www.kbmaeil.com/article/20261227500366": "2026-12-27T16:08:26.773435+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099598": "2026-12-27T16:08:26.773435+09:00",
-    "https://www.imaeil.com/page/view/2026122715082641802": "2026-12-27T16:08:26.773435+09:00"
+    "https://www.imaeil.com/page/view/2026122715082641802": "2026-12-27T16:08:26.773435+09:00",
+    "https://www.hankyung.com/article/202612241308r": "2026-12-27T17:08:52.229527+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095638": "2026-12-27T17:08:52.229527+09:00"
   },
   "titles": {
-    "9bf428a8ac874f5579036f1d1b6b9802e92cc5d2589353c06305c818a3d164c4": "2026-12-13T16:09:58.890897+09:00",
-    "9573b7b554e07de8fcf58adaf4f4baf7d6534f81e0703e6c816d6c86b7b043c2": "2026-12-13T16:09:58.890897+09:00",
-    "65e41ccc0191d6b39abf346b31822ff531d8b56c2805ad35941639565038cbb2": "2026-12-13T16:09:58.890897+09:00",
     "559680da45182a69e7d2da2fb8461f87ecaf5df687f0152336cbce850dfae081": "2026-12-13T17:09:35.755575+09:00",
     "d163ae10aeb0596c6d8882ea0197648c934baa5928777a3d4552835d345f1223": "2026-12-13T17:09:35.755575+09:00",
     "a2af70ed472b43391fc6c571e6bba0e4b6a6efa6d4a4ebecb7cc125a4cd39868": "2026-12-13T17:09:35.755575+09:00",
@@ -1733,7 +1729,9 @@
     "7f00cc541dd9fe85dd5d0cd4d8882e262f1bd43c479a5517313c2836b854da80": "2026-12-27T16:08:26.773435+09:00",
     "f0ac127ccd959cd777a554a9275b3c33d43fc67f720d3d6b0a9ef03e21b53d3e": "2026-12-27T16:08:26.773435+09:00",
     "6216456cca3e2504c3af504e5a2100f1f905a42d1c947ca86bec2a6eb09ed278": "2026-12-27T16:08:26.773435+09:00",
-    "11992ff88d20c3df2e7c78aa28fbee2215009f981fb2fdca26b73d48af7e6e75": "2026-12-27T16:08:26.773435+09:00"
+    "11992ff88d20c3df2e7c78aa28fbee2215009f981fb2fdca26b73d48af7e6e75": "2026-12-27T16:08:26.773435+09:00",
+    "af9fe4c14b602ee0f50e5b0a7a36abb96c2e02047768c396e0c0abee4fd3c3f4": "2026-12-27T17:08:52.229527+09:00",
+    "f400d659391837be4613fa49f163eb59af103a6b672b57771801055070954052": "2026-12-27T17:08:52.229527+09:00"
   },
   "pending": {},
   "ai": {
@@ -1745,19 +1743,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.stoo.com/article.php?aid=110545825437": {
-      "title": "'이주영 29점 폭발' 한국가스공사 , 마레이 빠진 LG 잡고 4위 도약",
-      "summary": "프로농구 대구 한국가스공사 가 창원 LG의 6연승 도전을 저지했다. 가스공사는 25일 창원 실내체육관에서 열린 2026-2027 KCC 프로농구 정규리그 LG와의 원정경기에서 77-72로 승리했다. 가스공사는 12승10패를 기록, LG...",
-      "url": "http://www.stoo.com/article.php?aid=110545825437",
-      "date": "Fri, 25 Dec 2026 16:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://www.mk.co.kr/article/12242973": {
       "title": "'농슬라' 대동 의 재무위기 … KT식 AI드라이브 탓?",
       "summary": "기업 대동 이 지난 18일 서울회생법원에 회생절차 개시를 신청하면서 1947년 창사 이래 최대 위기를 맞았다. 업계에서는 농기계 제조업에 강점을 지닌 대동 이 인공지능(AI)·로봇 등 신사업에 공격적으로 투자하는...",
@@ -2252,6 +2237,32 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095638": {
+      "title": "대구 시, 민선 9기 6개월간 9747억원 투자 유치…1조원 육박",
+      "summary": "추경호 대구 시장은 \" 대구 에 투자 한 기업이 안정적으로 정착하고 성장할 수 있는 환경을 만들어 ' 투자 하기 좋은 대구 , 기업이 모이는 대구 '를 실현하겠다\"며 투자협약 이 실제 공장 건립과 일자리 창출로 이어지도록...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095638",
+      "date": "Sun, 27 Dec 2026 16:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hankyung.com/article/202612241308r": {
+      "title": "[단독] 대동 M&A에 '세계 3위' 印기업·美 참전…ARS로 기사회생하나",
+      "summary": "업체 대동 인수전에 세계 3위 트랙터 제조업체인 인도 타페와 미국 사모펀드(PEF) 운용사 플래티넘에쿼티 등이 뛰어들었다. 법원에 기업회생절차(법정관리)를 신청한 대동 은 긴급 경영권 매각 수단인...",
+      "url": "https://www.hankyung.com/article/202612241308r",
+      "date": "Sun, 27 Dec 2026 16:49:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2265,31 +2276,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-27",
   "sent_articles": [
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564278",
-      "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 완료…공급망 강화",
-      "date": "Sun, 13 Dec 2026 16:40:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RjE5NUI5SUFhUElBYUVXYlQ0ZWFlTTlWNkcxZUlRN0tvX2FYanVSemV2anZLOGpIcjd5RW5qeXRJaGZyc284bE42V011MlJpeFNBT1VzTE1idnlrZjNkSFVtSEdpdw?oc=5",
-      "title": "경주시, 미래차 연구 인프라 확충 나선다…170억원 규모 네 번째 연구센터 건립 - 이로운넷",
-      "date": "Sun, 13 Dec 2026 07:21:55 GMT"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094025",
-      "title": "안동시, 풍산읍 의료폐기물 처리시설 입지 거부 소송서 2심도 승소",
-      "date": "Sun, 13 Dec 2026 16:16:00 +0900"
-    },
-    {
-      "url": "https://www.newsis.com/view/NISX20261213_0003906887",
-      "title": "경주시, 170억 들여 '미래차 편의안전 기술연구센터' 건립",
-      "date": "Sun, 13 Dec 2026 16:11:00 +0900"
-    },
-    {
-      "url": "https://www.etnews.com/20261211000208",
-      "title": "엘앤에프 , 배터리 3사 수주 확보…LFP 12만톤 증설 속도",
-      "date": "Sun, 13 Dec 2026 16:01:00 +0900"
-    },
     {
       "url": "https://www.dkilbo.com/news/articleView.html?idxno=564289",
       "title": "포스코 노사 지역경제 활력 동참 환영한다",
@@ -6579,6 +6565,16 @@
       "url": "https://www.imaeil.com/page/view/2026122715082641802",
       "title": "'민선 9기' 대구시, 출범 6개월 만에 1조원 육박 투자 유치",
       "date": "Sun, 27 Dec 2026 15:16:00 +0900"
+    },
+    {
+      "url": "https://www.hankyung.com/article/202612241308r",
+      "title": "[단독] 대동 M&A에 '세계 3위' 印기업·美 참전…ARS로 기사회생하나",
+      "date": "Sun, 27 Dec 2026 16:49:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095638",
+      "title": "대구 시, 민선 9기 6개월간 9747억원 투자 유치…1조원 육박",
+      "date": "Sun, 27 Dec 2026 16:08:00 +0900"
     }
   ],
   "brief_articles": [
