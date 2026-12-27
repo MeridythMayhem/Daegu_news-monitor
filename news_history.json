@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2030352": "2026-12-13T14:09:24.422852+09:00",
-    "https://www.imaeil.com/page/view/2026121309561924186": "2026-12-13T14:09:24.422852+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094490": "2026-12-13T15:09:45.087278+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=564221": "2026-12-13T16:09:58.890897+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=733555": "2026-12-13T16:09:58.890897+09:00",
@@ -857,11 +855,15 @@
     "https://www.metroseoul.co.kr/article/20261223500903": "2026-12-27T14:06:01.574463+09:00",
     "https://www.getnews.co.kr/news/articleView.html?idxno=892048": "2026-12-27T14:06:01.574463+09:00",
     "https://www.getnews.co.kr/news/articleView.html?idxno=892054": "2026-12-27T14:06:01.574463+09:00",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE85VzFMUmpyS2VzWURWbGhURlkybnJtMVVxb0QxNEM0RDdWa3RUX1RVOXdqeGZoUy1sMEZKQVlwVEpxMjlrUHkteGlWdGNDNHNqQUlZX2F2aDZ3anFvX3NxTE5UdXhiM0V1MlhRTHdlY1U?oc=5": "2026-12-27T14:06:01.574463+09:00"
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE85VzFMUmpyS2VzWURWbGhURlkybnJtMVVxb0QxNEM0RDdWa3RUX1RVOXdqeGZoUy1sMEZKQVlwVEpxMjlrUHkteGlWdGNDNHNqQUlZX2F2aDZ3anFvX3NxTE5UdXhiM0V1MlhRTHdlY1U?oc=5": "2026-12-27T14:06:01.574463+09:00",
+    "https://www.kbmaeil.com/article/20261227500470": "2026-12-27T15:08:18.219988+09:00",
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/27/2026122750083.html": "2026-12-27T15:08:18.219988+09:00",
+    "https://www.nocutnews.co.kr/news/6627451": "2026-12-27T15:08:18.219988+09:00",
+    "https://www.sidae.com/article/2026122713385214091": "2026-12-27T15:08:18.219988+09:00",
+    "https://www.hidomin.com/news/articleView.html?idxno=735502": "2026-12-27T15:08:18.219988+09:00",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099588": "2026-12-27T15:08:18.219988+09:00"
   },
   "titles": {
-    "f65160009b507e43e43e7ce275a99d2ab4b21023334701a916aebc2187cf7dc2": "2026-12-13T14:09:24.422852+09:00",
-    "ec8bbc6e14e239d49a1a6f62b6130dec88f7a8f38e6f1d27eff2eabaf2c8d1b6": "2026-12-13T14:09:24.422852+09:00",
     "a61ab02fbff2dc40ed860e37e1ac705abc5b65162f3de2dfccba133b2661bea4": "2026-12-13T15:09:45.087278+09:00",
     "9bf428a8ac874f5579036f1d1b6b9802e92cc5d2589353c06305c818a3d164c4": "2026-12-13T16:09:58.890897+09:00",
     "9573b7b554e07de8fcf58adaf4f4baf7d6534f81e0703e6c816d6c86b7b043c2": "2026-12-13T16:09:58.890897+09:00",
@@ -1717,7 +1719,13 @@
     "ad110c9d84a220112fb909c1ab5407154cd60581420cadabaadf74a7ef88f5a9": "2026-12-27T14:06:01.574463+09:00",
     "3be7da61b95bf5cb6ef458d6cc6f1b96411ce87df03c9d138212993e2a901506": "2026-12-27T14:06:01.574463+09:00",
     "4d185c0b2badc0600b49dbbd0873b731f5a12ff7518f7d3691b28934a5778316": "2026-12-27T14:06:01.574463+09:00",
-    "01c1a96e2ed670ca4a9fd1f3f618f49bf6066b88a7bf47abec33ab7291abe5e3": "2026-12-27T14:06:01.574463+09:00"
+    "01c1a96e2ed670ca4a9fd1f3f618f49bf6066b88a7bf47abec33ab7291abe5e3": "2026-12-27T14:06:01.574463+09:00",
+    "9a8e50790527946d7f72c70f0740798536f5a85b10f437e27d7988baf19f5a95": "2026-12-27T15:08:18.219988+09:00",
+    "25bbdfcaeca765e66d3c6aecd70f16c337543c08b329e43388dc55e550f06648": "2026-12-27T15:08:18.219988+09:00",
+    "cb5a0c7d5013864236bd7d6450df45757d0c73885129944a91df3185d213bef7": "2026-12-27T15:08:18.219988+09:00",
+    "f763230bcb035eaffcc95721f48c04269842b86937ad6b30d4f1902f90e787d5": "2026-12-27T15:08:18.219988+09:00",
+    "57c1917b56f58ffa032709878f87ce4cb666707a56f2030abeee11341001fb77": "2026-12-27T15:08:18.219988+09:00",
+    "b5983926c1a217e0f5546f1a2dbe53b31d519f4bcbb3c1c705bbc6b5d012be7c": "2026-12-27T15:08:18.219988+09:00"
   },
   "pending": {},
   "ai": {
@@ -2118,6 +2126,84 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.kbmaeil.com/article/20261227500470": {
+      "title": "건립 10주년 iM뱅크 제2본점…금융 넘어 지역 문화거점으로",
+      "summary": "건립 10주년을 맞은 iM뱅크 제2본점이 금융 업무시설을 넘어 지역민의 문화생활과 청년 창업, 기업 교류를 지원하는 복합문화공간으로 자리매김하고 있다. iM금융그룹에 따르면 지난 2016년 대구 북구 칠성동에 들어선...",
+      "url": "https://www.kbmaeil.com/article/20261227500470",
+      "date": "Sun, 27 Dec 2026 14:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099588": {
+      "title": "영주시, 경북 도 일자리 창출 추진실적 평가 우수상 수상",
+      "summary": "경북 영주시가 지역 산업과 연계한 일자리 발굴 및 계층별 맞춤형 고용지원 정책의 성과를 인정받았다. 27일... 시는 청년과 중장년층의 취·창업 지원을 비롯해 지역 산업과 연계한 일자리 발굴, 사회적 경제 기업 육성 등...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099588",
+      "date": "Sun, 27 Dec 2026 14:46:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 20
+    },
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/27/2026122750083.html": {
+      "title": "대구시, 민선 9기 출범 6개월 만에 ‘9747억 투자유치’ 성과",
+      "summary": "대구시에 따르면 지난 7월 민선 9기 출범 이후 6개월간 이수페타시스 , 티에스이, 대동, 신세계사이먼 등 4개 기업으로부터 총 9747억 원의 투자를 유치했다. 이에 따른 직·간접 일자리 창출 규모는 1700여 개로 전망된다....",
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/27/2026122750083.html",
+      "date": "Sun, 27 Dec 2026 14:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.nocutnews.co.kr/news/6627451": {
+      "title": "대구시, 민선 9기 출범 후 9747억 원 투자 유치",
+      "summary": "대구시는 ㈜이수페타시스와 ㈜티에스이, ㈜ 대동 , ㈜신세계사이먼 등 4개 기업의 투자를 이끌어냈다.... 국내 1위 농기계 기업인 ㈜ 대동 은 중국 공장을 철수하고 달성1차 산단 내 자율주행 트랙터 생산 시설을 구축하기...",
+      "url": "https://www.nocutnews.co.kr/news/6627451",
+      "date": "Sun, 27 Dec 2026 14:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.sidae.com/article/2026122713385214091": {
+      "title": "대구시, 민선 9기 6개월 만에 9747억 투자유치",
+      "summary": "투자유치 기업은 이수페타시스 , 티에스이, 대동, 신세계사이먼 등 4개사다. 이수페타시스 는 지난 11월 대구국가산업단지 내 고성능 인쇄회로기판(PCB) 제조시설인 제7공장 신설에 5000억원을 투자하기로 했다. 시는...",
+      "url": "https://www.sidae.com/article/2026122713385214091",
+      "date": "Sun, 27 Dec 2026 14:09:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=735502": {
+      "title": "대구시 민선 9기 출범 반년 만에 투자 유치 1조 육박",
+      "summary": "27일 대구시에 따르면 지난 7월 이후 6개월간 ㈜ 이수페타시스 , ㈜티에스이, ㈜대동, ㈜신세계사이먼 등 4개사에서 9747억원의 투자를 유치했다. 민선 8기 출범 첫해 같은 기간의 8604억원보다 1143억원(13.3%) 많은 규모이자...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735502",
+      "date": "Sun, 27 Dec 2026 14:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2131,11 +2217,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-27",
   "sent_articles": [
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094490",
-      "title": "문경시, 점촌동에 청년·신혼부부 공공임대주택 48세대 건립",
-      "date": "Sun, 13 Dec 2026 14:42:00 +0900"
-    },
     {
       "url": "https://www.dkilbo.com/news/articleView.html?idxno=564221",
       "title": "포항 대동 고 총동문회, 제25대 허정 회장 취임… \"모교 발전과 동문 화합...",
@@ -6410,6 +6491,36 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85VzFMUmpyS2VzWURWbGhURlkybnJtMVVxb0QxNEM0RDdWa3RUX1RVOXdqeGZoUy1sMEZKQVlwVEpxMjlrUHkteGlWdGNDNHNqQUlZX2F2aDZ3anFvX3NxTE5UdXhiM0V1MlhRTHdlY1U?oc=5",
       "title": "대구시, 민선 9기 출범 6개월 만에 9747억원 투자 유치 - 신아일보",
       "date": "Sun, 27 Dec 2026 04:07:02 GMT"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261227500470",
+      "title": "건립 10주년 iM뱅크 제2본점…금융 넘어 지역 문화거점으로",
+      "date": "Sun, 27 Dec 2026 14:42:00 +0900"
+    },
+    {
+      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/27/2026122750083.html",
+      "title": "대구시, 민선 9기 출범 6개월 만에 ‘9747억 투자유치’ 성과",
+      "date": "Sun, 27 Dec 2026 14:36:00 +0900"
+    },
+    {
+      "url": "https://www.nocutnews.co.kr/news/6627451",
+      "title": "대구시, 민선 9기 출범 후 9747억 원 투자 유치",
+      "date": "Sun, 27 Dec 2026 14:26:00 +0900"
+    },
+    {
+      "url": "https://www.sidae.com/article/2026122713385214091",
+      "title": "대구시, 민선 9기 6개월 만에 9747억 투자유치",
+      "date": "Sun, 27 Dec 2026 14:09:00 +0900"
+    },
+    {
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735502",
+      "title": "대구시 민선 9기 출범 반년 만에 투자 유치 1조 육박",
+      "date": "Sun, 27 Dec 2026 14:04:00 +0900"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099588",
+      "title": "영주시, 경북 도 일자리 창출 추진실적 평가 우수상 수상",
+      "date": "Sun, 27 Dec 2026 14:46:00 +0900"
     }
   ],
   "brief_articles": [
