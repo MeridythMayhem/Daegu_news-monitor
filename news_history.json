@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.joongdo.co.kr/web/view.php?key=20261211010004134": "2026-12-13T10:08:59.447412+09:00",
     "https://www.kbmaeil.com/article/20261213500057": "2026-12-13T11:09:09.077301+09:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5": "2026-12-13T11:09:09.077301+09:00",
     "https://www.newscj.com/news/articleView.html?idxno=3457047": "2026-12-13T12:09:18.322558+09:00",
@@ -849,10 +848,12 @@
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5": "2026-12-26T23:11:01.697360+09:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5": "2026-12-26T23:11:01.697360+09:00",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02aENlVUxTVlpBQmZyN1hQOHd5RzFhNUxNeWVWNE5tUkd0Sko4bG5FMDIyZFNaQTdNTHdMeFF4REZsWWdEUWc3WmdVT0VNUHhhX3BB?oc=5": "2026-12-27T09:09:19.678038+09:00",
-    "https://www.news2day.co.kr/article/20261227500018": "2026-12-27T10:09:01.181724+09:00"
+    "https://www.news2day.co.kr/article/20261227500018": "2026-12-27T10:09:01.181724+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6399286": "2026-12-27T11:09:09.143351+09:00",
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010373": "2026-12-27T11:09:09.143351+09:00",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadjZMYTMwY1l1emtMc25wSlR5RlA4Yy1RT21jYWFRbGFqY1VWOXloRUVvdjVsMWtGVUx6bUhOOXFrNS01eW1sRDJpUE03bWttNDd5NjN2NlNDZw?oc=5": "2026-12-27T11:09:09.143351+09:00"
   },
   "titles": {
-    "5e07271dc4e033cb670ddf32fccc10f895edc11ace4a86a10164e9e0f56cfc1f": "2026-12-13T10:08:59.447412+09:00",
     "c3b953aeb9c680ec0f71456a5152807ed8a8b05c38ab1052f7e7ce74e576da89": "2026-12-13T11:09:09.077301+09:00",
     "7f00322af9202a484c9c6f499cd4dbf0db031eb3377075c3333a4f509435f297": "2026-12-13T11:09:09.077301+09:00",
     "2eec1b759a71763912aae12040b2f74367ca19db6a8ee52b718bad32e3e6c969": "2026-12-13T12:09:18.322558+09:00",
@@ -1701,7 +1702,10 @@
     "cca71563b02f02f3856ff235dd4265885ced78174efb8c2cb7431a66314b3fb9": "2026-12-26T23:11:01.697360+09:00",
     "0490e86b28b2152d2d756c7eb5d621a26329364d5fc61f49cc449c265ffdaadd": "2026-12-26T23:11:01.697360+09:00",
     "214e9a6c0a45fb51cffa9b114d04d7d6eb0d479d372206322c81ab308a504fc5": "2026-12-27T09:09:19.678038+09:00",
-    "ca2900192ab82681a04d8efcd23423227c36be5d6d407d1b362ed06087fb881e": "2026-12-27T10:09:01.181724+09:00"
+    "ca2900192ab82681a04d8efcd23423227c36be5d6d407d1b362ed06087fb881e": "2026-12-27T10:09:01.181724+09:00",
+    "656bfdad644d6e11ce9176ab4b0790ebf7fe5ec951dd585e37ecea122e8d0d9c": "2026-12-27T11:09:09.143351+09:00",
+    "514796b97123fdb2ff687b8bdf78b732fbf617770fbdd17ad66868c87f4bb78c": "2026-12-27T11:09:09.143351+09:00",
+    "635a81ade15d990936140ef5a097de304adb60c2c882a6b7004bbb69b9f201bd": "2026-12-27T11:09:09.143351+09:00"
   },
   "pending": {},
   "ai": {
@@ -1713,19 +1717,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.kbmaeil.com/article/20261225500039": {
-      "title": "에코프로 그룹, 연말 재무구조 선제 정비…CB 200억 조기상환·신종자본...",
-      "summary": "포항 영일만산업단지에 양극재 생산 핵심 거점을 둔 에코프로 그룹이 연말을 맞아 재무구조 정비에 나섰다. 에코프로 비엠은 전환사채(CB)를 만기 전에 취득했고, 지주사인 에코프로 는 신종자본증권 발행을 결정했다....",
-      "url": "https://www.kbmaeil.com/article/20261225500039",
-      "date": "Fri, 25 Dec 2026 10:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
     "https://www.gukjenews.com/news/articleView.html?idxno=3792958": {
       "title": "대구 광역시, \"지금 대구 는 돔구장 건립 이 절실하게 필요하다\"(3)...지역 ...",
       "summary": "사진 상 좌: 돔구장 조감도, 사진 상 우 및 하: 대구 시민의 돔구장 건립 유치 염원 결집 모습(사진제공= 대구 시청) 대구 돔구장 건립 에 따른 경제적 파급효과로 생산유발 약 1조 4000억 원대, 부가가치유발 약 5400억 원대...",
@@ -1920,6 +1911,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6399286": {
+      "title": "산재 보고 누락하고 채용 규정 위반… 경북 농업자원관리원 6건 적발",
+      "summary": "27일 경북 도의 종합 감사 처분요구서에 따르면 농업자원관리원에서 모두 6건의 부적정 사례가 확인돼 통보... 또 A 씨가 산재보험 청구 를 원하지 않는다는 이유로 치료비와 입원비 등 128만 4565원을 도 예산으로 지급한...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399286",
+      "date": "Sun, 27 Dec 2026 10:03:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010373": {
+      "title": "\"통합청사 건립 여부 시민께 묻겠습니다\"…상주시, 내년 상반기 주민투...",
+      "summary": "아시아투데이 장성훈 기자 = 경북 상주시가 통합청사 건립 여부에 대한 시민의 뜻을 확인하기 위한 주민투표를 추진한다. 27일 상주시에 따르면 이번 주민투표 방침은 통합청사 건립 에 대한 단순한 찬반 의견 확인을 넘어...",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010373",
+      "date": "Sun, 27 Dec 2026 10:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadjZMYTMwY1l1emtMc25wSlR5RlA4Yy1RT21jYWFRbGFqY1VWOXloRUVvdjVsMWtGVUx6bUhOOXFrNS01eW1sRDJpUE03bWttNDd5NjN2NlNDZw?oc=5": {
+      "title": "안동시, 150억원 규모 첫 과수거점산지유통센터 건립 - 경북매일",
+      "summary": "안동시, 150억원 규모 첫 과수거점산지유통센터 건립 경북매일",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadjZMYTMwY1l1emtMc25wSlR5RlA4Yy1RT21jYWFRbGFqY1VWOXloRUVvdjVsMWtGVUx6bUhOOXFrNS01eW1sRDJpUE03bWttNDd5NjN2NlNDZw?oc=5",
+      "date": "Sun, 27 Dec 2026 01:51:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -1933,16 +1963,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-27",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261213500057",
-      "title": "동국제강 포항 CS공장 ‘안전개선명령’ 무색한 화재...한 달 멈춤에 25...",
-      "date": "Sun, 13 Dec 2026 10:16:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tT1UyZFBadWgxMDFNbVpYWTBycmlWRENtcTNyWktQcGM2cE5qdUw0anh2ZDhGbnpJR3R5YVRhZ0lRN1phaWdzdUFWdXp1bHVYRTNxRXJLTUVEZw?oc=5",
-      "title": "경주 e-모빌리티 연구단지, 연구시설 3곳 운영… 미래차 편의안전 연구센터 건립 추진 - 경북매일",
-      "date": "Sun, 13 Dec 2026 01:48:00 GMT"
-    },
     {
       "url": "https://www.newscj.com/news/articleView.html?idxno=3457047",
       "title": "포스코 차기 회장 선임 절차 돌입… 장인화 연임이냐 새 리더십이냐",
@@ -6177,6 +6197,21 @@
       "url": "https://www.news2day.co.kr/article/20261227500018",
       "title": "추경호 취임 반년, 달라진 대구 …기업이 투자 하고 싶은 도시로",
       "date": "Sun, 27 Dec 2026 09:12:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399286",
+      "title": "산재 보고 누락하고 채용 규정 위반… 경북 농업자원관리원 6건 적발",
+      "date": "Sun, 27 Dec 2026 10:03:00 +0900"
+    },
+    {
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010373",
+      "title": "\"통합청사 건립 여부 시민께 묻겠습니다\"…상주시, 내년 상반기 주민투...",
+      "date": "Sun, 27 Dec 2026 10:56:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadjZMYTMwY1l1emtMc25wSlR5RlA4Yy1RT21jYWFRbGFqY1VWOXloRUVvdjVsMWtGVUx6bUhOOXFrNS01eW1sRDJpUE03bWttNDd5NjN2NlNDZw?oc=5",
+      "title": "안동시, 150억원 규모 첫 과수거점산지유통센터 건립 - 경북매일",
+      "date": "Sun, 27 Dec 2026 01:51:00 GMT"
     }
   ],
   "brief_articles": [
