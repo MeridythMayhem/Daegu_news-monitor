@@ -1739,7 +1739,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-20": 5,
     "2026-12-21": 14,
     "2026-12-22": 17,
     "2026-12-23": 20,
@@ -2478,18 +2477,89 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://biz.heraldcorp.com/article/10981034?ref=naver": {
+      "title": "iM뱅크 제2본점 건립 10년…복합문화플랫폼 자리매김",
+      "summary": "iM뱅크 제2본점이 건립 10주년을 맞아 금융과 문화, 창업을 아우르는 지역 복합문화플랫폼으로 자리매김하고 있다. 28일 iM뱅크 에 따르면 지난 2016년 조성된 제2본점은 지하 3층·지상 10층, 연면적 3만7055㎡ 규모다. 1층...",
+      "url": "https://biz.heraldcorp.com/article/10981034?ref=naver",
+      "date": "Mon, 28 Dec 2026 05:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660": {
+      "title": "[에코프로비엠 리스크] 오창 사망사고 벌금 1억원… 캐나다선 1567억원 ...",
+      "summary": "포항 제4캠퍼스 CAM9 공장의 투자 종료일은 당초 계획보다 4년 늦어진 2028년 말로 조정됐다. 주요 고객사인... 등 혐의 로 재판에 넘겨진 에코프로비엠에 벌금 1억원을 선고했다. 사고 당시 대표이사에게는 징역 1년에...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660",
+      "date": "Mon, 28 Dec 2026 07:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.bloter.net/news/articleView.html?idxno=682350": {
+      "title": "[디깅노트] 포스코 회추위, 노조에 흔들려선 안 된다",
+      "summary": "인력 부족에 따른 안전 문제 해결과 포항 ·광양 제철소 설비 투자를 차기 회장의 주요 과제로 꼽은 응답자 비율도 각각 85.6%, 83.7%에 달했다. 현장 인력 부족과 산업안전, 철강 사업 경쟁력에 대한 문제 제기를 경영진은...",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682350",
+      "date": "Mon, 28 Dec 2026 08:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221652152200109120": {
+      "title": "[더벨][2027 포스코 프리뷰] 투자와 내실 '두 마리 토끼'…주력 계열사의...",
+      "summary": "포스코 그룹은 중장기 비전을 실행하기 위해 대대적인 투자를 예고한 상태다. 철강과 리튬, LNG·신재생... 포스코 는 회복한 이익을 현금흐름 개선으로 연결해야 하고 포스코 인터내셔널은 늘어난 투자 속에서 재무...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221652152200109120",
+      "date": "Mon, 28 Dec 2026 07:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230824385480104915": {
+      "title": "[더벨][종합상사 투자 점검] 포스코 인터, 이익 절반 에너지 사업에서…...",
+      "summary": "포스코 인터내셔널이 최근 1년 에너지 관련 자원 투자에 쏟은 돈만 1조9000억원이 넘는다. 지난달 미국... ◇그룹 수요가 받친 LNG 하류…미국 셰일가스전으로 생산 확대 포스코 인터내셔널의 올해 3분기 누적 연결...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230824385480104915",
+      "date": "Mon, 28 Dec 2026 07:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088593": "2026-12-27T08:08:41.283933+09:00",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktoZ09mMkdRWlR5WlRybU12Y19tR0tTamNiOGlrQ1FCeVRpSExHVDVOa0dNLXd6N3NWdzM1R05hVDFCb1hZMXpCYkw1M0g2Q1o2bnFBZE91T0JjMUpiTVZRZDliWVdlenVuazZZSFdUeWNUc2I5MUd3WDh6RG1hOE9VRDZoUQ?oc=5": "2026-12-27T08:08:41.283933+09:00"
+    "https://www.bloter.net/news/articleView.html?idxno=682350": "2026-12-28T08:09:26.512627+09:00",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660": "2026-12-28T08:09:26.512627+09:00",
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221652152200109120": "2026-12-28T08:09:26.512627+09:00",
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230824385480104915": "2026-12-28T08:09:26.512627+09:00",
+    "https://biz.heraldcorp.com/article/10981034?ref=naver": "2026-12-28T08:09:26.512627+09:00"
   },
   "brief_titles": {
-    "68ddb306948b59f34e400cde786727d605f4884ad215372e4258e3ad393977c9": "2026-12-27T08:08:41.283933+09:00",
-    "aec6b41e2ea58ded3387c270e1b6572540b4612e59859badd8c452b7d7204fdd": "2026-12-27T08:08:41.283933+09:00"
+    "10f923b5baee3c90d483b7e10055270e83f1ac660f92e01780af6bfd94bf07ef": "2026-12-28T08:09:26.512627+09:00",
+    "cb8eb6612188d9ef572230fde67a9dfcf0e56c7baba8c6d6c2013226f2880fd3": "2026-12-28T08:09:26.512627+09:00",
+    "0ee9b48918de62591dccb169e2fb2f5d1947f875979315c0956394b72b4e02ea": "2026-12-28T08:09:26.512627+09:00",
+    "cb5b4180cd603ec51595bfe950f9cd82788984620b5cb82838fd5c37edf8379a": "2026-12-28T08:09:26.512627+09:00",
+    "86a2db5d31ee5133c7c3aa904b3fcda1f6c4dd06fec18e03f6f798d3f5361664": "2026-12-28T08:09:26.512627+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-27",
+  "brief_date": "2026-12-28",
   "sent_articles": [
     {
       "url": "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502",
@@ -6829,18 +6899,32 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088593",
-      "title": "[리더십] 장인화 연임 도전 공식화… 포스코 독립이사 7명 회추위 출범",
-      "date": "Sun, 27 Dec 2026 07:34:00 +0900"
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682350",
+      "title": "[디깅노트] 포스코 회추위, 노조에 흔들려선 안 된다",
+      "date": "Mon, 28 Dec 2026 08:00:00 +0900"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZktoZ09mMkdRWlR5WlRybU12Y19tR0tTamNiOGlrQ1FCeVRpSExHVDVOa0dNLXd6N3NWdzM1R05hVDFCb1hZMXpCYkw1M0g2Q1o2bnFBZE91T0JjMUpiTVZRZDliWVdlenVuazZZSFdUeWNUc2I5MUd3WDh6RG1hOE9VRDZoUQ?oc=5",
-      "title": "경북교육청, \"직업교육 시스템 수출\" > 뉴스 | 대구경북일보 - 대구경북일보",
-      "date": "Sat, 26 Dec 2026 15:22:00 GMT"
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660",
+      "title": "[에코프로비엠 리스크] 오창 사망사고 벌금 1억원… 캐나다선 1567억원 ...",
+      "date": "Mon, 28 Dec 2026 07:14:00 +0900"
+    },
+    {
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221652152200109120",
+      "title": "[더벨][2027 포스코 프리뷰] 투자와 내실 '두 마리 토끼'…주력 계열사의...",
+      "date": "Mon, 28 Dec 2026 07:02:00 +0900"
+    },
+    {
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230824385480104915",
+      "title": "[더벨][종합상사 투자 점검] 포스코 인터, 이익 절반 에너지 사업에서…...",
+      "date": "Mon, 28 Dec 2026 07:02:00 +0900"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10981034?ref=naver",
+      "title": "iM뱅크 제2본점 건립 10년…복합문화플랫폼 자리매김",
+      "date": "Mon, 28 Dec 2026 05:50:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-12-20": 4,
     "2026-12-21": 9,
     "2026-12-22": 10,
     "2026-12-23": 10,
