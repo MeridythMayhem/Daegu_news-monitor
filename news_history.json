@@ -852,7 +852,8 @@
     "https://thetracker.co.kr/View.aspx?No=4374883": "2026-12-26T14:09:33.348622+09:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSEk3RXNLUUktMGtXM1ZCMUdEN09NS051aGJEZ3FXTWt0cXBFTEg3N1ZEREIyTzhRLWFLaU1LcTV1SmZhTXJtZW5VMmF1b24xYUpFUnk1anRpbzlF?oc=5": "2026-12-26T17:09:04.958196+09:00",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5": "2026-12-26T23:11:01.697360+09:00",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5": "2026-12-26T23:11:01.697360+09:00"
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5": "2026-12-26T23:11:01.697360+09:00",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02aENlVUxTVlpBQmZyN1hQOHd5RzFhNUxNeWVWNE5tUkd0Sko4bG5FMDIyZFNaQTdNTHdMeFF4REZsWWdEUWc3WmdVT0VNUHhhX3BB?oc=5": "2026-12-27T09:09:19.678038+09:00"
   },
   "titles": {
     "ad336ea30f10029d20f8249e07a98052113fca37cdb3ac08b2f5940de4b3c5bd": "2026-12-13T09:08:28.757177+09:00",
@@ -1707,7 +1708,8 @@
     "d52216ee28f65a532bb7fcef8f8ae1f38fe357858076bc0dd9ab2be86c90f084": "2026-12-26T14:09:33.348622+09:00",
     "be5a9468d274b806a6275b1554fe8f24620d7a1bf0cda18d5b542e6b621db030": "2026-12-26T17:09:04.958196+09:00",
     "cca71563b02f02f3856ff235dd4265885ced78174efb8c2cb7431a66314b3fb9": "2026-12-26T23:11:01.697360+09:00",
-    "0490e86b28b2152d2d756c7eb5d621a26329364d5fc61f49cc449c265ffdaadd": "2026-12-26T23:11:01.697360+09:00"
+    "0490e86b28b2152d2d756c7eb5d621a26329364d5fc61f49cc449c265ffdaadd": "2026-12-26T23:11:01.697360+09:00",
+    "214e9a6c0a45fb51cffa9b114d04d7d6eb0d479d372206322c81ab308a504fc5": "2026-12-27T09:09:19.678038+09:00"
   },
   "pending": {},
   "ai": {
@@ -1900,6 +1902,19 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02aENlVUxTVlpBQmZyN1hQOHd5RzFhNUxNeWVWNE5tUkd0Sko4bG5FMDIyZFNaQTdNTHdMeFF4REZsWWdEUWc3WmdVT0VNUHhhX3BB?oc=5": {
+      "title": "경상북도, 주력산업에 AI 입히고 첨단산업 키운다국가투자사업 162건 3,763억 원 확보 - CBN뉴스",
+      "summary": "경상북도, 주력산업에 AI 입히고 첨단산업 키운다국가투자사업 162건 3,763억 원 확보 CBN뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02aENlVUxTVlpBQmZyN1hQOHd5RzFhNUxNeWVWNE5tUkd0Sko4bG5FMDIyZFNaQTdNTHdMeFF4REZsWWdEUWc3WmdVT0VNUHhhX3BB?oc=5",
+      "date": "Sat, 26 Dec 2026 23:19:09 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -1913,31 +1928,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-27",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BRE5ZM0x4Yy12NW5xQU9qczNmNUFnWkh6QWVJVUVlOEFXdHlWRlpIakt1aDMwc2dkc3J2QUwwYk5PVTZuM3FkR2NKRUgxbC1GV0RN?oc=5",
-      "title": "경북소방본부, 한옥 지붕 우레탄폼 화재 실증한 안동소방서 도 학술대회 최우수상 `국제무대 경북 대표로` - CBN뉴스",
-      "date": "Sat, 12 Dec 2026 23:35:46 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaZlFPMkUtV0Vob1N2LUlhZ2s5X3lteGRsQzJxZFFfbkpGd1Q4YnJIMWYySVZXVW1VS2F1WVJYSFNuUlU2SEJUUXl5VjRFZFlmai1VanVuZlhqb29QU08tZ1NVSQ?oc=5",
-      "title": "청도군 - ㈜에스앤비인터내셔널, “오천만불 수출의 탑”수상 - 시사뉴스",
-      "date": "Sat, 12 Dec 2026 23:34:30 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFR2ZZTVpMSktkUTMtMkxIWGJ4c01PX3NHNE9VNWZFaldVdXlPd2lzb2lXMVVtWFV2QVh2eWVrWjlJQmJsOUQ3UERIUGI3d09OMFNJ?oc=5",
-      "title": "경상북도, 수산기업 매출 20.7% 껑충. 신규 일자리 439명 창출. 수출상담 440만 5천 달러 - CBN뉴스",
-      "date": "Sat, 12 Dec 2026 23:31:56 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xTENZaW94RnlGcmEzYzJlUmdXNlFxcmhlRDd0d0tMTlFjSFBnOWJ1Mlk2VHl0UjR5RkZrS2hTZXNfTXZPczZYaWhhTHo3TElFQ2xsZmN3bko?oc=5",
-      "title": "경북 수산기업, 매출 20.7%↑… 신규 일자리 439명 창출 - 충청뉴스큐",
-      "date": "Sat, 12 Dec 2026 23:07:57 GMT"
-    },
-    {
-      "url": "https://sports.donga.com/region/article/all/20261213/135188618/1",
-      "title": "광양제철소, 포스코 그룹 2027년 조직개편·임원인사 단행",
-      "date": "Sun, 13 Dec 2026 08:04:00 +0900"
-    },
     {
       "url": "https://www.joongdo.co.kr/web/view.php?key=20261211010004134",
       "title": "포스코 홀딩스, 호주 리튬광산 지분 인수 마무리… 연 생산량 30% 확보",
@@ -6177,6 +6167,11 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5",
       "title": "\"부지 조성부터 로봇 실증·인증까지\"…대구테크노폴리스, 미래 첨단산업 거점으로 도약 - 아시아뉴스통신",
       "date": "Sat, 26 Dec 2026 13:16:54 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02aENlVUxTVlpBQmZyN1hQOHd5RzFhNUxNeWVWNE5tUkd0Sko4bG5FMDIyZFNaQTdNTHdMeFF4REZsWWdEUWc3WmdVT0VNUHhhX3BB?oc=5",
+      "title": "경상북도, 주력산업에 AI 입히고 첨단산업 키운다국가투자사업 162건 3,763억 원 확보 - CBN뉴스",
+      "date": "Sat, 26 Dec 2026 23:19:09 GMT"
     }
   ],
   "brief_articles": [
