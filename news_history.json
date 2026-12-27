@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.dkilbo.com/news/articleView.html?idxno=564278": "2026-12-13T17:09:35.755575+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50RjE5NUI5SUFhUElBYUVXYlQ0ZWFlTTlWNkcxZUlRN0tvX2FYanVSemV2anZLOGpIcjd5RW5qeXRJaGZyc284bE42V011MlJpeFNBT1VzTE1idnlrZjNkSFVtSEdpdw?oc=5": "2026-12-13T17:09:35.755575+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094025": "2026-12-13T17:09:35.755575+09:00",
-    "https://www.newsis.com/view/NISX20261213_0003906887": "2026-12-13T17:09:35.755575+09:00",
-    "https://www.etnews.com/20261211000208": "2026-12-13T17:09:35.755575+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=564289": "2026-12-13T18:09:45.794626+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3780475": "2026-12-13T18:09:45.794626+09:00",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rcGRFUTljalRnempoYkRjb3JuZjF6bzVNZWFHaThhY2tWMjI5RzdmM1ZreDZOX2Z0WFNCaGVIZ3JVLTEzMFE?oc=5": "2026-12-13T18:09:45.794626+09:00",
@@ -864,14 +859,13 @@
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099598": "2026-12-27T16:08:26.773435+09:00",
     "https://www.imaeil.com/page/view/2026122715082641802": "2026-12-27T16:08:26.773435+09:00",
     "https://www.hankyung.com/article/202612241308r": "2026-12-27T17:08:52.229527+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095638": "2026-12-27T17:08:52.229527+09:00"
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095638": "2026-12-27T17:08:52.229527+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095672": "2026-12-27T18:07:43.875527+09:00",
+    "https://www.edaily.co.kr/News/Read?newsId=01817126645682784&mediaCodeNo=257": "2026-12-27T18:07:43.875527+09:00",
+    "https://www.hankyung.com/article/2026122740981": "2026-12-27T18:07:43.875527+09:00",
+    "https://www.dkilbo.com/news/articleView.html?idxno=565901": "2026-12-27T18:07:43.875527+09:00"
   },
   "titles": {
-    "559680da45182a69e7d2da2fb8461f87ecaf5df687f0152336cbce850dfae081": "2026-12-13T17:09:35.755575+09:00",
-    "d163ae10aeb0596c6d8882ea0197648c934baa5928777a3d4552835d345f1223": "2026-12-13T17:09:35.755575+09:00",
-    "a2af70ed472b43391fc6c571e6bba0e4b6a6efa6d4a4ebecb7cc125a4cd39868": "2026-12-13T17:09:35.755575+09:00",
-    "8e15f40552541fa50a4147b13980da42ba6d188d2e70514c6af86d31938d22e0": "2026-12-13T17:09:35.755575+09:00",
-    "40149f18c1ee1fd7ede0bbd4f27e1cbd2aaa6fcde66b6a92501d5fe74f64fa00": "2026-12-13T17:09:35.755575+09:00",
     "752b25152b76134fb6f61db37b6df920d21af8dad9b123752feb96e7edd606cd": "2026-12-13T18:09:45.794626+09:00",
     "a0127f9d403e9f37def19f42d970a97a1f663fb7b7e75cdf9ecf2e7f26e19f6c": "2026-12-13T18:09:45.794626+09:00",
     "db8be9ae174f263b41363a316f69c36433437eb81082d286eba1797056a0d0e0": "2026-12-13T18:09:45.794626+09:00",
@@ -1731,7 +1725,11 @@
     "6216456cca3e2504c3af504e5a2100f1f905a42d1c947ca86bec2a6eb09ed278": "2026-12-27T16:08:26.773435+09:00",
     "11992ff88d20c3df2e7c78aa28fbee2215009f981fb2fdca26b73d48af7e6e75": "2026-12-27T16:08:26.773435+09:00",
     "af9fe4c14b602ee0f50e5b0a7a36abb96c2e02047768c396e0c0abee4fd3c3f4": "2026-12-27T17:08:52.229527+09:00",
-    "f400d659391837be4613fa49f163eb59af103a6b672b57771801055070954052": "2026-12-27T17:08:52.229527+09:00"
+    "f400d659391837be4613fa49f163eb59af103a6b672b57771801055070954052": "2026-12-27T17:08:52.229527+09:00",
+    "c8fe3ebc11726026e0987d12793ee619ed9a6d348a17e90a5142bd4ee6f8692e": "2026-12-27T18:07:43.875527+09:00",
+    "2be05f17f27dd377b05b272e9847b66e4dabe98eff7dc8ad034f78ae5224bf23": "2026-12-27T18:07:43.875527+09:00",
+    "0745b61dea641473d5263249c2b18b7d898d0aed71f12a0df0c9b5e0d85adaaf": "2026-12-27T18:07:43.875527+09:00",
+    "818502c5df29c930920d9b7abdfb0fd975be26a3d2bae15f019449bb45cc6c69": "2026-12-27T18:07:43.875527+09:00"
   },
   "pending": {},
   "ai": {
@@ -1739,23 +1737,11 @@
     "2026-12-21": 14,
     "2026-12-22": 17,
     "2026-12-23": 20,
-    "2026-12-24": 10
+    "2026-12-24": 10,
+    "2026-12-27": 1
   },
   "cursor": 0,
   "archive": {
-    "https://www.mk.co.kr/article/12242973": {
-      "title": "'농슬라' 대동 의 재무위기 … KT식 AI드라이브 탓?",
-      "summary": "기업 대동 이 지난 18일 서울회생법원에 회생절차 개시를 신청하면서 1947년 창사 이래 최대 위기를 맞았다. 업계에서는 농기계 제조업에 강점을 지닌 대동 이 인공지능(AI)·로봇 등 신사업에 공격적으로 투자하는...",
-      "url": "https://www.mk.co.kr/article/12242973",
-      "date": "Fri, 25 Dec 2026 17:13:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.fetv.co.kr/news/articleView.html?idxno=315948": {
       "title": "iM뱅크 제2본점 건립 10주년, 지역사회 복합 문화공간으로 자리매김",
       "summary": "iM금융그룹의 지주·은행 업무공간과 지역 문화시설을 결합한 iM뱅크 제2본점이 건립 10주년을 맞았다. 금융회사 사옥의 기능을 넘어 지역주민을 위한 문화·교육시설과 스타트업 육성 공간으로 활용되고 있다. 대구 ...",
@@ -2263,6 +2249,71 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.edaily.co.kr/News/Read?newsId=01817126645682784&mediaCodeNo=257": {
+      "title": "갤러리·창업공간 품은 은행 사옥… iM뱅크 제2본점 건립 10년",
+      "summary": "iM뱅크 제2본점이 건립 10주년을 맞았다. 금융 업무공간에 갤러리와 공연·교육시설, 스타트업 지원공간을 결합해 지역 주민과 기업이 이용하는 복합공간으로 활용되고 있다. iM금융그룹은 대구 칠성동 제2본점이 문화...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01817126645682784&mediaCodeNo=257",
+      "date": "Sun, 27 Dec 2026 17:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095672": {
+      "title": "경북 형 직업교육, 우즈베키스탄 진출…K-기술인재 양성 모델 수출",
+      "summary": "경북 교육청은 23일 우즈베키스탄 타슈켄트에서 우즈베키스탄 직업교육청과 경북 형 직업교육 모델의 현지 확산 및 우수 기술인재 양성을 위한 업무협약( MOU )을 체결했다고 밝혔다. 이번 협약은 그동안 추진해 온 'K-직업교육...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095672",
+      "date": "Sun, 27 Dec 2026 17:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.weeklytoday.com/news/articleView.html?idxno=806939": {
+      "title": "[위클리오늘] 경북 영천 폐기물 공장 또 화재 …올해만 6번째, 최근 7년간...",
+      "summary": "( 경북 소방본부 제공) 경북 영천지역 폐기물 처리 공장 에서 화재 가 잇따르고 있다. 27일 대창면의 한 폐기물 처리 공장 에서 또다시 불이 나면서 올해 들어 발생한 폐기물 처리업체 화재 가 6건으로 늘었다. 최근 수년간...",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806939",
+      "date": "Sun, 27 Dec 2026 17:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.dkilbo.com/news/articleView.html?idxno=565901": {
+      "title": "민선 9기 대구시 출범 반년, 4개사 9747억 투자 유치",
+      "summary": "유치 명단에는 이수페타시스, 티에스이, 대동 , 신세계사이먼이 이름을 올렸다. 인공지능(AI) 반도체 부품... 국내 복귀 사례인 대동 은 중국 공장을 접고 달성1차산단 대구공장에 AI 생산라인과 로봇 도장라인을 깔기로...",
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=565901",
+      "date": "Sun, 27 Dec 2026 17:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.hankyung.com/article/2026122740981": {
+      "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전",
+      "summary": "국내 1위 농기계 업체 대동 인수전에 세계 3위 트랙터 제조업체인 인도 ‘타페(TAFE)’와 미국 사모펀드(PEF) 운용사 플래티넘에쿼티 등이 뛰어들었다. 법원에 기업회생절차(법정관리)를 신청한 대동 은 긴급 경영권...",
+      "url": "https://www.hankyung.com/article/2026122740981",
+      "date": "Sun, 27 Dec 2026 17:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2276,21 +2327,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-27",
   "sent_articles": [
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564289",
-      "title": "포스코 노사 지역경제 활력 동참 환영한다",
-      "date": "Sun, 13 Dec 2026 17:56:00 +0900"
-    },
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780475",
-      "title": "\"미래차 생태계에 날개\"…경주시, 4번째 연구센터 건립 시동",
-      "date": "Sun, 13 Dec 2026 17:12:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rcGRFUTljalRnempoYkRjb3JuZjF6bzVNZWFHaThhY2tWMjI5RzdmM1ZreDZOX2Z0WFNCaGVIZ3JVLTEzMFE?oc=5",
-      "title": "경주 e-모빌리티 연구단지, 네 번째 미래차 연구센터 건립 본격화 - 드림저널",
-      "date": "Sun, 13 Dec 2026 08:06:00 GMT"
-    },
     {
       "url": "https://basketkorea.com/news/newsview.php?ncode=1065605183350377",
       "title": "[BK 리뷰] ‘이주영 23P’ 한국가스공사 100점 폭발... KCC 21점 차 완파...",
@@ -6575,6 +6611,26 @@
       "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095638",
       "title": "대구 시, 민선 9기 6개월간 9747억원 투자 유치…1조원 육박",
       "date": "Sun, 27 Dec 2026 16:08:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095672",
+      "title": "경북 형 직업교육, 우즈베키스탄 진출…K-기술인재 양성 모델 수출",
+      "date": "Sun, 27 Dec 2026 17:32:00 +0900"
+    },
+    {
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01817126645682784&mediaCodeNo=257",
+      "title": "갤러리·창업공간 품은 은행 사옥… iM뱅크 제2본점 건립 10년",
+      "date": "Sun, 27 Dec 2026 17:30:00 +0900"
+    },
+    {
+      "url": "https://www.hankyung.com/article/2026122740981",
+      "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전",
+      "date": "Sun, 27 Dec 2026 17:18:00 +0900"
+    },
+    {
+      "url": "https://www.dkilbo.com/news/articleView.html?idxno=565901",
+      "title": "민선 9기 대구시 출범 반년, 4개사 9747억 투자 유치",
+      "date": "Sun, 27 Dec 2026 17:16:00 +0900"
     }
   ],
   "brief_articles": [
@@ -6594,7 +6650,8 @@
     "2026-12-21": 9,
     "2026-12-22": 10,
     "2026-12-23": 10,
-    "2026-12-24": 9
+    "2026-12-24": 9,
+    "2026-12-27": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
