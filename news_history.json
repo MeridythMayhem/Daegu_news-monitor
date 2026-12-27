@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.dkilbo.com/news/articleView.html?idxno=564289": "2026-12-13T18:09:45.794626+09:00",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3780475": "2026-12-13T18:09:45.794626+09:00",
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rcGRFUTljalRnempoYkRjb3JuZjF6bzVNZWFHaThhY2tWMjI5RzdmM1ZreDZOX2Z0WFNCaGVIZ3JVLTEzMFE?oc=5": "2026-12-13T18:09:45.794626+09:00",
     "https://basketkorea.com/news/newsview.php?ncode=1065605183350377": "2026-12-13T19:09:49.206576+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094130": "2026-12-13T19:09:49.206576+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094128": "2026-12-13T19:09:49.206576+09:00",
@@ -863,12 +860,16 @@
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095672": "2026-12-27T18:07:43.875527+09:00",
     "https://www.edaily.co.kr/News/Read?newsId=01817126645682784&mediaCodeNo=257": "2026-12-27T18:07:43.875527+09:00",
     "https://www.hankyung.com/article/2026122740981": "2026-12-27T18:07:43.875527+09:00",
-    "https://www.dkilbo.com/news/articleView.html?idxno=565901": "2026-12-27T18:07:43.875527+09:00"
+    "https://www.dkilbo.com/news/articleView.html?idxno=565901": "2026-12-27T18:07:43.875527+09:00",
+    "https://www.jemin.com/news/articleView.html?idxno=855555": "2026-12-27T19:06:10.563326+09:00",
+    "https://www.m-i.kr/news/articleView.html?idxno=2035489": "2026-12-27T19:06:10.563326+09:00",
+    "https://www.idaegu.com/news/articleView.html?idxno=667980": "2026-12-27T19:06:10.563326+09:00",
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4127280": "2026-12-27T19:06:10.563326+09:00",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWmpwSXpfQjdzSXlXeHJ1dm9zTlBHQXJsYjFVYTR5UXZ3aG95LXdiaHpDeklBWmkzNERWR1VFcmVfWGw1al83Yk9QRmdQSFphQkg1RnhRMk1LMlI1cmJWZVVJcnNoRzk5?oc=5": "2026-12-27T19:06:10.563326+09:00",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04cFhmY2s0U3BDRVRjcmZ6ZWdJcHBWelJTd3BLbzZpOF93eXB4SjlrMlh2enI5dUN1X2k1MjdrQWJtVVRrRWozeTR5TUJjOGp1RVhFUVpBOFY?oc=5": "2026-12-27T19:06:10.563326+09:00",
+    "https://www.idaegu.com/news/articleView.html?idxno=667982": "2026-12-27T19:06:10.563326+09:00"
   },
   "titles": {
-    "752b25152b76134fb6f61db37b6df920d21af8dad9b123752feb96e7edd606cd": "2026-12-13T18:09:45.794626+09:00",
-    "a0127f9d403e9f37def19f42d970a97a1f663fb7b7e75cdf9ecf2e7f26e19f6c": "2026-12-13T18:09:45.794626+09:00",
-    "db8be9ae174f263b41363a316f69c36433437eb81082d286eba1797056a0d0e0": "2026-12-13T18:09:45.794626+09:00",
     "f762134493fc7c2ddf3bab2bbe078958893975b0e7f90fc69c103fa17e97b01f": "2026-12-13T19:09:49.206576+09:00",
     "f5b3f271cc3c2cc1ae9a22a4ea4c0a36023baa8f6b46e1f31001f4d8dc104bd6": "2026-12-13T19:09:49.206576+09:00",
     "2022841ac60f75e60ebede635c909e8af3f3913e60329626729b7b6e19fcb0b9": "2026-12-13T19:09:49.206576+09:00",
@@ -1729,7 +1730,14 @@
     "c8fe3ebc11726026e0987d12793ee619ed9a6d348a17e90a5142bd4ee6f8692e": "2026-12-27T18:07:43.875527+09:00",
     "2be05f17f27dd377b05b272e9847b66e4dabe98eff7dc8ad034f78ae5224bf23": "2026-12-27T18:07:43.875527+09:00",
     "0745b61dea641473d5263249c2b18b7d898d0aed71f12a0df0c9b5e0d85adaaf": "2026-12-27T18:07:43.875527+09:00",
-    "818502c5df29c930920d9b7abdfb0fd975be26a3d2bae15f019449bb45cc6c69": "2026-12-27T18:07:43.875527+09:00"
+    "818502c5df29c930920d9b7abdfb0fd975be26a3d2bae15f019449bb45cc6c69": "2026-12-27T18:07:43.875527+09:00",
+    "87bb1bcd01836d58b809994b29330d810636de36ef0750cb88e718f546592caa": "2026-12-27T19:06:10.563326+09:00",
+    "de362c4ddecdd0d2923c6e3b171623b23914d4ed7971e4cb1b46c298fa2f34c3": "2026-12-27T19:06:10.563326+09:00",
+    "3d5d1cd63ff61a291f3de346e937a062eadd6b074deff8134c9157f668fe0485": "2026-12-27T19:06:10.563326+09:00",
+    "8786e38f18eef7515cea541473aa582d2e8c181050cd3e0557634421ae0f11cf": "2026-12-27T19:06:10.563326+09:00",
+    "f136758c7ca098917085878e98e8a2c57c3dc06db51ae7f7dedcdf385548306f": "2026-12-27T19:06:10.563326+09:00",
+    "31070204bbcba75392a8a00eca131865d2942ac3e6676a330ec1f53359935352": "2026-12-27T19:06:10.563326+09:00",
+    "98b201b5fa6ddddbe970adf3517899ba760140060d7fe70c945582c6083d3d55": "2026-12-27T19:06:10.563326+09:00"
   },
   "pending": {},
   "ai": {
@@ -1738,7 +1746,7 @@
     "2026-12-22": 17,
     "2026-12-23": 20,
     "2026-12-24": 10,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "cursor": 0,
   "archive": {
@@ -2314,6 +2322,99 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.idaegu.com/news/articleView.html?idxno=667980": {
+      "title": "[대구· 경북 CSAI] 피엔티, 올해 수주 1조7천억에도 영업이익 73% 급감…...",
+      "summary": "◆매출액 감소에 영업이익 대폭 감소 대구 일보 의 기업 ·산업분석 플랫폼 '대구· 경북 CSAI'가 피엔티의 2023~2025년 연결재무제표와 올해 3분기 보고서를 분석한 결과, 지난해부터 이어진 매출 감소세가 올해에도...",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667980",
+      "date": "Sun, 27 Dec 2026 18:36:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.idaegu.com/news/articleView.html?idxno=667982": {
+      "title": "[대구· 경북 CSAI] 매출 71% 급감했던 톱텍, 올해 실적 반등",
+      "summary": "◆주력 FA부문 매출 감소 실적 악화로 이어져 대구 일보 의 기업 ·산업분석 플랫폼 '대구· 경북 CSAI'가 톱텍의 2023~2025년 연결재무제표와 올해 3분기 보고서를 분석한 결과, 지난해까지 이어졌던 외형 축소와 수익성...",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667982",
+      "date": "Sun, 27 Dec 2026 18:36:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 20
+    },
+    "https://www.m-i.kr/news/articleView.html?idxno=2035489": {
+      "title": "대구 시, 민선 9기 출범 반년간 4개 기업서 9747억원 투자 유치",
+      "summary": "매일 일보 = 이인수 기자 | 대구 광역시가 민선 9기 출범 이후 약 6개월간 4개 기업으로부터 9747억원 규모의... 연구개발 공간은 대구 시가 대구 테크노파크 와 협력해 기존 47평에서 287평으로 확대하도록 지원했다. 안정적인...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035489",
+      "date": "Sun, 27 Dec 2026 18:54:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.bbsi.co.kr/news/articleView.html?idxno=4127280": {
+      "title": "대구시, 민선 9기 6개월 만에 투자유치 9,747억 원 달성",
+      "summary": "민선 9기 투자유치 기업은 이수페타시스와 티에스이, 대동 , 신세계사이먼 등 4곳입니다. 대구시는 투자... 농기계 기업 대동 은 지난 8월 중국 공장을 철수하고 달성1차산단 대구공장에 AI 생산라인 등을 도입하는 800억 원...",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127280",
+      "date": "Sun, 27 Dec 2026 18:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.jemin.com/news/articleView.html?idxno=855555": {
+      "title": "'이주영 19점·알루마 3쿼터 폭발' 한국가스공사 , 삼성 75-63 제압…프로...",
+      "summary": "한국가스공사 와 삼성의 프로농구 경기 결과 그래픽. 출처=제민일보 그래픽 대구 한국가스공사 가 홈에서 서울 삼성의 연승 행진을 멈춰 세우며 단독 3위로 올라섰다. 한국가스공사 는 27일 대구체육관에서 열린 2026-2027...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855555",
+      "date": "Sun, 27 Dec 2026 18:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWmpwSXpfQjdzSXlXeHJ1dm9zTlBHQXJsYjFVYTR5UXZ3aG95LXdiaHpDeklBWmkzNERWR1VFcmVfWGw1al83Yk9QRmdQSFphQkg1RnhRMk1LMlI1cmJWZVVJcnNoRzk5?oc=5": {
+      "title": "[대구·경북 CSAI] 피엔티, 올해 수주 1조7천억에도 영업이익 73% 급감…재고·부채 부담 가중 - 대구일보",
+      "summary": "[대구·경북 CSAI] 피엔티, 올해 수주 1조7천억에도 영업이익 73% 급감…재고·부채 부담 가중 대구일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWmpwSXpfQjdzSXlXeHJ1dm9zTlBHQXJsYjFVYTR5UXZ3aG95LXdiaHpDeklBWmkzNERWR1VFcmVfWGw1al83Yk9QRmdQSFphQkg1RnhRMk1LMlI1cmJWZVVJcnNoRzk5?oc=5",
+      "date": "Sun, 27 Dec 2026 09:30:19 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04cFhmY2s0U3BDRVRjcmZ6ZWdJcHBWelJTd3BLbzZpOF93eXB4SjlrMlh2enI5dUN1X2k1MjdrQWJtVVRrRWozeTR5TUJjOGp1RVhFUVpBOFY?oc=5": {
+      "title": "대구 민선 9기 출범 반년, 투자유치 1조 원 육박…기업 발목 잡던 걸림돌 걷어내 대규모 투자 이끌어 - 신경북뉴스",
+      "summary": "대구 민선 9기 출범 반년, 투자유치 1조 원 육박…기업 발목 잡던 걸림돌 걷어내 대규모 투자 이끌어 신경북뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04cFhmY2s0U3BDRVRjcmZ6ZWdJcHBWelJTd3BLbzZpOF93eXB4SjlrMlh2enI5dUN1X2k1MjdrQWJtVVRrRWozeTR5TUJjOGp1RVhFUVpBOFY?oc=5",
+      "date": "Sun, 27 Dec 2026 09:10:23 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2327,26 +2428,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-27",
   "sent_articles": [
-    {
-      "url": "https://basketkorea.com/news/newsview.php?ncode=1065605183350377",
-      "title": "[BK 리뷰] ‘이주영 23P’ 한국가스공사 100점 폭발... KCC 21점 차 완파...",
-      "date": "Sun, 13 Dec 2026 18:28:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094130",
-      "title": "포스코 홀딩스, 호주 리튬광산 2곳에 7억6500만 달러 투자",
-      "date": "Sun, 13 Dec 2026 18:40:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094128",
-      "title": "포스코 그룹, 실무 임원 중심 인사…안전 담당 임원 유임",
-      "date": "Sun, 13 Dec 2026 18:40:00 +0900"
-    },
-    {
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005179",
-      "title": "실적개선·두터운 신임도… 포스코 장인화 회장 연임 청신호",
-      "date": "Sun, 13 Dec 2026 18:24:00 +0900"
-    },
     {
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568216",
       "title": "로봇산업진흥원- 경북 대, 혁신인재 양성 MOU 체결",
@@ -6631,6 +6712,41 @@
       "url": "https://www.dkilbo.com/news/articleView.html?idxno=565901",
       "title": "민선 9기 대구시 출범 반년, 4개사 9747억 투자 유치",
       "date": "Sun, 27 Dec 2026 17:16:00 +0900"
+    },
+    {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=855555",
+      "title": "'이주영 19점·알루마 3쿼터 폭발' 한국가스공사 , 삼성 75-63 제압…프로...",
+      "date": "Sun, 27 Dec 2026 18:04:00 +0900"
+    },
+    {
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035489",
+      "title": "대구 시, 민선 9기 출범 반년간 4개 기업서 9747억원 투자 유치",
+      "date": "Sun, 27 Dec 2026 18:54:00 +0900"
+    },
+    {
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667980",
+      "title": "[대구· 경북 CSAI] 피엔티, 올해 수주 1조7천억에도 영업이익 73% 급감…...",
+      "date": "Sun, 27 Dec 2026 18:36:00 +0900"
+    },
+    {
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127280",
+      "title": "대구시, 민선 9기 6개월 만에 투자유치 9,747억 원 달성",
+      "date": "Sun, 27 Dec 2026 18:32:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWmpwSXpfQjdzSXlXeHJ1dm9zTlBHQXJsYjFVYTR5UXZ3aG95LXdiaHpDeklBWmkzNERWR1VFcmVfWGw1al83Yk9QRmdQSFphQkg1RnhRMk1LMlI1cmJWZVVJcnNoRzk5?oc=5",
+      "title": "[대구·경북 CSAI] 피엔티, 올해 수주 1조7천억에도 영업이익 73% 급감…재고·부채 부담 가중 - 대구일보",
+      "date": "Sun, 27 Dec 2026 09:30:19 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04cFhmY2s0U3BDRVRjcmZ6ZWdJcHBWelJTd3BLbzZpOF93eXB4SjlrMlh2enI5dUN1X2k1MjdrQWJtVVRrRWozeTR5TUJjOGp1RVhFUVpBOFY?oc=5",
+      "title": "대구 민선 9기 출범 반년, 투자유치 1조 원 육박…기업 발목 잡던 걸림돌 걷어내 대규모 투자 이끌어 - 신경북뉴스",
+      "date": "Sun, 27 Dec 2026 09:10:23 GMT"
+    },
+    {
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=667982",
+      "title": "[대구· 경북 CSAI] 매출 71% 급감했던 톱텍, 올해 실적 반등",
+      "date": "Sun, 27 Dec 2026 18:36:00 +0900"
     }
   ],
   "brief_articles": [
@@ -6651,7 +6767,7 @@
     "2026-12-22": 10,
     "2026-12-23": 10,
     "2026-12-24": 9,
-    "2026-12-27": 1
+    "2026-12-27": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
