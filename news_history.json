@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://basketkorea.com/news/newsview.php?ncode=1065605183350377": "2026-12-13T19:09:49.206576+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094130": "2026-12-13T19:09:49.206576+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094128": "2026-12-13T19:09:49.206576+09:00",
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005179": "2026-12-13T19:09:49.206576+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=568216": "2026-12-13T22:10:19.868782+09:00",
     "https://www.tbc.co.kr/news/view?pno=20261210172341AE09953&id=214502": "2026-12-14T09:08:20.704360+09:00",
     "https://www.etoday.co.kr/news/view/2660301": "2026-12-14T09:08:20.704360+09:00",
@@ -867,13 +863,11 @@
     "https://news.bbsi.co.kr/news/articleView.html?idxno=4127280": "2026-12-27T19:06:10.563326+09:00",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWmpwSXpfQjdzSXlXeHJ1dm9zTlBHQXJsYjFVYTR5UXZ3aG95LXdiaHpDeklBWmkzNERWR1VFcmVfWGw1al83Yk9QRmdQSFphQkg1RnhRMk1LMlI1cmJWZVVJcnNoRzk5?oc=5": "2026-12-27T19:06:10.563326+09:00",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04cFhmY2s0U3BDRVRjcmZ6ZWdJcHBWelJTd3BLbzZpOF93eXB4SjlrMlh2enI5dUN1X2k1MjdrQWJtVVRrRWozeTR5TUJjOGp1RVhFUVpBOFY?oc=5": "2026-12-27T19:06:10.563326+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=667982": "2026-12-27T19:06:10.563326+09:00"
+    "https://www.idaegu.com/news/articleView.html?idxno=667982": "2026-12-27T19:06:10.563326+09:00",
+    "https://www.eroun.net/news/articleView.html?idxno=100576": "2026-12-27T20:09:23.324496+09:00",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZGV2WjR6dTE3NHl5SHdfQTIxbmxKQXVGVzJkN1lPVGVCaGhRZW45Yy1zN01jbzR6U2VVcjBFYTkzUmJyaHhOUVZYWE9UMFpmaTFhLVNlZHFsTUY0aVNGMjJLbk4wTEU?oc=5": "2026-12-27T20:09:23.324496+09:00"
   },
   "titles": {
-    "f762134493fc7c2ddf3bab2bbe078958893975b0e7f90fc69c103fa17e97b01f": "2026-12-13T19:09:49.206576+09:00",
-    "f5b3f271cc3c2cc1ae9a22a4ea4c0a36023baa8f6b46e1f31001f4d8dc104bd6": "2026-12-13T19:09:49.206576+09:00",
-    "2022841ac60f75e60ebede635c909e8af3f3913e60329626729b7b6e19fcb0b9": "2026-12-13T19:09:49.206576+09:00",
-    "ae3f7b527103b83f4e01122df77cdb7a095f337828311e72590ffcd38ac79b21": "2026-12-13T19:09:49.206576+09:00",
     "d51adceb52c8914cb79969614e8910d54b703a8869ecfe961b094f68e89496f9": "2026-12-13T22:10:19.868782+09:00",
     "041e4d60d60e5307aa9db3f0e603b8ec06c978cab87f0f17eabc6c2df05d7f74": "2026-12-14T09:08:20.704360+09:00",
     "fc02bbe6230e60187e40d47fdbbbdce2eac33c3e00f0486095f3463efe888f82": "2026-12-14T09:08:20.704360+09:00",
@@ -1737,7 +1731,9 @@
     "8786e38f18eef7515cea541473aa582d2e8c181050cd3e0557634421ae0f11cf": "2026-12-27T19:06:10.563326+09:00",
     "f136758c7ca098917085878e98e8a2c57c3dc06db51ae7f7dedcdf385548306f": "2026-12-27T19:06:10.563326+09:00",
     "31070204bbcba75392a8a00eca131865d2942ac3e6676a330ec1f53359935352": "2026-12-27T19:06:10.563326+09:00",
-    "98b201b5fa6ddddbe970adf3517899ba760140060d7fe70c945582c6083d3d55": "2026-12-27T19:06:10.563326+09:00"
+    "98b201b5fa6ddddbe970adf3517899ba760140060d7fe70c945582c6083d3d55": "2026-12-27T19:06:10.563326+09:00",
+    "b7b9612f84c2c7455d9bded3f57155129c0910a34d0c5dd51307f064ead8713f": "2026-12-27T20:09:23.324496+09:00",
+    "7693a0a3fcf15134baca003b67b2702aadc713ec4f3058f562452276c55a9acf": "2026-12-27T20:09:23.324496+09:00"
   },
   "pending": {},
   "ai": {
@@ -2408,6 +2404,32 @@
       "summary": "대구 민선 9기 출범 반년, 투자유치 1조 원 육박…기업 발목 잡던 걸림돌 걷어내 대규모 투자 이끌어 신경북뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04cFhmY2s0U3BDRVRjcmZ6ZWdJcHBWelJTd3BLbzZpOF93eXB4SjlrMlh2enI5dUN1X2k1MjdrQWJtVVRrRWozeTR5TUJjOGp1RVhFUVpBOFY?oc=5",
       "date": "Sun, 27 Dec 2026 09:10:23 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.eroun.net/news/articleView.html?idxno=100576": {
+      "title": "대구 시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부...",
+      "summary": "이 같은 실적은 민선 8기 첫해 같은 기간(8604억 원, 한화자산운용 태양광 발전단지 3조 원 MOU 제외)보다 1143억 원(13.3%) 늘어난 수치다. 올해 대구 시 전체 투자유치 규모인 7개사 1조 342억 원 가운데 94.2%를 민선 9기에서...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100576",
+      "date": "Sun, 27 Dec 2026 19:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZGV2WjR6dTE3NHl5SHdfQTIxbmxKQXVGVzJkN1lPVGVCaGhRZW45Yy1zN01jbzR6U2VVcjBFYTkzUmJyaHhOUVZYWE9UMFpmaTFhLVNlZHFsTUY0aVNGMjJLbk4wTEU?oc=5": {
+      "title": "대구시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부문 1위 - 이로운넷",
+      "summary": "대구시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부문 1위 이로운넷",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZGV2WjR6dTE3NHl5SHdfQTIxbmxKQXVGVzJkN1lPVGVCaGhRZW45Yy1zN01jbzR6U2VVcjBFYTkzUmJyaHhOUVZYWE9UMFpmaTFhLVNlZHFsTUY0aVNGMjJLbk4wTEU?oc=5",
+      "date": "Sun, 27 Dec 2026 10:09:07 GMT",
       "channels": [
         "domestic"
       ],
@@ -6747,6 +6769,16 @@
       "url": "https://www.idaegu.com/news/articleView.html?idxno=667982",
       "title": "[대구· 경북 CSAI] 매출 71% 급감했던 톱텍, 올해 실적 반등",
       "date": "Sun, 27 Dec 2026 18:36:00 +0900"
+    },
+    {
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100576",
+      "title": "대구 시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부...",
+      "date": "Sun, 27 Dec 2026 19:10:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZGV2WjR6dTE3NHl5SHdfQTIxbmxKQXVGVzJkN1lPVGVCaGhRZW45Yy1zN01jbzR6U2VVcjBFYTkzUmJyaHhOUVZYWE9UMFpmaTFhLVNlZHFsTUY0aVNGMjJLbk4wTEU?oc=5",
+      "title": "대구시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부문 1위 - 이로운넷",
+      "date": "Sun, 27 Dec 2026 10:09:07 GMT"
     }
   ],
   "brief_articles": [
