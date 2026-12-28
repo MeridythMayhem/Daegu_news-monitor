@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE92R3NyMzlPSGVDNFA2REN4NzlrT2JmWXVNVTYzcU9YSmc4aUk0WU5KekZRNW53TDRDNEdWYmRNUFBoejRZaUhYc01RX1hFTXB2SmlBQzBwMTZXOUtSZlVJd1o3RXllWkNBYjJCNzg3VEgwQQ?oc=5": "2026-12-14T19:09:44.134745+09:00",
-    "https://www.hidomin.com/news/articleView.html?idxno=733803": "2026-12-14T19:09:44.134745+09:00",
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005651": "2026-12-14T19:09:44.134745+09:00",
-    "https://www.newspim.com/news/view/20261214001281": "2026-12-14T19:09:44.134745+09:00",
-    "https://www.fnnews.com/news/202612141809323938": "2026-12-14T19:09:44.134745+09:00",
     "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": "2026-12-14T22:02:15.797482+09:00",
     "https://www.agrinet.co.kr/news/articleView.html?idxno=409675": "2026-12-15T09:08:54.476003+09:00",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261": "2026-12-15T09:08:54.476003+09:00",
@@ -879,14 +874,10 @@
     "https://dgmbc.com/NewsArticle/881280": "2026-12-28T19:03:12.844711+09:00",
     "https://www.goodkyung.com/news/articleView.html?idxno=294905": "2026-12-28T19:03:12.844711+09:00",
     "https://news.mtn.co.kr/article/2026122818144259499": "2026-12-28T19:03:12.844711+09:00",
-    "http://www.gndomin.com/news/articleView.html?idxno=502823": "2026-12-28T19:03:12.844711+09:00"
+    "http://www.gndomin.com/news/articleView.html?idxno=502823": "2026-12-28T19:03:12.844711+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A": "2026-12-28T20:09:55.918651+09:00"
   },
   "titles": {
-    "0d341fda6ea235a29257559538c211248ec46a33425e9cb96ac282aed73b10aa": "2026-12-14T19:09:44.134745+09:00",
-    "d008d42ae2d8d89f4a4b524710c9f0d02a871188dba54b7381b3b915ef4c7dd5": "2026-12-14T19:09:44.134745+09:00",
-    "1b889d98c6e941486fcfdfcb7c2cb72b4dbbf5b157f59a8542cc81b9e29c5b55": "2026-12-14T19:09:44.134745+09:00",
-    "dc95e6b1284c1c1ba3e4b792539727887ac565b3bb2ccd29ddca8a121c58af1b": "2026-12-14T19:09:44.134745+09:00",
-    "86fcabd24ee51b11d4e252049e31c16df43a9899ed6c318e9965a2f178c72476": "2026-12-14T19:09:44.134745+09:00",
     "b9edf8f7ea5cff303cba11d82ee817400bf3068ba5982146204aa1323cd59ed6": "2026-12-14T22:02:15.797482+09:00",
     "5e5476cc7ca5b6efd9411a6d586887ea4859ce6d0f845ef11198607481061acf": "2026-12-15T09:08:54.476003+09:00",
     "e1fd9aec094cc5b86819391fd23b62af90a8de033372feac4e8c2433b104ea55": "2026-12-15T09:08:54.476003+09:00",
@@ -1761,7 +1752,8 @@
     "bd2b80b2ea79634c355822d7c9fa7e426772ec7322bd99ee33e34786f4506af2": "2026-12-28T19:03:12.844711+09:00",
     "67643da8e21f7d43c9929df8eea071ac88ddaa15cd688dba56fb57637cf841c6": "2026-12-28T19:03:12.844711+09:00",
     "948da329cfc7e78147ff0695351413a3133d44e2512c99f00c7e24b4969df304": "2026-12-28T19:03:12.844711+09:00",
-    "992821ea13a0dead281a0c2372618c17d21af9bc12aabfd4aabcdf360c1a13d0": "2026-12-28T19:03:12.844711+09:00"
+    "992821ea13a0dead281a0c2372618c17d21af9bc12aabfd4aabcdf360c1a13d0": "2026-12-28T19:03:12.844711+09:00",
+    "8e7af8a595ea7c5a877bf3aaf5f9e3964da7916a3b5e5a19cfc944599b39138f": "2026-12-28T20:09:55.918651+09:00"
   },
   "pending": {},
   "ai": {
@@ -3428,6 +3420,19 @@
       "basis": "관심기업: 에코프로비엠",
       "category": "자본이동",
       "priority": 80,
+      "filter_version": 20
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A": {
+      "title": "[여기는 안동] 안동시, 과수 거점산지유통센터 건립 추진 외",
+      "summary": "안동시가 농림축산식품부의 내년도 과수 거점산지유통센터 건립 공모사업에 선정됐습니다. 이에 따라... 예천군, 경북 도청 신도시 도로망 확충 예천군이 경북 도청 신도시의 교통 혼잡을 줄이고 지역 간 접근성을 높이기...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A",
+      "date": "Mon, 28 Dec 2026 19:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
       "filter_version": 20
     }
   },
@@ -7822,6 +7827,11 @@
       "url": "http://www.gndomin.com/news/articleView.html?idxno=502823",
       "title": "진주시, ㈜ 대동 협력기업 경영위기 극복 총력 지원",
       "date": "Mon, 28 Dec 2026 18:01:00 +0900"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A",
+      "title": "[여기는 안동] 안동시, 과수 거점산지유통센터 건립 추진 외",
+      "date": "Mon, 28 Dec 2026 19:40:00 +0900"
     }
   ],
   "brief_articles": [
