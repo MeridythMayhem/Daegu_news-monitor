@@ -875,7 +875,10 @@
     "https://www.goodkyung.com/news/articleView.html?idxno=294905": "2026-12-28T19:03:12.844711+09:00",
     "https://news.mtn.co.kr/article/2026122818144259499": "2026-12-28T19:03:12.844711+09:00",
     "http://www.gndomin.com/news/articleView.html?idxno=502823": "2026-12-28T19:03:12.844711+09:00",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A": "2026-12-28T20:09:55.918651+09:00"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A": "2026-12-28T20:09:55.918651+09:00",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509268": "2026-12-28T21:09:35.332453+09:00",
+    "https://www.sedaily.com/article/20131862?ref=naver": "2026-12-28T21:09:35.332453+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A": "2026-12-28T21:09:35.332453+09:00"
   },
   "titles": {
     "b9edf8f7ea5cff303cba11d82ee817400bf3068ba5982146204aa1323cd59ed6": "2026-12-14T22:02:15.797482+09:00",
@@ -1753,7 +1756,10 @@
     "67643da8e21f7d43c9929df8eea071ac88ddaa15cd688dba56fb57637cf841c6": "2026-12-28T19:03:12.844711+09:00",
     "948da329cfc7e78147ff0695351413a3133d44e2512c99f00c7e24b4969df304": "2026-12-28T19:03:12.844711+09:00",
     "992821ea13a0dead281a0c2372618c17d21af9bc12aabfd4aabcdf360c1a13d0": "2026-12-28T19:03:12.844711+09:00",
-    "8e7af8a595ea7c5a877bf3aaf5f9e3964da7916a3b5e5a19cfc944599b39138f": "2026-12-28T20:09:55.918651+09:00"
+    "8e7af8a595ea7c5a877bf3aaf5f9e3964da7916a3b5e5a19cfc944599b39138f": "2026-12-28T20:09:55.918651+09:00",
+    "253e3003db9925a132ec11bbaf31c26fe101b88a78da843cfd416aa2e0a45be6": "2026-12-28T21:09:35.332453+09:00",
+    "e9a805fea1f4df99b1114d02766421612b749f29f5816e02c86b7ddcbab6e9a9": "2026-12-28T21:09:35.332453+09:00",
+    "655ef3d6bacc84ee1b44c50bcc7509d3073fbbe3c5ecc309a81ee7df4ddc54ac": "2026-12-28T21:09:35.332453+09:00"
   },
   "pending": {},
   "ai": {
@@ -3432,6 +3438,45 @@
       ],
       "basis": "제목의 관내 지명/기관",
       "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509268": {
+      "title": "진주시, ㈜ 대동 협력기업 경영위기 극복 총력…자금난 해소 지원",
+      "summary": "진주시가 ㈜ 대동 의 회생절차 개시 신청으로 경영난이 우려되는 관내 협력기업의 경영 안정 및 연쇄 피해... 아울러 시는 민·관 대응을 위한 TF팀을 구성·운영해 ㈜ 대동 의 회생절차 진행 상황과 협력기업의 피해 상황을...",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509268",
+      "date": "Mon, 28 Dec 2026 21:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.sedaily.com/article/20131862?ref=naver": {
+      "title": "대동 모빌리티, 어음 부도... 대동 發 유동성 위기 확산",
+      "summary": "국내 1위 농기계 업체 대동 (000490)의 계열사 대동 모빌리티가 만기 어음을 결제하지 못해 부도를 냈다. 대동 의 유동성 위기가 확산하는 모양새다. 28일 금융감독원 전자공시에 따르면 대동 모빌리티는 지난 24일과 이날...",
+      "url": "https://www.sedaily.com/article/20131862?ref=naver",
+      "date": "Mon, 28 Dec 2026 20:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A": {
+      "title": "대동 유동성 위기 확산…협력업체 미수금 천억 원",
+      "summary": "대구에 본사를 둔 국내 1위 농기계 업체 대동 의 유동성 위기가 협력업체로 확산하고 있습니다. 대동 상거래채권단이 대구·경북과 경남 진주 등의 협력업체 2백여 곳의 피해를 잠정 집계한 결과 납품 미수금만 천억 원에...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A",
+      "date": "Mon, 28 Dec 2026 20:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
       "priority": 70,
       "filter_version": 20
     }
@@ -7832,6 +7877,21 @@
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A",
       "title": "[여기는 안동] 안동시, 과수 거점산지유통센터 건립 추진 외",
       "date": "Mon, 28 Dec 2026 19:40:00 +0900"
+    },
+    {
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509268",
+      "title": "진주시, ㈜ 대동 협력기업 경영위기 극복 총력…자금난 해소 지원",
+      "date": "Mon, 28 Dec 2026 21:00:00 +0900"
+    },
+    {
+      "url": "https://www.sedaily.com/article/20131862?ref=naver",
+      "title": "대동 모빌리티, 어음 부도... 대동 發 유동성 위기 확산",
+      "date": "Mon, 28 Dec 2026 20:42:00 +0900"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A",
+      "title": "대동 유동성 위기 확산…협력업체 미수금 천억 원",
+      "date": "Mon, 28 Dec 2026 20:04:00 +0900"
     }
   ],
   "brief_articles": [
