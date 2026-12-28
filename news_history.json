@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406990": "2026-12-14T22:02:15.797482+09:00",
     "https://www.agrinet.co.kr/news/articleView.html?idxno=409675": "2026-12-15T09:08:54.476003+09:00",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141800319110261": "2026-12-15T09:08:54.476003+09:00",
     "https://news.dealsitetv.com/articles/179979": "2026-12-15T09:08:54.476003+09:00",
@@ -878,10 +877,10 @@
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749948&ref=A": "2026-12-28T20:09:55.918651+09:00",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509268": "2026-12-28T21:09:35.332453+09:00",
     "https://www.sedaily.com/article/20131862?ref=naver": "2026-12-28T21:09:35.332453+09:00",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A": "2026-12-28T21:09:35.332453+09:00"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A": "2026-12-28T21:09:35.332453+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750207&ref=A": "2026-12-28T23:03:11.286519+09:00"
   },
   "titles": {
-    "b9edf8f7ea5cff303cba11d82ee817400bf3068ba5982146204aa1323cd59ed6": "2026-12-14T22:02:15.797482+09:00",
     "5e5476cc7ca5b6efd9411a6d586887ea4859ce6d0f845ef11198607481061acf": "2026-12-15T09:08:54.476003+09:00",
     "e1fd9aec094cc5b86819391fd23b62af90a8de033372feac4e8c2433b104ea55": "2026-12-15T09:08:54.476003+09:00",
     "8ae9f78ae496f879c9f7f0036ee50b1617979392bca5f5e40ba0b6c6c1f09aaa": "2026-12-15T09:08:54.476003+09:00",
@@ -1759,7 +1758,8 @@
     "8e7af8a595ea7c5a877bf3aaf5f9e3964da7916a3b5e5a19cfc944599b39138f": "2026-12-28T20:09:55.918651+09:00",
     "253e3003db9925a132ec11bbaf31c26fe101b88a78da843cfd416aa2e0a45be6": "2026-12-28T21:09:35.332453+09:00",
     "e9a805fea1f4df99b1114d02766421612b749f29f5816e02c86b7ddcbab6e9a9": "2026-12-28T21:09:35.332453+09:00",
-    "655ef3d6bacc84ee1b44c50bcc7509d3073fbbe3c5ecc309a81ee7df4ddc54ac": "2026-12-28T21:09:35.332453+09:00"
+    "655ef3d6bacc84ee1b44c50bcc7509d3073fbbe3c5ecc309a81ee7df4ddc54ac": "2026-12-28T21:09:35.332453+09:00",
+    "45e779ee54fc4c4229d23bf84aeb4b57353d067f00f2872e78770e99f65e90b3": "2026-12-28T23:03:11.286519+09:00"
   },
   "pending": {},
   "ai": {
@@ -1772,32 +1772,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5": {
-      "title": "\"부지 조성부터 로봇 실증·인증까지\"…대구테크노폴리스, 미래 첨단산업 거점으로 도약 - 아시아뉴스통신",
-      "summary": "\"부지 조성부터 로봇 실증·인증까지\"…대구테크노폴리스, 미래 첨단산업 거점으로 도약 아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wcGxJbS1kM1VMa1ExcjJqQURHTzZlVGRhSUQ5VTRFMk15b3JRYzR2Zkh0SmdwSkp3RnY3QzBtaTlGYWRKWW1lU1paWF9EbkNVdlNrZmE4emI1dEFl?oc=5",
-      "date": "Sat, 26 Dec 2026 13:16:54 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5": {
-      "title": "“한국은행이 대구와 어울립니까?”…대한민국 최고 지성 자처한 한은 노조위원장의 민낯 - 경북매일",
-      "summary": "“한국은행이 대구와 어울립니까?”…대한민국 최고 지성 자처한 한은 노조위원장의 민낯 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qc1QzS2FObnJfMDF0aklPUi1LV05qVlpXRFFMWnQ1Vl9WQ21KT0c3N2Q3Q3hSVzRHdGQ4cjFicnhTd3ZoZV9nRHVHWmVSb2hVM09BSWxCcDI3UQ?oc=5",
-      "date": "Sat, 26 Dec 2026 13:28:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088593": {
       "title": "[리더십] 장인화 연임 도전 공식화… 포스코 독립이사 7명 회추위 출범",
       "summary": "포스코 회장,장인화 연임,국민연금 집중투표 장인화 포스코 그룹 회장(왼쪽)과 이주태 포스코 홀딩스 대표이사 사장. 사진= 포스코 홀딩스 장인화 포스코 그룹 회장이 연임에 도전한다. 포스코 홀딩스는 12월 16일...",
@@ -3472,6 +3446,19 @@
       "summary": "대구에 본사를 둔 국내 1위 농기계 업체 대동 의 유동성 위기가 협력업체로 확산하고 있습니다. 대동 상거래채권단이 대구·경북과 경남 진주 등의 협력업체 2백여 곳의 피해를 잠정 집계한 결과 납품 미수금만 천억 원에...",
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A",
       "date": "Mon, 28 Dec 2026 20:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750207&ref=A": {
+      "title": "대동 유동성 위기…협력업체 미수금 천억 원",
+      "summary": "대구에 본사를 둔 국내 1위 농기계 업체 대동 의 유동성 위기가 협력업체로 확산하고 있습니다. 대동 상거래채권단이 대구·경북과 경남 진주 등의 협력업체 2백여 곳의 피해를 잠정 집계한 결과 납품 미수금만 천억 원에...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750207&ref=A",
+      "date": "Mon, 28 Dec 2026 22:10:00 +0900",
       "channels": [
         "domestic"
       ],
@@ -7887,6 +7874,11 @@
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A",
       "title": "대동 유동성 위기 확산…협력업체 미수금 천억 원",
       "date": "Mon, 28 Dec 2026 20:04:00 +0900"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750207&ref=A",
+      "title": "대동 유동성 위기…협력업체 미수금 천억 원",
+      "date": "Mon, 28 Dec 2026 22:10:00 +0900"
     }
   ],
   "brief_articles": [
