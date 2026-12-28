@@ -870,7 +870,10 @@
     "http://www.newstomato.com/ReadNews.aspx?no=1325480&inflow=N": "2026-12-28T12:09:03.357644+09:00",
     "https://www.thebigdata.co.kr/view.php?ud=202612281220569160570d99e4c8_23": "2026-12-28T13:09:27.493143+09:00",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96R29Md3RMOE1ScUV3ekhsM3phQkFiUjEtOUk2T090T0h3bm1jQXFNRFAyaDJZMVBNSjFoMXVsalZ0eUQ0WGlGMmIxRm1fUkxhV2c?oc=5": "2026-12-28T13:09:27.493143+09:00",
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/28/2026122850176.html": "2026-12-28T13:09:27.493143+09:00"
+    "https://tk.newdaily.co.kr/site/data/html/2026/12/28/2026122850176.html": "2026-12-28T13:09:27.493143+09:00",
+    "https://www.kbsm.net/news/view.php?idx=547735": "2026-12-28T14:09:57.080867+09:00",
+    "https://www.thepublic.kr/news/articleView.html?idxno=333373": "2026-12-28T14:09:57.080867+09:00",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdE1pNW1NTFFjSlNsQ2Nob1Zjc0VnNURGdkdFUFpIUVhsSUJOM1g1M0p1OWdTUldsTWtUR0wzYUVReUE3YnI2azlsYkpsTnFjZXZTSmJsWDRZSUwtV2VXVGozZXBHcHRMU3M2Y21GRHY?oc=5": "2026-12-28T14:09:57.080867+09:00"
   },
   "titles": {
     "f84f09683e1414a7050df81a284783a6fe4ed859edaf648b254846112cc788f2": "2026-12-14T14:08:59.251774+09:00",
@@ -1743,7 +1746,10 @@
     "8eeadaf90f3e5e2bc063da813b2d2fa10593d64f826ba5990de035fee9507e95": "2026-12-28T12:09:03.357644+09:00",
     "f89a6a34f9794e641e95569cd984e7d0821cc4393d5e781b20d6a936ead71daa": "2026-12-28T13:09:27.493143+09:00",
     "e3b8b4e04ba5cd7679f964d9e5c415ad2894a69f059cc351b9c26c0fb0b3ad9e": "2026-12-28T13:09:27.493143+09:00",
-    "2e15f0cf67c15a0acdea95ba1095655edaae0186c455d12876cf6e6c47d49608": "2026-12-28T13:09:27.493143+09:00"
+    "2e15f0cf67c15a0acdea95ba1095655edaae0186c455d12876cf6e6c47d49608": "2026-12-28T13:09:27.493143+09:00",
+    "53ac8c3fedb95f63f1575a12c5cc33a6d19b608a9bc73b3525f0e4e4d327fb01": "2026-12-28T14:09:57.080867+09:00",
+    "96e6ec6355f4a11ebf5c1a1e5dc539f723d20b2e58aa20be7ed615f53df25110": "2026-12-28T14:09:57.080867+09:00",
+    "b6e6e5e61a2031d45765c93c2935ab0a135c5353aac950385419e7bf43165bb6": "2026-12-28T14:09:57.080867+09:00"
   },
   "pending": {},
   "ai": {
@@ -1752,23 +1758,10 @@
     "2026-12-23": 20,
     "2026-12-24": 10,
     "2026-12-27": 3,
-    "2026-12-28": 2
+    "2026-12-28": 3
   },
   "cursor": 0,
   "archive": {
-    "https://thetracker.co.kr/View.aspx?No=4374883": {
-      "title": "[단독] 에코프로 비엠, 헝가리 제재 이력 빼고 8861억 유증…투자설명서엔...",
-      "summary": "더트래커 장진 기­자 jjin@thetracker.co.kr 더트래커 = 장진 기자 에코프로 비엠이 헝가리 데브레첸 공장에서 벌금과 생산 중단 처분을 받은 사실을 국내 공시와 유상증자 투자설명서에 기재하지 않은 것으로 확인됐다....",
-      "url": "https://thetracker.co.kr/View.aspx?No=4374883",
-      "date": "Sat, 26 Dec 2026 13:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zSEk3RXNLUUktMGtXM1ZCMUdEN09NS051aGJEZ3FXTWt0cXBFTEg3N1ZEREIyTzhRLWFLaU1LcTV1SmZhTXJtZW5VMmF1b24xYUpFUnk1anRpbzlF?oc=5": {
       "title": "iM금융그룹, iM뱅크 제2본점 '건립 10주년'…복합 문화 플랫폼 조명 - 아시아뉴스통신",
       "summary": "iM금융그룹, iM뱅크 제2본점 '건립 10주년'…복합 문화 플랫폼 조명 아시아뉴스통신",
@@ -2799,6 +2792,58 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095726": {
+      "title": "구미 시, 경북 첫 지역 건설업체 총람 발간…수주 확대 지원",
+      "summary": "구미 시가 경북 최초로 지역 건설업체의 기술력과 시공 역량을 집대성한 '2027 구미 시 지역 건설산업체 총람'을... 투자 유치 업무 협약 (MOU)을 체결한 기업과 민간 건축 인허가 사업장에도 제공하고, 대형 건설현장을 대상으로...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095726",
+      "date": "Mon, 28 Dec 2026 13:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.thepublic.kr/news/articleView.html?idxno=333373": {
+      "title": "中 98% 장악 LFP 양극재… 포스코퓨처엠· 엘앤에프 , 10조 수주로 뚫었다",
+      "summary": "중국이 사실상 독점해 온 리튬인산철(LFP) 양극재 시장에서 포스코퓨처엠, 엘앤에프 등 국내 소재... 엘앤에프 는 지난 9월 말 대구에서 연산 3만t 규모의 LFP 양극재 양산을 시작했다. 생산 능력은 내년 상반기 6만t...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=333373",
+      "date": "Mon, 28 Dec 2026 13:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프, 포스코퓨처엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kbsm.net/news/view.php?idx=547735": {
+      "title": "포항 시, ‘기계면 기초생활거점조성사업’ 준공… ‘주민 행복마루’ 개...",
+      "summary": "시는 시설 건립 과 함께 보행 접근환경 개선, 주민 교육·훈련 등 지역역량강화 프로그램도 병행 추진해 지속 가능한 지역 공동체 조성을 뒷받침했다.박용선 포항 시장은 “이번 시설 준공으로 기계면 주민들이 가까운...",
+      "url": "https://www.kbsm.net/news/view.php?idx=547735",
+      "date": "Mon, 28 Dec 2026 13:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdE1pNW1NTFFjSlNsQ2Nob1Zjc0VnNURGdkdFUFpIUVhsSUJOM1g1M0p1OWdTUldsTWtUR0wzYUVReUE3YnI2azlsYkpsTnFjZXZTSmJsWDRZSUwtV2VXVGozZXBHcHRMU3M2Y21GRHY?oc=5": {
+      "title": "POSCO International, 'Indonesian gas field' as new revenue source… expects $130 million annual operating profit - 머니투데이",
+      "summary": "POSCO International, 'Indonesian gas field' as new revenue source… expects $130 million annual operating profit 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdE1pNW1NTFFjSlNsQ2Nob1Zjc0VnNURGdkdFUFpIUVhsSUJOM1g1M0p1OWdTUldsTWtUR0wzYUVReUE3YnI2azlsYkpsTnFjZXZTSmJsWDRZSUwtV2VXVGozZXBHcHRMU3M2Y21GRHY?oc=5",
+      "date": "Mon, 28 Dec 2026 04:12:05 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2818,31 +2863,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-28",
   "sent_articles": [
-    {
-      "url": "https://www.eroun.net/news/articleView.html?idxno=98852",
-      "title": "경북 도, 고유가 위기 속 수출 368억 달러 기록…일자리 창출 목표 106.8%...",
-      "date": "Mon, 14 Dec 2026 13:50:00 +0900"
-    },
-    {
-      "url": "https://www.etoday.co.kr/news/view/2660517",
-      "title": "포스코 노조, 회추위 출범 앞두고 “노동자 목소리 반영해야”",
-      "date": "Mon, 14 Dec 2026 13:46:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ucjVrUWh3VkNGcy12Uy16VUlzVU5MWktMczZIcVN3WlhBTEVta3o0dExLU0ljVmZ2RmRkQTEzYldVeVlDMUJTMU9B?oc=5",
-      "title": "경북교육청, 학교급식교육관 건립으로 건강한 식생활 교육 기반 마련 - 미디어투데이",
-      "date": "Mon, 14 Dec 2026 04:32:00 GMT"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094795",
-      "title": "밀양시, 나노융합국가산단 계약률 56.2% 달성…기업 투자 확대",
-      "date": "Mon, 14 Dec 2026 13:18:00 +0900"
-    },
-    {
-      "url": "https://www.kbsm.net/news/view.php?idx=545863",
-      "title": "대구 청년창업센터 입주기업 멜라카, 125만 달러 수출계약",
-      "date": "Mon, 14 Dec 2026 13:12:00 +0900"
-    },
     {
       "url": "https://biz.chosun.com/topics/topics_social/2026/12/14/YRXDVVR245C3PGFS2WM4QL6ABQ/",
       "title": "소방청, 포스코 이앤씨와 ‘화재 취약’ 305가구 지원",
@@ -7172,6 +7192,21 @@
       "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/28/2026122850176.html",
       "title": "달성군, 하빈파크골프장 준공…9개 읍·면 ‘생활체육 기반’ 완성",
       "date": "Mon, 28 Dec 2026 12:12:00 +0900"
+    },
+    {
+      "url": "https://www.kbsm.net/news/view.php?idx=547735",
+      "title": "포항 시, ‘기계면 기초생활거점조성사업’ 준공… ‘주민 행복마루’ 개...",
+      "date": "Mon, 28 Dec 2026 13:34:00 +0900"
+    },
+    {
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=333373",
+      "title": "中 98% 장악 LFP 양극재… 포스코퓨처엠· 엘앤에프 , 10조 수주로 뚫었다",
+      "date": "Mon, 28 Dec 2026 13:24:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdE1pNW1NTFFjSlNsQ2Nob1Zjc0VnNURGdkdFUFpIUVhsSUJOM1g1M0p1OWdTUldsTWtUR0wzYUVReUE3YnI2azlsYkpsTnFjZXZTSmJsWDRZSUwtV2VXVGozZXBHcHRMU3M2Y21GRHY?oc=5",
+      "title": "POSCO International, 'Indonesian gas field' as new revenue source… expects $130 million annual operating profit - 머니투데이",
+      "date": "Mon, 28 Dec 2026 04:12:05 GMT"
     }
   ],
   "brief_articles": [
@@ -7207,7 +7242,7 @@
     "2026-12-23": 10,
     "2026-12-24": 9,
     "2026-12-27": 3,
-    "2026-12-28": 2
+    "2026-12-28": 3
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
