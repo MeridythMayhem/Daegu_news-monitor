@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.tbc.co.kr/news/view?pno=20261214090827AE00091&id=214538": "2026-12-14T11:09:49.070319+09:00",
-    "https://kpenews.com/View.aspx?No=4356541": "2026-12-14T11:09:49.070319+09:00",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=906548": "2026-12-14T11:09:49.070319+09:00",
-    "https://www.news1.kr/industry/general-industry/6385695": "2026-12-14T11:09:49.070319+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3781080": "2026-12-14T12:07:17.280291+09:00",
     "https://www.kmib.co.kr/article/20261214500345": "2026-12-14T12:07:17.280291+09:00",
     "https://www.socialvalue.kr/news/view/1065579462683375": "2026-12-14T12:07:17.280291+09:00",
@@ -868,13 +864,17 @@
     "https://www.electimes.com/news/articleView.html?idxno=376649": "2026-12-28T11:08:42.645435+09:00",
     "https://view.asiae.co.kr/article/2026122810323532874": "2026-12-28T11:08:42.645435+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2035699": "2026-12-28T11:08:42.645435+09:00",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LcjRraE5MZVhJN05BbDNGWEkxcTRUb29EbVV6ajY5emlTSjAyQUJOQnNMeVZkWk9meVVfelVkVG8xMXlnYWhkSGJOMk92b0JmbGdUSnE4VTVxZG1uTXFkNzRMUTBxUQ?oc=5": "2026-12-28T11:08:42.645435+09:00"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LcjRraE5MZVhJN05BbDNGWEkxcTRUb29EbVV6ajY5emlTSjAyQUJOQnNMeVZkWk9meVVfelVkVG8xMXlnYWhkSGJOMk92b0JmbGdUSnE4VTVxZG1uTXFkNzRMUTBxUQ?oc=5": "2026-12-28T11:08:42.645435+09:00",
+    "https://www.datasom.co.kr/news/articleView.html?idxno=211466": "2026-12-28T12:09:03.357644+09:00",
+    "http://www.paxetv.com/news/articleView.html?idxno=290426": "2026-12-28T12:09:03.357644+09:00",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JaE4zWUVtMWZsakNLTkxJNUlrOXN2SlRLTzRIWHpybTFhV04wZHZ4bXBNUWQ1MVFiMmlmRHpQOFE4b1FURlVvNlVnQnBhOGdEMjFvaXdxbTVTX3ZDclpIOEFBNGZKdFE?oc=5": "2026-12-28T12:09:03.357644+09:00",
+    "https://www.fnnews.com/news/202612281000047587": "2026-12-28T12:09:03.357644+09:00",
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579548323669": "2026-12-28T12:09:03.357644+09:00",
+    "https://www.tbc.co.kr/news/view?pno=20261228103833AE00785&id=215062": "2026-12-28T12:09:03.357644+09:00",
+    "https://www.sisajournal.com/news/articleView.html?idxno=398866": "2026-12-28T12:09:03.357644+09:00",
+    "http://www.newstomato.com/ReadNews.aspx?no=1325480&inflow=N": "2026-12-28T12:09:03.357644+09:00"
   },
   "titles": {
-    "465c6c1a95a4354f13e8a782940f2f35f5537c7538ced7288a110f60b303da6e": "2026-12-14T11:09:49.070319+09:00",
-    "061a0c2c9268cc4b480a92ad5edcf07cbc2e1983baff773725140c96942381a5": "2026-12-14T11:09:49.070319+09:00",
-    "4a269cac8cfb66bcf0e3644ecf385d0018a4706a871f9dcff324033b6bbf45c6": "2026-12-14T11:09:49.070319+09:00",
-    "d764f55fe2ce1cea065347b92fda3e74d06cb1d3c54de58aa538aaeebb773445": "2026-12-14T11:09:49.070319+09:00",
     "da411e8e78d999830e114f2a7ad023e367191a6419d16915ff5ad2b2fde8e238": "2026-12-14T12:07:17.280291+09:00",
     "13cac7e3875292d0bbcf4e30c5e94f5279a1965a55cb4d56c809d5075a6d5dcc": "2026-12-14T12:07:17.280291+09:00",
     "d49707ea03a0ba83c0a4a85c5c1f233fa551246d078198ac5b43b30d0569a627": "2026-12-14T12:07:17.280291+09:00",
@@ -1739,7 +1739,15 @@
     "5309da52a6b44b90f0d3dbf2f0234601c1354ab0f7ebac9e7f563b28b77a875e": "2026-12-28T11:08:42.645435+09:00",
     "31dda6cc5522989c0bb6d2421d4394edce7afb1ae7fabce5af59908b5d8d7800": "2026-12-28T11:08:42.645435+09:00",
     "dc70317b8d6508405bc82e6ec984dab9889df5488f4b3952e4385e8df1b4c2b7": "2026-12-28T11:08:42.645435+09:00",
-    "4c8591bfa438ceabace9b6c425f6196dad9606170917a3ef2d600b532143b8fa": "2026-12-28T11:08:42.645435+09:00"
+    "4c8591bfa438ceabace9b6c425f6196dad9606170917a3ef2d600b532143b8fa": "2026-12-28T11:08:42.645435+09:00",
+    "28bf00fcbeb50f8b29bb1b8ee00170b87788ed9b8ce9c33aec6c37eed219e0d7": "2026-12-28T12:09:03.357644+09:00",
+    "396f94593458e51f289bd991d0a8267015b49ea92ff042b72e41f9ab6a5fda2a": "2026-12-28T12:09:03.357644+09:00",
+    "e460f019ca695ca9608170397e49b64d44fbf1d2c979f0d17fbc05fcd5c9ae4f": "2026-12-28T12:09:03.357644+09:00",
+    "84e0f0e86c965964345564811cd0d56236217a74bad41fe5a19ace98b5e47e5d": "2026-12-28T12:09:03.357644+09:00",
+    "45c11142c0a3e9b860546dff8b2d06db5345b56bd8d81b6557a922cb89879ecc": "2026-12-28T12:09:03.357644+09:00",
+    "6b5dda5332baf9940c2b222e6302f917ea664f8390e4b0b254a55a62cf353808": "2026-12-28T12:09:03.357644+09:00",
+    "c2cb030700bf5fef2ee8d87a7e9038859709c7db09f7ce3771618cc63aabc4e6": "2026-12-28T12:09:03.357644+09:00",
+    "8eeadaf90f3e5e2bc063da813b2d2fa10593d64f826ba5990de035fee9507e95": "2026-12-28T12:09:03.357644+09:00"
   },
   "pending": {},
   "ai": {
@@ -1748,7 +1756,7 @@
     "2026-12-23": 20,
     "2026-12-24": 10,
     "2026-12-27": 3,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "cursor": 0,
   "archive": {
@@ -2652,6 +2660,110 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.fnnews.com/news/202612281000047587": {
+      "title": "\"투자 유치만 4兆\" 살아나는 구미 경제… ' 구미 파크원 데시앙' 잔여 세대...",
+      "summary": "구미 시는 올해 9개 기업과 총 4조 3219억원에 해당하는 투자양해각서( MOU )를 체결해 3267명의 신규 고용 창출을 예고했으며, ‘경상북도 투자유치대상’에서 6년 연속 수상을 이어왔다. 기존 경제자유구역 산업용지...",
+      "url": "https://www.fnnews.com/news/202612281000047587",
+      "date": "Mon, 28 Dec 2026 11:37:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.sisajournal.com/news/articleView.html?idxno=398866": {
+      "title": "[대구 24시] 대구시, 민선 9기 6개월 만에 1조원 투자유치…일자리 1700여...",
+      "summary": "민선 9기 투자유치 기업은 ㈜ 이수페타시스 와 ㈜티에스이, ㈜대동, ㈜신세계사이먼이다. 이수페타시스 는 지난 11월 대구국가산단 내 고성능 PCB 제조시설인 7공장 신설에 5000억원을 투자하기로 했다. 이는 민선 9기 최대...",
+      "url": "https://www.sisajournal.com/news/articleView.html?idxno=398866",
+      "date": "Mon, 28 Dec 2026 11:15:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.datasom.co.kr/news/articleView.html?idxno=211466": {
+      "title": "[분석] 국내 농기계 1위 ' 대동 ' ··· 인수합병 기대와 우려 교차",
+      "summary": "유동성 위기에 직면한 국내 농기계 1위 기업 대동 의 경영권 매각 논의가 구체화하고 있다. 국내외 기업과... 서울회생법원은 28일 오후 2시 대동 의 대표자 심문을 진행할 예정이다. 대동 이 신청한 자율구조조정지원...",
+      "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211466",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.tbc.co.kr/news/view?pno=20261228103833AE00785&id=215062": {
+      "title": "민선9기 대구, 반년 만에 1조 원 투자유치..시민 체감 성과에 총력",
+      "summary": "추 시장은 취임 이후 기업 애로 해소와 규제를 개선에 적극 나서 이수페타시스 를 비롯한 4개 기업으로부터 9,747억 원의 투자 유치를 이끌었고 2차 공공기관 이전에서 새마을금고중앙회와 한국산업기술진흥원 등 8곳을...",
+      "url": "https://www.tbc.co.kr/news/view?pno=20261228103833AE00785&id=215062",
+      "date": "Mon, 28 Dec 2026 11:18:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.newstomato.com/ReadNews.aspx?no=1325480&inflow=N": {
+      "title": "포스코 , 29조 투자 승부수…‘트리플 코어’ 전략 본격화",
+      "summary": "뉴스토마토 = 안정훈 기자 | 포스코 (005490)그룹이 산업자원·전략자원·에너지자원을 3대 성장축으로 삼는... 장인화 포스코 그룹 회장이 지난 7월 서울 콘래드 호텔에서 열린 ‘최고경영자(CEO) 인베스터 데이’에서...",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325480&inflow=N",
+      "date": "Mon, 28 Dec 2026 11:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.paxetv.com/news/articleView.html?idxno=290426": {
+      "title": "김회천의 한국수력원자력 , 원전 실적·재무 개선에 S&P 'BBB' 상향",
+      "summary": "한국수력원자력 본사 사옥 [사진= 한국수력원자력 ] 글로벌 신용평가사 S&P가 한국수력원자력 의 독자신용등급을 'BBB-'에서 'BBB'로 한 단계 올렸습니다. S&P가 한국수력원자력 등급을 올린 것은 2018년 이후 8년 만으로, 정부...",
+      "url": "http://www.paxetv.com/news/articleView.html?idxno=290426",
+      "date": "Mon, 28 Dec 2026 11:58:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579548323669": {
+      "title": "한수원, S&P 독자신용등급 8년 만에 상향…해외 자금조달 청신호",
+      "summary": "한국수력원자력 (한수원)이 안정적인 원전 운영과 재무구조 개선에 힘입어 글로벌 신용평가사 스탠더드앤드푸어스(S&P)로부터 8년 만에 독자신용등급 상향을 이끌어냈다. 해외 자금조달 비용 절감과 글로벌 원전 사업...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579548323669",
+      "date": "Mon, 28 Dec 2026 11:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JaE4zWUVtMWZsakNLTkxJNUlrOXN2SlRLTzRIWHpybTFhV04wZHZ4bXBNUWQ1MVFiMmlmRHpQOFE4b1FURlVvNlVnQnBhOGdEMjFvaXdxbTVTX3ZDclpIOEFBNGZKdFE?oc=5": {
+      "title": "안동시, 150억 원 규모 과수거점산지유통센터 건립…사과 유통 경쟁력 높인다 - 이로운넷",
+      "summary": "안동시, 150억 원 규모 과수거점산지유통센터 건립…사과 유통 경쟁력 높인다 이로운넷",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JaE4zWUVtMWZsakNLTkxJNUlrOXN2SlRLTzRIWHpybTFhV04wZHZ4bXBNUWQ1MVFiMmlmRHpQOFE4b1FURlVvNlVnQnBhOGdEMjFvaXdxbTVTX3ZDclpIOEFBNGZKdFE?oc=5",
+      "date": "Mon, 28 Dec 2026 02:44:01 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2671,31 +2783,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-28",
   "sent_articles": [
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3781080",
-      "title": "밀양나노융합국가산단 계약률 56.2%…기업 투자 확대",
-      "date": "Mon, 14 Dec 2026 11:36:00 +0900"
-    },
-    {
-      "url": "https://www.kmib.co.kr/article/20261214500345",
-      "title": "경주시 미래차 편의안전 기술연구센터 건립 순항",
-      "date": "Mon, 14 Dec 2026 11:26:00 +0900"
-    },
-    {
-      "url": "https://www.socialvalue.kr/news/view/1065579462683375",
-      "title": "대동 , 대양주 매출 50% 늘어 334억원…중대형 트랙터 판매 호조",
-      "date": "Mon, 14 Dec 2026 11:20:00 +0900"
-    },
-    {
-      "url": "https://www.theguru.co.kr/news/article.html?no=110988",
-      "title": "엘앤에프 , 인도 투자청과 NCM·LFP 양극재 공급망 협력 방안 논의",
-      "date": "Mon, 14 Dec 2026 11:18:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568257",
-      "title": "' 경북 형 민생경제 정책, 성과로 답하다' 고유가 속 10월 누계 수출 368억...",
-      "date": "Mon, 14 Dec 2026 11:14:00 +0900"
-    },
     {
       "url": "https://www.eroun.net/news/articleView.html?idxno=98852",
       "title": "경북 도, 고유가 위기 속 수출 368억 달러 기록…일자리 창출 목표 106.8%...",
@@ -6995,6 +7082,46 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LcjRraE5MZVhJN05BbDNGWEkxcTRUb29EbVV6ajY5emlTSjAyQUJOQnNMeVZkWk9meVVfelVkVG8xMXlnYWhkSGJOMk92b0JmbGdUSnE4VTVxZG1uTXFkNzRMUTBxUQ?oc=5",
       "title": "구미시, 삼성 19조 원 투자 발판…글로벌 제조 AI 수도 도약 - 열린뉴스통신",
       "date": "Mon, 28 Dec 2026 01:15:30 GMT"
+    },
+    {
+      "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211466",
+      "title": "[분석] 국내 농기계 1위 ' 대동 ' ··· 인수합병 기대와 우려 교차",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0900"
+    },
+    {
+      "url": "http://www.paxetv.com/news/articleView.html?idxno=290426",
+      "title": "김회천의 한국수력원자력 , 원전 실적·재무 개선에 S&P 'BBB' 상향",
+      "date": "Mon, 28 Dec 2026 11:58:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JaE4zWUVtMWZsakNLTkxJNUlrOXN2SlRLTzRIWHpybTFhV04wZHZ4bXBNUWQ1MVFiMmlmRHpQOFE4b1FURlVvNlVnQnBhOGdEMjFvaXdxbTVTX3ZDclpIOEFBNGZKdFE?oc=5",
+      "title": "안동시, 150억 원 규모 과수거점산지유통센터 건립…사과 유통 경쟁력 높인다 - 이로운넷",
+      "date": "Mon, 28 Dec 2026 02:44:01 GMT"
+    },
+    {
+      "url": "https://www.fnnews.com/news/202612281000047587",
+      "title": "\"투자 유치만 4兆\" 살아나는 구미 경제… ' 구미 파크원 데시앙' 잔여 세대...",
+      "date": "Mon, 28 Dec 2026 11:37:00 +0900"
+    },
+    {
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579548323669",
+      "title": "한수원, S&P 독자신용등급 8년 만에 상향…해외 자금조달 청신호",
+      "date": "Mon, 28 Dec 2026 11:26:00 +0900"
+    },
+    {
+      "url": "https://www.tbc.co.kr/news/view?pno=20261228103833AE00785&id=215062",
+      "title": "민선9기 대구, 반년 만에 1조 원 투자유치..시민 체감 성과에 총력",
+      "date": "Mon, 28 Dec 2026 11:18:00 +0900"
+    },
+    {
+      "url": "https://www.sisajournal.com/news/articleView.html?idxno=398866",
+      "title": "[대구 24시] 대구시, 민선 9기 6개월 만에 1조원 투자유치…일자리 1700여...",
+      "date": "Mon, 28 Dec 2026 11:15:00 +0900"
+    },
+    {
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325480&inflow=N",
+      "title": "포스코 , 29조 투자 승부수…‘트리플 코어’ 전략 본격화",
+      "date": "Mon, 28 Dec 2026 11:06:00 +0900"
     }
   ],
   "brief_articles": [
@@ -7030,7 +7157,7 @@
     "2026-12-23": 10,
     "2026-12-24": 9,
     "2026-12-27": 3,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
