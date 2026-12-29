@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1": "2026-12-15T23:09:29.478946+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5": "2026-12-16T09:09:09.816154+09:00",
     "https://www.press9.kr/news/articleView.html?idxno=90251": "2026-12-16T10:09:15.761847+09:00",
     "https://news.tf.co.kr/read/national/2401570.htm": "2026-12-16T10:09:15.761847+09:00",
@@ -879,7 +878,6 @@
     "https://www.etnews.com/20261229000490": "2026-12-29T23:10:11.154892+09:00"
   },
   "titles": {
-    "001817d9b711c47be35c12caa52e30605ccd6e730f14852850055bccd123efa4": "2026-12-15T23:09:29.478946+09:00",
     "392c8d89aeff1b64382f9ed0767ead39a3d73820afcdc31b353ca66ee627a6a1": "2026-12-16T09:09:09.816154+09:00",
     "53789b67206ca4e502718b7da3b9cca4feb978d88cc82d75e9fb78e2b7d3ef5c": "2026-12-16T10:09:15.761847+09:00",
     "86c1d76b64795db25d578b5be2a12d24e0b921339fe1ad791fd058edb26db8de": "2026-12-16T10:09:15.761847+09:00",
@@ -1759,7 +1757,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-22": 17,
     "2026-12-23": 20,
     "2026-12-24": 10,
     "2026-12-27": 3,
@@ -1768,71 +1765,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://biz.heraldcorp.com/article/10981034?ref=naver": {
-      "title": "iM뱅크 제2본점 건립 10년…복합문화플랫폼 자리매김",
-      "summary": "iM뱅크 제2본점이 건립 10주년을 맞아 금융과 문화, 창업을 아우르는 지역 복합문화플랫폼으로 자리매김하고 있다. 28일 iM뱅크 에 따르면 지난 2016년 조성된 제2본점은 지하 3층·지상 10층, 연면적 3만7055㎡ 규모다. 1층...",
-      "url": "https://biz.heraldcorp.com/article/10981034?ref=naver",
-      "date": "Mon, 28 Dec 2026 05:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660": {
-      "title": "[에코프로비엠 리스크] 오창 사망사고 벌금 1억원… 캐나다선 1567억원 ...",
-      "summary": "포항 제4캠퍼스 CAM9 공장의 투자 종료일은 당초 계획보다 4년 늦어진 2028년 말로 조정됐다. 주요 고객사인... 등 혐의 로 재판에 넘겨진 에코프로비엠에 벌금 1억원을 선고했다. 사고 당시 대표이사에게는 징역 1년에...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088660",
-      "date": "Mon, 28 Dec 2026 07:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로비엠",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.bloter.net/news/articleView.html?idxno=682350": {
-      "title": "[디깅노트] 포스코 회추위, 노조에 흔들려선 안 된다",
-      "summary": "인력 부족에 따른 안전 문제 해결과 포항 ·광양 제철소 설비 투자를 차기 회장의 주요 과제로 꼽은 응답자 비율도 각각 85.6%, 83.7%에 달했다. 현장 인력 부족과 산업안전, 철강 사업 경쟁력에 대한 문제 제기를 경영진은...",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=682350",
-      "date": "Mon, 28 Dec 2026 08:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221652152200109120": {
-      "title": "[더벨][2027 포스코 프리뷰] 투자와 내실 '두 마리 토끼'…주력 계열사의...",
-      "summary": "포스코 그룹은 중장기 비전을 실행하기 위해 대대적인 투자를 예고한 상태다. 철강과 리튬, LNG·신재생... 포스코 는 회복한 이익을 현금흐름 개선으로 연결해야 하고 포스코 인터내셔널은 늘어난 투자 속에서 재무...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221652152200109120",
-      "date": "Mon, 28 Dec 2026 07:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230824385480104915": {
-      "title": "[더벨][종합상사 투자 점검] 포스코 인터, 이익 절반 에너지 사업에서…...",
-      "summary": "포스코 인터내셔널이 최근 1년 에너지 관련 자원 투자에 쏟은 돈만 1조9000억원이 넘는다. 지난달 미국... ◇그룹 수요가 받친 LNG 하류…미국 셰일가스전으로 생산 확대 포스코 인터내셔널의 올해 3분기 누적 연결...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230824385480104915",
-      "date": "Mon, 28 Dec 2026 07:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.m-i.kr/news/articleView.html?idxno=2035555": {
       "title": "칠곡군, '2026년 시군 일자리 창출 추진 실적 평가' 대상 수상",
       "summary": "매일 일보 = 이정수 기자 | 칠곡군은 지난 24일 경북 도청 다목적홀에서 열린 경상북도 주관 '2026년 시군... 지역 경제 선순환을 만들어 가고자 했다. 앞서 고용노동부 주관 '2026년 전국 지방정부 일자리 창출 대상'에서도...",
@@ -3863,40 +3795,104 @@
       "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.fnnews.com/news/202612292352195193": {
+      "title": "경북 경찰청 '산림사업 뇌물 혐의 ' 영덕군청 산림과 압수수색",
+      "summary": "경찰은 영덕군이 지난해 실시한 경북 대형산불 피해목 벌목(산불 피해지 위험목 제거) 사업과 올해 진행한 소나무재선충병 예방 나무주사 사업 추진 과정에서 공무원과 업체 관계자 간 뇌물 수수 혐의 를 포착해 자금 흐름...",
+      "url": "https://www.fnnews.com/news/202612292352195193",
+      "date": "Tue, 29 Dec 2026 23:54:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6401776": {
+      "title": "[신년인터뷰] 임인환 대구 시의장 \"신공항·행정통합, 현실적 해법 찾아...",
+      "summary": "군부대 이전과 신청사 건립 , 취수원 다변화, 도시철도 교통망 확충 등 오랫동안 논의되어 온 주요 현안들도 더 이상 지연되지 않도록 추진 상황을 계속 살피겠다. -예산 심사의 원칙과 집행부와의 관계는. ▶ 대구 의 미래와...",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6401776",
+      "date": "Wed, 30 Dec 2026 08:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.thelec.kr/news/articleView.html?idxno=67580": {
+      "title": "이수페타시스 , 제이오 인수 무산 소송 항소",
+      "summary": "이수페타시스 가 제이오 인수 무산을 둘러싼 소송의 1심 패소 판결에 불복해 항소했다. 강득주 제이오 대표에게 계약금 반환 등을 요구하며 323억원 규모의 반소 청구를 이어간다. 이수페타시스 는 29일...",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67580",
+      "date": "Tue, 29 Dec 2026 23:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 이수페타시스",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVPakhBdlM5VFZzYl9XZnc5eTIxb1ozLWNkVmJLNnFRUzRNTkp0Z05LbWtOQ05FeG9BTjF3YVZMQVV0RHFybDQzVWNzejNrQzJhc2JBbFhUSm9XQUtMN3pkdk5ScVpRTzNmZHhrRkE5ZUdWOWtXbXZrbHF4TDdBekNCREFrU0pwLURSTU1icTdQc19MQ2hLb3h4VVllYkh2bk9tMzhhYWZPWjQ?oc=5": {
+      "title": "Yancoal raises POSCO coking coal supply cap after completing Kestrel acquisition - The Coal Trader",
+      "summary": "Yancoal raises POSCO coking coal supply cap after completing Kestrel acquisition The Coal Trader",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVPakhBdlM5VFZzYl9XZnc5eTIxb1ozLWNkVmJLNnFRUzRNTkp0Z05LbWtOQ05FeG9BTjF3YVZMQVV0RHFybDQzVWNzejNrQzJhc2JBbFhUSm9XQUtMN3pkdk5ScVpRTzNmZHhrRkE5ZUdWOWtXbXZrbHF4TDdBekNCREFrU0pwLURSTU1icTdQc19MQ2hLb3h4VVllYkh2bk9tMzhhYWZPWjQ?oc=5",
+      "date": "Tue, 29 Dec 2026 20:59:31 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QLUg4X29JMm1JM29ZLUJMQVczSzZ6NkczVmhOOE1JdExyZE5QNHFkNXBFUUp0WlVSZ0hvaC1ZQ1puN000YTNxZHBPNmFBMDNwNjNpUHMyZ1NRZ9IBX0FVX3lxTE5QQ1FJTzBrekluZ3M3b1VTODVtZTd6WVQ0M0tHRGpzLU1NTWtZc3I5eF9VOWpzSXEtdjJJZVZaRkVxVWl6YUJ5OWxjaG9ST1FZSXNtOEJRc3B3SlNMVVVR?oc=5": {
+      "title": "계절노동자 유치한 업체에 고충 상담까지 맡긴 경주시···‘쪼개기 계약’ 의혹도 - 경향신문",
+      "summary": "계절노동자 유치한 업체에 고충 상담까지 맡긴 경주시···‘쪼개기 계약’ 의혹도 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QLUg4X29JMm1JM29ZLUJMQVczSzZ6NkczVmhOOE1JdExyZE5QNHFkNXBFUUp0WlVSZ0hvaC1ZQ1puN000YTNxZHBPNmFBMDNwNjNpUHMyZ1NRZ9IBX0FVX3lxTE5QQ1FJTzBrekluZ3M3b1VTODVtZTd6WVQ0M0tHRGpzLU1NTWtZc3I5eF9VOWpzSXEtdjJJZVZaRkVxVWl6YUJ5OWxjaG9ST1FZSXNtOEJRc3B3SlNMVVVR?oc=5",
+      "date": "Tue, 29 Dec 2026 21:00:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "세무 조사·혐의 관련",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQ1liVDl6QUZYVEVGd25VS1J4T1VmNko2MXpaM2VBZ3ZCa0swT0JVS0hJUHF0Yno0NzRpNkp4NVFidURPQ1dpRVFHbXlWYV90Uml6S1IyakJobERJMHc?oc=5": {
+      "title": "구미시, '제16회 지방행정의 달인' 지역경제 분야 수상 쾌거 - 구미일보",
+      "summary": "구미시, '제16회 지방행정의 달인' 지역경제 분야 수상 쾌거 구미일보",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQ1liVDl6QUZYVEVGd25VS1J4T1VmNko2MXpaM2VBZ3ZCa0swT0JVS0hJUHF0Yno0NzRpNkp4NVFidURPQ1dpRVFHbXlWYV90Uml6S1IyakJobERJMHc?oc=5",
+      "date": "Tue, 29 Dec 2026 14:45:14 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=734256": "2026-12-29T08:18:04.091907+09:00",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BaktCYTNPZTVqTzE5LWVkMDZqbkJTcVJ3Y1Rpbi0yM3p4cmUwN3BjZnBpZ0lKWjB0OGhoZmRDOHN6M3pRQVhJOTlMUGw3Q1JyQnFtQWhZSE9FWjM5Y3F3VkttTlU?oc=5": "2026-12-29T08:18:04.091907+09:00",
-    "https://www.mk.co.kr/article/12244722": "2026-12-29T08:18:04.091907+09:00",
-    "https://www.the-today.com/news/articleView.html?idxno=95861": "2026-12-29T08:18:04.091907+09:00",
-    "https://biz.chosun.com/stock/2026/12/29/JBRJRRDHHFACPLNKGN3EJCKR5Y/": "2026-12-29T08:18:04.091907+09:00",
-    "https://www.mt.co.kr/living/2026/12/29/2026122816581512482": "2026-12-29T08:18:04.091907+09:00",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0R2wzMEFSdVlmSnE2UkxiSnc4WWwzMjZCY2pjZWw4azRyR0NrM3daSTcxZVZkVWdKQi1uRHpMSTJmU1JVdXd0dUFUSG1FX1BYZHhEbUpabmhMcDNPZDVxYm4xRkJfZmFwOC1KZTBB?oc=5": "2026-12-29T08:18:04.091907+09:00",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SVd5ak9iX0EtSlMyQWJ0OEtKbUhkUHRuM1JqVEpLSmNmZGVYTWUyZGVMOWdvUHhRa1loUllXOUdUVUUtNDYwS0RuSGx4TmpSMWpvUFRWQ0kwcVR2bEh0LWdxZWxOUmZjeUlB?oc=5": "2026-12-29T08:18:04.091907+09:00",
-    "http://www.ferrotimes.com/news/articleView.html?idxno=52281": "2026-12-29T08:18:04.091907+09:00",
-    "https://news.tf.co.kr/read/economy/2405000.htm": "2026-12-29T08:18:04.091907+09:00",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QRnhHVzloaGpZRllmQ00teUthdGQwT3N3ME1kTzdRWTczN2c2bTdHZVpfRzlFOV82UWdJazZWaUw1a015akdZc3MtY05rRXhDdmxNRWVFVk8xeU04Tnc5Rm9OVUZvbldCYnJCT25xYw?oc=5": "2026-12-29T08:18:04.091907+09:00",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ca2FDYnVWczBPQUJBU2hMQnR5elJaUHdFbFNiWEFzaU9lTG02M2JEOFlQd2RaLVVVa0x1b00waG9yT2FWRDd4dk5leGVOZEJ5X2FRRFFLbXpqblV0Q1JoU2xCX0FvOW1rU0NicWx3aw?oc=5": "2026-12-29T08:18:04.091907+09:00",
-    "https://www.bzeronews.com/news/articleView.html?idxno=827321": "2026-12-29T08:18:04.091907+09:00"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QLUg4X29JMm1JM29ZLUJMQVczSzZ6NkczVmhOOE1JdExyZE5QNHFkNXBFUUp0WlVSZ0hvaC1ZQ1puN000YTNxZHBPNmFBMDNwNjNpUHMyZ1NRZ9IBX0FVX3lxTE5QQ1FJTzBrekluZ3M3b1VTODVtZTd6WVQ0M0tHRGpzLU1NTWtZc3I5eF9VOWpzSXEtdjJJZVZaRkVxVWl6YUJ5OWxjaG9ST1FZSXNtOEJRc3B3SlNMVVVR?oc=5": "2026-12-30T08:09:25.588289+09:00",
+    "https://www.news1.kr/local/daegu-gyeongbuk/6401776": "2026-12-30T08:09:25.588289+09:00",
+    "https://www.fnnews.com/news/202612292352195193": "2026-12-30T08:09:25.588289+09:00",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQ1liVDl6QUZYVEVGd25VS1J4T1VmNko2MXpaM2VBZ3ZCa0swT0JVS0hJUHF0Yno0NzRpNkp4NVFidURPQ1dpRVFHbXlWYV90Uml6S1IyakJobERJMHc?oc=5": "2026-12-30T08:09:25.588289+09:00",
+    "https://www.thelec.kr/news/articleView.html?idxno=67580": "2026-12-30T08:09:25.588289+09:00",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVPakhBdlM5VFZzYl9XZnc5eTIxb1ozLWNkVmJLNnFRUzRNTkp0Z05LbWtOQ05FeG9BTjF3YVZMQVV0RHFybDQzVWNzejNrQzJhc2JBbFhUSm9XQUtMN3pkdk5ScVpRTzNmZHhrRkE5ZUdWOWtXbXZrbHF4TDdBekNCREFrU0pwLURSTU1icTdQc19MQ2hLb3h4VVllYkh2bk9tMzhhYWZPWjQ?oc=5": "2026-12-30T08:09:25.588289+09:00"
   },
   "brief_titles": {
-    "b07ca305bd65037d3cb48e6e844340f08ac87e429b31f1b86a3c989a3375bac8": "2026-12-29T08:18:04.091907+09:00",
-    "5f6a2a0113834e45302c5dd1f6631be6fc2f2b6d124697853265276c76f13e5e": "2026-12-29T08:18:04.091907+09:00",
-    "db019ff313de5c5f4b67cacac37fa6ff98450cbb1c7340a9084178530e703324": "2026-12-29T08:18:04.091907+09:00",
-    "33f1aac4398b4451875ad1215e9355977b4e3a604253fd02bcb2095f14aed88b": "2026-12-29T08:18:04.091907+09:00",
-    "a9b7bccf446d060c2b6454c6df3b6f8dc1a49b8315cc42d47d096ecb9024fe90": "2026-12-29T08:18:04.091907+09:00",
-    "1f6c6e2a6e5a4ae09bbc80aadc7835d421e6ce50f552d2d9beac7872454495f7": "2026-12-29T08:18:04.091907+09:00",
-    "0b3e03aaae0356e1fe5b2ace3bde98f2c8aa9f4ab5cec0161382bd62763134ad": "2026-12-29T08:18:04.091907+09:00",
-    "398ff0207fc348d41011823111610343a5b7bfc4534f9744e8e6bb86c00cb44b": "2026-12-29T08:18:04.091907+09:00",
-    "1701c74be0b9a577dfdbd717462bbba79f3e680affbc33fe9c883b7450104e63": "2026-12-29T08:18:04.091907+09:00",
-    "5b970144b17066c8b74d1b9efbde18fc16dc6cd96a594f8fb7cb45836ad35648": "2026-12-29T08:18:04.091907+09:00",
-    "18d58261ae38d7170f58785f2914e7e9b5c6a7096c01adc654dd4f19d1823df1": "2026-12-29T08:18:04.091907+09:00",
-    "0aa6040b8b89640550a6c651803a2b09a4f265a86cac6f11b727b83778a6edbb": "2026-12-29T08:18:04.091907+09:00",
-    "4fecdf54d1efa550d9697c15721a42b2792e4392abd4d9200ccdf90556379e00": "2026-12-29T08:18:04.091907+09:00"
+    "1545210a8f511a4d5072fb45d2f5b77d3d28fff089f96f62e26e19942763cb1f": "2026-12-30T08:09:25.588289+09:00",
+    "90b923f1eb85fc2f72a7a939d2e29ab56c4ddb1faffb36c3e61fa928a17f6c28": "2026-12-30T08:09:25.588289+09:00",
+    "cf7add1fe73a30f0d768014192610c9b8d298174a77291e9738185f7f6657f50": "2026-12-30T08:09:25.588289+09:00",
+    "0720e6a9bcbcd8deab7b202c45f599cc9618e977652383b199de580cb2f14777": "2026-12-30T08:09:25.588289+09:00",
+    "92ef1666e016a350f3e240470d06fef56b0f19b961959022086bd8f45f43e202": "2026-12-30T08:09:25.588289+09:00",
+    "af9dba122c024a47ce841cbc17644e82ba256a48e65bff4b92e6dd7eee6a4e46": "2026-12-30T08:09:25.588289+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-29",
+  "brief_date": "2026-12-30",
   "sent_articles": [
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5",
@@ -8281,73 +8277,37 @@
   ],
   "brief_articles": [
     {
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734256",
-      "title": "대구은행 을 시중은행으로… 황병우 iM금융 회장 사실상 연임",
-      "date": "Tue, 29 Dec 2026 08:00:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QLUg4X29JMm1JM29ZLUJMQVczSzZ6NkczVmhOOE1JdExyZE5QNHFkNXBFUUp0WlVSZ0hvaC1ZQ1puN000YTNxZHBPNmFBMDNwNjNpUHMyZ1NRZ9IBX0FVX3lxTE5QQ1FJTzBrekluZ3M3b1VTODVtZTd6WVQ0M0tHRGpzLU1NTWtZc3I5eF9VOWpzSXEtdjJJZVZaRkVxVWl6YUJ5OWxjaG9ST1FZSXNtOEJRc3B3SlNMVVVR?oc=5",
+      "title": "계절노동자 유치한 업체에 고충 상담까지 맡긴 경주시···‘쪼개기 계약’ 의혹도 - 경향신문",
+      "date": "Tue, 29 Dec 2026 21:00:00 GMT"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BaktCYTNPZTVqTzE5LWVkMDZqbkJTcVJ3Y1Rpbi0yM3p4cmUwN3BjZnBpZ0lKWjB0OGhoZmRDOHN6M3pRQVhJOTlMUGw3Q1JyQnFtQWhZSE9FWjM5Y3F3VkttTlU?oc=5",
-      "title": "경주시 공무원 캄보디아서 기소…민간업체 계절근로자 유치 파문 - Dosya Haber",
-      "date": "Mon, 28 Dec 2026 20:48:00 GMT"
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6401776",
+      "title": "[신년인터뷰] 임인환 대구 시의장 \"신공항·행정통합, 현실적 해법 찾아...",
+      "date": "Wed, 30 Dec 2026 08:00:00 +0900"
     },
     {
-      "url": "https://www.mk.co.kr/article/12244722",
-      "title": "하나증권 “ 포스코 인터, 가스전 지분 인수로 밸류체인 강화”…투자의...",
-      "date": "Tue, 29 Dec 2026 07:53:00 +0900"
+      "url": "https://www.fnnews.com/news/202612292352195193",
+      "title": "경북 경찰청 '산림사업 뇌물 혐의 ' 영덕군청 산림과 압수수색",
+      "date": "Tue, 29 Dec 2026 23:54:00 +0900"
     },
     {
-      "url": "https://www.the-today.com/news/articleView.html?idxno=95861",
-      "title": "[시선집중] 포스코 아르헨티나 노조, 30일까지 답변 요구…8월 임금합의...",
-      "date": "Tue, 29 Dec 2026 07:34:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQ1liVDl6QUZYVEVGd25VS1J4T1VmNko2MXpaM2VBZ3ZCa0swT0JVS0hJUHF0Yno0NzRpNkp4NVFidURPQ1dpRVFHbXlWYV90Uml6S1IyakJobERJMHc?oc=5",
+      "title": "구미시, '제16회 지방행정의 달인' 지역경제 분야 수상 쾌거 - 구미일보",
+      "date": "Tue, 29 Dec 2026 14:45:14 GMT"
     },
     {
-      "url": "https://biz.chosun.com/stock/2026/12/29/JBRJRRDHHFACPLNKGN3EJCKR5Y/",
-      "title": "이차전지 열풍 올라탔다 발 묶인 투자자들… CB 재발행·풋옵션·고발 ‘...",
-      "date": "Tue, 29 Dec 2026 06:02:00 +0900"
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67580",
+      "title": "이수페타시스 , 제이오 인수 무산 소송 항소",
+      "date": "Tue, 29 Dec 2026 23:30:00 +0900"
     },
     {
-      "url": "https://www.mt.co.kr/living/2026/12/29/2026122816581512482",
-      "title": "법원 출석한 김준식 대동 회장 \"ARS 기간 내 M&A 성사가 목표\"",
-      "date": "Tue, 29 Dec 2026 05:00:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0R2wzMEFSdVlmSnE2UkxiSnc4WWwzMjZCY2pjZWw4azRyR0NrM3daSTcxZVZkVWdKQi1uRHpMSTJmU1JVdXd0dUFUSG1FX1BYZHhEbUpabmhMcDNPZDVxYm4xRkJfZmFwOC1KZTBB?oc=5",
-      "title": "Daedong Chairman Kim Jun-sik, who appeared in court, stated that completing mergers and acquisitions (M&A) within the Autonomous Restructuring Support (ARS) period is the goal. - 머니투데이",
-      "date": "Mon, 28 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SVd5ak9iX0EtSlMyQWJ0OEtKbUhkUHRuM1JqVEpLSmNmZGVYTWUyZGVMOWdvUHhRa1loUllXOUdUVUUtNDYwS0RuSGx4TmpSMWpvUFRWQ0kwcVR2bEh0LWdxZWxOUmZjeUlB?oc=5",
-      "title": "\"30일까지 답 안 주면 파업\"…1.3조 포스코 리튬공장 초비상 - 한국신용신문",
-      "date": "Mon, 28 Dec 2026 18:02:00 GMT"
-    },
-    {
-      "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52281",
-      "title": "포스코 기술투자, 아동복지시설 청소년에 희망드림 장학금 전달",
-      "date": "Tue, 29 Dec 2026 02:32:00 +0900"
-    },
-    {
-      "url": "https://news.tf.co.kr/read/economy/2405000.htm",
-      "title": "['26 격랑] 반복되는 건설사 중대재해...반복 막으려면",
-      "date": "Tue, 29 Dec 2026 00:01:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QRnhHVzloaGpZRllmQ00teUthdGQwT3N3ME1kTzdRWTczN2c2bTdHZVpfRzlFOV82UWdJazZWaUw1a015akdZc3MtY05rRXhDdmxNRWVFVk8xeU04Tnc5Rm9OVUZvbldCYnJCT25xYw?oc=5",
-      "title": "경상북도, \" 2026년 경상북도 일자리대상 \" 추진실적 부문 대상에 칠곡군 선정 !!!! - 내외일보",
-      "date": "Mon, 28 Dec 2026 14:34:31 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ca2FDYnVWczBPQUJBU2hMQnR5elJaUHdFbFNiWEFzaU9lTG02M2JEOFlQd2RaLVVVa0x1b00waG9yT2FWRDd4dk5leGVOZEJ5X2FRRFFLbXpqblV0Q1JoU2xCX0FvOW1rU0NicWx3aw?oc=5",
-      "title": "대구광역시, 대구 민선 9기 출범 반년, 투자유치 1조 원 육박 !! - 내외일보",
-      "date": "Mon, 28 Dec 2026 14:27:53 GMT"
-    },
-    {
-      "url": "https://www.bzeronews.com/news/articleView.html?idxno=827321",
-      "title": "대구시·이스라엘, '첨단산업 투자협력' 확대… 대구텍 성공사례 공유",
-      "date": "Mon, 28 Dec 2026 23:16:00 +0900"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVPakhBdlM5VFZzYl9XZnc5eTIxb1ozLWNkVmJLNnFRUzRNTkp0Z05LbWtOQ05FeG9BTjF3YVZMQVV0RHFybDQzVWNzejNrQzJhc2JBbFhUSm9XQUtMN3pkdk5ScVpRTzNmZHhrRkE5ZUdWOWtXbXZrbHF4TDdBekNCREFrU0pwLURSTU1icTdQc19MQ2hLb3h4VVllYkh2bk9tMzhhYWZPWjQ?oc=5",
+      "title": "Yancoal raises POSCO coking coal supply cap after completing Kestrel acquisition - The Coal Trader",
+      "date": "Tue, 29 Dec 2026 20:59:31 GMT"
     }
   ],
   "gemini_ai": {
-    "2026-12-22": 10,
     "2026-12-23": 10,
     "2026-12-24": 9,
     "2026-12-27": 3,
