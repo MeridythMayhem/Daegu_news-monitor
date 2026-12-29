@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.aitimes.kr/news/articleView.html?idxno=43239": "2026-12-15T20:07:12.626572+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A": "2026-12-15T21:09:23.262521+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6388029": "2026-12-15T21:09:23.262521+09:00",
     "http://www.breaknews.com/1260485": "2026-12-15T22:06:08.204944+09:00",
@@ -872,10 +871,12 @@
     "https://www.kbmaeil.com/article/20261229500747": "2026-12-29T19:03:05.512289+09:00",
     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzBxbHptSXUwU2FfREVneWkybkRaUGNobGtiYWhpYWpWeUg3YVV2eGVNeExJaDF6MVlraTQ5VnZFTGxPQVEyX292VERqeHpKX0swemN2WVhrZWZQZWctdVh0cGV6c3p4WlZLcEJzazAwdjlYWVJWNjBva0M4RVFUb1ZUMmd2QTdZWjlGNjc5V1RmUE1INF9DRHFXT2hzU1l5cjRTM1VrTE5KOWlkRkJONF9Tbk9zRmt2MmFQSHZrU2hEeEg4Wk1DRVE2OHR2YXNfN0cxSERtYjl3NEJ0QVBvNmNGVDY4aWJaUFR2Y1BtNllfSXB6?oc=5": "2026-12-29T19:03:05.512289+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261229020079710": "2026-12-29T20:09:01.849892+09:00",
-    "https://www.kbmaeil.com/article/20261229500787": "2026-12-29T20:09:01.849892+09:00"
+    "https://www.kbmaeil.com/article/20261229500787": "2026-12-29T20:09:01.849892+09:00",
+    "https://www.gnnews.co.kr/news/articleView.html?idxno=652539": "2026-12-29T21:02:18.256599+09:00",
+    "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/": "2026-12-29T21:02:18.256599+09:00",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5": "2026-12-29T21:02:18.256599+09:00"
   },
   "titles": {
-    "2eaef65db2910cbb3641de35bc7478a0eb5665ffe8fd273321543846f02ab1c5": "2026-12-15T20:07:12.626572+09:00",
     "19966a36c78109014ece5ed9273e15d6f031f436652117efe6ddea9706dd7dbf": "2026-12-15T21:09:23.262521+09:00",
     "ea4d288c2a9825db90fd4a29099a04fbf8d5665a0a68313414f6ac6d8061ae07": "2026-12-15T21:09:23.262521+09:00",
     "1f1072c80970bc888057266e40aa3364ca3664b5830a89cdf4e33562b387ad24": "2026-12-15T22:06:08.204944+09:00",
@@ -1747,7 +1748,10 @@
     "a095d6e1f0ee83a240d49c659beeac69fc1d9d12070f0771889690e9d851bdde": "2026-12-29T19:03:05.512289+09:00",
     "fd4ca1d2e8df6fd0950ceb594296190e4c4eb8c4f98dc27aaf1e1c7718f7e45b": "2026-12-29T19:03:05.512289+09:00",
     "9bc316b9f4e0ebd4588c242dbf3797bab39a427e1c3ad4d229cfc5b38edd7f9f": "2026-12-29T20:09:01.849892+09:00",
-    "5fc9d00babfce547f97ca62fb4b11cd36409f7442906660548af482ad5f70d67": "2026-12-29T20:09:01.849892+09:00"
+    "5fc9d00babfce547f97ca62fb4b11cd36409f7442906660548af482ad5f70d67": "2026-12-29T20:09:01.849892+09:00",
+    "67ddf1ca7e228f5e84577003d89257f159a760bd8f5c57b8055dd886f827e5af": "2026-12-29T21:02:18.256599+09:00",
+    "062ac50d473182ea48f41b120b9820c40cb95bd83d8ad98799d19d0a69232381": "2026-12-29T21:02:18.256599+09:00",
+    "458fecdba0ab845177018169a0ccfaa8cb934903c64643c3851d7a2530018227": "2026-12-29T21:02:18.256599+09:00"
   },
   "pending": {},
   "ai": {
@@ -1760,19 +1764,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.ksmnews.co.kr/news/view.php?idx=634894": {
-      "title": "'투자 걸림돌' 걷어내자 기업이 응답…대구시 반년만에 9747억원 유치",
-      "summary": "27일 대구시에 따르면 지난 7월 민선9기 출범 이후 ㈜이수페타시스와 ㈜티에스이, ㈜ 대동 , ㈜신세계사이먼... 국내 복귀 기업인 ㈜ 대동 은 800억원을 투자해 달성1차산업단지 대구공장에 AI 생산라인과 로봇 도장라인을...",
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=634894",
-      "date": "Sun, 27 Dec 2026 20:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.tbc.co.kr/news/view?pno=20261227164216AE00761&id=215042": {
       "title": "영천시 폐기물 처리 공장 화재 ... 공장 일부 소실",
       "summary": "오늘 오전 10시 50분 쯤, 경북 영천시 대창면의 한 폐기물 처리 공장 에서 불이 나 4시간여 만에 꺼졌습니다.... 불로 공장 1동 일부가 불에 타고, 폐기물 50톤 중 절반이 소실됐습니다. 경찰과 소방당국은 정확한 화재 ...",
@@ -3790,6 +3781,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/": {
+      "title": "소나무 재선충병 사업 뇌물 수수 혐의… 경찰, 영덕군청 압수수색",
+      "summary": "경북 경찰청 반부패경제범죄수사대는 29일 산림 사업과 관련해 공무원과 업체 관계자 간에 금품이 오간 혐의를 포착하고 영덕군청 산림과를 압수수색 했다. 경찰은 영덕군이 지난해 실시한 산불 피해 지역 위험 수목 제거...",
+      "url": "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/",
+      "date": "Tue, 29 Dec 2026 20:37:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.gnnews.co.kr/news/articleView.html?idxno=652539": {
+      "title": "대동 회생 위기에 협력업체 금융지원 3890억원 투입",
+      "summary": "정부가 대동 의 회생절차 신청으로 자금난을 겪는 농기계 부품 공급업체와 유통업체를 지원하기 위해 3890억원 규모의 정책자금을 신속 집행한다. 대동 의 경영위기가 농기계 산업 전반으로 확산하는 것을 막고, 봄...",
+      "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652539",
+      "date": "Tue, 29 Dec 2026 20:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5": {
+      "title": "POSCO Holdings Says Group Weighs Potential HMM Acquisition | PKX SEC Filing - Form 6-K - StockTitan",
+      "summary": "POSCO Holdings Says Group Weighs Potential HMM Acquisition | PKX SEC Filing - Form 6-K StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5",
+      "date": "Tue, 29 Dec 2026 11:33:25 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3825,16 +3855,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-29",
   "sent_articles": [
-    {
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A",
-      "title": "“김천버스 새 의혹 ·시 묵인 수사 촉구”",
-      "date": "Tue, 15 Dec 2026 20:20:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6388029",
-      "title": "'위기의 대동 '…경영권 이어 서울 서초 사옥도 매물로",
-      "date": "Tue, 15 Dec 2026 20:21:00 +0900"
-    },
     {
       "url": "http://www.breaknews.com/1260485",
       "title": "대명동 주요 고층단지 7천 세대…권오섭, 대구시에 남부소방서 신설 지...",
@@ -8184,6 +8204,21 @@
       "url": "https://www.kbmaeil.com/article/20261229500787",
       "title": "한국내화 美법인, 현대제철· 포스코 美 제철소서 549억 수주",
       "date": "Tue, 29 Dec 2026 19:40:00 +0900"
+    },
+    {
+      "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652539",
+      "title": "대동 회생 위기에 협력업체 금융지원 3890억원 투입",
+      "date": "Tue, 29 Dec 2026 20:44:00 +0900"
+    },
+    {
+      "url": "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/",
+      "title": "소나무 재선충병 사업 뇌물 수수 혐의… 경찰, 영덕군청 압수수색",
+      "date": "Tue, 29 Dec 2026 20:37:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5",
+      "title": "POSCO Holdings Says Group Weighs Potential HMM Acquisition | PKX SEC Filing - Form 6-K - StockTitan",
+      "date": "Tue, 29 Dec 2026 11:33:25 GMT"
     }
   ],
   "brief_articles": [
