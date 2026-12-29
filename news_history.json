@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.sejungilbo.com/news/articleView.html?idxno=61566": "2026-12-15T10:03:31.109628+09:00",
-    "https://www.ytn.co.kr/_ln/0115_202612150944473740": "2026-12-15T10:03:31.109628+09:00",
-    "https://www.segye.com/newsView/20261215504185?OutUrl=naver": "2026-12-15T10:03:31.109628+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6386980": "2026-12-15T10:03:31.109628+09:00",
-    "https://www.newsis.com/view/NISX20261215_0003909032": "2026-12-15T10:03:31.109628+09:00",
-    "https://dealsite.co.kr/articles/174646": "2026-12-15T10:03:31.109628+09:00",
     "https://www.kbmaeil.com/article/20261215500196": "2026-12-15T11:09:51.723840+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2031130": "2026-12-15T11:09:51.723840+09:00",
     "https://www.asiatime.co.kr/article/20261215500088": "2026-12-15T11:09:51.723840+09:00",
@@ -883,15 +877,13 @@
     "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tTTJ4bXBGakVRcFVuRnM2Qm5yS3pOYV9IX1NuT1RSMDBBV0VDVVlQbmZPU2tJM0JmMXhCN1pXb3I5MnVK?oc=5": "2026-12-29T10:08:43.215006+09:00",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BakMwLTdtMG1hLVRTRkV3cU5NTUd5Nk5zWTJXSHFac0JwUnJsSXhrcktqQWRFNG91amVRUi1IblpwbkZGQ2tEazhKVS11ekhZTTM2bzJtU1pyNC1UUHNjRjduQQ?oc=5": "2026-12-29T10:08:43.215006+09:00",
     "https://www.upkoreanews.kr/news/articleView.html?idxno=101928": "2026-12-29T10:08:43.215006+09:00",
-    "https://www.safetynews.co.kr/news/articleView.html?idxno=252341": "2026-12-29T10:08:43.215006+09:00"
+    "https://www.safetynews.co.kr/news/articleView.html?idxno=252341": "2026-12-29T10:08:43.215006+09:00",
+    "https://www.newsis.com/view/NISX20261229_0003926869": "2026-12-29T11:09:37.031616+09:00",
+    "https://www.knnews.co.kr/news/articleView.php?idxno=1558580": "2026-12-29T11:09:37.031616+09:00",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750534&ref=A": "2026-12-29T11:09:37.031616+09:00",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100279": "2026-12-29T11:09:37.031616+09:00"
   },
   "titles": {
-    "de9bac8fe46dba8f789a2050ef694cf0856a3db25d2415a4d08fb314e49eaffc": "2026-12-15T10:03:31.109628+09:00",
-    "705051dd4e317bf3447ba13f8647bb91ae049aa799f50fc0e89d658ff216b607": "2026-12-15T10:03:31.109628+09:00",
-    "01812e042fd71adc0ea291fa98ab215ce2f9e4453c75f25dc328897cafb74638": "2026-12-15T10:03:31.109628+09:00",
-    "9d74e15c54b97c7e890f9d8ee952a66997429d659a1bbf010a87eee90be2b180": "2026-12-15T10:03:31.109628+09:00",
-    "80aeec4027d84c67a80913dcdc7a6dc30b0ac37bf8da14dd16cb89fa08357cf2": "2026-12-15T10:03:31.109628+09:00",
-    "501b7d02c71aa8ad5846630243748e82a15b37fe608c5e795cac561856e2616e": "2026-12-15T10:03:31.109628+09:00",
     "8f795ba25dc3e5e7c918ef1462e618dd48f6d4425ff8fcec42b529acd201a519": "2026-12-15T11:09:51.723840+09:00",
     "889bf0205ee7d4d697a0eb750c457e33822862af5a30eceb128de5e416da0143": "2026-12-15T11:09:51.723840+09:00",
     "9ae9d4fe0a10d1b5c2f4a31c0a38eddcea13f1558f7bf7cbb82fe4ff88e4a660": "2026-12-15T11:09:51.723840+09:00",
@@ -1769,7 +1761,11 @@
     "bc13646422d2cca98729e83c34a068bbae2962b07c95dbca9b4d05c23a608d4b": "2026-12-29T10:08:43.215006+09:00",
     "3cac76b066f9a8b6651faa2b21d25ef4015354c3e99fbcd6ecd2f3adb77529d6": "2026-12-29T10:08:43.215006+09:00",
     "c9b17720183f26ed2529926012bdfcda64f3a97ad6724eaa35b8040f551895ef": "2026-12-29T10:08:43.215006+09:00",
-    "ffd1397a7c4c94a91a43ed4b35dd7289510056ab2f99437ce19f0f6497458adc": "2026-12-29T10:08:43.215006+09:00"
+    "ffd1397a7c4c94a91a43ed4b35dd7289510056ab2f99437ce19f0f6497458adc": "2026-12-29T10:08:43.215006+09:00",
+    "f146397f6fb1e182e03916f305c570f96851d65e122fdde501bc4b40b0cc1b31": "2026-12-29T11:09:37.031616+09:00",
+    "2364b80da15f5ccc2c0190bcdfb6e5a1e0d14a32a84bfe3d9cfe7f56223c8925": "2026-12-29T11:09:37.031616+09:00",
+    "4055d6e326e2c43255fc3cfeabe0976bf3fbded70702f3452e269e7d896bbb22": "2026-12-29T11:09:37.031616+09:00",
+    "7b44f0001ed8883bb221f68cef3b727c7b5347e271410e017ea3f28cedcecda0": "2026-12-29T11:09:37.031616+09:00"
   },
   "pending": {},
   "ai": {
@@ -1782,45 +1778,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6399286": {
-      "title": "산재 보고 누락하고 채용 규정 위반… 경북 농업자원관리원 6건 적발",
-      "summary": "27일 경북 도의 종합 감사 처분요구서에 따르면 농업자원관리원에서 모두 6건의 부적정 사례가 확인돼 통보... 또 A 씨가 산재보험 청구 를 원하지 않는다는 이유로 치료비와 입원비 등 128만 4565원을 도 예산으로 지급한...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399286",
-      "date": "Sun, 27 Dec 2026 10:03:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010373": {
-      "title": "\"통합청사 건립 여부 시민께 묻겠습니다\"…상주시, 내년 상반기 주민투...",
-      "summary": "아시아투데이 장성훈 기자 = 경북 상주시가 통합청사 건립 여부에 대한 시민의 뜻을 확인하기 위한 주민투표를 추진한다. 27일 상주시에 따르면 이번 주민투표 방침은 통합청사 건립 에 대한 단순한 찬반 의견 확인을 넘어...",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010373",
-      "date": "Sun, 27 Dec 2026 10:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadjZMYTMwY1l1emtMc25wSlR5RlA4Yy1RT21jYWFRbGFqY1VWOXloRUVvdjVsMWtGVUx6bUhOOXFrNS01eW1sRDJpUE03bWttNDd5NjN2NlNDZw?oc=5": {
-      "title": "안동시, 150억원 규모 첫 과수거점산지유통센터 건립 - 경북매일",
-      "summary": "안동시, 150억원 규모 첫 과수거점산지유통센터 건립 경북매일",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadjZMYTMwY1l1emtMc25wSlR5RlA4Yy1RT21jYWFRbGFqY1VWOXloRUVvdjVsMWtGVUx6bUhOOXFrNS01eW1sRDJpUE03bWttNDd5NjN2NlNDZw?oc=5",
-      "date": "Sun, 27 Dec 2026 01:51:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.kukinews.com/article/view/kuk202612270011?mtm_campaign=naver": {
       "title": "의대 신설·국가산단 예타 통과·안동댐 규제 완화…안동시, 반세기 숙...",
       "summary": "쿠키뉴스=최재용 기자 | 1981년 대구와 경북 이 행정적으로 분리된 이후 무려 45년 동안 경북 도내에는... 2013년 전담팀 구성 이후 13년 만의 결실로, 2030년 첫 신입생 입학을 목표로 하며 500병상 이상 규모의 교육병원 건립 ...",
@@ -3736,6 +3693,58 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100279": {
+      "title": "의성군, 내년 농식품 수출 1200만 달러 달성 추진",
+      "summary": "경북 의성군이 농식품 해외시장 확대와 수출 업체의 경영 부담 완화를 위한 현장 중심의 지원정책을... 기울이고 실질적인 지원을 강화해 의성 농식품의 수출 경쟁력 제고와 농가소득 증대에 힘쓰겠다\"고 밝혔다. [신아 일보 ]",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100279",
+      "date": "Tue, 29 Dec 2026 10:44:00 +0900",
+      "channels": [
+        "local_media"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역언론 경제·정책",
+      "priority": 65,
+      "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261229_0003926869": {
+      "title": "대동 경영위기에 TF 가동…농기계 지원자금 신속 집행",
+      "summary": "국내 농기계 업체 대동 의 회생절차 개시 신청으로 농업 현장의 피해가 우려되는 가운데 정부가 전담... 농림축산식품부는 ' 대동 경영위기 관련 현장애로 대응 태스크포스(TF)'를 구성하고 관계기관 점검회의를 개최했다고...",
+      "url": "https://www.newsis.com/view/NISX20261229_0003926869",
+      "date": "Tue, 29 Dec 2026 11:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.knnews.co.kr/news/articleView.php?idxno=1558580": {
+      "title": "진주시, ㈜ 대동 협력기업 경영위기 극복에 총력",
+      "summary": "속보=진주시는 ㈜ 대동 의 회생절차 개시 신청으로 경영난이 우려되는 진주 지역 협력기업의 경영 안정과 연쇄... 시는 민․관 대응을 위한 전담팀(TF)을 구성해 ㈜ 대동 의 회생절차 진행 상황과 협력기업의 피해 상황을...",
+      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1558580",
+      "date": "Tue, 29 Dec 2026 10:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750534&ref=A": {
+      "title": "권익위, 공직유관단체 채용 비리 24건 적발…36명 수사·징계 대상",
+      "summary": "권익위는 한국가스기술공사와 세종학당재단, 안산도시공사, 경기도미래세대재단, 경기도여성가족재단, 포항 문화재단 등 6개 기관에서 발생한 채용 비리 피해자 10명에 대해 재응시 기회를 부여하는 등 구제 조치를...",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750534&ref=A",
+      "date": "Tue, 29 Dec 2026 10:01:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3771,51 +3780,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-29",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261215500196",
-      "title": "종부세 줄이려 아파트 명의신탁… 대구 서 법인 대표 등 2명 송치",
-      "date": "Tue, 15 Dec 2026 10:48:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2031130",
-      "title": "대구 성서경찰서, 법인 아파트 명의신탁 혐의 대표 등 2명 송치",
-      "date": "Tue, 15 Dec 2026 10:42:00 +0900"
-    },
-    {
-      "url": "https://www.asiatime.co.kr/article/20261215500088",
-      "title": "포스코 , 16일 차기 회장 선임 절차 돌입…장인화 연임 시험대",
-      "date": "Tue, 15 Dec 2026 10:36:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85aXh5RXNiWklFN2ZLdVhscGhTbVJSQVJzcUJVbjlGemt3QU82UV90blZrSjN1ZDFPNmpvMU9nNDlEZkpkb2QyWjB4NHRsWkMtQUZZ?oc=5",
-      "title": "경주시, 국내 유일 중수로해체연구소 개소! 로봇실증센터 착공! - CBN뉴스",
-      "date": "Tue, 15 Dec 2026 01:50:57 GMT"
-    },
-    {
-      "url": "https://www.yna.co.kr/view/AKR20261215061700053?input=1195m",
-      "title": "종합부동산세 줄이려 친척에게 부동산 명의신탁한 40대 송치",
-      "date": "Tue, 15 Dec 2026 10:48:00 +0900"
-    },
-    {
-      "url": "https://www.wikitree.co.kr/articles/1183341",
-      "title": "국내 유일 중수로해체연구소 경주에 문 연다…로봇실증센터도 착공",
-      "date": "Tue, 15 Dec 2026 10:46:00 +0900"
-    },
-    {
-      "url": "https://www.kbmaeil.com/article/20261215500116",
-      "title": "美 배터리·양극재 안보조사… 포스코 퓨처엠 기회와 위기",
-      "date": "Tue, 15 Dec 2026 10:18:00 +0900"
-    },
-    {
-      "url": "https://www.khan.co.kr/article/202612151016001",
-      "title": "‘부동산세 줄이려고’···법인 소유 부동산 명의신탁한 대표 등 2명 ...",
-      "date": "Tue, 15 Dec 2026 10:16:00 +0900"
-    },
-    {
-      "url": "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12",
-      "title": "대구 성서경찰서, 종부세 줄이기 위해 법인 부동산 명의신탁한 법인대표...",
-      "date": "Tue, 15 Dec 2026 10:06:00 +0900"
-    },
     {
       "url": "https://www.kmib.co.kr/article/20261215500423",
       "title": "대구 성서경찰서 세금 줄이려 불법 명의신탁 법인 대표 등 2명 송치",
@@ -8160,6 +8124,26 @@
       "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252341",
       "title": "경북 교육청 교육관 건립 리모델링 공사서 비계 사고 발생",
       "date": "Tue, 29 Dec 2026 09:12:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261229_0003926869",
+      "title": "대동 경영위기에 TF 가동…농기계 지원자금 신속 집행",
+      "date": "Tue, 29 Dec 2026 11:00:00 +0900"
+    },
+    {
+      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1558580",
+      "title": "진주시, ㈜ 대동 협력기업 경영위기 극복에 총력",
+      "date": "Tue, 29 Dec 2026 10:48:00 +0900"
+    },
+    {
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750534&ref=A",
+      "title": "권익위, 공직유관단체 채용 비리 24건 적발…36명 수사·징계 대상",
+      "date": "Tue, 29 Dec 2026 10:01:00 +0900"
+    },
+    {
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100279",
+      "title": "의성군, 내년 농식품 수출 1200만 달러 달성 추진",
+      "date": "Tue, 29 Dec 2026 10:44:00 +0900"
     }
   ],
   "brief_articles": [
