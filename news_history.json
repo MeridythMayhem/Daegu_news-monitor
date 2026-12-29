@@ -1,6 +1,5 @@
 {
   "sent": {
-    "http://www.breaknews.com/1260485": "2026-12-15T22:06:08.204944+09:00",
     "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1": "2026-12-15T23:09:29.478946+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5": "2026-12-16T09:09:09.816154+09:00",
     "https://www.press9.kr/news/articleView.html?idxno=90251": "2026-12-16T10:09:15.761847+09:00",
@@ -875,10 +874,11 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5": "2026-12-29T21:02:18.256599+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=569821": "2026-12-29T22:06:19.298445+09:00",
     "https://www.tbc.co.kr/news/view?pno=20261229164033AE00888&id=215130": "2026-12-29T22:06:19.298445+09:00",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5": "2026-12-29T22:06:19.298445+09:00"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5": "2026-12-29T22:06:19.298445+09:00",
+    "http://www.ujeil.com/news/articleView.html?idxno=397734": "2026-12-29T23:10:11.154892+09:00",
+    "https://www.etnews.com/20261229000490": "2026-12-29T23:10:11.154892+09:00"
   },
   "titles": {
-    "1f1072c80970bc888057266e40aa3364ca3664b5830a89cdf4e33562b387ad24": "2026-12-15T22:06:08.204944+09:00",
     "001817d9b711c47be35c12caa52e30605ccd6e730f14852850055bccd123efa4": "2026-12-15T23:09:29.478946+09:00",
     "392c8d89aeff1b64382f9ed0767ead39a3d73820afcdc31b353ca66ee627a6a1": "2026-12-16T09:09:09.816154+09:00",
     "53789b67206ca4e502718b7da3b9cca4feb978d88cc82d75e9fb78e2b7d3ef5c": "2026-12-16T10:09:15.761847+09:00",
@@ -1753,7 +1753,9 @@
     "458fecdba0ab845177018169a0ccfaa8cb934903c64643c3851d7a2530018227": "2026-12-29T21:02:18.256599+09:00",
     "fdf026d971cd129e81db1da162a154c9f775dc9311ebd26d29e5bece119e706d": "2026-12-29T22:06:19.298445+09:00",
     "6787fdc216c0ae85610d8fa461ad69330704b01714c902d0d1c9136b30993aec": "2026-12-29T22:06:19.298445+09:00",
-    "5c60309525e6f1f60284d108eedea544b9ba1774e128e5a7e623cffa5d402f93": "2026-12-29T22:06:19.298445+09:00"
+    "5c60309525e6f1f60284d108eedea544b9ba1774e128e5a7e623cffa5d402f93": "2026-12-29T22:06:19.298445+09:00",
+    "522c23709784e4555b0d978f51a8b3a0cc2462c4254f82f1d10d8914e4d499eb": "2026-12-29T23:10:11.154892+09:00",
+    "85e048d6782f76663313c996065462c70d1dbfcb693d5cd5cbe38bb74c84ed3f": "2026-12-29T23:10:11.154892+09:00"
   },
   "pending": {},
   "ai": {
@@ -3835,6 +3837,32 @@
       "category": "해외기업 동향",
       "priority": 50,
       "filter_version": 20
+    },
+    "https://www.etnews.com/20261229000490": {
+      "title": "iM 금융, AX·자금시장 외부 인재 영입…2027년 정기인사·조직개편 단행",
+      "summary": "지주 신규 임원으로는 외부에서 영입한 이상국 부사장이 그룹AX혁신총괄에 선임돼 iM뱅크 AX혁신그룹장을 겸임한다. 천병규 부사장(그룹재무총괄)과 신용필 전무(그룹가치경영총괄)는 재선임됐다. 이창영 환경·사회...",
+      "url": "https://www.etnews.com/20261229000490",
+      "date": "Tue, 29 Dec 2026 22:05:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.ujeil.com/news/articleView.html?idxno=397734": {
+      "title": "경찰 인사 '울산 홀대론' 다시 고개",
+      "summary": "경찰청 은 2026년 4월 경무관 인사 당시 \"경찰 지휘부 전반의 지역 균형을 도모했다\"고 밝혔으나 본청·서울청 비중이 83%(2025년 30명 중 25명)에서 64%(2026년 28명 중 18명)로 줄어든 가운데도 울산· 대구 ·인천청 소속...",
+      "url": "http://www.ujeil.com/news/articleView.html?idxno=397734",
+      "date": "Tue, 29 Dec 2026 22:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3870,11 +3898,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-29",
   "sent_articles": [
-    {
-      "url": "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1",
-      "title": "한국 기업, 체코 신규 투자서 독일 3배 넘어…현대차·한수원 동시 부상",
-      "date": "Tue, 15 Dec 2026 22:38:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5",
       "title": "[세리포트] 국세청 세무조사에서 사라진 ‘역외탈세’…‘장바구니 경제’에 화력 집중 - 세정일보",
@@ -8244,6 +8267,16 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5",
       "title": "POSCO Holdings Inc. Responds to Disclosure Inquiry Regarding Potential Acquisition - Nasdaq",
       "date": "Tue, 29 Dec 2026 12:08:00 GMT"
+    },
+    {
+      "url": "http://www.ujeil.com/news/articleView.html?idxno=397734",
+      "title": "경찰 인사 '울산 홀대론' 다시 고개",
+      "date": "Tue, 29 Dec 2026 22:40:00 +0900"
+    },
+    {
+      "url": "https://www.etnews.com/20261229000490",
+      "title": "iM 금융, AX·자금시장 외부 인재 영입…2027년 정기인사·조직개편 단행",
+      "date": "Tue, 29 Dec 2026 22:05:00 +0900"
     }
   ],
   "brief_articles": [
