@@ -1,11 +1,5 @@
 {
   "sent": {
-    "https://www.donga.com/news/Economy/article/all/20261215/135204031/1": "2026-12-15T17:06:32.665351+09:00",
-    "https://www.viva100.com/article/20261215501237": "2026-12-15T17:06:32.665351+09:00",
-    "http://www.yonhapnewstv.co.kr/news/AKR20261215165230DJw": "2026-12-15T17:06:32.665351+09:00",
-    "https://www.kpinews.kr/newsView/1065594686365608": "2026-12-15T17:06:32.665351+09:00",
-    "https://www.pointe.co.kr/news/articleView.html?idxno=89369": "2026-12-15T17:06:32.665351+09:00",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454509": "2026-12-15T17:06:32.665351+09:00",
     "https://www.sedaily.com/article/20126924?ref=naver": "2026-12-15T18:09:19.664709+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=568427": "2026-12-15T18:09:19.664709+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=564574": "2026-12-15T18:09:19.664709+09:00",
@@ -872,15 +866,18 @@
     "https://www.newswhoplus.com/news/articleView.html?idxno=78315": "2026-12-29T16:04:08.801764+09:00",
     "http://www.lkp.news/news/articleView.html?idxno=87724": "2026-12-29T17:09:29.878116+09:00",
     "https://www.job-post.co.kr/news/articleView.html?idxno=248461": "2026-12-29T17:09:29.878116+09:00",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=908472": "2026-12-29T17:09:29.878116+09:00"
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=908472": "2026-12-29T17:09:29.878116+09:00",
+    "https://news.tf.co.kr/read/economy/2406807.htm": "2026-12-29T18:08:05.113118+09:00",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095972": "2026-12-29T18:08:05.113118+09:00",
+    "https://www.upkoreanews.kr/news/articleView.html?idxno=101970": "2026-12-29T18:08:05.113118+09:00",
+    "https://www.newsis.com/view/NISX20261229_0003928299": "2026-12-29T18:08:05.113118+09:00",
+    "http://www.whitepaper.co.kr/news/articleView.html?idxno=270174": "2026-12-29T18:08:05.113118+09:00",
+    "https://news.mtn.co.kr/article/2026122916090046272": "2026-12-29T18:08:05.113118+09:00",
+    "https://www.mt.co.kr/stock/2026/12/29/2026122916252715649": "2026-12-29T18:08:05.113118+09:00",
+    "https://www.ceoscoredaily.com/page/view/2026122916091433649": "2026-12-29T18:08:05.113118+09:00",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089019": "2026-12-29T18:08:05.113118+09:00"
   },
   "titles": {
-    "785f53f5fbb6ac14c7c3133a617c9d3aef2c5e49ca4fbf841735090f597b05d0": "2026-12-15T17:06:32.665351+09:00",
-    "1bb3faff885dc8eec0c139b56a373d70e7288b8981437f68bd0b8d528b1d0556": "2026-12-15T17:06:32.665351+09:00",
-    "08546719d1e15a8300a898aaa8d75e64cf5bfc287c6d682f5b3a5ec955269636": "2026-12-15T17:06:32.665351+09:00",
-    "c6ca4a3adf818f0fdd7e4aeb4f18e8dcbe3a5a498b3a8de69490814efb21a5b4": "2026-12-15T17:06:32.665351+09:00",
-    "29cfbcec35d2d69683a99e2dbc89fd695de334f43f0a291f4b4c768154c00db9": "2026-12-15T17:06:32.665351+09:00",
-    "1244e6fb836951b56ef97a5ba3de54798d4da888c66d5247d4d3cebd88c1ee5e": "2026-12-15T17:06:32.665351+09:00",
     "74028eced175565ad6368cf6bb7059f354f4d4c66a0c429d08e4660b32e6282a": "2026-12-15T18:09:19.664709+09:00",
     "e10ecec9afc1da04f518b3d1f38a900881017667d96ad4ec5b6c60d9d17c1b9f": "2026-12-15T18:09:19.664709+09:00",
     "5baa31f7ec4b56cf7e0c528c2bd4c4fb324c06322ca9dec6d2949002ed3b7aef": "2026-12-15T18:09:19.664709+09:00",
@@ -1747,7 +1744,16 @@
     "eb97015dfa2929fada895f17ad00a941b5f9c533c8c69a3a11a2e6ed9b4a7ec6": "2026-12-29T16:04:08.801764+09:00",
     "29a7e6db28392af2a7744dac7ffcbaeb2a24d11898df17c2f206a6adeb45162f": "2026-12-29T17:09:29.878116+09:00",
     "593927c8546af036a95bffdea051d9bd42e3560b7b188be53bd2790fd459b6d5": "2026-12-29T17:09:29.878116+09:00",
-    "8de06c896694d364f3be9a2e24880d6178fbdbf9395e71162e749ad0b3eff3a4": "2026-12-29T17:09:29.878116+09:00"
+    "8de06c896694d364f3be9a2e24880d6178fbdbf9395e71162e749ad0b3eff3a4": "2026-12-29T17:09:29.878116+09:00",
+    "34a7d297b507f58e640ed355757b7eab00c16dd74e5e4dc88c4815a32656a8aa": "2026-12-29T18:08:05.113118+09:00",
+    "856401f411838169db16512b80e431661ee4432a046a9858535e00c71d62565e": "2026-12-29T18:08:05.113118+09:00",
+    "f6c75ecf3c3d2bec025f304eda9f1baed82b2454d4e41ececfdfda4ef7cf34d6": "2026-12-29T18:08:05.113118+09:00",
+    "b247021beaf73321f098fc92ac011d4e05601e8dfa51f8c16b241f637d2dee27": "2026-12-29T18:08:05.113118+09:00",
+    "b32e56d1bf9c89f6ca9d0df8eab70da83d65681704480d8dcfcf1992dcd25bc9": "2026-12-29T18:08:05.113118+09:00",
+    "b347fde495380298c7d93361ae9089ada4a5385efc0b9ee66173a1fa7c940878": "2026-12-29T18:08:05.113118+09:00",
+    "045e3a5781593867c9000ee651e935ca14734eeb02d853f6203abac485eea043": "2026-12-29T18:08:05.113118+09:00",
+    "7b204ef8e825a494d3757ffe803ed9e573b82cc0fb9bee0a964ca0f27dac8b5e": "2026-12-29T18:08:05.113118+09:00",
+    "c9a8c401e8f46d23ba1d51426c2a093859c5bfe367db966dc4b6f89866fd15ed": "2026-12-29T18:08:05.113118+09:00"
   },
   "pending": {},
   "ai": {
@@ -1760,71 +1766,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.edaily.co.kr/News/Read?newsId=01817126645682784&mediaCodeNo=257": {
-      "title": "갤러리·창업공간 품은 은행 사옥… iM뱅크 제2본점 건립 10년",
-      "summary": "iM뱅크 제2본점이 건립 10주년을 맞았다. 금융 업무공간에 갤러리와 공연·교육시설, 스타트업 지원공간을 결합해 지역 주민과 기업이 이용하는 복합공간으로 활용되고 있다. iM금융그룹은 대구 칠성동 제2본점이 문화...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01817126645682784&mediaCodeNo=257",
-      "date": "Sun, 27 Dec 2026 17:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095672": {
-      "title": "경북 형 직업교육, 우즈베키스탄 진출…K-기술인재 양성 모델 수출",
-      "summary": "경북 교육청은 23일 우즈베키스탄 타슈켄트에서 우즈베키스탄 직업교육청과 경북 형 직업교육 모델의 현지 확산 및 우수 기술인재 양성을 위한 업무협약( MOU )을 체결했다고 밝혔다. 이번 협약은 그동안 추진해 온 'K-직업교육...",
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095672",
-      "date": "Sun, 27 Dec 2026 17:32:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.weeklytoday.com/news/articleView.html?idxno=806939": {
-      "title": "[위클리오늘] 경북 영천 폐기물 공장 또 화재 …올해만 6번째, 최근 7년간...",
-      "summary": "( 경북 소방본부 제공) 경북 영천지역 폐기물 처리 공장 에서 화재 가 잇따르고 있다. 27일 대창면의 한 폐기물 처리 공장 에서 또다시 불이 나면서 올해 들어 발생한 폐기물 처리업체 화재 가 6건으로 늘었다. 최근 수년간...",
-      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806939",
-      "date": "Sun, 27 Dec 2026 17:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.dkilbo.com/news/articleView.html?idxno=565901": {
-      "title": "민선 9기 대구시 출범 반년, 4개사 9747억 투자 유치",
-      "summary": "유치 명단에는 이수페타시스, 티에스이, 대동 , 신세계사이먼이 이름을 올렸다. 인공지능(AI) 반도체 부품... 국내 복귀 사례인 대동 은 중국 공장을 접고 달성1차산단 대구공장에 AI 생산라인과 로봇 도장라인을 깔기로...",
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=565901",
-      "date": "Sun, 27 Dec 2026 17:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.hankyung.com/article/2026122740981": {
-      "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전",
-      "summary": "국내 1위 농기계 업체 대동 인수전에 세계 3위 트랙터 제조업체인 인도 ‘타페(TAFE)’와 미국 사모펀드(PEF) 운용사 플래티넘에쿼티 등이 뛰어들었다. 법원에 기업회생절차(법정관리)를 신청한 대동 은 긴급 경영권...",
-      "url": "https://www.hankyung.com/article/2026122740981",
-      "date": "Sun, 27 Dec 2026 17:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.idaegu.com/news/articleView.html?idxno=667980": {
       "title": "[대구· 경북 CSAI] 피엔티, 올해 수주 1조7천억에도 영업이익 73% 급감…...",
       "summary": "◆매출액 감소에 영업이익 대폭 감소 대구 일보 의 기업 ·산업분석 플랫폼 '대구· 경북 CSAI'가 피엔티의 2023~2025년 연결재무제표와 올해 3분기 보고서를 분석한 결과, 지난해부터 이어진 매출 감소세가 올해에도...",
@@ -3778,6 +3719,123 @@
       "category": "자본이동",
       "priority": 80,
       "filter_version": 20
+    },
+    "https://news.tf.co.kr/read/economy/2406807.htm": {
+      "title": "[인사] iM금융지주· iM뱅크 , 이창영 부사장·이광원 부행장 승진",
+      "summary": "iM 금융그룹은 29일 그룹임원인사위원회와 이사회를 열고 2027년 정기인사를 단행했다. 다음은 인사 명단이다. ◇부사장 재선임 △그룹재무총괄 천병규 ◇부사장 승진 △ESG전략경영연구소장 겸 이사회사무국장 이창영...",
+      "url": "https://news.tf.co.kr/read/economy/2406807.htm",
+      "date": "Tue, 29 Dec 2026 17:53:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: iM뱅크",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "http://www.whitepaper.co.kr/news/articleView.html?idxno=270174": {
+      "title": "iM 금융, 정기인사·조직개편…AX·자금시장 외부 영입",
+      "summary": "iM금융지주는 그룹디지털마케팅총괄을 그룹AX혁신총괄로 개편하고, 외부 전문가인 이상국 부사장을 선임해 iM뱅크 AX혁신그룹장을 겸임하도록 했다. 또한 그룹HR총괄을 신설해 임직원 인사를 일원화하고, 그룹전략총괄...",
+      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270174",
+      "date": "Tue, 29 Dec 2026 17:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.ceoscoredaily.com/page/view/2026122916091433649": {
+      "title": "금융지주 회장 인사 마무리…KB·NH는 교체, 황병우 iM 회장은 연임",
+      "summary": "iM금융그룹 회장후보추천위원회(회추위)는 황 회장이 “iM금융그룹의 주요 경영 현안과 미래 성장전략을 깊이 있게 파악하고 있는 인물”이라며 “특히 iM뱅크 의 시중은행 전환 등 그룹의 중장기 성장 기반을 구축해 온...",
+      "url": "https://www.ceoscoredaily.com/page/view/2026122916091433649",
+      "date": "Tue, 29 Dec 2026 17:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089019": {
+      "title": "대구 기업인 중국 출장길 빨라진다 대구 공항에 전용 카운터 신설",
+      "summary": "대구 공항,중국동방항공, 대구 상의, MOU 대구 국제공항 활성화를 위한 업무협약을체결하고 기념촬영을 히고 있다. 대구 시 제공 대구 경북 지역 기업인들의 중국과 글로벌 출장길이 한층 가벼워질 전망입니다. 대구 시와...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089019",
+      "date": "Tue, 29 Dec 2026 17:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.newsis.com/view/NISX20261229_0003928299": {
+      "title": "영천시, 내년 청년·신혼부부 '천원주택 50호' 추가 건립",
+      "summary": "경북 영천시는 청년과 신혼부부의 주거 안정을 위한 매입임대주택 50호를 추가 건립 한다고 29일 밝혔다. 시는 2024년 문외동 20호를 시작으로 지난해 금호읍 42호, 내년 50호 등 도내에서 처음으로 3차례에 걸쳐 청년...",
+      "url": "https://www.newsis.com/view/NISX20261229_0003928299",
+      "date": "Tue, 29 Dec 2026 17:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.mtn.co.kr/article/2026122916090046272": {
+      "title": "대동 경영위기 TF 구성...농기계 부품공급 등 추진",
+      "summary": "기업 대동 의 경영위기와 관련해 봄철 영농활동에 지장이 없도록 부품을 공급하고 농기계 유통업체 등에 대한 자금지원에 나서기로 했습니다.농림축산식품부는 한국농기계공업협동조합 등 유관기관과 함께 ' 대동 ...",
+      "url": "https://news.mtn.co.kr/article/2026122916090046272",
+      "date": "Tue, 29 Dec 2026 17:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.mt.co.kr/stock/2026/12/29/2026122916252715649": {
+      "title": "대동 , M&A 가격협상 난항 전망…8400억 단기차입금·내부거래 '발목'",
+      "summary": "대동 창업주 김준식 회장은 지분 34.6%를 1000억원 이상에 팔기를 희망하는 것으로 전해졌지만, 인수자가... 29일 투자은행(IB) 업계에 따르면 대동 은 최근 세계 3위 트랙터 제조사인 타페와 플래티넘에쿼티 등 복수의 인수...",
+      "url": "https://www.mt.co.kr/stock/2026/12/29/2026122916252715649",
+      "date": "Tue, 29 Dec 2026 17:37:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.upkoreanews.kr/news/articleView.html?idxno=101970": {
+      "title": "에코프로 비엠, CB 200억원 규모 취득… 주가 급락 속 추가 풋옵션 폭탄 ...",
+      "summary": "에코프로 비엠이 대규모 해외 투자를 위한 자본 확충에 나섰지만 유상증자 조달금액이 당초 계획보다 3000억원 이상 줄어든 데다 기존 전환사채(CB)의 만기 전 취득까지 이어지면서 투자재원과 금융부채 상환재원을...",
+      "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101970",
+      "date": "Tue, 29 Dec 2026 17:13:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095972": {
+      "title": "한국가스공사 , 반경 5㎞ 내 산불 439건에도 시설 피해 0건",
+      "summary": "한국가스공사 가 관리하는 시설 반경 5㎞ 이내에서 산불이 439건 발생했지만 시설 피해로 이어진 사례는 한 건도 없었다. 해외에서는 호르무즈 해협 봉쇄에 따른 천연가스 수급 불안에 공급망 다각화로 대응했다....",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095972",
+      "date": "Tue, 29 Dec 2026 17:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3813,41 +3871,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-29",
   "sent_articles": [
-    {
-      "url": "https://www.sedaily.com/article/20126924?ref=naver",
-      "title": "[단독] 위기의 농슬라 대동 , 알짜자산 ‘서초 사옥’ 매각한다 [시그널...",
-      "date": "Tue, 15 Dec 2026 17:16:00 +0900"
-    },
-    {
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568427",
-      "title": "종부세 줄이려 법인 아파트 친인척 명의로…대표 등 2명 송치",
-      "date": "Tue, 15 Dec 2026 17:44:00 +0900"
-    },
-    {
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=564574",
-      "title": "대구 남구 소방 공백 우려…\"남부소방서 신설·부지 확보 서둘러야\"",
-      "date": "Tue, 15 Dec 2026 17:40:00 +0900"
-    },
-    {
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894533",
-      "title": "대동 , 대양주 매출 50% 급증…중대형 트랙터로 북미 의존도↓",
-      "date": "Tue, 15 Dec 2026 17:40:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/jeonbuk/6387927",
-      "title": "전북도·한수원, 800MW 해상풍력 협약…지역투자 5615억 약속",
-      "date": "Tue, 15 Dec 2026 17:40:00 +0900"
-    },
-    {
-      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2320982",
-      "title": "[포토] 연말연시 화재 예방 총력",
-      "date": "Tue, 15 Dec 2026 17:03:00 +0900"
-    },
-    {
-      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322670",
-      "title": "영양군, 농어촌 기본소득 시행 첫해 지역경제 활력",
-      "date": "Tue, 15 Dec 2026 17:14:00 +0900"
-    },
     {
       "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html",
       "title": "포스코 , 16일 차기 회장 인선 착수 … 실적 회복한 장인화 연임에 무게",
@@ -8147,6 +8170,51 @@
       "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908472",
       "title": "의성군, 법무부 신규 교정시설 최종 선정…2034년 준공 목표",
       "date": "Tue, 29 Dec 2026 16:44:00 +0900"
+    },
+    {
+      "url": "https://news.tf.co.kr/read/economy/2406807.htm",
+      "title": "[인사] iM금융지주· iM뱅크 , 이창영 부사장·이광원 부행장 승진",
+      "date": "Tue, 29 Dec 2026 17:53:00 +0900"
+    },
+    {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095972",
+      "title": "한국가스공사 , 반경 5㎞ 내 산불 439건에도 시설 피해 0건",
+      "date": "Tue, 29 Dec 2026 17:16:00 +0900"
+    },
+    {
+      "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101970",
+      "title": "에코프로 비엠, CB 200억원 규모 취득… 주가 급락 속 추가 풋옵션 폭탄 ...",
+      "date": "Tue, 29 Dec 2026 17:13:00 +0900"
+    },
+    {
+      "url": "https://www.newsis.com/view/NISX20261229_0003928299",
+      "title": "영천시, 내년 청년·신혼부부 '천원주택 50호' 추가 건립",
+      "date": "Tue, 29 Dec 2026 17:56:00 +0900"
+    },
+    {
+      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270174",
+      "title": "iM 금융, 정기인사·조직개편…AX·자금시장 외부 영입",
+      "date": "Tue, 29 Dec 2026 17:40:00 +0900"
+    },
+    {
+      "url": "https://news.mtn.co.kr/article/2026122916090046272",
+      "title": "대동 경영위기 TF 구성...농기계 부품공급 등 추진",
+      "date": "Tue, 29 Dec 2026 17:38:00 +0900"
+    },
+    {
+      "url": "https://www.mt.co.kr/stock/2026/12/29/2026122916252715649",
+      "title": "대동 , M&A 가격협상 난항 전망…8400억 단기차입금·내부거래 '발목'",
+      "date": "Tue, 29 Dec 2026 17:37:00 +0900"
+    },
+    {
+      "url": "https://www.ceoscoredaily.com/page/view/2026122916091433649",
+      "title": "금융지주 회장 인사 마무리…KB·NH는 교체, 황병우 iM 회장은 연임",
+      "date": "Tue, 29 Dec 2026 17:10:00 +0900"
+    },
+    {
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089019",
+      "title": "대구 기업인 중국 출장길 빨라진다 대구 공항에 전용 카운터 신설",
+      "date": "Tue, 29 Dec 2026 17:02:00 +0900"
     }
   ],
   "brief_articles": [
