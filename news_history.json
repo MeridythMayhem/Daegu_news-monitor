@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.datanet.co.kr/news/articleView.html?idxno=301254": "2026-12-15T13:06:12.869642+09:00",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9599": "2026-12-15T13:06:12.869642+09:00",
     "https://www.newsway.co.kr/news/view?ud=2026121511272492378": "2026-12-15T14:09:46.730465+09:00",
     "https://www.newsway.co.kr/news/view?ud=2026121511272844863": "2026-12-15T14:09:46.730465+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6387356": "2026-12-15T14:09:46.730465+09:00",
@@ -872,11 +870,13 @@
     "https://www.yna.co.kr/view/AKR20261229081900030?input=1195m": "2026-12-29T12:09:19.386481+09:00",
     "https://www.ajunews.com/view/20261229092726661": "2026-12-29T12:09:19.386481+09:00",
     "https://biz.heraldcorp.com/article/10982453?ref=naver": "2026-12-29T12:09:19.386481+09:00",
-    "https://dealsite.co.kr/articles/175441": "2026-12-29T13:09:12.751337+09:00"
+    "https://dealsite.co.kr/articles/175441": "2026-12-29T13:09:12.751337+09:00",
+    "https://www.dailian.co.kr/news/view/1733209/?sc=Naver": "2026-12-29T14:09:28.022738+09:00",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRHRnNGxsRk1tVmpnZ2duOW1iMmFXR05vYll5X0NZNmRHUEdzX0pjR0dFZElwSWs2OHRKZGV3NllURmdiRkRWenBIQnRrdjRvWlZPYkplYjFwNkZ1OWJz?oc=5": "2026-12-29T14:09:28.022738+09:00",
+    "http://www.breaknews.com/1264935": "2026-12-29T14:09:28.022738+09:00",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Vd1NpREJYUGU3dGhHSUpNUE5pZ0xpVnJwcThWTFc3NFNnd0xNUUtLdFU3MjF5V3NGMTl5SDhfRDhCYld4dnlMbjhTQW1VVXZjbFFjVTdTN1c1cFVOWlk5ZE1vZU9yS21RSnJST2FB?oc=5": "2026-12-29T14:09:28.022738+09:00"
   },
   "titles": {
-    "1da4771621ea2f79b056708b0e03f030f9ec9b2233b310cd0f7489f8269b75e8": "2026-12-15T13:06:12.869642+09:00",
-    "864254b1a34b8cf95985273d6a65513c74f242fd4de04ca2f4ddc9423bbdca2a": "2026-12-15T13:06:12.869642+09:00",
     "737b1678f52252c1f45f88799fc5be8cfc0b7c5c1c645ec78085dce798f45a9b": "2026-12-15T14:09:46.730465+09:00",
     "8af9064c45d0a48787c5d78851dd6a227cafadfb1fd858ea3fb5a06aa0bd9d3e": "2026-12-15T14:09:46.730465+09:00",
     "19d1cfd382ea0b16b665267d2754b00443ddc5bb42af29f53471bfa830815c30": "2026-12-15T14:09:46.730465+09:00",
@@ -1747,7 +1747,11 @@
     "85e0c1a7c0cf1b3ca0ecde65335db45c5c2e88b3ada436284d53f8dc9a75b825": "2026-12-29T12:09:19.386481+09:00",
     "9c03fdb25817223ae72a07042fdc3cf8f889019d0d8f274eb7772b0594f297b8": "2026-12-29T12:09:19.386481+09:00",
     "7622ef5a94a8836f93a38690939b8f48a2a48e8f2b008e8d0346e8cc44a7e785": "2026-12-29T12:09:19.386481+09:00",
-    "0b510676ba4351e02f8ef262df6b043f332b0ec8727f92da0cc11491f7e7a625": "2026-12-29T13:09:12.751337+09:00"
+    "0b510676ba4351e02f8ef262df6b043f332b0ec8727f92da0cc11491f7e7a625": "2026-12-29T13:09:12.751337+09:00",
+    "e5fdef1054552484d7ad59aa2e9110cb0f622ce6bb90d34c19eb420f75167d06": "2026-12-29T14:09:28.022738+09:00",
+    "8757d7dddff86699245ad1ef17c17beee3d3f39965605a1d0fac5ac369d9130b": "2026-12-29T14:09:28.022738+09:00",
+    "1d18c3f37a17878928c94e2fb9eb1a83abec9b22c033c2bf5fcc64e7ae8d5e20": "2026-12-29T14:09:28.022738+09:00",
+    "a1efe8bbe016ef489dba91f391059cd320499087b4bd36264e3254d070fa21ec": "2026-12-29T14:09:28.022738+09:00"
   },
   "pending": {},
   "ai": {
@@ -1760,110 +1764,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.pressian.com/pages/articles/2026122709592051649": {
-      "title": "구미시, 반도체 도시 넘어 ‘AI 제조 수도’로...삼성 19조 투자에 산업...",
-      "summary": "경북 구미시는 최근 '구미시 인공지능산업 발전전략 연구용역' 최종보고회를 열고 구미형 AI 산업 발전... 지난 1월 미국 CES 2026 현장에서 투자협약( MOU )을 체결한 지 약 10개월 만이다. 구미시는 데이터센터를 단순한...",
-      "url": "https://www.pressian.com/pages/articles/2026122709592051649",
-      "date": "Sun, 27 Dec 2026 13:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.getnews.co.kr/news/articleView.html?idxno=892048": {
-      "title": "'제조 AI 수도'로 재편되는 구미...19조 투자·로봇 특화단지 업고 산업...",
-      "summary": "반도체와 전자 산업을 축으로 한국 제조업의 한 시대를 이끌었던 경북 구미시가 인공지능(AI)과 로봇... 같은 날 삼성전자와 삼성SDS 역시 휴머노이드 로봇 양산, AI 공장 전환, 데이터센터 건립 등을 골자로 한 19조 원...",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892048",
-      "date": "Sun, 27 Dec 2026 13:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.getnews.co.kr/news/articleView.html?idxno=892054": {
-      "title": "대구 민선 9기, 반년 만에 9747억 투자 유치... '규제 철폐' 통했다",
-      "summary": "이번 실적은 민선 8기 첫해 같은 기간 성과인 8604억 원(한화자산운용 3조 원 규모 태양광 발전단지 MOU 제외)보다 1143억 원(13.3%) 늘어난 수치다. 올해 대구 시 전체 투자유치 총액(7개사, 1조 342억 원)의 94.2%를 하반기 반년...",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892054",
-      "date": "Sun, 27 Dec 2026 13:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026122416131725873": {
-      "title": "대구 한 사회복지법인, 이사장 가족 동업사업·인허가 의혹 에 경찰 고발",
-      "summary": "각종 의혹 에 휩싸이면서 경찰 수사를 받고 있다. 대구 시는 '임대수익사업' 인허가 과정의 위법 소지를... 정 변호사는 \" 보조금 을 받는 사회복지법인의 운영에는 투명성이 요구된다\"며 \"이사장 아들의 사업을 지원하는...",
-      "url": "https://www.imaeil.com/page/view/2026122416131725873",
-      "date": "Sun, 27 Dec 2026 13:55:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.metroseoul.co.kr/article/20261227500225": {
-      "title": "포스코 차기 회장 후보군 압축 임박…회추위 7인의 판단은",
-      "summary": "27일 포스코홀딩스 에 따르면 회장후보추천위원회(회추위)는 이달 말까지 내·외부 후보군 구성을 마친 뒤 단계적 압축과 심층면접을 거쳐 내년 2월 초 최종 후보 1명을 이사회에 추천한다. 연임 도전을 공식화한 장...",
-      "url": "https://www.metroseoul.co.kr/article/20261227500225",
-      "date": "Sun, 27 Dec 2026 13:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.metroseoul.co.kr/article/20261223500903": {
-      "title": "포스코 인터내셔널, 에너지·식량 투자 결실…내년 성장 본격화",
-      "summary": "포스코 인터내셔널이 올해 해외 가스전 인수와 LNG 터미널 증설, 팜유 정제공장 가동 등 대형 에너지·식량... 23일 업계에 따르면 포스코 인터내셔널은 지난달 미국 셰일가스전을 인수한 데 이어 최근 인도네시아 해상...",
-      "url": "https://www.metroseoul.co.kr/article/20261223500903",
-      "date": "Sun, 27 Dec 2026 13:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.dkilbo.com/news/articleView.html?idxno=565871": {
-      "title": "성주군, 소성리 태양광 발전사업 착공식 개최",
-      "summary": "성주군 제공 '상생의 빛' 소성리 태양광 발전사업 착공식이 지난 23일 성주군청 문화강좌실에서 소성리 주민 30여명과 성주군, 한국수력원자력 , 한국산업단지공단 관계자와 함께 '소성리 태양광 발전사업 착공식 및 안전...",
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=565871",
-      "date": "Sun, 27 Dec 2026 14:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE85VzFMUmpyS2VzWURWbGhURlkybnJtMVVxb0QxNEM0RDdWa3RUX1RVOXdqeGZoUy1sMEZKQVlwVEpxMjlrUHkteGlWdGNDNHNqQUlZX2F2aDZ3anFvX3NxTE5UdXhiM0V1MlhRTHdlY1U?oc=5": {
-      "title": "대구시, 민선 9기 출범 6개월 만에 9747억원 투자 유치 - 신아일보",
-      "summary": "대구시, 민선 9기 출범 6개월 만에 9747억원 투자 유치 신아일보",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85VzFMUmpyS2VzWURWbGhURlkybnJtMVVxb0QxNEM0RDdWa3RUX1RVOXdqeGZoUy1sMEZKQVlwVEpxMjlrUHkteGlWdGNDNHNqQUlZX2F2aDZ3anFvX3NxTE5UdXhiM0V1MlhRTHdlY1U?oc=5",
-      "date": "Sun, 27 Dec 2026 04:07:02 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.kbmaeil.com/article/20261227500470": {
       "title": "건립 10주년 iM뱅크 제2본점…금융 넘어 지역 문화거점으로",
       "summary": "건립 10주년을 맞은 iM뱅크 제2본점이 금융 업무시설을 넘어 지역민의 문화생활과 청년 창업, 기업 교류를 지원하는 복합문화공간으로 자리매김하고 있다. iM금융그룹에 따르면 지난 2016년 대구 북구 칠성동에 들어선...",
@@ -3727,6 +3627,58 @@
       "category": "주요인물·기관 인사",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.dailian.co.kr/news/view/1733209/?sc=Naver": {
+      "title": "대구 시 6개월 새 9747억원 투자유치…秋 \"일자리 ...",
+      "summary": "대구 시가 민선 9기 출범 6개월 만에 기업 4곳에서 9747억원 규모의 투자를 유치했다. 공공기관 8곳의 대구 ... 대동 경영진은 28일 법원 심문에서 ARS 기간 안에 인수합병 을 성사시키겠다고 밝혔다. 대동 상거래채권단은...",
+      "url": "https://www.dailian.co.kr/news/view/1733209/?sc=Naver",
+      "date": "Tue, 29 Dec 2026 14:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "http://www.breaknews.com/1264935": {
+      "title": "신한투자증권 \" 포스코 인터내셔널, 인니 가스전 인수로 신성장동력 확보...",
+      "summary": "신한투자증권은 29일 보고서에서 포스코 인터내셔널이 미국에 이어 인도네시아... 보고서에 따르면 포스코 인터내셔널은 영국 하버에너지(Harbour Energy)가 보유한...",
+      "url": "http://www.breaknews.com/1264935",
+      "date": "Tue, 29 Dec 2026 13:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRHRnNGxsRk1tVmpnZ2duOW1iMmFXR05vYll5X0NZNmRHUEdzX0pjR0dFZElwSWs2OHRKZGV3NllURmdiRkRWenBIQnRrdjRvWlZPYkplYjFwNkZ1OWJz?oc=5": {
+      "title": "디컴포지션, 경북 어업기술원 북부지원과 수산분야 미세플라스틱 협력 MOU - 뉴스와이어",
+      "summary": "디컴포지션, 경북 어업기술원 북부지원과 수산분야 미세플라스틱 협력 MOU 뉴스와이어",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRHRnNGxsRk1tVmpnZ2duOW1iMmFXR05vYll5X0NZNmRHUEdzX0pjR0dFZElwSWs2OHRKZGV3NllURmdiRkRWenBIQnRrdjRvWlZPYkplYjFwNkZ1OWJz?oc=5",
+      "date": "Tue, 29 Dec 2026 05:00:00 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Vd1NpREJYUGU3dGhHSUpNUE5pZ0xpVnJwcThWTFc3NFNnd0xNUUtLdFU3MjF5V3NGMTl5SDhfRDhCYld4dnlMbjhTQW1VVXZjbFFjVTdTN1c1cFVOWlk5ZE1vZU9yS21RSnJST2FB?oc=5": {
+      "title": "예천군, 국립의대 신설 확정 등 미래 성장 기반 확보 - 전국매일신문",
+      "summary": "예천군, 국립의대 신설 확정 등 미래 성장 기반 확보 전국매일신문",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Vd1NpREJYUGU3dGhHSUpNUE5pZ0xpVnJwcThWTFc3NFNnd0xNUUtLdFU3MjF5V3NGMTl5SDhfRDhCYld4dnlMbjhTQW1VVXZjbFFjVTdTN1c1cFVOWlk5ZE1vZU9yS21RSnJST2FB?oc=5",
+      "date": "Tue, 29 Dec 2026 04:06:19 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3762,26 +3714,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-29",
   "sent_articles": [
-    {
-      "url": "https://www.newsway.co.kr/news/view?ud=2026121511272492378",
-      "title": "인프라 수주 1년째 '0'... 포스코 이앤씨, 도시정비 호황에도 속앓이",
-      "date": "Tue, 15 Dec 2026 13:48:00 +0900"
-    },
-    {
-      "url": "https://www.newsway.co.kr/news/view?ud=2026121511272844863",
-      "title": "너도나도 도시정비 수주 '창사 이래 최대'… 포스코 ·DL·롯데 막판 승부...",
-      "date": "Tue, 15 Dec 2026 13:44:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6387356",
-      "title": "대구 수성못 수상공연장 건립 시의회 상임위 통과",
-      "date": "Tue, 15 Dec 2026 13:29:00 +0900"
-    },
-    {
-      "url": "https://news.dealsitetv.com/articles/180045",
-      "title": "[ 포항 민선9기 반년] 가뭄 대응부터 AI 투자협약 까지…민생 먼저 챙겼다",
-      "date": "Tue, 15 Dec 2026 13:12:00 +0900"
-    },
     {
       "url": "https://www.livesnews.com/news/article.html?no=67104",
       "title": "포스코 장인화 연임 시험대…노조, 회장 선임 앞두고 3년 경영 직접 검...",
@@ -8116,6 +8048,26 @@
       "url": "https://dealsite.co.kr/articles/175441",
       "title": "[금융지주 계열 CEO 인사] [ iM 금융] '연임' 황병우, 전국구 다음 과제는...",
       "date": "Tue, 29 Dec 2026 12:02:00 +0900"
+    },
+    {
+      "url": "https://www.dailian.co.kr/news/view/1733209/?sc=Naver",
+      "title": "대구 시 6개월 새 9747억원 투자유치…秋 \"일자리 ...",
+      "date": "Tue, 29 Dec 2026 14:00:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRHRnNGxsRk1tVmpnZ2duOW1iMmFXR05vYll5X0NZNmRHUEdzX0pjR0dFZElwSWs2OHRKZGV3NllURmdiRkRWenBIQnRrdjRvWlZPYkplYjFwNkZ1OWJz?oc=5",
+      "title": "디컴포지션, 경북 어업기술원 북부지원과 수산분야 미세플라스틱 협력 MOU - 뉴스와이어",
+      "date": "Tue, 29 Dec 2026 05:00:00 GMT"
+    },
+    {
+      "url": "http://www.breaknews.com/1264935",
+      "title": "신한투자증권 \" 포스코 인터내셔널, 인니 가스전 인수로 신성장동력 확보...",
+      "date": "Tue, 29 Dec 2026 13:26:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Vd1NpREJYUGU3dGhHSUpNUE5pZ0xpVnJwcThWTFc3NFNnd0xNUUtLdFU3MjF5V3NGMTl5SDhfRDhCYld4dnlMbjhTQW1VVXZjbFFjVTdTN1c1cFVOWlk5ZE1vZU9yS21RSnJST2FB?oc=5",
+      "title": "예천군, 국립의대 신설 확정 등 미래 성장 기반 확보 - 전국매일신문",
+      "date": "Tue, 29 Dec 2026 04:06:19 GMT"
     }
   ],
   "brief_articles": [
