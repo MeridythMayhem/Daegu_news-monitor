@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550355.html": "2026-12-15T19:09:30.998057+09:00",
     "https://www.aitimes.kr/news/articleView.html?idxno=43239": "2026-12-15T20:07:12.626572+09:00",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A": "2026-12-15T21:09:23.262521+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6388029": "2026-12-15T21:09:23.262521+09:00",
@@ -871,10 +870,11 @@
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089019": "2026-12-29T18:08:05.113118+09:00",
     "https://www.dkilbo.com/news/articleView.html?idxno=566367": "2026-12-29T19:03:05.512289+09:00",
     "https://www.kbmaeil.com/article/20261229500747": "2026-12-29T19:03:05.512289+09:00",
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzBxbHptSXUwU2FfREVneWkybkRaUGNobGtiYWhpYWpWeUg3YVV2eGVNeExJaDF6MVlraTQ5VnZFTGxPQVEyX292VERqeHpKX0swemN2WVhrZWZQZWctdVh0cGV6c3p4WlZLcEJzazAwdjlYWVJWNjBva0M4RVFUb1ZUMmd2QTdZWjlGNjc5V1RmUE1INF9DRHFXT2hzU1l5cjRTM1VrTE5KOWlkRkJONF9Tbk9zRmt2MmFQSHZrU2hEeEg4Wk1DRVE2OHR2YXNfN0cxSERtYjl3NEJ0QVBvNmNGVDY4aWJaUFR2Y1BtNllfSXB6?oc=5": "2026-12-29T19:03:05.512289+09:00"
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzBxbHptSXUwU2FfREVneWkybkRaUGNobGtiYWhpYWpWeUg3YVV2eGVNeExJaDF6MVlraTQ5VnZFTGxPQVEyX292VERqeHpKX0swemN2WVhrZWZQZWctdVh0cGV6c3p4WlZLcEJzazAwdjlYWVJWNjBva0M4RVFUb1ZUMmd2QTdZWjlGNjc5V1RmUE1INF9DRHFXT2hzU1l5cjRTM1VrTE5KOWlkRkJONF9Tbk9zRmt2MmFQSHZrU2hEeEg4Wk1DRVE2OHR2YXNfN0cxSERtYjl3NEJ0QVBvNmNGVDY4aWJaUFR2Y1BtNllfSXB6?oc=5": "2026-12-29T19:03:05.512289+09:00",
+    "https://www.yeongnam.com/web/view.php?key=20261229020079710": "2026-12-29T20:09:01.849892+09:00",
+    "https://www.kbmaeil.com/article/20261229500787": "2026-12-29T20:09:01.849892+09:00"
   },
   "titles": {
-    "7d94d78a23a71ebc98bbb9fc59aa088161b6d5190ff7563b9c4739c2e6e2aadc": "2026-12-15T19:09:30.998057+09:00",
     "2eaef65db2910cbb3641de35bc7478a0eb5665ffe8fd273321543846f02ab1c5": "2026-12-15T20:07:12.626572+09:00",
     "19966a36c78109014ece5ed9273e15d6f031f436652117efe6ddea9706dd7dbf": "2026-12-15T21:09:23.262521+09:00",
     "ea4d288c2a9825db90fd4a29099a04fbf8d5665a0a68313414f6ac6d8061ae07": "2026-12-15T21:09:23.262521+09:00",
@@ -1745,7 +1745,9 @@
     "c9a8c401e8f46d23ba1d51426c2a093859c5bfe367db966dc4b6f89866fd15ed": "2026-12-29T18:08:05.113118+09:00",
     "67e180d6f85802e3ad64ba1d26ee90d5fbd4617c5c0be2d0abffd262c1232c90": "2026-12-29T19:03:05.512289+09:00",
     "a095d6e1f0ee83a240d49c659beeac69fc1d9d12070f0771889690e9d851bdde": "2026-12-29T19:03:05.512289+09:00",
-    "fd4ca1d2e8df6fd0950ceb594296190e4c4eb8c4f98dc27aaf1e1c7718f7e45b": "2026-12-29T19:03:05.512289+09:00"
+    "fd4ca1d2e8df6fd0950ceb594296190e4c4eb8c4f98dc27aaf1e1c7718f7e45b": "2026-12-29T19:03:05.512289+09:00",
+    "9bc316b9f4e0ebd4588c242dbf3797bab39a427e1c3ad4d229cfc5b38edd7f9f": "2026-12-29T20:09:01.849892+09:00",
+    "5fc9d00babfce547f97ca62fb4b11cd36409f7442906660548af482ad5f70d67": "2026-12-29T20:09:01.849892+09:00"
   },
   "pending": {},
   "ai": {
@@ -1758,32 +1760,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.eroun.net/news/articleView.html?idxno=100576": {
-      "title": "대구 시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부...",
-      "summary": "이 같은 실적은 민선 8기 첫해 같은 기간(8604억 원, 한화자산운용 태양광 발전단지 3조 원 MOU 제외)보다 1143억 원(13.3%) 늘어난 수치다. 올해 대구 시 전체 투자유치 규모인 7개사 1조 342억 원 가운데 94.2%를 민선 9기에서...",
-      "url": "https://www.eroun.net/news/articleView.html?idxno=100576",
-      "date": "Sun, 27 Dec 2026 19:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZGV2WjR6dTE3NHl5SHdfQTIxbmxKQXVGVzJkN1lPVGVCaGhRZW45Yy1zN01jbzR6U2VVcjBFYTkzUmJyaHhOUVZYWE9UMFpmaTFhLVNlZHFsTUY0aVNGMjJLbk4wTEU?oc=5": {
-      "title": "대구시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부문 1위 - 이로운넷",
-      "summary": "대구시, 민선 9기 출범 6개월 만에 투자유치 9747억 원 달성...광역시 부문 1위 이로운넷",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zZGV2WjR6dTE3NHl5SHdfQTIxbmxKQXVGVzJkN1lPVGVCaGhRZW45Yy1zN01jbzR6U2VVcjBFYTkzUmJyaHhOUVZYWE9UMFpmaTFhLVNlZHFsTUY0aVNGMjJLbk4wTEU?oc=5",
-      "date": "Sun, 27 Dec 2026 10:09:07 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.ksmnews.co.kr/news/view.php?idx=634894": {
       "title": "'투자 걸림돌' 걷어내자 기업이 응답…대구시 반년만에 9747억원 유치",
       "summary": "27일 대구시에 따르면 지난 7월 민선9기 출범 이후 ㈜이수페타시스와 ㈜티에스이, ㈜ 대동 , ㈜신세계사이먼... 국내 복귀 기업인 ㈜ 대동 은 800억원을 투자해 달성1차산업단지 대구공장에 AI 생산라인과 로봇 도장라인을...",
@@ -3787,6 +3763,33 @@
       "category": "해외기업 동향",
       "priority": 50,
       "filter_version": 20
+    },
+    "https://www.yeongnam.com/web/view.php?key=20261229020079710": {
+      "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표...",
+      "summary": "회생절차를 밟고 있는 대동이 신속 매각에 나선 가운데 외국계 자본이 인수 후보로 거론되면 대구 경북 ... 내 인수합병 (M&A)을 신속히 추진하겠다고 밝혔다. 매각 대상은 김 회장 등 특수관계인 지분 34.6%다. 인도 농기계...",
+      "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
+      "date": "Tue, 29 Dec 2026 20:00:00 +0900",
+      "channels": [
+        "domestic",
+        "local_media"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.kbmaeil.com/article/20261229500787": {
+      "title": "한국내화 美법인, 현대제철· 포스코 美 제철소서 549억 수주",
+      "summary": "한국내화의 미국 자회사가 현대제철과 포스코 등이 미국 루이지애나주에 짓는 전기로 제철소에서 549억원 규모의 내화물 공급 계약을 따냈다. 포항 철강산업을 대표하는 포스코 와 현대제철 두 회사가 선제적인...",
+      "url": "https://www.kbmaeil.com/article/20261229500787",
+      "date": "Tue, 29 Dec 2026 19:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3822,11 +3825,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-29",
   "sent_articles": [
-    {
-      "url": "https://www.aitimes.kr/news/articleView.html?idxno=43239",
-      "title": "제논, 한국가스공사 23억원 규모 에이전틱 AI 사업 수주…'답변하는 AI'...",
-      "date": "Tue, 15 Dec 2026 19:10:00 +0900"
-    },
     {
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A",
       "title": "“김천버스 새 의혹 ·시 묵인 수사 촉구”",
@@ -8176,6 +8174,16 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzBxbHptSXUwU2FfREVneWkybkRaUGNobGtiYWhpYWpWeUg3YVV2eGVNeExJaDF6MVlraTQ5VnZFTGxPQVEyX292VERqeHpKX0swemN2WVhrZWZQZWctdVh0cGV6c3p4WlZLcEJzazAwdjlYWVJWNjBva0M4RVFUb1ZUMmd2QTdZWjlGNjc5V1RmUE1INF9DRHFXT2hzU1l5cjRTM1VrTE5KOWlkRkJONF9Tbk9zRmt2MmFQSHZrU2hEeEg4Wk1DRVE2OHR2YXNfN0cxSERtYjl3NEJ0QVBvNmNGVDY4aWJaUFR2Y1BtNllfSXB6?oc=5",
       "title": "Jindal-POSCO Mega Steel Plant: Orissa High Court Seeks Gram Sabha Proceedings, Video Recording in Keonjhar Land Acquisition Row - Countercurrents",
       "date": "Tue, 29 Dec 2026 09:31:15 GMT"
+    },
+    {
+      "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
+      "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표...",
+      "date": "Tue, 29 Dec 2026 20:00:00 +0900"
+    },
+    {
+      "url": "https://www.kbmaeil.com/article/20261229500787",
+      "title": "한국내화 美법인, 현대제철· 포스코 美 제철소서 549억 수주",
+      "date": "Tue, 29 Dec 2026 19:40:00 +0900"
     }
   ],
   "brief_articles": [
