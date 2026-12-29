@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739590&ref=A": "2026-12-15T21:09:23.262521+09:00",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6388029": "2026-12-15T21:09:23.262521+09:00",
     "http://www.breaknews.com/1260485": "2026-12-15T22:06:08.204944+09:00",
     "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1": "2026-12-15T23:09:29.478946+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5": "2026-12-16T09:09:09.816154+09:00",
@@ -874,11 +872,12 @@
     "https://www.kbmaeil.com/article/20261229500787": "2026-12-29T20:09:01.849892+09:00",
     "https://www.gnnews.co.kr/news/articleView.html?idxno=652539": "2026-12-29T21:02:18.256599+09:00",
     "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/": "2026-12-29T21:02:18.256599+09:00",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5": "2026-12-29T21:02:18.256599+09:00"
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5": "2026-12-29T21:02:18.256599+09:00",
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569821": "2026-12-29T22:06:19.298445+09:00",
+    "https://www.tbc.co.kr/news/view?pno=20261229164033AE00888&id=215130": "2026-12-29T22:06:19.298445+09:00",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5": "2026-12-29T22:06:19.298445+09:00"
   },
   "titles": {
-    "19966a36c78109014ece5ed9273e15d6f031f436652117efe6ddea9706dd7dbf": "2026-12-15T21:09:23.262521+09:00",
-    "ea4d288c2a9825db90fd4a29099a04fbf8d5665a0a68313414f6ac6d8061ae07": "2026-12-15T21:09:23.262521+09:00",
     "1f1072c80970bc888057266e40aa3364ca3664b5830a89cdf4e33562b387ad24": "2026-12-15T22:06:08.204944+09:00",
     "001817d9b711c47be35c12caa52e30605ccd6e730f14852850055bccd123efa4": "2026-12-15T23:09:29.478946+09:00",
     "392c8d89aeff1b64382f9ed0767ead39a3d73820afcdc31b353ca66ee627a6a1": "2026-12-16T09:09:09.816154+09:00",
@@ -1751,7 +1750,10 @@
     "5fc9d00babfce547f97ca62fb4b11cd36409f7442906660548af482ad5f70d67": "2026-12-29T20:09:01.849892+09:00",
     "67ddf1ca7e228f5e84577003d89257f159a760bd8f5c57b8055dd886f827e5af": "2026-12-29T21:02:18.256599+09:00",
     "062ac50d473182ea48f41b120b9820c40cb95bd83d8ad98799d19d0a69232381": "2026-12-29T21:02:18.256599+09:00",
-    "458fecdba0ab845177018169a0ccfaa8cb934903c64643c3851d7a2530018227": "2026-12-29T21:02:18.256599+09:00"
+    "458fecdba0ab845177018169a0ccfaa8cb934903c64643c3851d7a2530018227": "2026-12-29T21:02:18.256599+09:00",
+    "fdf026d971cd129e81db1da162a154c9f775dc9311ebd26d29e5bece119e706d": "2026-12-29T22:06:19.298445+09:00",
+    "6787fdc216c0ae85610d8fa461ad69330704b01714c902d0d1c9136b30993aec": "2026-12-29T22:06:19.298445+09:00",
+    "5c60309525e6f1f60284d108eedea544b9ba1774e128e5a7e623cffa5d402f93": "2026-12-29T22:06:19.298445+09:00"
   },
   "pending": {},
   "ai": {
@@ -1764,32 +1766,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.tbc.co.kr/news/view?pno=20261227164216AE00761&id=215042": {
-      "title": "영천시 폐기물 처리 공장 화재 ... 공장 일부 소실",
-      "summary": "오늘 오전 10시 50분 쯤, 경북 영천시 대창면의 한 폐기물 처리 공장 에서 불이 나 4시간여 만에 꺼졌습니다.... 불로 공장 1동 일부가 불에 타고, 폐기물 50톤 중 절반이 소실됐습니다. 경찰과 소방당국은 정확한 화재 ...",
-      "url": "https://www.tbc.co.kr/news/view?pno=20261227164216AE00761&id=215042",
-      "date": "Sun, 27 Dec 2026 21:22:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=569638": {
-      "title": "추경호號 6개월, 대구 투자 유치 1조 육박",
-      "summary": "민선 9기 투자유치 기업은 ㈜이수페타시스, ㈜티에스이, ㈜ 대동 , ㈜신세계사이먼 등 4개사다. 이들 기업의 투자는 인공지능(AI) 반도체 핵심부품 생산 시설 확충과 반도체 연구개발(R&D) 거점 조성, 지역 주력 제조업의 AI...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569638",
-      "date": "Sun, 27 Dec 2026 21:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://biz.heraldcorp.com/article/10981034?ref=naver": {
       "title": "iM뱅크 제2본점 건립 10년…복합문화플랫폼 자리매김",
       "summary": "iM뱅크 제2본점이 건립 10주년을 맞아 금융과 문화, 창업을 아우르는 지역 복합문화플랫폼으로 자리매김하고 있다. 28일 iM뱅크 에 따르면 지난 2016년 조성된 제2본점은 지하 3층·지상 10층, 연면적 3만7055㎡ 규모다. 1층...",
@@ -3820,6 +3796,45 @@
       "category": "해외기업 동향",
       "priority": 50,
       "filter_version": 20
+    },
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569821": {
+      "title": "군위군, 정부 할인지원사업 선정…로컬푸드 매출 100억 '청신호'",
+      "summary": "대구 시 군위군은 군위군먹거리사업단이 농림축산식품부와 한국농수산식품유통공사(aT)가 추진하는 '2027년... 먹거리통합지원센터 건립 , 먹거리재단 설립 등 생산·유통·운영 기반 강화에도 박차를 가할 계획이다....",
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569821",
+      "date": "Tue, 29 Dec 2026 21:24:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.tbc.co.kr/news/view?pno=20261229164033AE00888&id=215130": {
+      "title": "대동 발 위기 '일파만파'...협력업체 '연쇄 도산' 우려",
+      "summary": "국내 최대 농기계업체 대동 이 법정관리를 신청하면서 협력업체들의 피해가 눈덩이처럼 불어나고 있습니다.... 대동 1차 협력업체에서 만들어 납품 예정이었지만, 갈 곳이 없어 이렇게 창고 신세를 지고 있습니다. [송승민...",
+      "url": "https://www.tbc.co.kr/news/view?pno=20261229164033AE00888&id=215130",
+      "date": "Tue, 29 Dec 2026 21:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5": {
+      "title": "POSCO Holdings Inc. Responds to Disclosure Inquiry Regarding Potential Acquisition - Nasdaq",
+      "summary": "POSCO Holdings Inc. Responds to Disclosure Inquiry Regarding Potential Acquisition Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5",
+      "date": "Tue, 29 Dec 2026 12:08:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3855,11 +3870,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-29",
   "sent_articles": [
-    {
-      "url": "http://www.breaknews.com/1260485",
-      "title": "대명동 주요 고층단지 7천 세대…권오섭, 대구시에 남부소방서 신설 지...",
-      "date": "Tue, 15 Dec 2026 21:46:00 +0900"
-    },
     {
       "url": "https://www.g-enews.com/view.php?ud=2026121522321120932bd56fbc3c_1",
       "title": "한국 기업, 체코 신규 투자서 독일 3배 넘어…현대차·한수원 동시 부상",
@@ -8219,6 +8229,21 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5",
       "title": "POSCO Holdings Says Group Weighs Potential HMM Acquisition | PKX SEC Filing - Form 6-K - StockTitan",
       "date": "Tue, 29 Dec 2026 11:33:25 GMT"
+    },
+    {
+      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569821",
+      "title": "군위군, 정부 할인지원사업 선정…로컬푸드 매출 100억 '청신호'",
+      "date": "Tue, 29 Dec 2026 21:24:00 +0900"
+    },
+    {
+      "url": "https://www.tbc.co.kr/news/view?pno=20261229164033AE00888&id=215130",
+      "title": "대동 발 위기 '일파만파'...협력업체 '연쇄 도산' 우려",
+      "date": "Tue, 29 Dec 2026 21:08:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5",
+      "title": "POSCO Holdings Inc. Responds to Disclosure Inquiry Regarding Potential Acquisition - Nasdaq",
+      "date": "Tue, 29 Dec 2026 12:08:00 GMT"
     }
   ],
   "brief_articles": [
