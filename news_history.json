@@ -875,7 +875,8 @@
     "https://www.tbc.co.kr/news/view?pno=20261229164033AE00888&id=215130": "2026-12-29T22:06:19.298445+09:00",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXUySHpxbjZVSEpyVFpkTklCNkMyVEswZjNycXNHVUhuWk10M2cyaUdjVTR0ekU4NGRIR0xNbE9CWUxJRWllc2ZSSGNwRjVDTldyeXN0X0tlazVkamhtTXdzVURVRVFYZkhuMW1iOHlvR0hMN1A3NGdMQlRFLTBjZnZ0RC1yUGRYanNiQTRWQ2lLdUljc25qbExjblhCMzd3a2poOGNXcmU5bFVpZEZR?oc=5": "2026-12-29T22:06:19.298445+09:00",
     "http://www.ujeil.com/news/articleView.html?idxno=397734": "2026-12-29T23:10:11.154892+09:00",
-    "https://www.etnews.com/20261229000490": "2026-12-29T23:10:11.154892+09:00"
+    "https://www.etnews.com/20261229000490": "2026-12-29T23:10:11.154892+09:00",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLW5KeUxVdkg0NEhjNXVpb2FsQkpYSlZsbGw4NGRJQXlKcjA1Mk9pMzVpOFp0ajNCamFMZ1BpZGhMOGM3QWdTUEswQ2Z5VHQwY2RHeUNTemMzOGh4WUFJ?oc=5": "2026-12-30T09:09:05.641060+09:00"
   },
   "titles": {
     "392c8d89aeff1b64382f9ed0767ead39a3d73820afcdc31b353ca66ee627a6a1": "2026-12-16T09:09:09.816154+09:00",
@@ -1753,7 +1754,8 @@
     "6787fdc216c0ae85610d8fa461ad69330704b01714c902d0d1c9136b30993aec": "2026-12-29T22:06:19.298445+09:00",
     "5c60309525e6f1f60284d108eedea544b9ba1774e128e5a7e623cffa5d402f93": "2026-12-29T22:06:19.298445+09:00",
     "522c23709784e4555b0d978f51a8b3a0cc2462c4254f82f1d10d8914e4d499eb": "2026-12-29T23:10:11.154892+09:00",
-    "85e048d6782f76663313c996065462c70d1dbfcb693d5cd5cbe38bb74c84ed3f": "2026-12-29T23:10:11.154892+09:00"
+    "85e048d6782f76663313c996065462c70d1dbfcb693d5cd5cbe38bb74c84ed3f": "2026-12-29T23:10:11.154892+09:00",
+    "9901a06df8f583f2ecaca6fffe160a6c1801293dea6e27802d87fd1a7df07612": "2026-12-30T09:09:05.641060+09:00"
   },
   "pending": {},
   "ai": {
@@ -1765,19 +1767,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.m-i.kr/news/articleView.html?idxno=2035555": {
-      "title": "칠곡군, '2026년 시군 일자리 창출 추진 실적 평가' 대상 수상",
-      "summary": "매일 일보 = 이정수 기자 | 칠곡군은 지난 24일 경북 도청 다목적홀에서 열린 경상북도 주관 '2026년 시군... 지역 경제 선순환을 만들어 가고자 했다. 앞서 고용노동부 주관 '2026년 전국 지방정부 일자리 창출 대상'에서도...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2035555",
-      "date": "Mon, 28 Dec 2026 08:34:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 20
-    },
     "https://www.m-i.kr/news/articleView.html?idxno=2035699": {
       "title": "구미시, 수주 기회 확대 위해 '2027 구미시 지역 건설산업체 총람' 발간",
       "summary": "매일 일보 = 이정수 기자 | 구미시는 지역 건설업체의 경쟁력을 높이고 공사 참여 기회를 넓히기 위해 '2027... 구미시는 이번 총람이 경북 최초로 발간된 지역 건설산업체 총람이라고 설명했다. 구미시에 따르면 총람에는...",
@@ -3873,6 +3862,19 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLW5KeUxVdkg0NEhjNXVpb2FsQkpYSlZsbGw4NGRJQXlKcjA1Mk9pMzVpOFp0ajNCamFMZ1BpZGhMOGM3QWdTUEswQ2Z5VHQwY2RHeUNTemMzOGh4WUFJ?oc=5": {
+      "title": "대구 11월 건설수주 3개월째 감소세…전년 동기 대비 33% 줄어 - 뉴스1",
+      "summary": "대구 11월 건설수주 3개월째 감소세…전년 동기 대비 33% 줄어 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLW5KeUxVdkg0NEhjNXVpb2FsQkpYSlZsbGw4NGRJQXlKcjA1Mk9pMzVpOFp0ajNCamFMZ1BpZGhMOGM3QWdTUEswQ2Z5VHQwY2RHeUNTemMzOGh4WUFJ?oc=5",
+      "date": "Tue, 29 Dec 2026 23:47:35 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -3894,11 +3896,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-30",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UFJnakdILXZmYzVJdDZPbjZaT203S0Zlc3RpUGUwSHlhbXBFRDhEMjRnNDVDd20zUjNJTnZNUlN0bHR1eGRmVlVQR2VWNjlTeDBVd3FBSm1KMVc3Vy1mZGhWOE1ma01EQWh6RQ?oc=5",
-      "title": "[세리포트] 국세청 세무조사에서 사라진 ‘역외탈세’…‘장바구니 경제’에 화력 집중 - 세정일보",
-      "date": "Tue, 15 Dec 2026 23:21:14 GMT"
-    },
     {
       "url": "https://www.press9.kr/news/articleView.html?idxno=90251",
       "title": "포스코 차기 회장 선임…장인화 연임 기로",
@@ -8273,6 +8270,11 @@
       "url": "https://www.etnews.com/20261229000490",
       "title": "iM 금융, AX·자금시장 외부 인재 영입…2027년 정기인사·조직개편 단행",
       "date": "Tue, 29 Dec 2026 22:05:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLW5KeUxVdkg0NEhjNXVpb2FsQkpYSlZsbGw4NGRJQXlKcjA1Mk9pMzVpOFp0ajNCamFMZ1BpZGhMOGM3QWdTUEswQ2Z5VHQwY2RHeUNTemMzOGh4WUFJ?oc=5",
+      "title": "대구 11월 건설수주 3개월째 감소세…전년 동기 대비 33% 줄어 - 뉴스1",
+      "date": "Tue, 29 Dec 2026 23:47:35 GMT"
     }
   ],
   "brief_articles": [
