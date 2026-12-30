@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003574": "2026-12-16T20:08:45.051266+09:00",
-    "https://www.wikitree.co.kr/articles/1183858": "2026-12-16T20:08:45.051266+09:00",
-    "https://www.thelec.kr/news/articleView.html?idxno=66954": "2026-12-16T20:08:45.051266+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094632": "2026-12-16T20:08:45.051266+09:00",
-    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094631": "2026-12-16T20:08:45.051266+09:00",
     "https://www.jasm.co.kr/news/view/328443/?sc=Naver": "2026-12-16T21:10:05.397648+09:00",
     "https://www.yeongnam.com/web/view.php?key=20261216021377076": "2026-12-16T21:10:05.397648+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=734199": "2026-12-16T21:10:05.397648+09:00",
@@ -884,14 +879,13 @@
     "https://www.ksmnews.co.kr/news/view.php?idx=635515": "2026-12-30T20:10:05.390313+09:00",
     "https://www.mk.co.kr/article/12246368": "2026-12-30T20:10:05.390313+09:00",
     "https://www.idaegu.com/news/articleView.html?idxno=668098": "2026-12-30T20:10:05.390313+09:00",
-    "https://www.idaegu.com/news/articleView.html?idxno=668097": "2026-12-30T20:10:05.390313+09:00"
+    "https://www.idaegu.com/news/articleView.html?idxno=668097": "2026-12-30T20:10:05.390313+09:00",
+    "https://basketkorea.com/news/newsview.php?ncode=1065613199019866": "2026-12-30T21:02:34.029115+09:00",
+    "https://www.livebiz.today/news/articleView.html?idxno=208255": "2026-12-30T21:02:34.029115+09:00",
+    "https://www.ksmnews.co.kr/news/view.php?idx=635390": "2026-12-30T21:02:34.029115+09:00",
+    "https://www.segye.com/newsView/20261230518011?OutUrl=naver": "2026-12-30T21:02:34.029115+09:00"
   },
   "titles": {
-    "188a683d493ff51237b608edf9aff86b74bc91e2996396f2fff0c6ebe499e9c0": "2026-12-16T20:08:45.051266+09:00",
-    "89ccc835e2000a58f667a6dcf6651e5f96e1454a1b971abab77828079e0c219e": "2026-12-16T20:08:45.051266+09:00",
-    "1d52f39c6add32bdbd2f6d7d60608cbe255f97a7434f707dea952569f4b1001b": "2026-12-16T20:08:45.051266+09:00",
-    "49970662b8b72d3d307a53496cdcc2ec2087400e578399a1dd01d73d743d61fc": "2026-12-16T20:08:45.051266+09:00",
-    "0cc8064bfb1414c5535f857611bbd1bee3ecf2d0b3244930c6c571998788e98d": "2026-12-16T20:08:45.051266+09:00",
     "41ca48c17a16296b88044defe707159efbd2c0727af8b5470be6f4a856aa167d": "2026-12-16T21:10:05.397648+09:00",
     "002f13d3c5a9ecd961cefe1b1635a1b904569c65abdbb3d2277ee156f51fe0e5": "2026-12-16T21:10:05.397648+09:00",
     "2a0d504f8efcca2dcb4c6ab2c6f8cbbc38e4a46a37c7705c698b759c5ad7f554": "2026-12-16T21:10:05.397648+09:00",
@@ -1771,7 +1765,11 @@
     "cf47bc1de9700e9b90ca9bd1c137133f9336ef3ae140d27997f308cf92b5fd06": "2026-12-30T20:10:05.390313+09:00",
     "c283b86561199b8bd5f0d9ed42696fc300c6be9fcdaac09b41fcf2d2fcf4bb33": "2026-12-30T20:10:05.390313+09:00",
     "a725bd1083114b6acf0aa5014eacfcf10827206007cb5f826224bb46467ed958": "2026-12-30T20:10:05.390313+09:00",
-    "469cca630b6c7f1fb03f8e594f16dc7b4bb241c94439c85f6fee3590e2c993f2": "2026-12-30T20:10:05.390313+09:00"
+    "469cca630b6c7f1fb03f8e594f16dc7b4bb241c94439c85f6fee3590e2c993f2": "2026-12-30T20:10:05.390313+09:00",
+    "8fe061d81005ffee58c5bebed56442936e72840dc0ddab691f64eefce1e4f274": "2026-12-30T21:02:34.029115+09:00",
+    "40df2d5897b0a8da8315fefb7d1ea91280a996dce5a4bc2aa6f34e4042d35c93": "2026-12-30T21:02:34.029115+09:00",
+    "4eb82bf2ce78e854ac7e262a606b758fe231d565738012ea826fe07fe0c41ede": "2026-12-30T21:02:34.029115+09:00",
+    "1c59df011f851632af946c8fc8afddaa76429614582862169bb5aa75eec6cc8e": "2026-12-30T21:02:34.029115+09:00"
   },
   "pending": {},
   "ai": {
@@ -1784,45 +1782,6 @@
   },
   "cursor": 0,
   "archive": {
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509268": {
-      "title": "진주시, ㈜ 대동 협력기업 경영위기 극복 총력…자금난 해소 지원",
-      "summary": "진주시가 ㈜ 대동 의 회생절차 개시 신청으로 경영난이 우려되는 관내 협력기업의 경영 안정 및 연쇄 피해... 아울러 시는 민·관 대응을 위한 TF팀을 구성·운영해 ㈜ 대동 의 회생절차 진행 상황과 협력기업의 피해 상황을...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509268",
-      "date": "Mon, 28 Dec 2026 21:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sedaily.com/article/20131862?ref=naver": {
-      "title": "대동 모빌리티, 어음 부도... 대동 發 유동성 위기 확산",
-      "summary": "국내 1위 농기계 업체 대동 (000490)의 계열사 대동 모빌리티가 만기 어음을 결제하지 못해 부도를 냈다. 대동 의 유동성 위기가 확산하는 모양새다. 28일 금융감독원 전자공시에 따르면 대동 모빌리티는 지난 24일과 이날...",
-      "url": "https://www.sedaily.com/article/20131862?ref=naver",
-      "date": "Mon, 28 Dec 2026 20:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A": {
-      "title": "대동 유동성 위기 확산…협력업체 미수금 천억 원",
-      "summary": "대구에 본사를 둔 국내 1위 농기계 업체 대동 의 유동성 위기가 협력업체로 확산하고 있습니다. 대동 상거래채권단이 대구·경북과 경남 진주 등의 협력업체 2백여 곳의 피해를 잠정 집계한 결과 납품 미수금만 천억 원에...",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749998&ref=A",
-      "date": "Mon, 28 Dec 2026 20:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750207&ref=A": {
       "title": "대동 유동성 위기…협력업체 미수금 천억 원",
       "summary": "대구에 본사를 둔 국내 1위 농기계 업체 대동 의 유동성 위기가 협력업체로 확산하고 있습니다. 대동 상거래채권단이 대구·경북과 경남 진주 등의 협력업체 2백여 곳의 피해를 잠정 집계한 결과 납품 미수금만 천억 원에...",
@@ -5099,6 +5058,71 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.segye.com/newsView/20261230518011?OutUrl=naver": {
+      "title": "[단독] 2174억 ‘K-에듀파인’ 사업, 가처분 이어 경찰 고발까지…입찰...",
+      "summary": "30일 시민단체 서민민생대책위원회(서민위)는 이날 최은옥 교육부 장관 직무대행과 정제영 한국교육학술정보원장, 윤경자 대구 지방조달청장, 이준희 삼성SDS 대표이사 등 4명을 입찰방해 등 혐의로 서울 경찰청 에...",
+      "url": "https://www.segye.com/newsView/20261230518011?OutUrl=naver",
+      "date": "Wed, 30 Dec 2026 20:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "세무 조사·혐의 관련",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.livebiz.today/news/articleView.html?idxno=208255": {
+      "title": "엘앤에프 , 인니 전구체업체 지분 40% 인수...미국 고객사 공급망 다변화...",
+      "summary": "이차전지 소재기업 엘앤에프 가 약 800억원을 투자해 인도네시아 전구체업체 지분 40% 인수한다. 엘앤에프 는 인도네시아에 전구체 공급망을 확보해 미국 주요 고객사에 소재를 안정적으로 공급하고, 향후 수요 변동에...",
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=208255",
+      "date": "Wed, 30 Dec 2026 20:32:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301937032010448": {
+      "title": "포스코홀딩스 차기 회장 후보 33명 확정…본격 심사 착수",
+      "summary": "내부·외부 후보군 자체 심사 거쳐 1차 롱리스트 20여명 압축 내년 1월 말 5~6명 숏리스트 선정…2월 초 최종 후보 추천 장인화 회장도 동등한 조건에서 심사…3월 주총서 확정 [대한경제=심화영 기자] 포스코홀딩스 가 차기...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301937032010448",
+      "date": "Wed, 30 Dec 2026 20:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.ksmnews.co.kr/news/view.php?idx=635390": {
+      "title": "위기에도 멈추지 않은 가스 공급망… 한국가스공사 , 국가핵심기반 재난...",
+      "summary": "한국가스공사 가 지정학적 위기와 대형 산불 같은 복합 재난 위험 속에서도 안정적인 천연가스 수급과 무피해 시설 운영을 이끌어 낸 성과를 인정받아 정부 최고 수준의 포상인 대통령 표창을 받았다. 단순한 사후 대응에...",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=635390",
+      "date": "Wed, 30 Dec 2026 20:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://basketkorea.com/news/newsview.php?ncode=1065613199019866": {
+      "title": "[BK 리뷰] ‘라건아 3Q 폭발+이주영의 승부처 여유’ 한국가스공사 , 현대...",
+      "summary": "한국가스공사 가 2026년을 기분 좋게 마무리했다. 대구 한국가스공사 는 30일 울산동천체육관에서 열린 2026~2027 KCC 프로농구 정규리그에서 울산 현대모비스를 89-81로 꺾었다. ‘시즌 3번째 3연승’을 거뒀다....",
+      "url": "https://basketkorea.com/news/newsview.php?ncode=1065613199019866",
+      "date": "Wed, 30 Dec 2026 20:49:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5120,21 +5144,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-30",
   "sent_articles": [
-    {
-      "url": "https://www.jasm.co.kr/news/view/328443/?sc=Naver",
-      "title": "포스코 , 차기 회장 선임 절차 착수…장인화 현 회장 연임 도전",
-      "date": "Wed, 16 Dec 2026 20:56:00 +0900"
-    },
-    {
-      "url": "https://www.yeongnam.com/web/view.php?key=20261216021377076",
-      "title": "경산~울산, 영덕~울진, 경주~포항 잇는 고속도로 신설된다",
-      "date": "Wed, 16 Dec 2026 20:30:00 +0900"
-    },
-    {
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734199",
-      "title": "군위 제1첨단 산업단지 조성 본격화…기업 입주수요 조사",
-      "date": "Wed, 16 Dec 2026 20:08:00 +0900"
-    },
     {
       "url": "https://www.sentv.co.kr/article/view/sentv202612160215",
       "title": "포스코 홀딩스, 차기 회장 선임 절차 개시…장인화 현 회장도 동등 조건",
@@ -9519,6 +9528,26 @@
       "url": "https://www.idaegu.com/news/articleView.html?idxno=668097",
       "title": "[대구· 경북 CSAI] 대화산기, 매출 47% 성장에도 영업현금흐름 적자 전환",
       "date": "Wed, 30 Dec 2026 19:02:00 +0900"
+    },
+    {
+      "url": "https://basketkorea.com/news/newsview.php?ncode=1065613199019866",
+      "title": "[BK 리뷰] ‘라건아 3Q 폭발+이주영의 승부처 여유’ 한국가스공사 , 현대...",
+      "date": "Wed, 30 Dec 2026 20:49:00 +0900"
+    },
+    {
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=208255",
+      "title": "엘앤에프 , 인니 전구체업체 지분 40% 인수...미국 고객사 공급망 다변화...",
+      "date": "Wed, 30 Dec 2026 20:32:00 +0900"
+    },
+    {
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=635390",
+      "title": "위기에도 멈추지 않은 가스 공급망… 한국가스공사 , 국가핵심기반 재난...",
+      "date": "Wed, 30 Dec 2026 20:52:00 +0900"
+    },
+    {
+      "url": "https://www.segye.com/newsView/20261230518011?OutUrl=naver",
+      "title": "[단독] 2174억 ‘K-에듀파인’ 사업, 가처분 이어 경찰 고발까지…입찰...",
+      "date": "Wed, 30 Dec 2026 20:30:00 +0900"
     }
   ],
   "brief_articles": [
