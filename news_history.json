@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.etoday.co.kr/news/view/2661619": "2026-12-16T12:09:16.499988+09:00",
-    "http://www.00news.co.kr/news/articleView.html?idxno=108885": "2026-12-16T12:09:16.499988+09:00",
-    "https://www.kbsm.net/news/view.php?idx=546186": "2026-12-16T12:09:16.499988+09:00",
-    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323058": "2026-12-16T12:09:16.499988+09:00",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650138.html": "2026-12-16T12:09:16.499988+09:00",
     "https://www.kmib.co.kr/article/20261216500796": "2026-12-16T14:08:47.305228+09:00",
     "https://www.idaegu.com/news/articleView.html?idxno=667760": "2026-12-16T14:08:47.305228+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZVJudHA0ZkdrWWpKRDFHc3d2WXAyaTFnbk5hb1l4OGpRYW1MeW1PUG8wdkdyWE1EVEVNY2dMX3VFMVVNdUw0S3ZyWEU1NFZiRnJzX2hIRTUycmFqbXVXRXc4YTBEbWNJSnd5M29n?oc=5": "2026-12-16T14:08:47.305228+09:00",
@@ -880,11 +875,6 @@
     "https://www.news1.kr/local/daegu-gyeongbuk/6402848": "2026-12-30T12:09:26.576682+09:00"
   },
   "titles": {
-    "0801ca9ae1ae1b37fdced92a604681ccd078ebdb18831e0969e34361daf3ed8e": "2026-12-16T12:09:16.499988+09:00",
-    "9785caa1782b27ad26489e154e7b6919b5f64f6f878b4fa5114da08bb76f7a20": "2026-12-16T12:09:16.499988+09:00",
-    "36a6b9a98f639e20f533904a065bfd693e6fa9e6c218e7c7dda9917abfe8081d": "2026-12-16T12:09:16.499988+09:00",
-    "732e0de57b0bdcef4ab2528c02a31bc2e71ca148d935b4cfc4d74aace5a8cf82": "2026-12-16T12:09:16.499988+09:00",
-    "03c24ae49f58bcfc68f21d242545ae047f4a450b7cc08f2786f7a6f5903e726f": "2026-12-16T12:09:16.499988+09:00",
     "6dae1cd15fccfcd7d2d5e4d68ac85d8d4412af12425b99ba56823ea34b425a69": "2026-12-16T14:08:47.305228+09:00",
     "06a64859d21c82e7f461ec7d72fba79e779e70853e91e193df4d0cb004ad6887": "2026-12-16T14:08:47.305228+09:00",
     "c3bf7351d8e6f9b14b94ca0f0895d930a76730a449a7bab94f299a4f0d423042": "2026-12-16T14:08:47.305228+09:00",
@@ -1770,45 +1760,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/28/2026122850176.html": {
-      "title": "달성군, 하빈파크골프장 준공…9개 읍·면 ‘생활체육 기반’ 완성",
-      "summary": "뉴데일리 강승탁 기자 = 대구 시 달성군에서 유일하게 파크골프장이 없었던 하빈면에 18홀 규모의 시설이... 애초 하빈면 봉촌리 일원에 54홀 규모로 건립 할 예정이었으나 고령 취수장 인근 상수원 보호 관련 입지 제한에...",
-      "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/28/2026122850176.html",
-      "date": "Mon, 28 Dec 2026 12:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.thebigdata.co.kr/view.php?ud=202612281220569160570d99e4c8_23": {
-      "title": "포스코 그룹 차기 회장 지원서 이번 주 마감…다음 주 초 1차 후보군 윤곽",
-      "summary": "한편, 현재 예측할 수 있는 내부 후보군에는 포스코그룹 회장후보군관리위원회에서 체계적으로 육성·발굴한 포스코홀딩스 및 주요 계열사의 고위 경영진 대상 ‘회장 후보 육성 프로그램(Top Talent Program)’을 거친 임원...",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612281220569160570d99e4c8_23",
-      "date": "Mon, 28 Dec 2026 12:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코그룹",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96R29Md3RMOE1ScUV3ekhsM3phQkFiUjEtOUk2T090T0h3bm1jQXFNRFAyaDJZMVBNSjFoMXVsalZ0eUQ0WGlGMmIxRm1fUkxhV2c?oc=5": {
-      "title": "포항에 주문형 로봇 생산시설 구축…1천800억원 투자 - 매일경제 마켓",
-      "summary": "포항에 주문형 로봇 생산시설 구축…1천800억원 투자 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96R29Md3RMOE1ScUV3ekhsM3phQkFiUjEtOUk2T090T0h3bm1jQXFNRFAyaDJZMVBNSjFoMXVsalZ0eUQ0WGlGMmIxRm1fUkxhV2c?oc=5",
-      "date": "Mon, 28 Dec 2026 03:37:16 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095726": {
       "title": "구미 시, 경북 첫 지역 건설업체 총람 발간…수주 확대 지원",
       "summary": "구미 시가 경북 최초로 지역 건설업체의 기술력과 시공 역량을 집대성한 '2027 구미 시 지역 건설산업체 총람'을... 투자 유치 업무 협약 (MOU)을 체결한 기업과 민간 건축 인허가 사업장에도 제공하고, 대형 건설현장을 대상으로...",
