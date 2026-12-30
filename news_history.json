@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://www.sentv.co.kr/article/view/sentv202612160215": "2026-12-16T22:06:28.000484+09:00",
-    "https://www.youngnong.co.kr/news/articleView.html?idxno=72766": "2026-12-16T22:06:28.000484+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3784445": "2026-12-16T23:08:52.254556+09:00",
     "https://www.joongangenews.com/news/articleView.html?idxno=571637": "2026-12-17T09:09:20.822938+09:00",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154": "2026-12-17T09:09:20.822938+09:00",
@@ -881,11 +879,10 @@
     "https://www.livebiz.today/news/articleView.html?idxno=208255": "2026-12-30T21:02:34.029115+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=635390": "2026-12-30T21:02:34.029115+09:00",
     "https://www.segye.com/newsView/20261230518011?OutUrl=naver": "2026-12-30T21:02:34.029115+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=569992": "2026-12-30T22:10:07.258395+09:00"
+    "https://www.idaegu.co.kr/news/articleView.html?idxno=569992": "2026-12-30T22:10:07.258395+09:00",
+    "https://zdnet.co.kr/view/?no=20261230215858": "2026-12-30T23:09:10.849918+09:00"
   },
   "titles": {
-    "681543e4e18c1edda68a02a0f46b7b239d216fdac4c4f01898a884209e768136": "2026-12-16T22:06:28.000484+09:00",
-    "52236af49d044bd0e8b0a9375296094e6b39d4062657a89f07698be8bc3492f4": "2026-12-16T22:06:28.000484+09:00",
     "67b66a0309b5f9c8df5f986b4750231cb4aa68b6577a04dcae8d5c547a796a19": "2026-12-16T23:08:52.254556+09:00",
     "5f4be8d97b3400b5dfe92cfb6003905e7336400d9b66e3446c8c7987987cc3d7": "2026-12-17T09:09:20.822938+09:00",
     "910da7e91143ede8d55324e551abc8a8e5b17b521ebda1ad895465af4dd61930": "2026-12-17T09:09:20.822938+09:00",
@@ -1765,7 +1762,8 @@
     "40df2d5897b0a8da8315fefb7d1ea91280a996dce5a4bc2aa6f34e4042d35c93": "2026-12-30T21:02:34.029115+09:00",
     "4eb82bf2ce78e854ac7e262a606b758fe231d565738012ea826fe07fe0c41ede": "2026-12-30T21:02:34.029115+09:00",
     "1c59df011f851632af946c8fc8afddaa76429614582862169bb5aa75eec6cc8e": "2026-12-30T21:02:34.029115+09:00",
-    "b4d9031d13037b4b577512afa42dc90b528c7305cd25cfc821caafed6b203b0b": "2026-12-30T22:10:07.258395+09:00"
+    "b4d9031d13037b4b577512afa42dc90b528c7305cd25cfc821caafed6b203b0b": "2026-12-30T22:10:07.258395+09:00",
+    "1a7662b9db5d0095c96f7cb02e77556453ab61d1b182e0b11108af3a1b3450bc": "2026-12-30T23:09:10.849918+09:00"
   },
   "pending": {},
   "ai": {
@@ -1778,19 +1776,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750207&ref=A": {
-      "title": "대동 유동성 위기…협력업체 미수금 천억 원",
-      "summary": "대구에 본사를 둔 국내 1위 농기계 업체 대동 의 유동성 위기가 협력업체로 확산하고 있습니다. 대동 상거래채권단이 대구·경북과 경남 진주 등의 협력업체 2백여 곳의 피해를 잠정 집계한 결과 납품 미수금만 천억 원에...",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750207&ref=A",
-      "date": "Mon, 28 Dec 2026 22:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
     "http://www.the-biz.co.kr/news/articleView.html?idxno=734256": {
       "title": "대구은행 을 시중은행으로… 황병우 iM금융 회장 사실상 연임",
       "summary": "대구은행 의 시중은행 전환을 주도하며 그룹의 성장 기반을 넓힌 데 이어 전국 단위 금융그룹으로의 도약을 이끌 적임자라는 평가를 받았다. 29일 iM금융지주에 따르면 회장후보추천위원회(이하 회추위)는 전날 회의를...",
@@ -5223,6 +5208,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://zdnet.co.kr/view/?no=20261230215858": {
+      "title": "엘앤에프 , 인니 전구체 조달…현지 기업 지분 40% 인수",
+      "summary": "엘앤에프 가 인도네시아 소재 니켈코발트망간(NCM) 전구체 기업 화능신소재 지분 40%를 5980만 달러(약 800억원) 규모로 취득하기로 결정했다고 30일 밝혔다. 엘앤에프 는 LS와 국내 전구체 합작법인 LS- 엘앤에프 배터리솔루션...",
+      "url": "https://zdnet.co.kr/view/?no=20261230215858",
+      "date": "Wed, 30 Dec 2026 22:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5244,11 +5242,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-30",
   "sent_articles": [
-    {
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784445",
-      "title": "영주지청 관내 중대재해 전년 동기 대비 50% 감소…올해 4건",
-      "date": "Wed, 16 Dec 2026 22:20:00 +0900"
-    },
     {
       "url": "https://www.joongangenews.com/news/articleView.html?idxno=571637",
       "title": "삼성화재, 불법사금융 근절 릴레이… iM뱅크 이어 삼성생명 지목",
@@ -9643,6 +9636,11 @@
       "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569992",
       "title": "구미 시, 연간 투자 유치 5조원 돌파",
       "date": "Wed, 30 Dec 2026 21:34:00 +0900"
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20261230215858",
+      "title": "엘앤에프 , 인니 전구체 조달…현지 기업 지분 40% 인수",
+      "date": "Wed, 30 Dec 2026 22:10:00 +0900"
     }
   ],
   "brief_articles": [
