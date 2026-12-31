@@ -879,7 +879,8 @@
     "https://www.ksmnews.co.kr/news/view.php?idx=635390": "2026-12-30T21:02:34.029115+09:00",
     "https://www.segye.com/newsView/20261230518011?OutUrl=naver": "2026-12-30T21:02:34.029115+09:00",
     "https://www.idaegu.co.kr/news/articleView.html?idxno=569992": "2026-12-30T22:10:07.258395+09:00",
-    "https://zdnet.co.kr/view/?no=20261230215858": "2026-12-30T23:09:10.849918+09:00"
+    "https://zdnet.co.kr/view/?no=20261230215858": "2026-12-30T23:09:10.849918+09:00",
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570115890599": "2026-12-31T09:09:37.249063+09:00"
   },
   "titles": {
     "5f4be8d97b3400b5dfe92cfb6003905e7336400d9b66e3446c8c7987987cc3d7": "2026-12-17T09:09:20.822938+09:00",
@@ -1761,7 +1762,8 @@
     "4eb82bf2ce78e854ac7e262a606b758fe231d565738012ea826fe07fe0c41ede": "2026-12-30T21:02:34.029115+09:00",
     "1c59df011f851632af946c8fc8afddaa76429614582862169bb5aa75eec6cc8e": "2026-12-30T21:02:34.029115+09:00",
     "b4d9031d13037b4b577512afa42dc90b528c7305cd25cfc821caafed6b203b0b": "2026-12-30T22:10:07.258395+09:00",
-    "1a7662b9db5d0095c96f7cb02e77556453ab61d1b182e0b11108af3a1b3450bc": "2026-12-30T23:09:10.849918+09:00"
+    "1a7662b9db5d0095c96f7cb02e77556453ab61d1b182e0b11108af3a1b3450bc": "2026-12-30T23:09:10.849918+09:00",
+    "1f2daf99c003bf3eb18be321d1a9b60f5339fd0569dfa8fb7c1c03bc3a112145": "2026-12-31T09:09:37.249063+09:00"
   },
   "pending": {},
   "ai": {
@@ -1769,88 +1771,11 @@
     "2026-12-27": 3,
     "2026-12-28": 6,
     "2026-12-29": 6,
-    "2026-12-30": 17
+    "2026-12-30": 17,
+    "2026-12-31": 1
   },
   "cursor": 0,
   "archive": {
-    "https://www.nocutnews.co.kr/news/6628226": {
-      "title": "종부세 줄이려 아파트 명의신탁한 전현직 법인 대표 등 송치",
-      "summary": "A씨와 B씨는 지난 2022년 5월과 2023년 5월 지인인 C씨와 명의신탁 약정을 맺고 법인이 소유한 구미 소재 아파트 3채에 대한 명의를 넘겨준 혐의 를 받는다. 경찰 조사 결과 이들은 종합부동산세 부과를 피하기 위해 실제...",
-      "url": "https://www.nocutnews.co.kr/news/6628226",
-      "date": "Tue, 29 Dec 2026 08:57:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.nocutnews.co.kr/news/6628216": {
-      "title": "진주시, ' 대동 ' 협력기업 경영위기 극복 총력 대응",
-      "summary": "진주시가 ㈜ 대동 의 회생절차 개시 신청으로 경영난이 우려되는 협력기업의 경영 안정과 연쇄 피해 방지를... 진주시는 민관 대응을 위한 TF팀을 구성 운영해 ㈜ 대동 의 회생절차 진행 상황과 협력기업의 피해 상황을...",
-      "url": "https://www.nocutnews.co.kr/news/6628216",
-      "date": "Tue, 29 Dec 2026 08:19:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2666131": {
-      "title": "하나증권 \" 포스코 인터내셔널, 인도네시아 가스전 지분 인수⋯LNG 밸류체...",
-      "summary": "29일 포스코 인터내셔널에 대해 인도네시아 가스전 지분 인수로 액화천연가스(LNG) 밸류체인이 강화될 것으로 진단했다. 투자의견 '매수'와 목표주가 10만5000원을 유지했다. 유재선 하나증권 연구원은 포스코 인터...",
-      "url": "https://www.etoday.co.kr/news/view/2666131",
-      "date": "Tue, 29 Dec 2026 08:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.cstimes.com/news/articleView.html?idxno=733606": {
-      "title": "신한투자증권 \" 포스코 인터내셔널, 인니에서 찾은 신성장동력\"",
-      "summary": "컨슈머타임스=김지훈 기자 | 신한투자증권이 29일 포스코 인터내셔널에 대해 인니에서 신성장동력을 찾았다며 투자 의견 '매수', 목표주가는 8만2000원을 유지했다. 한승훈 연구원은 \" 포스코 인터내셔널은 미국에 이어...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=733606",
-      "date": "Tue, 29 Dec 2026 08:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011153": {
-      "title": "포스코 이앤씨 덮친 대구 미분양…떼일 돈 급증",
-      "summary": "아시아투데이 이수일 기자 = 포스코 이앤씨 미분양 관련 대손충당금의 94%가 대구에 집중된 것으로... 28일 나이스신용평가에 따르면 지난 9월 말 별도 기준 포스코 이앤씨 미분양 관련 매출채권은 1조7억원으로 이...",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011153",
-      "date": "Tue, 29 Dec 2026 08:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코이앤씨",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.metroseoul.co.kr/article/20261228501249": {
-      "title": "포항 시, '기계면 주민 행복마루' 준공…55억 들여 생활체육·문화 거점 ...",
-      "summary": "포항 시는 28일 북구 기계면에서 주민 생활체육·문화시설인 '기계면 주민 행복마루'의 준공식을 개최했다.... 이 시설은 '기계면 기초생활거점조성사업'으로 건립 됐다. 시는 농어촌 정주 여건 개선을 위해 2022년부터...",
-      "url": "https://www.metroseoul.co.kr/article/20261228501249",
-      "date": "Tue, 29 Dec 2026 08:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.safetynews.co.kr/news/articleView.html?idxno=252341": {
       "title": "경북 교육청 교육관 건립 리모델링 공사서 비계 사고 발생",
       "summary": "경북 김천서 진행되고 있는 경북 교육청 교육관 건립 리모델링 공사서 비계 사고가 나 노동자 1명이 다쳤다. 28일 건설공사안전관리종합정보망(CSI)서 나타난 사고 사례를 보면 지난 21일 오전 11시 경북 김천시 소재 (가칭)...",
@@ -5167,6 +5092,45 @@
       "category": "지역경제·기업동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570115890599": {
+      "title": "철강·이차전지 위기 속 ‘구관이 명관’… 포스코 장인화 연임론에 무게",
+      "summary": "포스코퓨처엠 역시 누적 영업이익은 1265억원으로 49.6% 증가했지만 매출은 4.6% 감소했다. 포스코 창사 이후 첫 파업으로 이어진 노사 갈등과 계열사 건설현장에서 발생한 중대재해 역시 경영진의 리더십을 평가하는...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570115890599",
+      "date": "Thu, 31 Dec 2026 08:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519495": {
+      "title": "포스코 홀딩스, 차기 회장 후보군 33명 확정…선임 절차 본격화",
+      "summary": "포스코 홀딩스가 차기 회장 선임을 위한 내·외부 후보군 33명을 확정하고 본격적인 심사에 착수했다. 내년 1월 말까지 후보를 5~6명으로 압축한 뒤 심층면접을 거쳐 2월 초 최종 후보 1명을 선정할 계획이다. 포스코 홀딩스...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519495",
+      "date": "Thu, 31 Dec 2026 08:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://kpenews.com/View.aspx?No=4381071": {
+      "title": "포스코 홀딩스 차기 회장 후보 33명 확정..회추위 본격 심사 착수",
+      "summary": "한국정경신문 최창윤 기­자 desk0223@nate.com [한국정경신문=최창윤 기자] 포스코 홀딩스 차기 회장 후보가 33명으로 확정됐다.31일 포스코 홀딩스 회장후보추천위원회(이하 회추위)에 따르면 지난 17일부터 28일까지 진행한...",
+      "url": "https://kpenews.com/View.aspx?No=4381071",
+      "date": "Thu, 31 Dec 2026 08:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5194,56 +5158,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=571637",
-      "title": "삼성화재, 불법사금융 근절 릴레이… iM뱅크 이어 삼성생명 지목",
-      "date": "Thu, 17 Dec 2026 08:58:00 +0900"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096154",
-      "title": "군위군, 동부~용대 간 도로 확장공사 준공…245억원 투입",
-      "date": "Thu, 17 Dec 2026 08:56:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10972084?ref=naver",
-      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 릴레이 캠페인 동참",
-      "date": "Thu, 17 Dec 2026 08:49:00 +0900"
-    },
-    {
-      "url": "https://www.fnnews.com/news/202612170830524696",
-      "title": "포스코홀딩스 , 내수 지켜도 수출길 막혔다…리튬도 가격 부담",
-      "date": "Thu, 17 Dec 2026 08:41:00 +0900"
-    },
-    {
-      "url": "https://www.press9.kr/news/articleView.html?idxno=90322",
-      "title": "포스코 홀딩스, 철강·리튬 업황 회복 필요…투자의견 '중립'-LS證",
-      "date": "Thu, 17 Dec 2026 08:36:00 +0900"
-    },
-    {
-      "url": "https://www.press9.kr/news/articleView.html?idxno=90316",
-      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 동참",
-      "date": "Thu, 17 Dec 2026 08:32:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6389579",
-      "title": "권영진 \" 대구 시 신청사 건립 예산 301억 확보\"…사업 속도 전망",
-      "date": "Thu, 17 Dec 2026 08:26:00 +0900"
-    },
-    {
-      "url": "https://www.betanews.net/article/view/beta202612170009",
-      "title": "이문화 삼성화재 사장, ‘사람 살리는 금융’ 동참…다음 주자 홍원학 ...",
-      "date": "Thu, 17 Dec 2026 08:22:00 +0900"
-    },
-    {
-      "url": "https://www.socialvalue.kr/news/view/1065568636675216",
-      "title": "“불법사금융 막는다” 삼성화재, ‘사람 살리는 금융’ 릴레이 합류",
-      "date": "Thu, 17 Dec 2026 08:20:00 +0900"
-    },
-    {
-      "url": "https://www.ajunews.com/view/20261217081321870",
-      "title": "이문화 삼성화재 사장, '사람 살리는 금융' 릴레이 캠페인 동참",
-      "date": "Thu, 17 Dec 2026 08:18:00 +0900"
-    },
     {
       "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134861",
       "title": "포스코 홀딩스 회추위, 차기 회장 선임 개시 ... ' 포스코 型 新지배구조'...",
@@ -9593,6 +9507,11 @@
       "url": "https://zdnet.co.kr/view/?no=20261230215858",
       "title": "엘앤에프 , 인니 전구체 조달…현지 기업 지분 40% 인수",
       "date": "Wed, 30 Dec 2026 22:10:00 +0900"
+    },
+    {
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570115890599",
+      "title": "철강·이차전지 위기 속 ‘구관이 명관’… 포스코 장인화 연임론에 무게",
+      "date": "Thu, 31 Dec 2026 08:50:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9647,7 +9566,8 @@
     "2026-12-27": 3,
     "2026-12-28": 6,
     "2026-12-29": 5,
-    "2026-12-30": 6
+    "2026-12-30": 6,
+    "2026-12-31": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
