@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.newscj.com/news/articleView.html?idxno=3458538": "2026-12-17T23:07:07.876145+09:00",
     "https://www.fnnews.com/news/202612180732481326": "2026-12-18T09:08:32.807228+09:00",
     "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver": "2026-12-18T09:08:32.807228+09:00",
     "https://www.m-i.kr/news/articleView.html?idxno=2032348": "2026-12-18T09:08:32.807228+09:00",
@@ -858,7 +857,6 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNVJKZFU1SVlYT2ZudmRWWDdNNVlHU29DMkEwc2VEOGtFS2tiVUtvWmdaeE9Wa1A5ZDg2NlhROFlCZmhBTDlJUWZfTUw4Tl9YMWZ4RWZQZ3BuRTRIT2c?oc=5": "2026-12-31T22:08:56.666521+09:00"
   },
   "titles": {
-    "e147168488de57d2c6f42f4a0183959ae504c823ab892933f46ac2684fed5970": "2026-12-17T23:07:07.876145+09:00",
     "30c660268829716d20f97f436290fbb7307dd840a03ed97fa0131dbc59699a20": "2026-12-18T09:08:32.807228+09:00",
     "a55e05263f17c73c8df5c6ae8b0b87dc9433209cb5a7a6379e38060567d23985": "2026-12-18T09:08:32.807228+09:00",
     "f271e5d4ea03af64f38f2727458fd29a11ff0e396b07754d0a9716012cbe8841": "2026-12-18T09:08:32.807228+09:00",
@@ -1717,7 +1715,6 @@
   },
   "pending": {},
   "ai": {
-    "2026-12-24": 10,
     "2026-12-27": 3,
     "2026-12-28": 6,
     "2026-12-29": 6,
@@ -1726,84 +1723,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.fnnews.com/news/202612292352195193": {
-      "title": "경북 경찰청 '산림사업 뇌물 혐의 ' 영덕군청 산림과 압수수색",
-      "summary": "경찰은 영덕군이 지난해 실시한 경북 대형산불 피해목 벌목(산불 피해지 위험목 제거) 사업과 올해 진행한 소나무재선충병 예방 나무주사 사업 추진 과정에서 공무원과 업체 관계자 간 뇌물 수수 혐의 를 포착해 자금 흐름...",
-      "url": "https://www.fnnews.com/news/202612292352195193",
-      "date": "Tue, 29 Dec 2026 23:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.news1.kr/local/daegu-gyeongbuk/6401776": {
-      "title": "[신년인터뷰] 임인환 대구 시의장 \"신공항·행정통합, 현실적 해법 찾아...",
-      "summary": "군부대 이전과 신청사 건립 , 취수원 다변화, 도시철도 교통망 확충 등 오랫동안 논의되어 온 주요 현안들도 더 이상 지연되지 않도록 추진 상황을 계속 살피겠다. -예산 심사의 원칙과 집행부와의 관계는. ▶ 대구 의 미래와...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6401776",
-      "date": "Wed, 30 Dec 2026 08:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.thelec.kr/news/articleView.html?idxno=67580": {
-      "title": "이수페타시스 , 제이오 인수 무산 소송 항소",
-      "summary": "이수페타시스 가 제이오 인수 무산을 둘러싼 소송의 1심 패소 판결에 불복해 항소했다. 강득주 제이오 대표에게 계약금 반환 등을 요구하며 323억원 규모의 반소 청구를 이어간다. 이수페타시스 는 29일...",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67580",
-      "date": "Tue, 29 Dec 2026 23:30:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 이수페타시스",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVPakhBdlM5VFZzYl9XZnc5eTIxb1ozLWNkVmJLNnFRUzRNTkp0Z05LbWtOQ05FeG9BTjF3YVZMQVV0RHFybDQzVWNzejNrQzJhc2JBbFhUSm9XQUtMN3pkdk5ScVpRTzNmZHhrRkE5ZUdWOWtXbXZrbHF4TDdBekNCREFrU0pwLURSTU1icTdQc19MQ2hLb3h4VVllYkh2bk9tMzhhYWZPWjQ?oc=5": {
-      "title": "Yancoal raises POSCO coking coal supply cap after completing Kestrel acquisition - The Coal Trader",
-      "summary": "Yancoal raises POSCO coking coal supply cap after completing Kestrel acquisition The Coal Trader",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVPakhBdlM5VFZzYl9XZnc5eTIxb1ozLWNkVmJLNnFRUzRNTkp0Z05LbWtOQ05FeG9BTjF3YVZMQVV0RHFybDQzVWNzejNrQzJhc2JBbFhUSm9XQUtMN3pkdk5ScVpRTzNmZHhrRkE5ZUdWOWtXbXZrbHF4TDdBekNCREFrU0pwLURSTU1icTdQc19MQ2hLb3h4VVllYkh2bk9tMzhhYWZPWjQ?oc=5",
-      "date": "Tue, 29 Dec 2026 20:59:31 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QLUg4X29JMm1JM29ZLUJMQVczSzZ6NkczVmhOOE1JdExyZE5QNHFkNXBFUUp0WlVSZ0hvaC1ZQ1puN000YTNxZHBPNmFBMDNwNjNpUHMyZ1NRZ9IBX0FVX3lxTE5QQ1FJTzBrekluZ3M3b1VTODVtZTd6WVQ0M0tHRGpzLU1NTWtZc3I5eF9VOWpzSXEtdjJJZVZaRkVxVWl6YUJ5OWxjaG9ST1FZSXNtOEJRc3B3SlNMVVVR?oc=5": {
-      "title": "계절노동자 유치한 업체에 고충 상담까지 맡긴 경주시···‘쪼개기 계약’ 의혹도 - 경향신문",
-      "summary": "계절노동자 유치한 업체에 고충 상담까지 맡긴 경주시···‘쪼개기 계약’ 의혹도 경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QLUg4X29JMm1JM29ZLUJMQVczSzZ6NkczVmhOOE1JdExyZE5QNHFkNXBFUUp0WlVSZ0hvaC1ZQ1puN000YTNxZHBPNmFBMDNwNjNpUHMyZ1NRZ9IBX0FVX3lxTE5QQ1FJTzBrekluZ3M3b1VTODVtZTd6WVQ0M0tHRGpzLU1NTWtZc3I5eF9VOWpzSXEtdjJJZVZaRkVxVWl6YUJ5OWxjaG9ST1FZSXNtOEJRc3B3SlNMVVVR?oc=5",
-      "date": "Tue, 29 Dec 2026 21:00:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQ1liVDl6QUZYVEVGd25VS1J4T1VmNko2MXpaM2VBZ3ZCa0swT0JVS0hJUHF0Yno0NzRpNkp4NVFidURPQ1dpRVFHbXlWYV90Uml6S1IyakJobERJMHc?oc=5": {
-      "title": "구미시, '제16회 지방행정의 달인' 지역경제 분야 수상 쾌거 - 구미일보",
-      "summary": "구미시, '제16회 지방행정의 달인' 지역경제 분야 수상 쾌거 구미일보",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQ1liVDl6QUZYVEVGd25VS1J4T1VmNko2MXpaM2VBZ3ZCa0swT0JVS0hJUHF0Yno0NzRpNkp4NVFidURPQ1dpRVFHbXlWYV90Uml6S1IyakJobERJMHc?oc=5",
-      "date": "Tue, 29 Dec 2026 14:45:14 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLW5KeUxVdkg0NEhjNXVpb2FsQkpYSlZsbGw4NGRJQXlKcjA1Mk9pMzVpOFp0ajNCamFMZ1BpZGhMOGM3QWdTUEswQ2Z5VHQwY2RHeUNTemMzOGh4WUFJ?oc=5": {
       "title": "대구 11월 건설수주 3개월째 감소세…전년 동기 대비 33% 줄어 - 뉴스1",
       "summary": "대구 11월 건설수주 3개월째 감소세…전년 동기 대비 33% 줄어 뉴스1",
@@ -5145,32 +5064,74 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.donga.com/news/Economy/article/all/20261231/135300175/2": {
+      "title": "[경제계 인사 ] 국세청 外",
+      "summary": "◇ 국세청 〈부이사관 전보〉 △성동세무서장 신재봉 △인천지방 국세청 조사1국장 김준우 △대전지방 국세청 ... 여종욱 △ 인사 총무〃 이상헌 △자산경영〃 박경진 △무역정책지원〃 한영수 △지속성장지원〃 홍지상...",
+      "url": "https://www.donga.com/news/Economy/article/all/20261231/135300175/2",
+      "date": "Fri, 01 Jan 2027 00:31:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.kbsm.net/news/view.php?idx=548299": {
+      "title": "'경찰의 별' 경무관 38명 승진...대구 박용문· 경북 박준경",
+      "summary": "대구와 경북경찰청 에서도 각 1명씩 승진 내정자가 나왔다.경무관은 치안총감, 치안정감, 치안감에 이어 네 번째로 높은 경찰 계급으로, 군대에 비유하면 준장에 해당해 '경찰의 별'로 불린다.이번 인사를 통해 총경 38명이...",
+      "url": "https://www.kbsm.net/news/view.php?idx=548299",
+      "date": "Fri, 01 Jan 2027 03:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.mt.co.kr/society/2027/01/01/2027010100564539431": {
+      "title": "[ 인사 ] 국세청",
+      "summary": "◆전보 ◇부이사관 ▷성동세무서장 신재봉 ▷인천지방 국세청 조사1국장 김준우 ▷대전지방 국세청 조사1국장 김범구 ▷부산지방 국세청 납세자보호담당관 정동주 ▷ 국세청 오미순 이상걸 ◇과장급 (12월 31일자) ▷ 국세청 ...",
+      "url": "https://www.mt.co.kr/society/2027/01/01/2027010100564539431",
+      "date": "Fri, 01 Jan 2027 01:08:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.kbsm.net/news/view.php?idx=548257": {
+      "title": "포스코 홀딩스, 차기 회장 후보군 33명 확정",
+      "summary": "포스코 홀딩스 회장후보추천위원회가 차기 회장 선임을 위한 내·외부 후보군 33명을 확정하고 심사에 착수했다고 30일 밝혔다.회장후보추천위원회는 17일부터 28일까지 주요 주주 추천과 헤드헌팅 업체 공모를 통해...",
+      "url": "https://www.kbsm.net/news/view.php?idx=548257",
+      "date": "Thu, 31 Dec 2026 23:34:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
-    "https://www.ppss.kr/news/articleView.html?idxno=329400": "2026-12-31T08:09:50.555280+09:00",
-    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437332": "2026-12-31T08:09:50.555280+09:00",
-    "https://www.sedaily.com/article/20132853?ref=naver": "2026-12-31T08:09:50.555280+09:00",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=899166": "2026-12-31T08:09:50.555280+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eV9aZnJ4bTdtRjk2NkRkZjhxY2d1UHgwbkFfRnFFc1hQdFZ5cmVyTnFrMXkxWlpyZWJmczRRRUlPd1pFeUp1UlUzYk1zUkJUTGhLb3R4Slc4Y1RaeUViaXNJZGd0Y2NLdEE?oc=5": "2026-12-31T08:09:50.555280+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xb0lvLTJCdm0tMUU1cEU0V0lLMVgwR1BTdHJMQTFiS3dGeWtON0JFcnhmaWJiN2ZiX1oxNHNIUktXaTI4eWpBSW93d3NBRzdQbklFck1hM0doV1g0ci1DTzdaNE5mVkl3cEE?oc=5": "2026-12-31T08:09:50.555280+09:00",
-    "https://www.kado.net/news/articleView.html?idxno=2094903": "2026-12-31T08:09:50.555280+09:00",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmlkRTVwaDdjdFdKQ3VHZFc3Skd3Y1RuVmdEaExwRFRNVDVSR1JVOGhhRTVSSC1xa0NNNDNyRzNwbUY1eFdzY2R1MG9hdVU4RFJBN3d6UXZwcDE2WFBLVlJsZ0RZV3ZaaUdOa21WamNiY0lCYkRjNDJXQVZUS0VtUVloc0daTF93MVZGNVFITmhBVGUyRFdoTEtqb25FMGd3M2hYaQ?oc=5": "2026-12-31T08:09:50.555280+09:00",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXNFVl8tQkZPTkh1eGl3bklrTmFfc0p6OHNNYUpwUU5EYXhkc1BqSWNNQm93Y1REZlZ1WGhkVXRWM1I0TUxqazNfRFhZekxxZE54R24zU1FSOFNwYUJja1BUQkRvTHVBY0E5T3QzTGtmRGIwTUdVQWdSby1rZmFfX253UVE0elhJ?oc=5": "2026-12-31T08:09:50.555280+09:00"
+    "https://www.kbsm.net/news/view.php?idx=548299": "2027-01-01T08:08:49.370961+09:00",
+    "https://www.mt.co.kr/society/2027/01/01/2027010100564539431": "2027-01-01T08:08:49.370961+09:00",
+    "https://www.donga.com/news/Economy/article/all/20261231/135300175/2": "2027-01-01T08:08:49.370961+09:00",
+    "https://www.kbsm.net/news/view.php?idx=548257": "2027-01-01T08:08:49.370961+09:00"
   },
   "brief_titles": {
-    "1f152226c02924c0135556685e7b5e52ec9204c8370112240ec129d875fd29ea": "2026-12-31T08:09:50.555280+09:00",
-    "e003193345099db7466a429166d838d62ed97e9acaacf88671f63d124a056ecd": "2026-12-31T08:09:50.555280+09:00",
-    "cdb7c7a44dfae2d4246bb5d385e0403553e0438debcaae3b58909a360dfc235f": "2026-12-31T08:09:50.555280+09:00",
-    "8e1ada20588a95e372e61243b4b8b91eb6d032da7bcaa74d2a4ede93da75596b": "2026-12-31T08:09:50.555280+09:00",
-    "65b2da875c3e33281bdfd7b44fd6dfddc4c3b62c55168da866fa1d43d44f1c3b": "2026-12-31T08:09:50.555280+09:00",
-    "2b10bf4f93a14dedaf0e25c879deaef3dffc8510385d6e5ff60280dd44fbce8e": "2026-12-31T08:09:50.555280+09:00",
-    "498b7bbe8779b05944f7e4f5b898328a18a2b21bacbe3a9129060fdfee1beff0": "2026-12-31T08:09:50.555280+09:00",
-    "d33a50b5f1a099e7796b4b447fcde483ef705ebb3f6461aa2dffbb5a86b733a7": "2026-12-31T08:09:50.555280+09:00",
-    "206de3bd15a16eb704ddd0caa8774aa51e09409ab381a45c8f0e956810637c48": "2026-12-31T08:09:50.555280+09:00"
+    "b09a3b7d784308aa2167e26b90ff3f7f048e5a14015bfd8502faef26986248c1": "2027-01-01T08:08:49.370961+09:00",
+    "9b6d6a4c7ea44c9bddcc01071b6e52eaf41b5b6d5f48a91124b28e7401ad2481": "2027-01-01T08:08:49.370961+09:00",
+    "9dd13ed30bf56fb3a6ead2f922948301d906695e8f748b37717b4dff9d8e9e71": "2027-01-01T08:08:49.370961+09:00",
+    "b01ce218727ada679921063441f9d2c50dff1b71374877aefe019749327b3233": "2027-01-01T08:08:49.370961+09:00"
   },
   "brief_pending": {},
-  "brief_date": "2026-12-31",
+  "brief_date": "2027-01-01",
   "sent_articles": [
     {
       "url": "https://www.fnnews.com/news/202612180732481326",
@@ -9450,53 +9411,27 @@
   ],
   "brief_articles": [
     {
-      "url": "https://www.ppss.kr/news/articleView.html?idxno=329400",
-      "title": "포스코 홀딩스 차기 회장 선임 본격화…내·외부 후보 33명 심사 착수",
-      "date": "Thu, 31 Dec 2026 05:47:00 +0900"
+      "url": "https://www.kbsm.net/news/view.php?idx=548299",
+      "title": "'경찰의 별' 경무관 38명 승진...대구 박용문· 경북 박준경",
+      "date": "Fri, 01 Jan 2027 03:12:00 +0900"
     },
     {
-      "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437332",
-      "title": "'신구 조화 폭발' 대구 한국가스공사 , 현대모비스 89-81 제압하고 3연승...",
-      "date": "Thu, 31 Dec 2026 01:14:00 +0900"
+      "url": "https://www.mt.co.kr/society/2027/01/01/2027010100564539431",
+      "title": "[ 인사 ] 국세청",
+      "date": "Fri, 01 Jan 2027 01:08:00 +0900"
     },
     {
-      "url": "https://www.sedaily.com/article/20132853?ref=naver",
-      "title": "엘앤에프 , 인도네시아 전구체 법인 지분 인수…공급망 강화",
-      "date": "Thu, 31 Dec 2026 06:31:00 +0900"
+      "url": "https://www.donga.com/news/Economy/article/all/20261231/135300175/2",
+      "title": "[경제계 인사 ] 국세청 外",
+      "date": "Fri, 01 Jan 2027 00:31:00 +0900"
     },
     {
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899166",
-      "title": "[ 대동 부도] ③ 1조원 빚더미, 회생절차 시작...M&A도 불투명",
-      "date": "Thu, 31 Dec 2026 06:10:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eV9aZnJ4bTdtRjk2NkRkZjhxY2d1UHgwbkFfRnFFc1hQdFZ5cmVyTnFrMXkxWlpyZWJmczRRRUlPd1pFeUp1UlUzYk1zUkJUTGhLb3R4Slc4Y1RaeUViaXNJZGd0Y2NLdEE?oc=5",
-      "title": "구미경찰, “부동산 명의신탁”, 부동산실명법위반 피의자 4명 송치 - 경북구미신문",
-      "date": "Wed, 30 Dec 2026 16:21:59 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xb0lvLTJCdm0tMUU1cEU0V0lLMVgwR1BTdHJMQTFiS3dGeWtON0JFcnhmaWJiN2ZiX1oxNHNIUktXaTI4eWpBSW93d3NBRzdQbklFck1hM0doV1g0ci1DTzdaNE5mVkl3cEE?oc=5",
-      "title": "구미, 2026년 투자유치 5조 1,064억 원…역대 첫 ‘5조 클럽’ 진입 - 경북구미신문",
-      "date": "Wed, 30 Dec 2026 15:40:54 GMT"
-    },
-    {
-      "url": "https://www.kado.net/news/articleView.html?idxno=2094903",
-      "title": "iM뱅크 춘천에 둥지 \"지역 경제 활력·양질의 일자리 창출 기여\"",
-      "date": "Thu, 31 Dec 2026 00:08:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmlkRTVwaDdjdFdKQ3VHZFc3Skd3Y1RuVmdEaExwRFRNVDVSR1JVOGhhRTVSSC1xa0NNNDNyRzNwbUY1eFdzY2R1MG9hdVU4RFJBN3d6UXZwcDE2WFBLVlJsZ0RZV3ZaaUdOa21WamNiY0lCYkRjNDJXQVZUS0VtUVloc0daTF93MVZGNVFITmhBVGUyRFdoTEtqb25FMGd3M2hYaQ?oc=5",
-      "title": "L&F Buys Stake in Indonesian Precursor Plant to Widen Supply Chain - Seoul Economic Daily",
-      "date": "Wed, 30 Dec 2026 21:30:25 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYXNFVl8tQkZPTkh1eGl3bklrTmFfc0p6OHNNYUpwUU5EYXhkc1BqSWNNQm93Y1REZlZ1WGhkVXRWM1I0TUxqazNfRFhZekxxZE54R24zU1FSOFNwYUJja1BUQkRvTHVBY0E5T3QzTGtmRGIwTUdVQWdSby1rZmFfX253UVE0elhJ?oc=5",
-      "title": "Korea Zinc and POSCO Face Nickel Investment Woes - 조선일보",
-      "date": "Wed, 30 Dec 2026 15:36:40 GMT"
+      "url": "https://www.kbsm.net/news/view.php?idx=548257",
+      "title": "포스코 홀딩스, 차기 회장 후보군 33명 확정",
+      "date": "Thu, 31 Dec 2026 23:34:00 +0900"
     }
   ],
   "gemini_ai": {
-    "2026-12-24": 9,
     "2026-12-27": 3,
     "2026-12-28": 6,
     "2026-12-29": 5,
