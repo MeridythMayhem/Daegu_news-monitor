@@ -1,6 +1,5 @@
 {
   "sent": {
-    "http://www.newstown.co.kr/news/articleView.html?idxno=725987": "2026-12-17T20:09:03.445759+09:00",
     "https://vop.co.kr/A00001698141.html": "2026-12-17T21:09:02.507745+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=633988": "2026-12-17T21:09:02.507745+09:00",
     "https://www.safetimes.co.kr/news/articleView.html?idxno=248721": "2026-12-17T21:09:02.507745+09:00",
@@ -859,10 +858,10 @@
     "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500212?wlog_tag3=naver": "2026-12-31T18:08:15.056174+09:00",
     "https://www.imaeil.com/page/view/2026123118501576762": "2026-12-31T19:09:05.220391+09:00",
     "https://www.news1.kr/society/incident-accident/6404979": "2026-12-31T19:09:05.220391+09:00",
-    "https://www.tfmedia.co.kr/news/article.html?no=210256": "2026-12-31T20:03:30.282126+09:00"
+    "https://www.tfmedia.co.kr/news/article.html?no=210256": "2026-12-31T20:03:30.282126+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3798196": "2026-12-31T21:02:11.157079+09:00"
   },
   "titles": {
-    "29ba45fa8c34c9020f8d0c4594110c4a1ab85823c2197548dc855907942f208a": "2026-12-17T20:09:03.445759+09:00",
     "edabb705c217d40a5b9275529cc459cf73ed24fef7af4b5691c2afa86f9d6b85": "2026-12-17T21:09:02.507745+09:00",
     "b289dcc08c789d1ef06ad3fa248f08614ba2665442e056294650f4f3dfe2ae2d": "2026-12-17T21:09:02.507745+09:00",
     "bfab2a544816e8fbba6966e1edbd5c28f11f90b4b1549fa3b6c836b75e76826d": "2026-12-17T21:09:02.507745+09:00",
@@ -1721,7 +1720,8 @@
     "95ecb88cb1e7985750c5142b9e36389b88199f6443bd09d72f329459a4ba2973": "2026-12-31T18:08:15.056174+09:00",
     "03cc6721302036a8fdac30a5a7732cbadbd215d21fc26a480d8234a76563351e": "2026-12-31T19:09:05.220391+09:00",
     "e6cd13891f5e9aaa5c0787bf56b83bbf0a0ec9f9efbb26b1141722d120df4d50": "2026-12-31T19:09:05.220391+09:00",
-    "a1cdbcf3dc6945e557650794e2cda3dc0af82da3f48e825925e94ba5dc8b6399": "2026-12-31T20:03:30.282126+09:00"
+    "a1cdbcf3dc6945e557650794e2cda3dc0af82da3f48e825925e94ba5dc8b6399": "2026-12-31T20:03:30.282126+09:00",
+    "1b2e9a3424706030b501f033fbd4beeca90270a8c17b57b6b76a0a4bc191d161": "2026-12-31T21:02:11.157079+09:00"
   },
   "pending": {},
   "ai": {
@@ -1734,45 +1734,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/": {
-      "title": "소나무 재선충병 사업 뇌물 수수 혐의… 경찰, 영덕군청 압수수색",
-      "summary": "경북 경찰청 반부패경제범죄수사대는 29일 산림 사업과 관련해 공무원과 업체 관계자 간에 금품이 오간 혐의를 포착하고 영덕군청 산림과를 압수수색 했다. 경찰은 영덕군이 지난해 실시한 산불 피해 지역 위험 수목 제거...",
-      "url": "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/",
-      "date": "Tue, 29 Dec 2026 20:37:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.gnnews.co.kr/news/articleView.html?idxno=652539": {
-      "title": "대동 회생 위기에 협력업체 금융지원 3890억원 투입",
-      "summary": "정부가 대동 의 회생절차 신청으로 자금난을 겪는 농기계 부품 공급업체와 유통업체를 지원하기 위해 3890억원 규모의 정책자금을 신속 집행한다. 대동 의 경영위기가 농기계 산업 전반으로 확산하는 것을 막고, 봄...",
-      "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652539",
-      "date": "Tue, 29 Dec 2026 20:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5": {
-      "title": "POSCO Holdings Says Group Weighs Potential HMM Acquisition | PKX SEC Filing - Form 6-K - StockTitan",
-      "summary": "POSCO Holdings Says Group Weighs Potential HMM Acquisition | PKX SEC Filing - Form 6-K StockTitan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0RzMjREQUtwOW1BQ25UNUMwMzktVkVqRGJtRVEwNVNxWDhjWW5tdFBPRkpzMEotclVmLVltZndabkhZeWRtVC1LY3dMOEp4REd5MzNlRG1UX252c2RNdG1DR0t2YTVoUEh4X3A5UGg1Z1N2LUxYeXJ1LW9pbWlrUHZRVEZRaHd4ZEJVZzBDaHhnU3BhSDgyQjNTLTVTU1ZGbmpaSUpHTnJXWlFxQ0F2MU1fZw?oc=5",
-      "date": "Tue, 29 Dec 2026 11:33:25 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
     "https://www.idaegu.co.kr/news/articleView.html?idxno=569821": {
       "title": "군위군, 정부 할인지원사업 선정…로컬푸드 매출 100억 '청신호'",
       "summary": "대구 시 군위군은 군위군먹거리사업단이 농림축산식품부와 한국농수산식품유통공사(aT)가 추진하는 '2027년... 먹거리통합지원센터 건립 , 먹거리재단 설립 등 생산·유통·운영 기반 강화에도 박차를 가할 계획이다....",
@@ -5218,6 +5179,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3798196": {
+      "title": "포스코 홀딩스 회추위, 회장 후보군 33명 구성…1차 롱리스트 20여명 압축",
+      "summary": "포스코 본사 전경. (사진 = 포스코 ) 포스코 홀딩스 회장후보추천위원회는 외부후보 모집 절차를 마치고 내부 후보군까지 합쳐 총 33명으로 내부/외부 후보군을 구성했다고 30일 밝혔다. 외부후보는 17일부터 28일까지...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798196",
+      "date": "Thu, 31 Dec 2026 20:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코홀딩스",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5245,21 +5219,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "https://vop.co.kr/A00001698141.html",
-      "title": "‘트리플코어’ 내건 장인화 포스코 회장, 연임 도전 잇따른 중대재해 ...",
-      "date": "Thu, 17 Dec 2026 21:00:00 +0900"
-    },
-    {
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=633988",
-      "title": "박동균 대구 한의대 교수, 해양 경찰청 인권위원장 취임",
-      "date": "Thu, 17 Dec 2026 20:02:00 +0900"
-    },
-    {
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248721",
-      "title": "고속도로 청소 노동자 , 후진 작업차에 치여 ' 사망 '",
-      "date": "Thu, 17 Dec 2026 20:04:00 +0900"
-    },
     {
       "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170096&t=NN",
       "title": "\"청렴결백한 분\" 극찬에 국세청 감사 인사 까지…유재석, 세금 얼마 내길...",
@@ -9539,6 +9498,11 @@
       "url": "https://www.tfmedia.co.kr/news/article.html?no=210256",
       "title": "[심층분석] 국세청장 측근 조사‧인사‧대변인 대기…본부 컷은 행시 5...",
       "date": "Thu, 31 Dec 2026 19:22:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798196",
+      "title": "포스코 홀딩스 회추위, 회장 후보군 33명 구성…1차 롱리스트 20여명 압축",
+      "date": "Thu, 31 Dec 2026 20:04:00 +0900"
     }
   ],
   "brief_articles": [
