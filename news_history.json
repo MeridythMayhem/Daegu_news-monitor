@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://futurechosun.com/?p=170040": "2026-12-17T19:09:18.649113+09:00",
-    "https://www.betanews.net/article/view/beta202612170149": "2026-12-17T19:09:18.649113+09:00",
-    "https://www.hankyung.com/article/2026121770571": "2026-12-17T19:09:18.649113+09:00",
-    "https://www.eroun.net/news/articleView.html?idxno=99440": "2026-12-17T19:09:18.649113+09:00",
     "http://www.newstown.co.kr/news/articleView.html?idxno=725987": "2026-12-17T20:09:03.445759+09:00",
     "https://vop.co.kr/A00001698141.html": "2026-12-17T21:09:02.507745+09:00",
     "https://www.ksmnews.co.kr/news/view.php?idx=633988": "2026-12-17T21:09:02.507745+09:00",
@@ -862,13 +858,10 @@
     "https://www.mk.co.kr/article/12247171": "2026-12-31T18:08:15.056174+09:00",
     "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500212?wlog_tag3=naver": "2026-12-31T18:08:15.056174+09:00",
     "https://www.imaeil.com/page/view/2026123118501576762": "2026-12-31T19:09:05.220391+09:00",
-    "https://www.news1.kr/society/incident-accident/6404979": "2026-12-31T19:09:05.220391+09:00"
+    "https://www.news1.kr/society/incident-accident/6404979": "2026-12-31T19:09:05.220391+09:00",
+    "https://www.tfmedia.co.kr/news/article.html?no=210256": "2026-12-31T20:03:30.282126+09:00"
   },
   "titles": {
-    "62103d3d732161945ed11895e5a35205c40cc2c8ce6edec754e88bcc304d390a": "2026-12-17T19:09:18.649113+09:00",
-    "66c9d98e7ab8a59f2d8c52fba9ec2f34a4a5065133e251ace4c512025289b118": "2026-12-17T19:09:18.649113+09:00",
-    "53b99dc84c88e57114ac3dffd5e7869992786cc9411e550b4923997263f5ca15": "2026-12-17T19:09:18.649113+09:00",
-    "1c77528bc7ef253a09e16bf52270370826e2cd0a27360d22592e7aa301b50386": "2026-12-17T19:09:18.649113+09:00",
     "29ba45fa8c34c9020f8d0c4594110c4a1ab85823c2197548dc855907942f208a": "2026-12-17T20:09:03.445759+09:00",
     "edabb705c217d40a5b9275529cc459cf73ed24fef7af4b5691c2afa86f9d6b85": "2026-12-17T21:09:02.507745+09:00",
     "b289dcc08c789d1ef06ad3fa248f08614ba2665442e056294650f4f3dfe2ae2d": "2026-12-17T21:09:02.507745+09:00",
@@ -1727,7 +1720,8 @@
     "7ae36a60e0b744604a78db1b2a439fa5068ccbfa174ff738936e274c366688f1": "2026-12-31T18:08:15.056174+09:00",
     "95ecb88cb1e7985750c5142b9e36389b88199f6443bd09d72f329459a4ba2973": "2026-12-31T18:08:15.056174+09:00",
     "03cc6721302036a8fdac30a5a7732cbadbd215d21fc26a480d8234a76563351e": "2026-12-31T19:09:05.220391+09:00",
-    "e6cd13891f5e9aaa5c0787bf56b83bbf0a0ec9f9efbb26b1141722d120df4d50": "2026-12-31T19:09:05.220391+09:00"
+    "e6cd13891f5e9aaa5c0787bf56b83bbf0a0ec9f9efbb26b1141722d120df4d50": "2026-12-31T19:09:05.220391+09:00",
+    "a1cdbcf3dc6945e557650794e2cda3dc0af82da3f48e825925e94ba5dc8b6399": "2026-12-31T20:03:30.282126+09:00"
   },
   "pending": {},
   "ai": {
@@ -1740,33 +1734,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.yeongnam.com/web/view.php?key=20261229020079710": {
-      "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표...",
-      "summary": "회생절차를 밟고 있는 대동이 신속 매각에 나선 가운데 외국계 자본이 인수 후보로 거론되면 대구 경북 ... 내 인수합병 (M&A)을 신속히 추진하겠다고 밝혔다. 매각 대상은 김 회장 등 특수관계인 지분 34.6%다. 인도 농기계...",
-      "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
-      "date": "Tue, 29 Dec 2026 20:00:00 +0900",
-      "channels": [
-        "domestic",
-        "local_media"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbmaeil.com/article/20261229500787": {
-      "title": "한국내화 美법인, 현대제철· 포스코 美 제철소서 549억 수주",
-      "summary": "한국내화의 미국 자회사가 현대제철과 포스코 등이 미국 루이지애나주에 짓는 전기로 제철소에서 549억원 규모의 내화물 공급 계약을 따냈다. 포항 철강산업을 대표하는 포스코 와 현대제철 두 회사가 선제적인...",
-      "url": "https://www.kbmaeil.com/article/20261229500787",
-      "date": "Tue, 29 Dec 2026 19:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/": {
       "title": "소나무 재선충병 사업 뇌물 수수 혐의… 경찰, 영덕군청 압수수색",
       "summary": "경북 경찰청 반부패경제범죄수사대는 29일 산림 사업과 관련해 공무원과 업체 관계자 간에 금품이 오간 혐의를 포착하고 영덕군청 산림과를 압수수색 했다. 경찰은 영덕군이 지난해 실시한 산불 피해 지역 위험 수목 제거...",
@@ -5238,6 +5205,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.tfmedia.co.kr/news/article.html?no=210256": {
+      "title": "[심층분석] 국세청장 측근 조사‧인사‧대변인 대기…본부 컷은 행시 5...",
+      "summary": "안덕수 국세청장 1기 키워드는 ‘안정성과 통제’, 정보‧감찰에 비고시 배치 행시는 53회가 본부 컷, 54... 최원수 감찰담당관은 지역 실무에 밝은 인물인데, 대구 국세청에서 조사, 법인, 징세 등 다양한 업무를...",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=210256",
+      "date": "Thu, 31 Dec 2026 19:22:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5265,11 +5245,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725987",
-      "title": "포항 시민이 뽑은 올해 시정 뉴스 1위 '글로벌 AI 데이터센터 착공'",
-      "date": "Thu, 17 Dec 2026 19:33:00 +0900"
-    },
     {
       "url": "https://vop.co.kr/A00001698141.html",
       "title": "‘트리플코어’ 내건 장인화 포스코 회장, 연임 도전 잇따른 중대재해 ...",
@@ -9559,6 +9534,11 @@
       "url": "https://www.news1.kr/society/incident-accident/6404979",
       "title": "'경찰의 별' 경무관 승진 인사…'수사통' 이종서·백승언 총경 등 38명",
       "date": "Thu, 31 Dec 2026 18:28:00 +0900"
+    },
+    {
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=210256",
+      "title": "[심층분석] 국세청장 측근 조사‧인사‧대변인 대기…본부 컷은 행시 5...",
+      "date": "Thu, 31 Dec 2026 19:22:00 +0900"
     }
   ],
   "brief_articles": [
