@@ -1,12 +1,5 @@
 {
   "sent": {
-    "https://biz.heraldcorp.com/article/10973147?ref=naver": "2026-12-17T18:09:40.271119+09:00",
-    "https://www.wikileaks-kr.org/news/articleView.html?idxno=196462": "2026-12-17T18:09:40.271119+09:00",
-    "https://www.segye.com/newsView/20261217512630?OutUrl=naver": "2026-12-17T18:09:40.271119+09:00",
-    "https://www.yna.co.kr/view/AKR20261217170900504?input=1195m": "2026-12-17T18:09:40.271119+09:00",
-    "https://news.skbroadband.com/news/articleView.html?idxno=246333": "2026-12-17T18:09:40.271119+09:00",
-    "http://www.thevaluenews.co.kr/news/view.php?idx=204525": "2026-12-17T18:09:40.271119+09:00",
-    "https://www.kbmaeil.com/article/20261217500723": "2026-12-17T18:09:40.271119+09:00",
     "https://futurechosun.com/?p=170040": "2026-12-17T19:09:18.649113+09:00",
     "https://www.betanews.net/article/view/beta202612170149": "2026-12-17T19:09:18.649113+09:00",
     "https://www.hankyung.com/article/2026121770571": "2026-12-17T19:09:18.649113+09:00",
@@ -867,16 +860,11 @@
     "https://www.businesspost.co.kr/BP?command=article_view&num=455731": "2026-12-31T18:08:15.056174+09:00",
     "https://www.kado.net/news/articleView.html?idxno=2094988": "2026-12-31T18:08:15.056174+09:00",
     "https://www.mk.co.kr/article/12247171": "2026-12-31T18:08:15.056174+09:00",
-    "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500212?wlog_tag3=naver": "2026-12-31T18:08:15.056174+09:00"
+    "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500212?wlog_tag3=naver": "2026-12-31T18:08:15.056174+09:00",
+    "https://www.imaeil.com/page/view/2026123118501576762": "2026-12-31T19:09:05.220391+09:00",
+    "https://www.news1.kr/society/incident-accident/6404979": "2026-12-31T19:09:05.220391+09:00"
   },
   "titles": {
-    "91d62ed0a5ba45e04210df65c2b5fdd2d1c93e849ef624b968de2c77a48520c0": "2026-12-17T18:09:40.271119+09:00",
-    "c78a1f20dfc8815d99b9787c28bda5ee8d1f9d4e24faacc50cfda5ae1265cb9c": "2026-12-17T18:09:40.271119+09:00",
-    "478593f5e0f7bb05f07db18242ea6e0f1981badfe53126d66a543256c86014a9": "2026-12-17T18:09:40.271119+09:00",
-    "9c3117ca045fa4c06134ab5c8b203665caa6c41b7a042d8264a662e15ff1419f": "2026-12-17T18:09:40.271119+09:00",
-    "64080092a6f2aeeea89671591fcbac20c2f791320ad10940429b4d1627bd859a": "2026-12-17T18:09:40.271119+09:00",
-    "71bc762dbdf118d45507df6ed74d669c26b94b40e861cab45a6f9930245245a4": "2026-12-17T18:09:40.271119+09:00",
-    "d2345ef3c91977c59a816796aade68d1f7e1f56b821bd01c1a44860fc1a79c1c": "2026-12-17T18:09:40.271119+09:00",
     "62103d3d732161945ed11895e5a35205c40cc2c8ce6edec754e88bcc304d390a": "2026-12-17T19:09:18.649113+09:00",
     "66c9d98e7ab8a59f2d8c52fba9ec2f34a4a5065133e251ace4c512025289b118": "2026-12-17T19:09:18.649113+09:00",
     "53b99dc84c88e57114ac3dffd5e7869992786cc9411e550b4923997263f5ca15": "2026-12-17T19:09:18.649113+09:00",
@@ -1737,7 +1725,9 @@
     "407f52e3fd81084015a6bd87211e83b618918b8057f09408de0fa6ffad08e9c0": "2026-12-31T18:08:15.056174+09:00",
     "4036fe772eb04922ed7dc32a6e3113a1375f69244ffecc7006d3b59bbf58c46b": "2026-12-31T18:08:15.056174+09:00",
     "7ae36a60e0b744604a78db1b2a439fa5068ccbfa174ff738936e274c366688f1": "2026-12-31T18:08:15.056174+09:00",
-    "95ecb88cb1e7985750c5142b9e36389b88199f6443bd09d72f329459a4ba2973": "2026-12-31T18:08:15.056174+09:00"
+    "95ecb88cb1e7985750c5142b9e36389b88199f6443bd09d72f329459a4ba2973": "2026-12-31T18:08:15.056174+09:00",
+    "03cc6721302036a8fdac30a5a7732cbadbd215d21fc26a480d8234a76563351e": "2026-12-31T19:09:05.220391+09:00",
+    "e6cd13891f5e9aaa5c0787bf56b83bbf0a0ec9f9efbb26b1141722d120df4d50": "2026-12-31T19:09:05.220391+09:00"
   },
   "pending": {},
   "ai": {
@@ -1746,62 +1736,10 @@
     "2026-12-28": 6,
     "2026-12-29": 6,
     "2026-12-30": 17,
-    "2026-12-31": 6
+    "2026-12-31": 7
   },
   "cursor": 0,
   "archive": {
-    "https://www.newspim.com/news/view/20261229001140": {
-      "title": "[인사] iM금융지주· iM뱅크",
-      "summary": "◇승진 ▲ESG전략경영연구소장 겸 이사회사무국장 부사장 이창영 ▲그룹감사총괄 전무 이선모 ▲그룹HR총괄 겸 경영지원실장 전무 김용 ◇신규 선임 ▲그룹AX혁신총괄 겸 iM뱅크 AX혁신그룹장 부사장 이상국 ◇재선임...",
-      "url": "https://www.newspim.com/news/view/20261229001140",
-      "date": "Tue, 29 Dec 2026 18:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.dkilbo.com/news/articleView.html?idxno=566367": {
-      "title": "구미경찰서 부동산 명의신탁등 부동산 실명법 위반 피의자 4명 송치",
-      "summary": "4명을 대구 지방 공소청 김천지청에 송치했다. 경찰에 따르면 해당 법인은 부동산 매매 및 임대업 등을... 구미시와 국세청 에 통지했다고 밝혔다. 구미경찰서 관계자는\"구미서는 지난 11월 1일부터 내년10월말까지 최근...",
-      "url": "https://www.dkilbo.com/news/articleView.html?idxno=566367",
-      "date": "Tue, 29 Dec 2026 18:36:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbmaeil.com/article/20261229500747": {
-      "title": "[2보] 경북 경찰청, 영덕군청 산림과 압수수색",
-      "summary": "경북 경찰청 반부패경제범죄수사대가 29일 산림사업 관련 뇌물수수 혐의로 영덕군청 산림과에 대한... 영덕군의 산불 피해목 처리사업을 두고는 그간 사업자 선정 과정의 공정성과 특정 업체 특혜 의혹 등이 잇따라 제기돼...",
-      "url": "https://www.kbmaeil.com/article/20261229500747",
-      "date": "Tue, 29 Dec 2026 18:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzBxbHptSXUwU2FfREVneWkybkRaUGNobGtiYWhpYWpWeUg3YVV2eGVNeExJaDF6MVlraTQ5VnZFTGxPQVEyX292VERqeHpKX0swemN2WVhrZWZQZWctdVh0cGV6c3p4WlZLcEJzazAwdjlYWVJWNjBva0M4RVFUb1ZUMmd2QTdZWjlGNjc5V1RmUE1INF9DRHFXT2hzU1l5cjRTM1VrTE5KOWlkRkJONF9Tbk9zRmt2MmFQSHZrU2hEeEg4Wk1DRVE2OHR2YXNfN0cxSERtYjl3NEJ0QVBvNmNGVDY4aWJaUFR2Y1BtNllfSXB6?oc=5": {
-      "title": "Jindal-POSCO Mega Steel Plant: Orissa High Court Seeks Gram Sabha Proceedings, Video Recording in Keonjhar Land Acquisition Row - Countercurrents",
-      "summary": "Jindal-POSCO Mega Steel Plant: Orissa High Court Seeks Gram Sabha Proceedings, Video Recording in Keonjhar Land Acquisition Row Countercurrents",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzBxbHptSXUwU2FfREVneWkybkRaUGNobGtiYWhpYWpWeUg3YVV2eGVNeExJaDF6MVlraTQ5VnZFTGxPQVEyX292VERqeHpKX0swemN2WVhrZWZQZWctdVh0cGV6c3p4WlZLcEJzazAwdjlYWVJWNjBva0M4RVFUb1ZUMmd2QTdZWjlGNjc5V1RmUE1INF9DRHFXT2hzU1l5cjRTM1VrTE5KOWlkRkJONF9Tbk9zRmt2MmFQSHZrU2hEeEg4Wk1DRVE2OHR2YXNfN0cxSERtYjl3NEJ0QVBvNmNGVDY4aWJaUFR2Y1BtNllfSXB6?oc=5",
-      "date": "Tue, 29 Dec 2026 09:31:15 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
     "https://www.yeongnam.com/web/view.php?key=20261229020079710": {
       "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표...",
       "summary": "회생절차를 밟고 있는 대동이 신속 매각에 나선 가운데 외국계 자본이 인수 후보로 거론되면 대구 경북 ... 내 인수합병 (M&A)을 신속히 추진하겠다고 밝혔다. 매각 대상은 김 회장 등 특수관계인 지분 34.6%다. 인도 농기계...",
@@ -5261,6 +5199,45 @@
       "category": "경영·갈등",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.news1.kr/society/incident-accident/6404979": {
+      "title": "'경찰의 별' 경무관 승진 인사…'수사통' 이종서·백승언 총경 등 38명",
+      "summary": "서울청을 제외한 시도 경찰청 에서는 강원청과 전남청이 각각 2명, 부산·대구·대전·경기남부·경기북부·충북·충남·전북· 경북 ·경남청이 각각 1명씩 총 14명의 승진자를 배출했다. 경찰청 은 \"이번 경무관 승진 예정자를...",
+      "url": "https://www.news1.kr/society/incident-accident/6404979",
+      "date": "Thu, 31 Dec 2026 18:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026123118501576762": {
+      "title": "경찰청 '경찰의 별' 경무관 연말 승진인사, 대구· 경북 각 1명 승진",
+      "summary": "경찰청이 31일 총경 38명의 경무관 승진 내정을 발표한 가운데 대구와 경북경찰청 에서도 각 1명씩 승진 내정자가 나왔다. 경무관은 치안총감, 치안정감, 치안감에 이어 네 번째로 높은 경찰 계급이다. 군대에 비유하면...",
+      "url": "https://www.imaeil.com/page/view/2026123118501576762",
+      "date": "Thu, 31 Dec 2026 18:56:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9taERDQTdqLU03QmRHQ0NWbEFQMFZHeDdJbTBwUFMtWGVkekhTSnJEc0ppaG5Zb3kxRG1YS3h3TmllNWMwR3ZHX0hUUHEzTExQX3VxLTFGNTVFZzh6YllxN0l3?oc=5": {
+      "title": "경찰청 `경찰의 별` 경무관 연말 승진인사, 대구·경북 각 1명 승진 - 매일신문",
+      "summary": "경찰청 `경찰의 별` 경무관 연말 승진인사, 대구·경북 각 1명 승진 매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9taERDQTdqLU03QmRHQ0NWbEFQMFZHeDdJbTBwUFMtWGVkekhTSnJEc0ppaG5Zb3kxRG1YS3h3TmllNWMwR3ZHX0hUUHEzTExQX3VxLTFGNTVFZzh6YllxN0l3?oc=5",
+      "date": "Thu, 31 Dec 2026 09:55:05 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5288,26 +5265,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "https://futurechosun.com/?p=170040",
-      "title": "[더나은미래 경제브리핑] 포스코홀딩스 차기 회장 선임 절차 돌입, 장인...",
-      "date": "Thu, 17 Dec 2026 18:26:00 +0900"
-    },
-    {
-      "url": "https://www.betanews.net/article/view/beta202612170149",
-      "title": "포항 시, AI 데이터센터 착공 등 올해 포항 시정 10대 뉴스 발표",
-      "date": "Thu, 17 Dec 2026 18:36:00 +0900"
-    },
-    {
-      "url": "https://www.hankyung.com/article/2026121770571",
-      "title": "대구 시 신청사 건립 기금 301억원 확보",
-      "date": "Thu, 17 Dec 2026 18:24:00 +0900"
-    },
-    {
-      "url": "https://www.eroun.net/news/articleView.html?idxno=99440",
-      "title": "포항 시, 시민이 뽑은 2026년 10대 뉴스 발표…글로벌 AI 데이터센터 착공...",
-      "date": "Thu, 17 Dec 2026 18:18:00 +0900"
-    },
     {
       "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725987",
       "title": "포항 시민이 뽑은 올해 시정 뉴스 1위 '글로벌 AI 데이터센터 착공'",
@@ -9592,6 +9549,16 @@
       "url": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500212?wlog_tag3=naver",
       "title": "대동 회생신청에 협력업체 줄도산 위기… 대구 시, 500억 긴급 지원",
       "date": "Thu, 31 Dec 2026 17:37:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026123118501576762",
+      "title": "경찰청 '경찰의 별' 경무관 연말 승진인사, 대구· 경북 각 1명 승진",
+      "date": "Thu, 31 Dec 2026 18:56:00 +0900"
+    },
+    {
+      "url": "https://www.news1.kr/society/incident-accident/6404979",
+      "title": "'경찰의 별' 경무관 승진 인사…'수사통' 이종서·백승언 총경 등 38명",
+      "date": "Thu, 31 Dec 2026 18:28:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9647,7 +9614,7 @@
     "2026-12-28": 6,
     "2026-12-29": 5,
     "2026-12-30": 6,
-    "2026-12-31": 6
+    "2026-12-31": 7
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
