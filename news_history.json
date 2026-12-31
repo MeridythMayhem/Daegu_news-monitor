@@ -1,8 +1,5 @@
 {
   "sent": {
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170096&t=NN": "2026-12-17T22:09:33.229455+09:00",
-    "https://www.koreareport.co.kr/news/articleView.html?idxno=56107": "2026-12-17T22:09:33.229455+09:00",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE52ZzZOWW42VUNUSHpobXlzaklFcFJRYUlCTl9nR0UyZW44eHdGYURBbEo0RTRQaGx4VFJlX2NzeHRfS2dEaXZOdzJSY3FCX09UNjVhTVRRTk0teEFjNHJBMVg0Rl9DR3ZTclFIU1RMby0zdw?oc=5": "2026-12-17T22:09:33.229455+09:00",
     "https://www.newscj.com/news/articleView.html?idxno=3458538": "2026-12-17T23:07:07.876145+09:00",
     "https://www.fnnews.com/news/202612180732481326": "2026-12-18T09:08:32.807228+09:00",
     "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver": "2026-12-18T09:08:32.807228+09:00",
@@ -861,9 +858,6 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNVJKZFU1SVlYT2ZudmRWWDdNNVlHU29DMkEwc2VEOGtFS2tiVUtvWmdaeE9Wa1A5ZDg2NlhROFlCZmhBTDlJUWZfTUw4Tl9YMWZ4RWZQZ3BuRTRIT2c?oc=5": "2026-12-31T22:08:56.666521+09:00"
   },
   "titles": {
-    "a4505f54fb5e0e3c67fe8b8ac3c2c068c46ef5f189907d19405cae93594cebb9": "2026-12-17T22:09:33.229455+09:00",
-    "7ba31c69a6adcaafb3fb69a9f229fb5b05489c38e18cebf04aa05fb8ca679d00": "2026-12-17T22:09:33.229455+09:00",
-    "f9f7ba2f355713585a861cbb2adc1435fc02fcbc99dbc1fbed4660f31ab8eb60": "2026-12-17T22:09:33.229455+09:00",
     "e147168488de57d2c6f42f4a0183959ae504c823ab892933f46ac2684fed5970": "2026-12-17T23:07:07.876145+09:00",
     "30c660268829716d20f97f436290fbb7307dd840a03ed97fa0131dbc59699a20": "2026-12-18T09:08:32.807228+09:00",
     "a55e05263f17c73c8df5c6ae8b0b87dc9433209cb5a7a6379e38060567d23985": "2026-12-18T09:08:32.807228+09:00",
@@ -1732,32 +1726,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.etnews.com/20261229000490": {
-      "title": "iM 금융, AX·자금시장 외부 인재 영입…2027년 정기인사·조직개편 단행",
-      "summary": "지주 신규 임원으로는 외부에서 영입한 이상국 부사장이 그룹AX혁신총괄에 선임돼 iM뱅크 AX혁신그룹장을 겸임한다. 천병규 부사장(그룹재무총괄)과 신용필 전무(그룹가치경영총괄)는 재선임됐다. 이창영 환경·사회...",
-      "url": "https://www.etnews.com/20261229000490",
-      "date": "Tue, 29 Dec 2026 22:05:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.ujeil.com/news/articleView.html?idxno=397734": {
-      "title": "경찰 인사 '울산 홀대론' 다시 고개",
-      "summary": "경찰청 은 2026년 4월 경무관 인사 당시 \"경찰 지휘부 전반의 지역 균형을 도모했다\"고 밝혔으나 본청·서울청 비중이 83%(2025년 30명 중 25명)에서 64%(2026년 28명 중 18명)로 줄어든 가운데도 울산· 대구 ·인천청 소속...",
-      "url": "http://www.ujeil.com/news/articleView.html?idxno=397734",
-      "date": "Tue, 29 Dec 2026 22:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.fnnews.com/news/202612292352195193": {
       "title": "경북 경찰청 '산림사업 뇌물 혐의 ' 영덕군청 산림과 압수수색",
       "summary": "경찰은 영덕군이 지난해 실시한 경북 대형산불 피해목 벌목(산불 피해지 위험목 제거) 사업과 올해 진행한 소나무재선충병 예방 나무주사 사업 추진 과정에서 공무원과 업체 관계자 간 뇌물 수수 혐의 를 포착해 자금 흐름...",
@@ -5204,11 +5172,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3458538",
-      "title": "한수원, 겨울나기 지원에 지역경제 상생 더했다",
-      "date": "Thu, 17 Dec 2026 22:20:00 +0900"
-    },
     {
       "url": "https://www.fnnews.com/news/202612180732481326",
       "title": "경북 형 투자 플랫폼 구축 박차 경북 도",
