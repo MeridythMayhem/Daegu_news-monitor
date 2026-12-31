@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.sejungilbo.com/news/articleView.html?idxno=61617": "2026-12-17T12:09:02.636466+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096371": "2026-12-17T12:09:02.636466+09:00",
-    "http://www.kdfnews.com/news/articleView.html?idxno=192401": "2026-12-17T12:09:02.636466+09:00",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5ScEtMSnJacTFTM3dpbHZLNVJ2SDlSdmlBbkhMTkx3M1dWQW83OW1EWlhYLURSdzYtZVlVWXRBZW1aeHVCVmlYS1QyNGVpSkFramhrbFgtWno2Y2YwWmhqVXNQRHQ5YlR4Q3N3ODkxb2JCZw?oc=5": "2026-12-17T12:09:02.636466+09:00",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61619": "2026-12-17T13:09:23.332436+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mN3JmOVplNmJrT3ZSbmxtSDFWd0h1MVhCT2NtRE1xZDBxZkpxR09rRXBCbjFBUTFjb3RQUzN5VExfQUNoWXhCYjZ1aTM1N1FrWUVZZmRxV3JjSTFDXzFTTmRHTkxBRE5acEE2NQ?oc=5": "2026-12-17T13:09:23.332436+09:00",
     "https://www.kbmaeil.com/article/20261217500260": "2026-12-17T13:09:23.332436+09:00",
@@ -874,13 +870,12 @@
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612301616396080107576": "2026-12-31T12:08:02.811616+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6404299": "2026-12-31T12:08:02.811616+09:00",
     "https://www.kmib.co.kr/article/20261231500478": "2026-12-31T12:08:02.811616+09:00",
-    "https://www.theguru.co.kr/news/article.html?no=111699": "2026-12-31T12:08:02.811616+09:00"
+    "https://www.theguru.co.kr/news/article.html?no=111699": "2026-12-31T12:08:02.811616+09:00",
+    "https://www.mk.co.kr/article/12246830": "2026-12-31T13:09:44.546967+09:00",
+    "https://dgmbc.com/NewsArticle/882017": "2026-12-31T13:09:44.546967+09:00",
+    "https://www.sedaily.com/article/20133065?ref=naver": "2026-12-31T13:09:44.546967+09:00"
   },
   "titles": {
-    "2c9371bcaaf20922e5929deea9e4d3a32a2a3193d77ee41e3ec45404ce13fd01": "2026-12-17T12:09:02.636466+09:00",
-    "c53aecf037186ed75b4b95593100516c932453ee9166a6d89d308e0913ac2f80": "2026-12-17T12:09:02.636466+09:00",
-    "840c3fc6238239d3cf2cfac61a17a077cc35ef781ef4833ea1cf49e9c1d3a92f": "2026-12-17T12:09:02.636466+09:00",
-    "ee7aa130a4ddaf43fded7188bec517de7309b1b729c52153d1a47e85e92ce265": "2026-12-17T12:09:02.636466+09:00",
     "9e79313c4323c49ace6a0a319ce198f1f6b8c81438f0a53802012adc1d970af8": "2026-12-17T13:09:23.332436+09:00",
     "265c8b0649ae77830135a46f8484217df2b9a165d260e2e9a3846e9e435b2db7": "2026-12-17T13:09:23.332436+09:00",
     "875919b14614a35df8c4a2099ab4c2271ab444ec003b15da9579bace8f691ccf": "2026-12-17T13:09:23.332436+09:00",
@@ -1751,7 +1746,10 @@
     "8a76505a2fcdfe131c2cd76e16b55d4b735030f2a8f8d3ccaa749927f8f5059e": "2026-12-31T12:08:02.811616+09:00",
     "59763b7956c6890c8bf63e98cfe78418e0d9c31b9ea49523bd2f5190f023bbf5": "2026-12-31T12:08:02.811616+09:00",
     "79c01966202c364279491f45d8cc7dd85b1f2161c92a29416ad254474c58fd3b": "2026-12-31T12:08:02.811616+09:00",
-    "770f02e031e59aba8ae7469c5de1250bf288373aa2fe9fce1d559c4180f5bcce": "2026-12-31T12:08:02.811616+09:00"
+    "770f02e031e59aba8ae7469c5de1250bf288373aa2fe9fce1d559c4180f5bcce": "2026-12-31T12:08:02.811616+09:00",
+    "a1f35636c7d5a938839d3083a503869603f7c5afdcba60bed25314f473d0517b": "2026-12-31T13:09:44.546967+09:00",
+    "4edb015a07f3426c8e557bd242812d4d47dea979f8d2e80f81ac41a9080d1406": "2026-12-31T13:09:44.546967+09:00",
+    "9de06e41a8d8b3aa3f9a857c690f02e93529392fed11d8b83eb0435a09aa7668": "2026-12-31T13:09:44.546967+09:00"
   },
   "pending": {},
   "ai": {
@@ -1764,19 +1762,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://dealsite.co.kr/articles/175441": {
-      "title": "[금융지주 계열 CEO 인사] [ iM 금융] '연임' 황병우, 전국구 다음 과제는...",
-      "summary": "'점포 85% 대구경북 집중' iM뱅크 순익 감소…증권·캐피탈 개선 속 보험 부진 황병우 iM금융그룹 회장이 사실상 연임을 확정지으며 2기 체제를 앞두게 됐다. 첫 임기에는 핵심 계열사인 대구은행의 시중은행 전환으로...",
-      "url": "https://dealsite.co.kr/articles/175441",
-      "date": "Tue, 29 Dec 2026 12:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.dailian.co.kr/news/view/1733209/?sc=Naver": {
       "title": "대구 시 6개월 새 9747억원 투자유치…秋 \"일자리 ...",
       "summary": "대구 시가 민선 9기 출범 6개월 만에 기업 4곳에서 9747억원 규모의 투자를 유치했다. 공공기관 8곳의 대구 ... 대동 경영진은 28일 법원 심문에서 ARS 기간 안에 인수합병 을 성사시키겠다고 밝혔다. 대동 상거래채권단은...",
@@ -5262,6 +5247,45 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.mk.co.kr/article/12246830": {
+      "title": "협력사 연쇄 도산 위기인데 대주주는 자기 몫 챙기기?… 대동 채권단 ‘...",
+      "summary": "인수합병( M&A )를 성사시키겠다는 목표를 밝혔다. 매각 대상은 김 회장과 특수관계인이 보유한 지분 34.6%다.... 대동 상거래채권단이 대구· 경북 과 경남 협력업체 200여곳을 잠정 집계한 결과 받지 못한 납품대금이 약...",
+      "url": "https://www.mk.co.kr/article/12246830",
+      "date": "Thu, 31 Dec 2026 12:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://dgmbc.com/NewsArticle/882017": {
+      "title": "돔구장 탈락 대구시, 추경호 시장 \"독자적 건립 추진\"",
+      "summary": "대구 경북 (TK) 패싱이 또다시 현실화된 것은 아닌지 생각하지 않을 수 없다\"라며 \"정부의 주요 정책 결정... 점의 의혹 도 없도록 투명하게 공개하라\"라고 촉구했습니다. \"정부의 공모 결과가 대구의 미래를 결정할 수는 없다...",
+      "url": "https://dgmbc.com/NewsArticle/882017",
+      "date": "Thu, 31 Dec 2026 12:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.sedaily.com/article/20133065?ref=naver": {
+      "title": "돔구장 탈락 추경호 대구 시장 “독자적 건립 추진”",
+      "summary": "그러면서 추 시장은 “공모 결과가 대구 의 미래를 결정할 수는 없다”며 “대규모 공연을 중심으로 스포츠 경기와 다양한 문화행사를 아우르는 대구 돔구장 건립 을 독자적으로 추진하겠다”고 강조했다. 속도감 있는...",
+      "url": "https://www.sedaily.com/article/20133065?ref=naver",
+      "date": "Thu, 31 Dec 2026 12:07:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5289,21 +5313,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61619",
-      "title": "국세청, 전국 지방청 조사 국에 '특별 조사 팀' 신설…탈세·고액체납 동시...",
-      "date": "Thu, 17 Dec 2026 12:36:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mN3JmOVplNmJrT3ZSbmxtSDFWd0h1MVhCT2NtRE1xZDBxZkpxR09rRXBCbjFBUTFjb3RQUzN5VExfQUNoWXhCYjZ1aTM1N1FrWUVZZmRxV3JjSTFDXzFTTmRHTkxBRE5acEE2NQ?oc=5",
-      "title": "국세청, 전국 지방청 조사국에 ‘특별조사팀’ 신설…탈세·고액체납 동시 겨냥 - 세정일보",
-      "date": "Thu, 17 Dec 2026 03:35:21 GMT"
-    },
-    {
-      "url": "https://www.kbmaeil.com/article/20261217500260",
-      "title": "‘목적 외 예산 전용’ 울릉군, 30억 제재부가금 소송 항소심 패소",
-      "date": "Thu, 17 Dec 2026 12:28:00 +0900"
-    },
     {
       "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89771",
       "title": "포스코 차기 회장 선임 돌입…장인화 회장, 경영 성과 앞세워 연임 성공...",
@@ -9643,6 +9652,21 @@
       "url": "https://www.theguru.co.kr/news/article.html?no=111699",
       "title": "포스코 , 印 아메다바드 車강판 가공센터 증설…구자라트주와 투자 MOU",
       "date": "Thu, 31 Dec 2026 11:04:00 +0900"
+    },
+    {
+      "url": "https://www.mk.co.kr/article/12246830",
+      "title": "협력사 연쇄 도산 위기인데 대주주는 자기 몫 챙기기?… 대동 채권단 ‘...",
+      "date": "Thu, 31 Dec 2026 12:44:00 +0900"
+    },
+    {
+      "url": "https://dgmbc.com/NewsArticle/882017",
+      "title": "돔구장 탈락 대구시, 추경호 시장 \"독자적 건립 추진\"",
+      "date": "Thu, 31 Dec 2026 12:26:00 +0900"
+    },
+    {
+      "url": "https://www.sedaily.com/article/20133065?ref=naver",
+      "title": "돔구장 탈락 추경호 대구 시장 “독자적 건립 추진”",
+      "date": "Thu, 31 Dec 2026 12:07:00 +0900"
     }
   ],
   "brief_articles": [
