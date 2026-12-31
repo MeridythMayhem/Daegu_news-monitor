@@ -1,10 +1,5 @@
 {
   "sent": {
-    "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89771": "2026-12-17T14:09:14.082625+09:00",
-    "https://www.naeil.com/news/read/612725?ref=naver": "2026-12-17T14:09:14.082625+09:00",
-    "https://www.kukinews.com/article/view/kuk202612170107?mtm_campaign=naver": "2026-12-17T14:09:14.082625+09:00",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcW1BWkp4X1VHdEo0M09HYnAxa3EtVS1Sbnk1N2h0VmRJTHJ2QVFpN29rSDFkYTJJUlNuOXVzRzhuQXBFRFZ2c0dKZXE5UVNfTTNxd0Nsc0xFcUU1LU1KYVBoSjk2X2VJRUx6Qy1n?oc=5": "2026-12-17T14:09:14.082625+09:00",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096471": "2026-12-17T14:09:14.082625+09:00",
     "http://www.fieldnews.kr/news/articleView.html?idxno=34006": "2026-12-17T15:09:09.560692+09:00",
     "https://www.kbsm.net/news/view.php?idx=546429": "2026-12-17T15:09:09.560692+09:00",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094635": "2026-12-17T15:09:09.560692+09:00",
@@ -879,14 +874,13 @@
     "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506": "2026-12-31T14:09:22.306572+09:00",
     "https://biz.heraldcorp.com/article/10985378?ref=naver": "2026-12-31T14:09:22.306572+09:00",
     "https://www.ytn.co.kr/_ln/0115_202612311314300404": "2026-12-31T14:09:22.306572+09:00",
-    "https://www.naeil.com/news/read/614229?ref=naver": "2026-12-31T14:09:22.306572+09:00"
+    "https://www.naeil.com/news/read/614229?ref=naver": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=248928": "2026-12-31T15:09:27.461620+09:00",
+    "https://www.imaeil.com/page/view/2026123114434960692": "2026-12-31T15:09:27.461620+09:00",
+    "https://www.hidomin.com/news/articleView.html?idxno=736194": "2026-12-31T15:09:27.461620+09:00",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVm55RkhIakxDRl9NV29QbjRzSTk2YVI2ZXhDV0M3cm9IeXFmUU5OSnBVenZoRVVDclNWTndaU0tkQ2JCYlU4QWY1aVQyb3lKQ1BtRHAwWG5KdkZnQmNYNmxvOXBxeW9GcHdVaHQ0XzJXaHpwUUE?oc=5": "2026-12-31T15:09:27.461620+09:00"
   },
   "titles": {
-    "fb177420e7501cb4b9a12220aa60e3cbd08719d31010ed6b7da0cf1d8e8abb1b": "2026-12-17T14:09:14.082625+09:00",
-    "9eddee9c8e5947aab969f5fc2751c2c3a2bb5a019443c37281dcc799f502189f": "2026-12-17T14:09:14.082625+09:00",
-    "0c5eb7c8c37b2e6bee8adb1c7a954a1216d9c0c9d0973f6e1114029323908c85": "2026-12-17T14:09:14.082625+09:00",
-    "869ac46e60e485ebfd024f70581ce4baf09e84536f2d7d6d5659b05c8b96d9f9": "2026-12-17T14:09:14.082625+09:00",
-    "1c2a45c99ad4d1d8b5f087a12776787c348fd637d462505c43beccde463133ff": "2026-12-17T14:09:14.082625+09:00",
     "2a582aa5a92987dbc3eb129a19a48b57f07926ea9729f6af676a1f946d5c4d7d": "2026-12-17T15:09:09.560692+09:00",
     "5de3c9612d082e461e9524bb07fea22beeb13f81dfe5aa62653b80b2d4a21288": "2026-12-17T15:09:09.560692+09:00",
     "36d293bc6693e37e3382376060717f05d387dc6a7192ffca0d3f205227ee60b2": "2026-12-17T15:09:09.560692+09:00",
@@ -1761,7 +1755,11 @@
     "7b49955d3ea79686422e0656bb55cc22722796684a542a3c1ecde6b2f3914b7c": "2026-12-31T14:09:22.306572+09:00",
     "1f00580750d631cfdaa59d2748fdcfa9b53424eb380e827e84e61d3bc4302344": "2026-12-31T14:09:22.306572+09:00",
     "36021f9136541519631fa3f6c2e0b3279fbf15d1b0eef478b8a424ecab513596": "2026-12-31T14:09:22.306572+09:00",
-    "5c0ed15374444f0b2c662501606cbfa8e45d83929df67792e538ab5478000f15": "2026-12-31T14:09:22.306572+09:00"
+    "5c0ed15374444f0b2c662501606cbfa8e45d83929df67792e538ab5478000f15": "2026-12-31T14:09:22.306572+09:00",
+    "6971f9a1b9569778ea0673b8c1eb039a993c3c2c8a9b0a253ddcefc39aa3899e": "2026-12-31T15:09:27.461620+09:00",
+    "4e31cbab827fdd8b926d00e77ab103a43da2abf88987b0ed18ae86421eb2b784": "2026-12-31T15:09:27.461620+09:00",
+    "22c6df916d3b3dd3c50f73bd171d0acea64b005ecc87b063826fa074d6ebf92e": "2026-12-31T15:09:27.461620+09:00",
+    "28886a2dfc38e98f5aea99f53ffba677d301699fddba2cbe0a0a55dde180f394": "2026-12-31T15:09:27.461620+09:00"
   },
   "pending": {},
   "ai": {
@@ -1770,101 +1768,10 @@
     "2026-12-28": 6,
     "2026-12-29": 6,
     "2026-12-30": 17,
-    "2026-12-31": 5
+    "2026-12-31": 6
   },
   "cursor": 0,
   "archive": {
-    "https://www.edaily.co.kr/News/Read?newsId=03844166645683440&mediaCodeNo=257": {
-      "title": "에코프로 , 계열사에 180억 규모 운영자금 대여",
-      "summary": "에코프로 (086520)는 계열사 에코프로 씨엔지에 180억원 규모의 자금을 운영자금 대여 목적으로 빌려줬다고 29일 공시했다. 대여 기간은 이날부터 내년 12월 29일까지다.",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03844166645683440&mediaCodeNo=257",
-      "date": "Tue, 29 Dec 2026 14:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "관계인 거래",
-      "priority": 90,
-      "filter_version": 20
-    },
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=307917": {
-      "title": "\"영업현금 반토막·FCF 적자전환… 포스코 인터내셔널, 안다만 가스전 베...",
-      "summary": "포스코 인터내셔널이 인도네시아 해상 가스전 지분 인수를 발표하며 에너지 상류 부문 확장에... 하나증권은 29일 포스코 인터내셔널에 대해 투자의견 'BUY'와 목표주가 10만5000원을 유지했다. 전일인 12월 28일...",
-      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307917",
-      "date": "Tue, 29 Dec 2026 14:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=309333": {
-      "title": "[경영전략] 포스코 인터, 수출 1조 달러 시대...\"상사 넘어 가스전 산다\"",
-      "summary": "포스코 인터내셔널이 수출 1조달러 시대에 종합상사의 다음 카드를 가스전에서 찾고 있다. 대우실업에서 출발한 글로벌 네트워크가 포스코 품에서 무역 중개를 넘어 에너지 자산을 직접 보유하는 사업으로 옮겨가고...",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309333",
-      "date": "Tue, 29 Dec 2026 14:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.theguru.co.kr/news/article.html?no=111592": {
-      "title": "포스코 아르헨티나 리튬 사업장 '일촉즉발'…4개월 만에 다시 나온 '파업...",
-      "summary": "광산노조, 임금 합의 불이행 주장…생산시설 3곳서 동시 총회 포스코 \"지난 8월 임금 인상 시행…오는 30일 노조와 추가 협의\" 포스코 홀딩스의 아르헨티나 리튬 사업장에서 임금 협상 타결 4개월 만에 노사 갈등이...",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111592",
-      "date": "Tue, 29 Dec 2026 14:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.mydaily.co.kr/page/view/2026122909314782070": {
-      "title": "장인화 연임 이어갈까 새판 짤까… 포스코 차기 회장 인선 주목",
-      "summary": "포스코 그룹 차기 회장 후보군 구성이 마무리 단계에 접어들면서 장인화 회장의 연임 여부에 관심이 쏠리고... 29일 포스코 홀딩스에 따르면 전날 주요 주주와 지정 서치펌(인재 채용 전문업체) 8곳을 통한 외부 후보 추천...",
-      "url": "https://www.mydaily.co.kr/page/view/2026122909314782070",
-      "date": "Tue, 29 Dec 2026 14:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.thefairnews.co.kr/news/articleView.html?idxno=99264": {
-      "title": "지정학 위기·산불 439건 뚫고 '무결점'… 한국가스공사 , 재난관리평가 ...",
-      "summary": "한국가스공사 는 행정안전부 주관 '2026년 국가핵심기반 재난관리평가'에서 대통령 표창을 받았다고 29일 밝혔다. 이 평가는 에너지와 정보통신 그리고 교통수송 등 11개 분야 148개 관리기관을 대상으로 매년 보호계획 수립...",
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99264",
-      "date": "Tue, 29 Dec 2026 14:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mZmhJWHk1XzluRDRjV1lMZkI1UGwtLWRMQWNZMkZPUFkwVnVkWDNLSUdhSk1kNlVrVHpxTUlTcFZvYk9jazJQcTRhSURES0RvMVhWRmtmR29ROWVSeks5V0lNdTV3UQ?oc=5": {
-      "title": "구미시, '제16회 지방행정의 달인' 지역경제 분야 수상 쾌거 - 데일리대구경북뉴스",
-      "summary": "구미시, '제16회 지방행정의 달인' 지역경제 분야 수상 쾌거 데일리대구경북뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mZmhJWHk1XzluRDRjV1lMZkI1UGwtLWRMQWNZMkZPUFkwVnVkWDNLSUdhSk1kNlVrVHpxTUlTcFZvYk9jazJQcTRhSURES0RvMVhWRmtmR29ROWVSeks5V0lNdTV3UQ?oc=5",
-      "date": "Tue, 29 Dec 2026 05:50:22 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.newswhoplus.com/news/articleView.html?idxno=78315": {
       "title": "경북, 문화·관광·체육 연계 지역경제 활성화",
       "summary": "대구 국제공항·동 대구 역과 안동·포항·경주를 연결하는 수요응답형 관광버스(DRT) 3개 노선을 시범 운영하고... 문화산업 분야에서는 경북도립미술관 건립 을 위한 건축기획과 설계 공모를 추진하고 김천에 총사업비...",
@@ -5376,6 +5283,71 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.hidomin.com/news/articleView.html?idxno=736194": {
+      "title": "동해해경청, 경북 동해안 전 해상 연안사고 '주의보' 발령",
+      "summary": "동해지방해양 경찰청 은 2027년 1월 1일 0시부터 동해상에 높은 파도가 예상됨에 따라 경북 동해안 전 해상에 연안 안전사고 위험예보제 '주의보'를 발령하고 해맞이객들에게 각별한 주의를 당부했다고 31일 밝혔다. 기상청...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=736194",
+      "date": "Thu, 31 Dec 2026 14:12:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.imaeil.com/page/view/2026123114434960692": {
+      "title": "추경호 \" 대구 돔구장 탈락은 TK 패싱…독자 건립 추진\"",
+      "summary": "추 시장은 \"정부의 공모 결과가 대구 의 미래를 결정할 수는 없다\"며 \"기존 정부 공모의 틀을 넘어 대규모 공연을 중심으로 스포츠 경기와 다양한 문화행사를 아우르는 대구 돔구장 건립 을 독자적으로 추진하겠다\"고...",
+      "url": "https://www.imaeil.com/page/view/2026123114434960692",
+      "date": "Thu, 31 Dec 2026 14:45:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.job-post.co.kr/news/articleView.html?idxno=248928": {
+      "title": "POSCO 홀딩스 29만1,500원…호주 리튬광산 지분 인수 마무리",
+      "summary": "POSCO 홀딩스 는 장중 28만 원대 초반까지 거래된 뒤 29만 원대에서 한 해를 마무리했다. 12월 30일... 포스코 그룹은 12월 11일 호주 미네랄리소스와 리튬광산 지분 인수 절차를 마쳤다고 밝혔다. 그룹은 가동 중인...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248928",
+      "date": "Thu, 31 Dec 2026 14:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.industrynews.co.kr/news/articleView.html?idxno=92600": {
+      "title": "포스코 차기 회장 레이스 본격화…회추위, 내·외부 후보 33명 확정",
+      "summary": "31일 포스코에 따르면 포스코홀딩스 회장후보추천위원회(회추위)는 17일부터 28일까지 진행한 주요주주 추천 및 서치펌 공모 등 외부 후보 모집을 마감하고, 내부 후보군을 포함해 총 33명의 후보군 구성을 30일 완료했다....",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92600",
+      "date": "Thu, 31 Dec 2026 14:10:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVm55RkhIakxDRl9NV29QbjRzSTk2YVI2ZXhDV0M3cm9IeXFmUU5OSnBVenZoRVVDclNWTndaU0tkQ2JCYlU4QWY1aVQyb3lKQ1BtRHAwWG5KdkZnQmNYNmxvOXBxeW9GcHdVaHQ0XzJXaHpwUUE?oc=5": {
+      "title": "EcoPro BM Slashes SK Innovation Cathode Supply Contract from approximately $7.6 Billion to approximately $1.2 Billion, Hit Squarely by EV Chasm - BigGo Finance",
+      "summary": "EcoPro BM Slashes SK Innovation Cathode Supply Contract from approximately $7.6 Billion to approximately $1.2 Billion, Hit Squarely by EV Chasm BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVm55RkhIakxDRl9NV29QbjRzSTk2YVI2ZXhDV0M3cm9IeXFmUU5OSnBVenZoRVVDclNWTndaU0tkQ2JCYlU4QWY1aVQyb3lKQ1BtRHAwWG5KdkZnQmNYNmxvOXBxeW9GcHdVaHQ0XzJXaHpwUUE?oc=5",
+      "date": "Thu, 31 Dec 2026 05:35:00 GMT",
+      "channels": [
+        "global"
+      ],
+      "basis": "관심기업: 에코프로",
+      "category": "해외기업 동향",
+      "priority": 50,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5403,56 +5375,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34006",
-      "title": "[단독] 서울 국세청 장 후임에 유재준·한창목 국장 인사 검증…연말 지방...",
-      "date": "Thu, 17 Dec 2026 14:52:00 +0900"
-    },
-    {
-      "url": "https://www.kbsm.net/news/view.php?idx=546429",
-      "title": "포스코 홀딩스, 차기 회장 선임 절차 개시… 회추위 위원장에 유진녕 의...",
-      "date": "Thu, 17 Dec 2026 14:36:00 +0900"
-    },
-    {
-      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094635",
-      "title": "경산 공사장서 근로자 사망…현장소장 징역 1년·대표 징역 1년 2개월",
-      "date": "Thu, 17 Dec 2026 14:30:00 +0900"
-    },
-    {
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89485",
-      "title": "양극재 넘어 전고체·반도체·환경까지… 에코프로 , R&D 성과 실적 연결...",
-      "date": "Thu, 17 Dec 2026 14:58:00 +0900"
-    },
-    {
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681651",
-      "title": "에코프로 , 내년 반도체 소재 사업화 채비…기술 확보 위한 M&A도 검토",
-      "date": "Thu, 17 Dec 2026 14:55:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YXzZ3OHZucG52c1NoWlZreVFRbUtnT1N5ZmNXRGJHRzBaZmZ0S09YWmREVDZKSW1ieWthRmNtVE5jc3RmLUV0SmhyOTNNQ192RVc5MVhjZElNN0pY?oc=5",
-      "title": "대구경북첨단의료산업진흥재단, 진단기기 개발 활성화 힘 모은다… 공공 인프라 연계 3자 MOU - 누리일보",
-      "date": "Thu, 17 Dec 2026 05:50:19 GMT"
-    },
-    {
-      "url": "https://www.kbsm.net/news/view.php?idx=546414",
-      "title": "포항 시, ‘2026년 시정 10대 뉴스’ 발표… AI 데이터센터 착공 1위",
-      "date": "Thu, 17 Dec 2026 14:48:00 +0900"
-    },
-    {
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03316086645679504&mediaCodeNo=257",
-      "title": "제이오, 이수페타시스 인수 무산 소송 1심 승소…계약금 반환 청구 기각",
-      "date": "Thu, 17 Dec 2026 14:46:00 +0900"
-    },
-    {
-      "url": "https://biz.heraldcorp.com/article/10972801?ref=naver",
-      "title": "제이오 측, 이수페타시스 매각 무산 소송 1심 승소",
-      "date": "Thu, 17 Dec 2026 14:46:00 +0900"
-    },
-    {
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734290",
-      "title": "포항 대잠동 청년징검다리주택 건립 본격화",
-      "date": "Thu, 17 Dec 2026 14:44:00 +0900"
-    },
     {
       "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/17/2026121750254.html",
       "title": "포스코 홀딩스, 차기 회장 선임 절차 착수···장인화 회장도 동등 심사",
@@ -9777,6 +9699,26 @@
       "url": "https://www.naeil.com/news/read/614229?ref=naver",
       "title": "농기계 1위 대동 , 외형 키우다 위기",
       "date": "Thu, 31 Dec 2026 13:04:00 +0900"
+    },
+    {
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248928",
+      "title": "POSCO 홀딩스 29만1,500원…호주 리튬광산 지분 인수 마무리",
+      "date": "Thu, 31 Dec 2026 14:28:00 +0900"
+    },
+    {
+      "url": "https://www.imaeil.com/page/view/2026123114434960692",
+      "title": "추경호 \" 대구 돔구장 탈락은 TK 패싱…독자 건립 추진\"",
+      "date": "Thu, 31 Dec 2026 14:45:00 +0900"
+    },
+    {
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=736194",
+      "title": "동해해경청, 경북 동해안 전 해상 연안사고 '주의보' 발령",
+      "date": "Thu, 31 Dec 2026 14:12:00 +0900"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVm55RkhIakxDRl9NV29QbjRzSTk2YVI2ZXhDV0M3cm9IeXFmUU5OSnBVenZoRVVDclNWTndaU0tkQ2JCYlU4QWY1aVQyb3lKQ1BtRHAwWG5KdkZnQmNYNmxvOXBxeW9GcHdVaHQ0XzJXaHpwUUE?oc=5",
+      "title": "EcoPro BM Slashes SK Innovation Cathode Supply Contract from approximately $7.6 Billion to approximately $1.2 Billion, Hit Squarely by EV Chasm - BigGo Finance",
+      "date": "Thu, 31 Dec 2026 05:35:00 GMT"
     }
   ],
   "brief_articles": [
@@ -9832,7 +9774,7 @@
     "2026-12-28": 6,
     "2026-12-29": 5,
     "2026-12-30": 6,
-    "2026-12-31": 5
+    "2026-12-31": 6
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
