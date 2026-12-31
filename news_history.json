@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.sejungilbo.com/news/articleView.html?idxno=61619": "2026-12-17T13:09:23.332436+09:00",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mN3JmOVplNmJrT3ZSbmxtSDFWd0h1MVhCT2NtRE1xZDBxZkpxR09rRXBCbjFBUTFjb3RQUzN5VExfQUNoWXhCYjZ1aTM1N1FrWUVZZmRxV3JjSTFDXzFTTmRHTkxBRE5acEE2NQ?oc=5": "2026-12-17T13:09:23.332436+09:00",
-    "https://www.kbmaeil.com/article/20261217500260": "2026-12-17T13:09:23.332436+09:00",
     "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89771": "2026-12-17T14:09:14.082625+09:00",
     "https://www.naeil.com/news/read/612725?ref=naver": "2026-12-17T14:09:14.082625+09:00",
     "https://www.kukinews.com/article/view/kuk202612170107?mtm_campaign=naver": "2026-12-17T14:09:14.082625+09:00",
@@ -873,12 +870,18 @@
     "https://www.theguru.co.kr/news/article.html?no=111699": "2026-12-31T12:08:02.811616+09:00",
     "https://www.mk.co.kr/article/12246830": "2026-12-31T13:09:44.546967+09:00",
     "https://dgmbc.com/NewsArticle/882017": "2026-12-31T13:09:44.546967+09:00",
-    "https://www.sedaily.com/article/20133065?ref=naver": "2026-12-31T13:09:44.546967+09:00"
+    "https://www.sedaily.com/article/20133065?ref=naver": "2026-12-31T13:09:44.546967+09:00",
+    "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89930": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.naeil.com/news/read/614273?ref=naver": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3797696": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63590": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.sisaon.co.kr/news/articleView.html?idxno=207402": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506": "2026-12-31T14:09:22.306572+09:00",
+    "https://biz.heraldcorp.com/article/10985378?ref=naver": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.ytn.co.kr/_ln/0115_202612311314300404": "2026-12-31T14:09:22.306572+09:00",
+    "https://www.naeil.com/news/read/614229?ref=naver": "2026-12-31T14:09:22.306572+09:00"
   },
   "titles": {
-    "9e79313c4323c49ace6a0a319ce198f1f6b8c81438f0a53802012adc1d970af8": "2026-12-17T13:09:23.332436+09:00",
-    "265c8b0649ae77830135a46f8484217df2b9a165d260e2e9a3846e9e435b2db7": "2026-12-17T13:09:23.332436+09:00",
-    "875919b14614a35df8c4a2099ab4c2271ab444ec003b15da9579bace8f691ccf": "2026-12-17T13:09:23.332436+09:00",
     "fb177420e7501cb4b9a12220aa60e3cbd08719d31010ed6b7da0cf1d8e8abb1b": "2026-12-17T14:09:14.082625+09:00",
     "9eddee9c8e5947aab969f5fc2751c2c3a2bb5a019443c37281dcc799f502189f": "2026-12-17T14:09:14.082625+09:00",
     "0c5eb7c8c37b2e6bee8adb1c7a954a1216d9c0c9d0973f6e1114029323908c85": "2026-12-17T14:09:14.082625+09:00",
@@ -1749,7 +1752,16 @@
     "770f02e031e59aba8ae7469c5de1250bf288373aa2fe9fce1d559c4180f5bcce": "2026-12-31T12:08:02.811616+09:00",
     "a1f35636c7d5a938839d3083a503869603f7c5afdcba60bed25314f473d0517b": "2026-12-31T13:09:44.546967+09:00",
     "4edb015a07f3426c8e557bd242812d4d47dea979f8d2e80f81ac41a9080d1406": "2026-12-31T13:09:44.546967+09:00",
-    "9de06e41a8d8b3aa3f9a857c690f02e93529392fed11d8b83eb0435a09aa7668": "2026-12-31T13:09:44.546967+09:00"
+    "9de06e41a8d8b3aa3f9a857c690f02e93529392fed11d8b83eb0435a09aa7668": "2026-12-31T13:09:44.546967+09:00",
+    "b076a6f66c7de8613798d2ab73d54fc49bfa35cfb5eb2c3fd8d34ce29867992c": "2026-12-31T14:09:22.306572+09:00",
+    "b10bd257202eb0559dd0f978d4b1ee86678d67c81643fb59a03aef2476689457": "2026-12-31T14:09:22.306572+09:00",
+    "a1bb6156e3b3dd5f4a12633263ebf432a6fea49bb8b9886269a411d5889754f4": "2026-12-31T14:09:22.306572+09:00",
+    "ba9897085d48751a6ac73ddc3f9150f014f3c7f7656a290aa95f92c234813b5a": "2026-12-31T14:09:22.306572+09:00",
+    "98ebc9baff4b0f09c63a0a81d086b9132accd8cdc066b72a4cebc243a75d1b21": "2026-12-31T14:09:22.306572+09:00",
+    "7b49955d3ea79686422e0656bb55cc22722796684a542a3c1ecde6b2f3914b7c": "2026-12-31T14:09:22.306572+09:00",
+    "1f00580750d631cfdaa59d2748fdcfa9b53424eb380e827e84e61d3bc4302344": "2026-12-31T14:09:22.306572+09:00",
+    "36021f9136541519631fa3f6c2e0b3279fbf15d1b0eef478b8a424ecab513596": "2026-12-31T14:09:22.306572+09:00",
+    "5c0ed15374444f0b2c662501606cbfa8e45d83929df67792e538ab5478000f15": "2026-12-31T14:09:22.306572+09:00"
   },
   "pending": {},
   "ai": {
@@ -1758,62 +1770,10 @@
     "2026-12-28": 6,
     "2026-12-29": 6,
     "2026-12-30": 17,
-    "2026-12-31": 4
+    "2026-12-31": 5
   },
   "cursor": 0,
   "archive": {
-    "https://www.dailian.co.kr/news/view/1733209/?sc=Naver": {
-      "title": "대구 시 6개월 새 9747억원 투자유치…秋 \"일자리 ...",
-      "summary": "대구 시가 민선 9기 출범 6개월 만에 기업 4곳에서 9747억원 규모의 투자를 유치했다. 공공기관 8곳의 대구 ... 대동 경영진은 28일 법원 심문에서 ARS 기간 안에 인수합병 을 성사시키겠다고 밝혔다. 대동 상거래채권단은...",
-      "url": "https://www.dailian.co.kr/news/view/1733209/?sc=Naver",
-      "date": "Tue, 29 Dec 2026 14:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.breaknews.com/1264935": {
-      "title": "신한투자증권 \" 포스코 인터내셔널, 인니 가스전 인수로 신성장동력 확보...",
-      "summary": "신한투자증권은 29일 보고서에서 포스코 인터내셔널이 미국에 이어 인도네시아... 보고서에 따르면 포스코 인터내셔널은 영국 하버에너지(Harbour Energy)가 보유한...",
-      "url": "http://www.breaknews.com/1264935",
-      "date": "Tue, 29 Dec 2026 13:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRHRnNGxsRk1tVmpnZ2duOW1iMmFXR05vYll5X0NZNmRHUEdzX0pjR0dFZElwSWs2OHRKZGV3NllURmdiRkRWenBIQnRrdjRvWlZPYkplYjFwNkZ1OWJz?oc=5": {
-      "title": "디컴포지션, 경북 어업기술원 북부지원과 수산분야 미세플라스틱 협력 MOU - 뉴스와이어",
-      "summary": "디컴포지션, 경북 어업기술원 북부지원과 수산분야 미세플라스틱 협력 MOU 뉴스와이어",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRHRnNGxsRk1tVmpnZ2duOW1iMmFXR05vYll5X0NZNmRHUEdzX0pjR0dFZElwSWs2OHRKZGV3NllURmdiRkRWenBIQnRrdjRvWlZPYkplYjFwNkZ1OWJz?oc=5",
-      "date": "Tue, 29 Dec 2026 05:00:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Vd1NpREJYUGU3dGhHSUpNUE5pZ0xpVnJwcThWTFc3NFNnd0xNUUtLdFU3MjF5V3NGMTl5SDhfRDhCYld4dnlMbjhTQW1VVXZjbFFjVTdTN1c1cFVOWlk5ZE1vZU9yS21RSnJST2FB?oc=5": {
-      "title": "예천군, 국립의대 신설 확정 등 미래 성장 기반 확보 - 전국매일신문",
-      "summary": "예천군, 국립의대 신설 확정 등 미래 성장 기반 확보 전국매일신문",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Vd1NpREJYUGU3dGhHSUpNUE5pZ0xpVnJwcThWTFc3NFNnd0xNUUtLdFU3MjF5V3NGMTl5SDhfRDhCYld4dnlMbjhTQW1VVXZjbFFjVTdTN1c1cFVOWlk5ZE1vZU9yS21RSnJST2FB?oc=5",
-      "date": "Tue, 29 Dec 2026 04:06:19 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.edaily.co.kr/News/Read?newsId=03844166645683440&mediaCodeNo=257": {
       "title": "에코프로 , 계열사에 180억 규모 운영자금 대여",
       "summary": "에코프로 (086520)는 계열사 에코프로 씨엔지에 180억원 규모의 자금을 운영자금 대여 목적으로 빌려줬다고 29일 공시했다. 대여 기간은 이날부터 내년 12월 29일까지다.",
@@ -5286,6 +5246,136 @@
       "category": "경제·투자",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.ytn.co.kr/_ln/0115_202612311314300404": {
+      "title": "돔구장 탈락 대구시 \"또 TK 패싱...독자 건립 추진\"",
+      "summary": "대구· 경북 패싱이 또다시 현실화했다며 강하게 반발했습니다. 추경호 대구시장은 정당하고 객관적인 경쟁이... 있어 대형 문화공연이나 스포츠 향유에 제약이 있었다면서 돔구장 건립 을 독자적으로 추진하겠다고 밝혔습니다.",
+      "url": "https://www.ytn.co.kr/_ln/0115_202612311314300404",
+      "date": "Thu, 31 Dec 2026 13:14:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.gukjenews.com/news/articleView.html?idxno=3797696": {
+      "title": "AI 스마트폴·열화상 화재 감시까지…경주시, 노후산단에 194억 투입",
+      "summary": "경북 경주시가 노후 산업단지의 기반시설 확충과 근로환경 개선을 통해 기업 경쟁력 강화와 안전한... 근로환경 개선을 위해 외동지역 산업단지 입주기업 10곳에 3억 원을 지원해 직원식당과 휴게시설을 개선하고 공장 ...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797696",
+      "date": "Thu, 31 Dec 2026 13:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506": {
+      "title": "[긴급 진단] 농기계 1위 대동 , 어쩌다 위기에",
+      "summary": "국내 농기계 1위 업체 ㈜ 대동 이 2026년 상반기 매출 신기록을 세우고도 12월 18일 서울회생법원에 회생절차... 대동 은 신청 당시 연체한 차입금은 없었지만 채권자들이 잇따라 상환을 요구하면 농기계 생산과 부품...",
+      "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506",
+      "date": "Thu, 31 Dec 2026 13:50:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://biz.heraldcorp.com/article/10985378?ref=naver": {
+      "title": "대동 發 유동성 위기 ‘일파만파’… 대리점 회생신청·2천억 국책사업도...",
+      "summary": "강원 철원 판매 대리점 간이회생 신청 대동 모빌리티 어음 부도 누적 85건·45억원 농업AX플랫폼 사업 지연…정부·지자체 긴급 대응 [헤럴드경제=홍석희 기자] 국내 1위 농기계 제조업체 대동 의 유동성 위기가 계열사와...",
+      "url": "https://biz.heraldcorp.com/article/10985378?ref=naver",
+      "date": "Thu, 31 Dec 2026 13:48:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.naeil.com/news/read/614229?ref=naver": {
+      "title": "농기계 1위 대동 , 외형 키우다 위기",
+      "summary": "국내 농기계 시장 1위 기업 대동 이 경영위기에 직면했다. 해외시장 진출과 신사업 투자로 외형을 확대했지만 주력시장인 북미 지역 농기계 수요가 감소하면서 재무구조가 악화했다. 대동 의 경영위기가 계열사와 부품...",
+      "url": "https://www.naeil.com/news/read/614229?ref=naver",
+      "date": "Thu, 31 Dec 2026 13:04:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 대동",
+      "category": "경영·갈등",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63590": {
+      "title": "엘앤에프 , 인니 전구체 합작사 지분 40% 인수..국내외 ‘투트랙’ 공급...",
+      "summary": "31일 업계에 따르면 이차전지 소재 기업 엘앤에프 는 인도네시아 NCM 전구체 생산법인 화능신소재(PT HUANENG NEW MATERIAL)의 지분 40%를 5980만달러에 확보하기로 했다. LS와 세운 국내 합작사 LS- 엘앤에프 배터리솔루션(LLBS)에...",
+      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63590",
+      "date": "Thu, 31 Dec 2026 13:28:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 엘앤에프",
+      "category": "자본이동",
+      "priority": 80,
+      "filter_version": 20
+    },
+    "https://www.mhj21.com/news/articleView.html?idxno=255648": {
+      "title": "포스코 , 차기 회장 후보 33명 확정…장인화 연임 도전",
+      "summary": "포스코 홀딩스가 차기 회장 후보군을 33명으로 확정하고 본격적인 선임 절차에 돌입했다. 연임에 도전하는 장인화 현 회장도 다른 후보들과 동일한 절차를 거쳐 평가받는다. 포스코 홀딩스 회장후보추천위원회(회추위)는...",
+      "url": "https://www.mhj21.com/news/articleView.html?idxno=255648",
+      "date": "Thu, 31 Dec 2026 13:40:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89930": {
+      "title": "포스코 차기 회장 후보 33명 확정…내·외부 인사 경쟁 본격화",
+      "summary": "◇포스코 회장 인선 본궤도…후보군 33명서 20여명으로 압축 31일 포스코홀딩스 에 따르면 회장후보추천위원회(회추위)는 지난 17일부터 28일까지 주요 주주와 서치펌을 통해 외부 후보를 추천받았다. 여기에 내부 인사를...",
+      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89930",
+      "date": "Thu, 31 Dec 2026 13:38:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.naeil.com/news/read/614273?ref=naver": {
+      "title": "포스코 회장후보 33명 구성 완료",
+      "summary": "포스코 그룹 차기 회장 후보군이 33명으로 꾸려졌다. 포스코 홀딩스 회장후보추천위원회(회추위)는 장인화 현 회장 등 내부 후보와 외부 후보를 합쳐 모두 33명의 회장 후보군 구성을 완료하고 자체 심사에 착수했다고 30일...",
+      "url": "https://www.naeil.com/news/read/614273?ref=naver",
+      "date": "Thu, 31 Dec 2026 13:06:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://www.sisaon.co.kr/news/articleView.html?idxno=207402": {
+      "title": "한전, 공기업 유일 '지식재산 투자 선도기관' 선정…한수원 김회천 사장...",
+      "summary": "한수원 김회천 사장, 안전챙김 현장경영으로 한 해 마무리 한국수력원자력 (한수원) 김회천 사장이 2026년 마지막 날인 31일 포천양수발전소 건설 현장을 찾아 '안전챙김 현장경영'을 시행했다고 밝혔다. 이번 현장경영은...",
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207402",
+      "date": "Thu, 31 Dec 2026 13:52:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5313,31 +5403,6 @@
   "brief_pending": {},
   "brief_date": "2026-12-31",
   "sent_articles": [
-    {
-      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89771",
-      "title": "포스코 차기 회장 선임 돌입…장인화 회장, 경영 성과 앞세워 연임 성공...",
-      "date": "Thu, 17 Dec 2026 13:44:00 +0900"
-    },
-    {
-      "url": "https://www.naeil.com/news/read/612725?ref=naver",
-      "title": "포스코 홀딩스, 차기 회장 선임 착수",
-      "date": "Thu, 17 Dec 2026 13:02:00 +0900"
-    },
-    {
-      "url": "https://www.kukinews.com/article/view/kuk202612170107?mtm_campaign=naver",
-      "title": "군위군, 지역먹거리 지수 A등급…매출 2년 만에 5.7배 급증",
-      "date": "Thu, 17 Dec 2026 14:00:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcW1BWkp4X1VHdEo0M09HYnAxa3EtVS1Sbnk1N2h0VmRJTHJ2QVFpN29rSDFkYTJJUlNuOXVzRzhuQXBFRFZ2c0dKZXE5UVNfTTNxd0Nsc0xFcUU1LU1KYVBoSjk2X2VJRUx6Qy1n?oc=5",
-      "title": "칠곡군-쿠팡풀필먼트서비스, 지역일자리창출 MOU 체결 - 칠성고라이프",
-      "date": "Thu, 17 Dec 2026 04:21:42 GMT"
-    },
-    {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096471",
-      "title": "영덕군, 창업지원사업 성과공유회 개최…지역 기업 협력 강화",
-      "date": "Thu, 17 Dec 2026 13:40:00 +0900"
-    },
     {
       "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34006",
       "title": "[단독] 서울 국세청 장 후임에 유재준·한창목 국장 인사 검증…연말 지방...",
@@ -9667,6 +9732,51 @@
       "url": "https://www.sedaily.com/article/20133065?ref=naver",
       "title": "돔구장 탈락 추경호 대구 시장 “독자적 건립 추진”",
       "date": "Thu, 31 Dec 2026 12:07:00 +0900"
+    },
+    {
+      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89930",
+      "title": "포스코 차기 회장 후보 33명 확정…내·외부 인사 경쟁 본격화",
+      "date": "Thu, 31 Dec 2026 13:38:00 +0900"
+    },
+    {
+      "url": "https://www.naeil.com/news/read/614273?ref=naver",
+      "title": "포스코 회장후보 33명 구성 완료",
+      "date": "Thu, 31 Dec 2026 13:06:00 +0900"
+    },
+    {
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797696",
+      "title": "AI 스마트폴·열화상 화재 감시까지…경주시, 노후산단에 194억 투입",
+      "date": "Thu, 31 Dec 2026 13:04:00 +0900"
+    },
+    {
+      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63590",
+      "title": "엘앤에프 , 인니 전구체 합작사 지분 40% 인수..국내외 ‘투트랙’ 공급...",
+      "date": "Thu, 31 Dec 2026 13:28:00 +0900"
+    },
+    {
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207402",
+      "title": "한전, 공기업 유일 '지식재산 투자 선도기관' 선정…한수원 김회천 사장...",
+      "date": "Thu, 31 Dec 2026 13:52:00 +0900"
+    },
+    {
+      "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506",
+      "title": "[긴급 진단] 농기계 1위 대동 , 어쩌다 위기에",
+      "date": "Thu, 31 Dec 2026 13:50:00 +0900"
+    },
+    {
+      "url": "https://biz.heraldcorp.com/article/10985378?ref=naver",
+      "title": "대동 發 유동성 위기 ‘일파만파’… 대리점 회생신청·2천억 국책사업도...",
+      "date": "Thu, 31 Dec 2026 13:48:00 +0900"
+    },
+    {
+      "url": "https://www.ytn.co.kr/_ln/0115_202612311314300404",
+      "title": "돔구장 탈락 대구시 \"또 TK 패싱...독자 건립 추진\"",
+      "date": "Thu, 31 Dec 2026 13:14:00 +0900"
+    },
+    {
+      "url": "https://www.naeil.com/news/read/614229?ref=naver",
+      "title": "농기계 1위 대동 , 외형 키우다 위기",
+      "date": "Thu, 31 Dec 2026 13:04:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9722,7 +9832,7 @@
     "2026-12-28": 6,
     "2026-12-29": 5,
     "2026-12-30": 6,
-    "2026-12-31": 4
+    "2026-12-31": 5
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
