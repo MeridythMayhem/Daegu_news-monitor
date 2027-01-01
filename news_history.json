@@ -1,12 +1,5 @@
 {
   "sent": {
-    "https://www.etoday.co.kr/news/view/2662730": "2026-12-18T14:09:02.159687+09:00",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038": "2026-12-18T14:09:02.159687+09:00",
-    "https://www.mt.co.kr/society/2026/12/18/2026121812005778971": "2026-12-18T14:09:02.159687+09:00",
-    "https://news.mtn.co.kr/article/2026121813474478210": "2026-12-18T14:09:02.159687+09:00",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5": "2026-12-18T14:09:02.159687+09:00",
-    "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF": "2026-12-18T14:09:02.159687+09:00",
-    "https://www.ekn.kr/web/view.php?key=20261218029485279": "2026-12-18T14:09:02.159687+09:00",
     "https://www.theguru.co.kr/news/article.html?no=111277": "2026-12-18T15:09:13.960068+09:00",
     "https://www.yna.co.kr/view/AKR20261218098251030?input=1195m": "2026-12-18T15:09:13.960068+09:00",
     "https://www.bloter.net/news/articleView.html?idxno=681820": "2026-12-18T15:09:13.960068+09:00",
@@ -829,16 +822,10 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNVJKZFU1SVlYT2ZudmRWWDdNNVlHU29DMkEwc2VEOGtFS2tiVUtvWmdaeE9Wa1A5ZDg2NlhROFlCZmhBTDlJUWZfTUw4Tl9YMWZ4RWZQZ3BuRTRIT2c?oc=5": "2026-12-31T22:08:56.666521+09:00",
     "http://www.e2news.com/news/articleView.html?idxno=337595": "2027-01-01T09:06:08.400878+09:00",
     "https://www.onews.tv/news/articleView.html?idxno=295061": "2027-01-01T09:06:08.400878+09:00",
-    "https://www.bzeronews.com/news/articleView.html?idxno=827587": "2027-01-01T14:06:08.924781+09:00"
+    "https://www.bzeronews.com/news/articleView.html?idxno=827587": "2027-01-01T14:06:08.924781+09:00",
+    "https://www.newspim.com/news/view/20261229000886": "2027-01-01T15:02:40.367864+09:00"
   },
   "titles": {
-    "7885d76e0a8440022294be95425709a3c60bcb2a24a7e46a25c6f1b1eac70c2a": "2026-12-18T14:09:02.159687+09:00",
-    "f97da6dddc31e8a7a491ee4fcabb8a2459ce1a10c15a41b29668943d8f380fca": "2026-12-18T14:09:02.159687+09:00",
-    "582f5ae3b34f0cc398e4ac8a8ec022ad43d65f1263835d0c91cb9f67bfb9b7ad": "2026-12-18T14:09:02.159687+09:00",
-    "24257c3b981e11e1857d28d0ac4cc4196b61bf6087dc16f83a1050015040f444": "2026-12-18T14:09:02.159687+09:00",
-    "7113618f3e7950fd77fa894e5f765dda20f503d0eff4679df85d099ada88c9a5": "2026-12-18T14:09:02.159687+09:00",
-    "a03177acffca2ac5e7e516a68604792a4a26ea6e5499b3916da5dcaa6c319322": "2026-12-18T14:09:02.159687+09:00",
-    "8a3d467e0a96f9d02032d0bf19162ec626d7bf74450cc0e73db20eb2640f0bad": "2026-12-18T14:09:02.159687+09:00",
     "0a0844fc9a5919e7c96aee7db621b35d477ceefb1589c5b5774df71dcba18453": "2026-12-18T15:09:13.960068+09:00",
     "2b6d1bcf0fe7b8ffa059767f0bbfb46e7726a16cebe1d85fcdb14bf3c844f78d": "2026-12-18T15:09:13.960068+09:00",
     "97d93d5da272cc1518467814ef1b361dac13fcd9e3e65bff760f0fc62c259c4d": "2026-12-18T15:09:13.960068+09:00",
@@ -1661,7 +1648,8 @@
     "737aa4e089a8e21e7601922f121e33443c28062371ce6c2a0e6563a514991bfb": "2026-12-31T22:08:56.666521+09:00",
     "a5b479332933438b349b06eba00f65d2ac796c05c33b5ab61ac814e7c48fcb6e": "2027-01-01T09:06:08.400878+09:00",
     "246ea706594bd080bb57a8947b2e556ae21851089ae3f50ab1c1f079fdffaf6a": "2027-01-01T09:06:08.400878+09:00",
-    "46e8d9e75157f3d4729fab6916c2f90e763608b9db3ce8d8ff775650c989983b": "2027-01-01T14:06:08.924781+09:00"
+    "46e8d9e75157f3d4729fab6916c2f90e763608b9db3ce8d8ff775650c989983b": "2027-01-01T14:06:08.924781+09:00",
+    "387a5c8c17ca31fee8ccb7f62ce61d00bbfd5696fbb9a141b5daaa15c49f8082": "2027-01-01T15:02:40.367864+09:00"
   },
   "pending": {},
   "ai": {
@@ -1674,149 +1662,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.dailian.co.kr/news/view/1733838/?sc=Naver": {
-      "title": "구미 5조 투자 유치에 고용 3723명…AI 데이터센터가 견인",
-      "summary": "경북 구미 시의 올해 투자 유치액이 5조1064억원으로 집계돼 처음으로 연간 5조원을 넘어섰다. 이 가운데 투자협약 을 맺은 10개 기업의 계획도 포함돼 있어 이행 정도에 따라 일자리 규모도 달라질 전망이다. 시가...",
-      "url": "https://www.dailian.co.kr/news/view/1733838/?sc=Naver",
-      "date": "Wed, 30 Dec 2026 14:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.idaegu.com/news/articleView.html?idxno=668086": {
-      "title": "구미 투자 유치 첫 5조 원 돌파…관건은 실제 투자",
-      "summary": "이와 관련, 구미 시 관계자는 \"2022년 투자협약 을 체결한 기업들은 대부분 투자 마무리 단계에 접어들었다\"고 설명했다. 고용 수치도 꼼꼼히 따져봐야 한다. 구미 시가 발표한 올해 고용 창출 규모 3천723명은 당장 올해...",
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=668086",
-      "date": "Wed, 30 Dec 2026 14:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.metroseoul.co.kr/article/20261230500584": {
-      "title": "구미 시, 연간 투자 유치 5조 원 첫 돌파…357개사서 5조 1,064억 원 달성",
-      "summary": "구미 시는 2026년 투자 유치액이 5조 1,064억 원을 기록해 역대 최초로 연간 투자 유치 5조 원을 돌파했다고... 올해 투자 유치 협약 으로는 10개 기업에서 4조 8,219억 원의 투자 와 3,267명의 고용 계획을 이끌어냈다. 협약 ...",
-      "url": "https://www.metroseoul.co.kr/article/20261230500584",
-      "date": "Wed, 30 Dec 2026 14:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.metroseoul.co.kr/article/20261230500585": {
-      "title": "구미시, 삼성 19조 투자계획·로봇 특화 단지 지정…2026년 수출 첫 400억...",
-      "summary": "구미국가 산업단지 는 지난 7월 AX실증산단 구축사업에 선정됐으며, 11월에는 산업 ·문화·주거 기능을 결합한 공단동 도시재생혁신지구가 착공했다. 광역교통망 확충도 가시화됐다. 지난 8월 대구경북 광역철도(서 대구 ...",
-      "url": "https://www.metroseoul.co.kr/article/20261230500585",
-      "date": "Wed, 30 Dec 2026 14:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261230_0003929505": {
-      "title": "진보당 경남도당, 도에 대동 협력사 연쇄도산 위기 지원책 촉구",
-      "summary": "기업 대동 의 기업회생절차 신청에 따라 연쇄도산 위기에 놓인 협력 중소기업 및 노동자에 대한 지원대책 마련을 정부와 경남도에 촉구했다. 현재까지 파악된 진주지역 대동 관련 협력업체 127개사의 매출채권 피해...",
-      "url": "https://www.newsis.com/view/NISX20261230_0003929505",
-      "date": "Wed, 30 Dec 2026 14:19:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.chosun.com/national/national_general/2026/12/30/BRRPJMJFMBGYZECGAA6F3DZI3E/": {
-      "title": "[단독] 공소청, ‘517억 부당대출’ 손태승 전 우리금융 회장 징역 10년...",
-      "summary": "함께 기소된 손 전 회장의 처남 김연수 전 영주 가톨릭병원 이사장에게는 징역 17년을 구형했다.... 손 전 회장은 특정경제범죄가중처벌법상 배임 및 업무방해 혐의를, 김씨는 같은 법상 사기 등 혐의를 받는다. 손 전...",
-      "url": "https://www.chosun.com/national/national_general/2026/12/30/BRRPJMJFMBGYZECGAA6F3DZI3E/",
-      "date": "Wed, 30 Dec 2026 14:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.hidomin.com/news/articleView.html?idxno=736071": {
-      "title": "포항시, 지역경제 버팀목 우수장수기업·최고장인 선정",
-      "summary": "최고장인에는 남을희(전기·대도엘앤씨), 신기항(금속재료제조· 포스코 ), 이애원(미용·이소윤 프로헤어), 장옥미(미용·장수영 디그니티헤어), 전주선(금속재료소성가공· 포스코 )씨 등 5명이 선정됐다. 이들은 23~43년간...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=736071",
-      "date": "Wed, 30 Dec 2026 14:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.newswell.co.kr/news/articleView.html?idxno=24937": {
-      "title": "장인화 연임? 포스코 차기 회장, 제철소 덮칠 '제2의 힌남노'는 안 된다...",
-      "summary": "바로 그해 9월 6일 태풍 힌남노로 냉천이 범람하며 포항제철소 가 침수됐던 것이다. 포항제철소 는 이듬 해 1월 20일에서야 많은 직원의 노고로 정상 복구했고, 포스코그룹은 총 1조3400억원의 막대한 손실을 봤다고 밝혔다....",
-      "url": "http://www.newswell.co.kr/news/articleView.html?idxno=24937",
-      "date": "Wed, 30 Dec 2026 14:46:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261230_0003929134": {
-      "title": "포스코 그룹 차기 회장 후보 접수 완료…'양띠 CEO' 장인화 연임에 무게...",
-      "summary": "포스코 그룹의 차기 회장 후보 추천 접수가 마무리되면서 회장후보추천위원회(회추위)가 본격적인 후보군 구성과 검증 절차에 나선다. 2027년 정미년(丁未年)을 앞두고 대표적인 '양띠 CEO'인 장인화 포스코 그룹 회장이...",
-      "url": "https://www.newsis.com/view/NISX20261230_0003929134",
-      "date": "Wed, 30 Dec 2026 14:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코그룹",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JeXY0YWVBN2g1V0pOY0VfQk9UUWVKZ0xaT3dtSGpsejNZUERNdzdMOWk3TWxmd1lkVWxWMzlmUmhCRVJKYm5jNlphLTBsX0owTHJIemE1UFZfdWZfZG1QbWNtMWwxS1Fs?oc=5": {
-      "title": "iM뱅크 춘천에 새 둥지…지역경제 동반성장 나선다 - 강원도민일보",
-      "summary": "iM뱅크 춘천에 새 둥지…지역경제 동반성장 나선다 강원도민일보",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JeXY0YWVBN2g1V0pOY0VfQk9UUWVKZ0xaT3dtSGpsejNZUERNdzdMOWk3TWxmd1lkVWxWMzlmUmhCRVJKYm5jNlphLTBsX0owTHJIemE1UFZfdWZfZG1QbWNtMWwxS1Fs?oc=5",
-      "date": "Wed, 30 Dec 2026 05:32:52 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: iM뱅크",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUTRRVXRocUxwLW5ZQnVKeERsVlBfaHpiUWpoS2JIaVNuc3FmYWFQUzNXcDJxMTVkSWo0Nkhsa2hrTzk4OU81bWlEQ1RwYXNwMXVxVFcyeFFrYlRLTHJtWUN5YVU?oc=5": {
-      "title": "군위군, 동부권역 산불대응센터 준공…초동 대응 강화 - 매일일보",
-      "summary": "군위군, 동부권역 산불대응센터 준공…초동 대응 강화 매일일보",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUTRRVXRocUxwLW5ZQnVKeERsVlBfaHpiUWpoS2JIaVNuc3FmYWFQUzNXcDJxMTVkSWo0Nkhsa2hrTzk4OU81bWlEQ1RwYXNwMXVxVFcyeFFrYlRLTHJtWUN5YVU?oc=5",
-      "date": "Wed, 30 Dec 2026 05:40:38 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096066": {
       "title": "구미 수출 첫 400억 달러 돌파…올해 투자 유치도 5조 원 넘어",
       "summary": "구미 세관 기준 11월까지 수출액도 435억6200만 달러를 기록해 연간 수출 400억 달러 시대를 열었다. 특히 올해는 AI와 로봇을 중심으로 산업구조 전환이 본격화한 해로 평가된다. 삼성SDS AI 데이터센터 건립 추진과 삼성의...",
@@ -4794,6 +4639,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.newspim.com/news/view/20261229000886": {
+      "title": "[K-원전의 힘] ① 기술 수입국서 수출국으로…한수원, 체코 원전·SMR로 ...",
+      "summary": "이 과정에서 쌓은 기술력과 경험은 2009년 아랍에미리트(UAE) 바라카 원전 수주 에 이어 2025년 체코 두코바니... 그중 눈길을 끄는 곳은 360도 파노라마 영상과 대규모 도시 모형이 어우러진 '에너지 파노라마'다....",
+      "url": "https://www.newspim.com/news/view/20261229000886",
+      "date": "Fri, 01 Jan 2027 14:30:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국수력원자력",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4811,56 +4669,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://www.theguru.co.kr/news/article.html?no=111277",
-      "title": "포스코 , 튀르키예 합작사 배임 수사 '악재'…이전가격 부풀리기 꼬리 잡...",
-      "date": "Fri, 18 Dec 2026 14:42:00 +0900"
-    },
-    {
-      "url": "https://www.yna.co.kr/view/AKR20261218098251030?input=1195m",
-      "title": "대동 , 법원에 회생절차 개시 신청…\"일부 기업과 M&A 논의 중\"(종합)",
-      "date": "Fri, 18 Dec 2026 14:55:00 +0900"
-    },
-    {
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681820",
-      "title": "대동 , 563억 유증 철회하고 회생 신청…M&A 새 국면",
-      "date": "Fri, 18 Dec 2026 14:46:00 +0900"
-    },
-    {
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181326246560950",
-      "title": "영주시, 경북 투자 유치대상 2년 연속 전 부문 석권",
-      "date": "Fri, 18 Dec 2026 14:42:00 +0900"
-    },
-    {
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246503",
-      "title": "이수페타시스 , 100원 오른 7만8400원…3분기 매출 3892억 원",
-      "date": "Fri, 18 Dec 2026 14:30:00 +0900"
-    },
-    {
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646209",
-      "title": "대동 , 회생절차 개시 및 ARS 신청···유상증자 철회하고 M&A 검토",
-      "date": "Fri, 18 Dec 2026 14:30:00 +0900"
-    },
-    {
-      "url": "https://www.newsis.com/view/NISX20261218_0003915103",
-      "title": "'회생 신청' 대동 \"기업가치 훼손 최소화…국내외 다수 기업 M&A 관심\"",
-      "date": "Fri, 18 Dec 2026 14:26:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHpWMjFzNC1LbFEtYjRucHVDekxWaXhpVWFGVDR0QUxPdklQWktKUnlMVFVDUEhtaXBzTUFyWE4xakpSWncwa2g5amotUGJOZnBsSUJ6NVpYVEJGX3Y2Z3NYeDlfcUlIZkduZVNjZ3BrUXBqbVlNLWMySGZHV2oydW9qcnJiTlpr?oc=5",
-      "title": "Daedong Files for Rehabilitation as Debt Burdens Mount - 조선일보",
-      "date": "Fri, 18 Dec 2026 05:23:30 GMT"
-    },
-    {
-      "url": "https://www.newspim.com/news/view/20261218000835",
-      "title": "대동 , 서울회생법원에 회생절차·ARS 신청…\"M&A 등 다각도 검토\"",
-      "date": "Fri, 18 Dec 2026 14:19:00 +0900"
-    },
-    {
-      "url": "https://economist.co.kr/article/view/ecn202612180019",
-      "title": "농기계 1위 대동 , 회생절차 신청…국내외 기업과 M&A 논의",
-      "date": "Fri, 18 Dec 2026 14:19:00 +0900"
-    },
     {
       "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89788",
       "title": "쿠팡풀필먼트서비스, 지역 일자리 창출 앞장...칠곡군과 MOU 체결",
@@ -8925,6 +8733,11 @@
       "url": "https://www.bzeronews.com/news/articleView.html?idxno=827587",
       "title": "[ 인사 ] 국세청 , 대전 국세청 조사 1국장 김준우 외",
       "date": "Fri, 01 Jan 2027 13:44:00 +0900"
+    },
+    {
+      "url": "https://www.newspim.com/news/view/20261229000886",
+      "title": "[K-원전의 힘] ① 기술 수입국서 수출국으로…한수원, 체코 원전·SMR로 ...",
+      "date": "Fri, 01 Jan 2027 14:30:00 +0900"
     }
   ],
   "brief_articles": [
