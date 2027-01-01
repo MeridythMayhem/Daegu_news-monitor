@@ -828,7 +828,8 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtcTl0LVRsS05QWDg0a044ZnNrYXJFSW42cmpnX3BsLXdxRGpLaTY5Z2pwc3ZmcWZGX1Fjc2tVd1I0R1dLeVFESmgyOHBjdU9nWW9HSVYwWGNvUUdSVVN4N01xUWhobnc?oc=5": "2026-12-31T22:08:56.666521+09:00",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNVJKZFU1SVlYT2ZudmRWWDdNNVlHU29DMkEwc2VEOGtFS2tiVUtvWmdaeE9Wa1A5ZDg2NlhROFlCZmhBTDlJUWZfTUw4Tl9YMWZ4RWZQZ3BuRTRIT2c?oc=5": "2026-12-31T22:08:56.666521+09:00",
     "http://www.e2news.com/news/articleView.html?idxno=337595": "2027-01-01T09:06:08.400878+09:00",
-    "https://www.onews.tv/news/articleView.html?idxno=295061": "2027-01-01T09:06:08.400878+09:00"
+    "https://www.onews.tv/news/articleView.html?idxno=295061": "2027-01-01T09:06:08.400878+09:00",
+    "https://www.bzeronews.com/news/articleView.html?idxno=827587": "2027-01-01T14:06:08.924781+09:00"
   },
   "titles": {
     "7885d76e0a8440022294be95425709a3c60bcb2a24a7e46a25c6f1b1eac70c2a": "2026-12-18T14:09:02.159687+09:00",
@@ -1659,7 +1660,8 @@
     "24beeccd81d3608745a9af2c63fb28b8ebc60c3f5bc92a4044cd82fc3074c16a": "2026-12-31T22:08:56.666521+09:00",
     "737aa4e089a8e21e7601922f121e33443c28062371ce6c2a0e6563a514991bfb": "2026-12-31T22:08:56.666521+09:00",
     "a5b479332933438b349b06eba00f65d2ac796c05c33b5ab61ac814e7c48fcb6e": "2027-01-01T09:06:08.400878+09:00",
-    "246ea706594bd080bb57a8947b2e556ae21851089ae3f50ab1c1f079fdffaf6a": "2027-01-01T09:06:08.400878+09:00"
+    "246ea706594bd080bb57a8947b2e556ae21851089ae3f50ab1c1f079fdffaf6a": "2027-01-01T09:06:08.400878+09:00",
+    "46e8d9e75157f3d4729fab6916c2f90e763608b9db3ce8d8ff775650c989983b": "2027-01-01T14:06:08.924781+09:00"
   },
   "pending": {},
   "ai": {
@@ -1672,110 +1674,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.newsis.com/view/NISX20261230_0003929451": {
-      "title": "산불피해 허위서류로 부정대출, 2명 불구속 송치",
-      "summary": "경북 경찰청은 산불 피해를 입은 것처럼 허위 서류를 꾸며 부정대출을 받은 혐의 (사기)로 안동간고등어 제조업체 대표 A씨 등 2명을 공소청에 불구속 송치했다고 30일 밝혔다. 이들은 지난해 4월 의성에서 안동으로 번진...",
-      "url": "https://www.newsis.com/view/NISX20261230_0003929451",
-      "date": "Wed, 30 Dec 2026 13:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "요약에만 관련 단서 — 직접 관련성 확인 필요",
-      "category": "세무 조사·혐의 관련",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kbmaeil.com/article/20261230500275": {
-      "title": "구미 , 투자 유치 5조원 첫 돌파…기업 357곳 몰렸다",
-      "summary": "대규모 첨단산업 프로젝트를 중심으로 투자 유치의 규모와 질이 함께 높아졌다는 게 구미 시의 설명이다. 산업별 투자협약 실적에서도 변화가 두드러진다. 2022년부터 올해까지 체결한 투자협약 을 업종별로 보면 AI...",
-      "url": "https://www.kbmaeil.com/article/20261230500275",
-      "date": "Wed, 30 Dec 2026 13:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.popcornnews.net/news/articleView.html?idxno=145830": {
-      "title": "포스코 홀딩스, 사업 정리 줄이고 자산 매각 확대…미래 투자재원 확보 ...",
-      "summary": "포스코 홀딩스가 수익성이 낮은 사업을 정리하고 보유 주식과 부동산 등 비핵심자산 매각을 확대해 미래... 30일 포스코 홀딩스의 기업가치 제고 계획과 경영실적 자료를 종합하면 포스코 그룹은 2024년부터 올해...",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=145830",
-      "date": "Wed, 30 Dec 2026 13:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrZzNLdFR0bFBwSE1uNEQtX0pRZ2MyQ0l4UkhjUWs0NEV5N2dvdFdLNWg1WmQySmdlQ1g3YVdUWUFOVWg2cEllQU0zbw?oc=5": {
-      "title": "“Bringing the Factory Floor and Business Management Together”; POSCO DX Partners With Douzone Bizon - 매일경제",
-      "summary": "“Bringing the Factory Floor and Business Management Together”; POSCO DX Partners With Douzone Bizon 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrZzNLdFR0bFBwSE1uNEQtX0pRZ2MyQ0l4UkhjUWs0NEV5N2dvdFdLNWg1WmQySmdlQ1g3YVdUWUFOVWg2cEllQU0zbw?oc=5",
-      "date": "Wed, 30 Dec 2026 04:49:24 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NcXhha1d5a0ptUUdWNzQ0dmJ1UnVEQ19QTjVaaURmOTBSMmZFeEZ2MFozNzFzRVo4OURPeTBWNEN5OXU1S0RHWXNYZ09tMkJSY3JCN1JSZHllVTJFSHNmZ0VkSkp6RkIzV1lEcjJR?oc=5": {
-      "title": "구미시, 2026년 투자유치 5조 1,064억 원 달성…역대 최대 실적 - 칠성고라이프",
-      "summary": "구미시, 2026년 투자유치 5조 1,064억 원 달성…역대 최대 실적 칠성고라이프",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NcXhha1d5a0ptUUdWNzQ0dmJ1UnVEQ19QTjVaaURmOTBSMmZFeEZ2MFozNzFzRVo4OURPeTBWNEN5OXU1S0RHWXNYZ09tMkJSY3JCN1JSZHllVTJFSHNmZ0VkSkp6RkIzV1lEcjJR?oc=5",
-      "date": "Wed, 30 Dec 2026 05:00:14 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rVTZHb3NDcHRzU2tUcDBjTG1ydEFHYWVLcHFicHowVVdXcXlFQzl0enBNTmhXN3BSN2FFakQ0Q2doaVVtZzdYRTZPazJaMjIxTmRNUnQ5Y1BzYm1xRGVFVVFuVlZjMk80SGc?oc=5": {
-      "title": "구미시, 연간 투자유치 사상 첫 5조 원 돌파…AI·반도체 중심 산업구조 대전환 - 미디어디펜스",
-      "summary": "구미시, 연간 투자유치 사상 첫 5조 원 돌파…AI·반도체 중심 산업구조 대전환 미디어디펜스",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rVTZHb3NDcHRzU2tUcDBjTG1ydEFHYWVLcHFicHowVVdXcXlFQzl0enBNTmhXN3BSN2FFakQ0Q2doaVVtZzdYRTZPazJaMjIxTmRNUnQ5Y1BzYm1xRGVFVVFuVlZjMk80SGc?oc=5",
-      "date": "Wed, 30 Dec 2026 04:14:20 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aelpFd291RXloTnNUY0VWZVN5N1RQNDRuODlQcWpoOE1hSlp0YjM5bUZuNFJtMzhmZlBlVkFZOTU3RUJUd1dzc3FZX1RJaFNlNEJ1ajBtUzFsWm1qUnluT0VnR3MydmMyVDVQcE9B?oc=5": {
-      "title": "구미시, 2026년 시정 주요 성과 발표…투자유치 5조 원·수출 400억 달러 돌파 - 칠성고라이프",
-      "summary": "구미시, 2026년 시정 주요 성과 발표…투자유치 5조 원·수출 400억 달러 돌파 칠성고라이프",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aelpFd291RXloTnNUY0VWZVN5N1RQNDRuODlQcWpoOE1hSlp0YjM5bUZuNFJtMzhmZlBlVkFZOTU3RUJUd1dzc3FZX1RJaFNlNEJ1ajBtUzFsWm1qUnluT0VnR3MydmMyVDVQcE9B?oc=5",
-      "date": "Wed, 30 Dec 2026 04:53:11 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE52aWt1YTA2X1NoS3loWUQzcXRIVXhEbGpPbTZZTW9rYWlMYXBidGtmN0lUNHc3c0w5S0Q3U3ptc21KNkZLNVY3NGowQUNGZHlQMDVkbXcxWlhyczBvNEVDQmt3UW5hWm41SWl1S2Jzazh6bk0?oc=5": {
-      "title": "구미 투자유치 첫 5조원…10개 기업 협약액이 약 94% - 오늘경제",
-      "summary": "구미 투자유치 첫 5조원…10개 기업 협약액이 약 94% 오늘경제",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52aWt1YTA2X1NoS3loWUQzcXRIVXhEbGpPbTZZTW9rYWlMYXBidGtmN0lUNHc3c0w5S0Q3U3ptc21KNkZLNVY3NGowQUNGZHlQMDVkbXcxWlhyczBvNEVDQmt3UW5hWm41SWl1S2Jzazh6bk0?oc=5",
-      "date": "Wed, 30 Dec 2026 04:59:00 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.dailian.co.kr/news/view/1733838/?sc=Naver": {
       "title": "구미 5조 투자 유치에 고용 3723명…AI 데이터센터가 견인",
       "summary": "경북 구미 시의 올해 투자 유치액이 5조1064억원으로 집계돼 처음으로 연간 5조원을 넘어섰다. 이 가운데 투자협약 을 맺은 10개 기업의 계획도 포함돼 있어 이행 정도에 따라 일자리 규모도 달라질 전망이다. 시가...",
@@ -4883,6 +4781,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.bzeronews.com/news/articleView.html?idxno=827587": {
+      "title": "[ 인사 ] 국세청 , 대전 국세청 조사 1국장 김준우 외",
+      "summary": "◇ 부이사관 전보(6명) △성동세무서장 신재봉 △인천지방 국세청 조사1국장 김준우 △대전지방 국세청 조사1국장 김범구 △부산지방 국세청 납세자보호담당관 정동주 △ 국세청 오미순 △ 국세청 이상걸 ◇ 과장급 전보...",
+      "url": "https://www.bzeronews.com/news/articleView.html?idxno=827587",
+      "date": "Fri, 01 Jan 2027 13:44:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -4900,41 +4811,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://www.etoday.co.kr/news/view/2662730",
-      "title": "창립 80년 앞둔 대동 , 결국 기업회생 신청…M&A 병행",
-      "date": "Fri, 18 Dec 2026 13:58:00 +0900"
-    },
-    {
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038",
-      "title": "창립 80주년 앞둔 대동 , 유동성 위기에 회생절차 신청…M&A도 검토",
-      "date": "Fri, 18 Dec 2026 13:56:00 +0900"
-    },
-    {
-      "url": "https://www.mt.co.kr/society/2026/12/18/2026121812005778971",
-      "title": "법무법인 화우, 158억원 계약금 제이오 인수 무산 소송 1심 승소",
-      "date": "Fri, 18 Dec 2026 13:50:00 +0900"
-    },
-    {
-      "url": "https://news.mtn.co.kr/article/2026121813474478210",
-      "title": "'국내 최대' 농기계 기업 대동 , 유동성 위기에 회생절차 신청",
-      "date": "Fri, 18 Dec 2026 13:48:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uOE4tZ1RXb2l3M01Pd1lFeVRoUDRvcjdiMUJENXlsd3pTMzVXYVZRZy1ISDNFWTg1SHFDWGlYUVU5Y0x4U1VzcXhsM1F1NEotM2djQ0I1VEFEOWxieVYzYkxUbDdPV3pDY3c?oc=5",
-      "title": "미국 식자재 유통사 경북 방문, 수출 판로 넓힌다!... - 대한투데이",
-      "date": "Fri, 18 Dec 2026 04:40:02 GMT"
-    },
-    {
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR202612181321264YF",
-      "title": "법정서 증언한 직원에 보복협박 혐의 …업체 대표 집행유예",
-      "date": "Fri, 18 Dec 2026 13:22:00 +0900"
-    },
-    {
-      "url": "https://www.ekn.kr/web/view.php?key=20261218029485279",
-      "title": "[인터뷰] 강창호 한수원 노조위원장 “원전 전력으로 글로벌 빅테크 데...",
-      "date": "Fri, 18 Dec 2026 13:08:00 +0900"
-    },
     {
       "url": "https://www.theguru.co.kr/news/article.html?no=111277",
       "title": "포스코 , 튀르키예 합작사 배임 수사 '악재'…이전가격 부풀리기 꼬리 잡...",
@@ -9044,6 +8920,11 @@
       "url": "https://www.onews.tv/news/articleView.html?idxno=295061",
       "title": "대구경찰청 박용문 반부패수사대장 '경찰의 별' 경무관 승진",
       "date": "Fri, 01 Jan 2027 08:36:00 +0900"
+    },
+    {
+      "url": "https://www.bzeronews.com/news/articleView.html?idxno=827587",
+      "title": "[ 인사 ] 국세청 , 대전 국세청 조사 1국장 김준우 외",
+      "date": "Fri, 01 Jan 2027 13:44:00 +0900"
     }
   ],
   "brief_articles": [
