@@ -1,16 +1,5 @@
 {
   "sent": {
-    "https://www.huffingtonpost.kr/article/263047": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.bloter.net/news/articleView.html?idxno=681772": "2026-12-18T12:09:51.257343+09:00",
-    "https://m.skyedaily.com/news_view.html?ID=316438": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.economytalk.kr/news/articleView.html?idxno=425977": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.mt.co.kr/policy/2026/12/18/2026121810303611253": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.ekn.kr/web/view.php?key=20261218025215213": "2026-12-18T12:09:51.257343+09:00",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1436907": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.newstopkorea.com/ko-kr/articles/49816": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.taxtimes.co.kr/news/article.html?no=278326": "2026-12-18T12:09:51.257343+09:00",
-    "https://www.esgeconomy.com/news/articleView.html?idxno=17828": "2026-12-18T12:39:46.577448+09:00",
-    "https://www.kbmaeil.com/article/20261218500136": "2026-12-18T12:39:46.577448+09:00",
     "https://www.etoday.co.kr/news/view/2662730": "2026-12-18T14:09:02.159687+09:00",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=896038": "2026-12-18T14:09:02.159687+09:00",
     "https://www.mt.co.kr/society/2026/12/18/2026121812005778971": "2026-12-18T14:09:02.159687+09:00",
@@ -842,17 +831,6 @@
     "https://www.onews.tv/news/articleView.html?idxno=295061": "2027-01-01T09:06:08.400878+09:00"
   },
   "titles": {
-    "38c947b5407203bea6d64f856328a43fba09055ee6802d54629fd95fd966c54c": "2026-12-18T12:09:51.257343+09:00",
-    "7aa17f16720f82efbd8e18c519195fae51191fde9f1d7ae0ce1eb86b3cb1c509": "2026-12-18T12:09:51.257343+09:00",
-    "a13419a78b322bddfeaf3c9a6a9136716136088c61603fe3e34c88859bb660de": "2026-12-18T12:09:51.257343+09:00",
-    "2b1f7150638047740e19bd59583053cb7c794d991a92c1509e74684b5d32e2af": "2026-12-18T12:09:51.257343+09:00",
-    "5b8c5f805fd51d03db0a0b287f96fac7e81419c0e607d8cc302e56809408f56b": "2026-12-18T12:09:51.257343+09:00",
-    "d2cb8259141f3b790c11a5e1225cbc9dd5c250b4d307b774d3bc39e40f4b8fdd": "2026-12-18T12:09:51.257343+09:00",
-    "ca1be6906514094966fe9f75616f0a5c92203a319d5bc1c280d4e5bd89a00733": "2026-12-18T12:09:51.257343+09:00",
-    "5b5a44f685f1527d29dd06dcdb73af7159de5a928b34347bdad2bbd1a1fb17a4": "2026-12-18T12:09:51.257343+09:00",
-    "9eb8cf976336b2cbc163cd402c4695772c349901323169090ca902a7589ba8a6": "2026-12-18T12:09:51.257343+09:00",
-    "e25dc92ebf091af8ce0698ab957fa35ae35159588d570811a3795999b88adb82": "2026-12-18T12:39:46.577448+09:00",
-    "ee9a70455ecb32041405b6a6e4814bfbe7e409e0068a38525e572bbf747507a4": "2026-12-18T12:39:46.577448+09:00",
     "7885d76e0a8440022294be95425709a3c60bcb2a24a7e46a25c6f1b1eac70c2a": "2026-12-18T14:09:02.159687+09:00",
     "f97da6dddc31e8a7a491ee4fcabb8a2459ce1a10c15a41b29668943d8f380fca": "2026-12-18T14:09:02.159687+09:00",
     "582f5ae3b34f0cc398e4ac8a8ec022ad43d65f1263835d0c91cb9f67bfb9b7ad": "2026-12-18T14:09:02.159687+09:00",
@@ -4922,11 +4900,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261218500136",
-      "title": "불리한 법정 증언에 근로자 보복협박…제조업체 대표 집유",
-      "date": "Fri, 18 Dec 2026 12:12:00 +0900"
-    },
     {
       "url": "https://www.etoday.co.kr/news/view/2662730",
       "title": "창립 80년 앞둔 대동 , 결국 기업회생 신청…M&A 병행",
