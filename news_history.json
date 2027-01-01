@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.hidomin.com/news/articleView.html?idxno=734467": "2026-12-18T21:09:18.053424+09:00",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568837": "2026-12-18T21:09:18.053424+09:00",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WM1d1WnppdTJKSkVjV2xBWDZCUUJpbmN3clNmVWJEalNGRHg4dUYtbVVuamVKM1FsYk5PVXNlNnBjOWVjS3ItWVF5ZF9uamNyMlk0TERHcjhWWE8yT0JXaWtzb0F3a3M?oc=5": "2026-12-18T21:09:18.053424+09:00",
-    "https://www.donga.com/news/Economy/article/all/20261218/135227752/1": "2026-12-18T21:09:18.053424+09:00",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5": "2026-12-18T22:09:05.940515+09:00",
     "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": "2026-12-18T22:09:05.940515+09:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5": "2026-12-18T23:08:29.152099+09:00",
@@ -787,10 +783,6 @@
     "https://www.cstimes.com/news/articleView.html?idxno=734070": "2027-01-01T19:09:15.726254+09:00"
   },
   "titles": {
-    "135e5e62ac2ad1dc39f46b76a7b4645a85892272bc462d76420c36bc68dab9a3": "2026-12-18T21:09:18.053424+09:00",
-    "30d8bce11d9ddc10ca5c0fae15edb1d69c53f91ff24fe529f8179be5a61b3876": "2026-12-18T21:09:18.053424+09:00",
-    "3c1eac460747d9e98f8b4f1204cd4139c1a5cfc7ae499d6586c3023b479988ab": "2026-12-18T21:09:18.053424+09:00",
-    "a9c1627d3a66c6eb7374ad6f0260b543f03581757c5da242c74f4115519b09f6": "2026-12-18T21:09:18.053424+09:00",
     "1847d8c39b9e37404c12b628fb6408f376405e7631d37e58e3614139ceced375": "2026-12-18T22:09:05.940515+09:00",
     "549f4501ed9c2c940b7fc06f686d41164d4358d39ddeefbd9ebe41bd20d84a06": "2026-12-18T22:09:05.940515+09:00",
     "b4d036209a4352c6d362de0aead23170faf32af81d5bf000c9ad8dfd3ec75099": "2026-12-18T23:08:29.152099+09:00",
@@ -1584,110 +1576,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=569992": {
-      "title": "구미 시, 연간 투자 유치 5조원 돌파",
-      "summary": "구미 시가 역대 최대 투자 유치 실적을 기록하며 미래 첨단산업 중심 도시로의 전환에 속도를 내고 있다.... 산업별로는 2022년부터 2026년까지 체결된 투자협약 기준 AI 분야가 6조4천269억 원으로 가장 많았고 반도체...",
-      "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569992",
-      "date": "Wed, 30 Dec 2026 21:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510413": {
-      "title": "포스코 그룹 차기 회장 후보 33명 확정···본격 심사 돌입",
-      "summary": "포스코홀딩스 회장후보추천위원회는 지난 17일부터 28일까지 주요주주 추천과 서치펌 공모를 통한 외부 후보 모집을 진행한 결과 내부 후보를 포함해 총 33명의 후보군 구성을 완료했다고 30일 밝혔다. 회추위는 내·외부...",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510413",
-      "date": "Wed, 30 Dec 2026 21:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코그룹",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.m-i.kr/news/articleView.html?idxno=2037095": {
-      "title": "포스코 차기 회장 인선, 외부 전문가 평가 거쳐 1월 말 윤곽",
-      "summary": "매일일보 = 이강민 기자 | 포스코 홀딩스 차기 회장 선임 절차가 후보 모집을 끝내고 단계별 평가로 넘어갔다. 내부 심사에 이어 외부 전문가의 평가를 반영해 내년 1월 말 심층면접 대상자를 가려낼 예정이다. 포스코 ...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037095",
-      "date": "Wed, 30 Dec 2026 21:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.newsinside.kr/news/articleView.html?idxno=5083038": {
-      "title": "포스코 차기 회장 후보 33명…장인화, 우선심사 혜택 없이 연임 도전",
-      "summary": "포스코홀딩스 회장후보추천위원회(회추위)는 내·외부 후보군 33명의 구성을 완료하고 자체 심사에 착수했다고 30일 밝혔다. 회추위는 지난 17~28일 포스코홀딩스 지분 0.5% 이상을 보유한 주주의 추천과 국내외 인재 채용...",
-      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5083038",
-      "date": "Wed, 30 Dec 2026 21:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://zdnet.co.kr/view/?no=20261230211727": {
-      "title": "포스코 차기 회장 후보 33명 확정…내달 5~6명으로 압축",
-      "summary": "포스코홀딩스 회장후보추천위원회(회추위)는 내·외부 회장 후보군 구성을 마치고 본격적인 심사에 착수했다고 30일 밝혔다. 회추위는 지난 17일부터 28일까지 주요 주주 추천과 인재 발굴 전문업체(서치펌) 공모를 통해...",
-      "url": "https://zdnet.co.kr/view/?no=20261230211727",
-      "date": "Wed, 30 Dec 2026 21:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.polinews.co.kr/news/articleView.html?idxno=752016": {
-      "title": "포스코 홀딩스 차기 회장 후보 33명 본격 경쟁 돌입… 심사 거쳐 내년 1월...",
-      "summary": "포스코 홀딩스 회장후보추천위원회(회추위)가 차기 회장 후보군 33명 구성을 완료하고 본격적인 후보 심사에 착수했다. 회추위는 지난 17일부터 28일까지 진행한 주요 주주 추천과 서치펌 공모를 통한 외부 후보...",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752016",
-      "date": "Wed, 30 Dec 2026 21:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.thefairnews.co.kr/news/articleView.html?idxno=99430": {
-      "title": "포스코 홀딩스 차기 회장 레이스 본궤도…내·외부 후보군 33명 심사 착수",
-      "summary": "차기 수장 선임 절차를 밟고 있는 포스코 홀딩스가 내·외부 후보군 구성을 마무리하고 본격적인 옥석 가리기에 돌입했다. 포스코 홀딩스 회장후보추천위원회(회추위)는 지난 17일부터 28일까지 진행한 주요주주 추천과...",
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99430",
-      "date": "Wed, 30 Dec 2026 21:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSbDlJSVpRM2laQU5ocEt4SFRfRHp0N3Jqa2JwcktmTFlxeXIzbl85SFlIUXVidmVUODE3dWJTeUpVUEFXTUJJOHZubWRKcUN1Vm04cnltSkVjSklxQmNPY1hZaGk0UUh5TlJJZEtB?oc=5": {
-      "title": "포스코홀딩스 차기 회장 후보 33명 본격 경쟁 돌입… 심사 거쳐 내년 1월 최종 후보군 압축 - 폴리뉴스 Polinews",
-      "summary": "포스코홀딩스 차기 회장 후보 33명 본격 경쟁 돌입… 심사 거쳐 내년 1월 최종 후보군 압축 폴리뉴스 Polinews",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSbDlJSVpRM2laQU5ocEt4SFRfRHp0N3Jqa2JwcktmTFlxeXIzbl85SFlIUXVidmVUODE3dWJTeUpVUEFXTUJJOHZubWRKcUN1Vm04cnltSkVjSklxQmNPY1hZaGk0UUh5TlJJZEtB?oc=5",
-      "date": "Wed, 30 Dec 2026 12:12:06 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://zdnet.co.kr/view/?no=20261230215858": {
       "title": "엘앤에프 , 인니 전구체 조달…현지 기업 지분 40% 인수",
       "summary": "엘앤에프 가 인도네시아 소재 니켈코발트망간(NCM) 전구체 기업 화능신소재 지분 40%를 5980만 달러(약 800억원) 규모로 취득하기로 결정했다고 30일 밝혔다. 엘앤에프 는 LS와 국내 전구체 합작법인 LS- 엘앤에프 배터리솔루션...",
@@ -2888,16 +2776,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5",
-      "title": "의성군, 2026년 경상북도 투자유치대상 4년 연속 수상 - 웹이코노미",
-      "date": "Fri, 18 Dec 2026 12:31:38 GMT"
-    },
-    {
-      "url": "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744",
-      "title": "대동 회생 신청...지역 경제 '먹구름'",
-      "date": "Fri, 18 Dec 2026 21:14:00 +0900"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5",
       "title": "카펙발레오, 영천에 1600억 투자…경북 투자유치대상 우수상 - 경북TV",
