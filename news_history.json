@@ -854,7 +854,9 @@
     "https://www.tfmedia.co.kr/news/article.html?no=210256": "2026-12-31T20:03:30.282126+09:00",
     "https://www.gukjenews.com/news/articleView.html?idxno=3798196": "2026-12-31T21:02:11.157079+09:00",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtcTl0LVRsS05QWDg0a044ZnNrYXJFSW42cmpnX3BsLXdxRGpLaTY5Z2pwc3ZmcWZGX1Fjc2tVd1I0R1dLeVFESmgyOHBjdU9nWW9HSVYwWGNvUUdSVVN4N01xUWhobnc?oc=5": "2026-12-31T22:08:56.666521+09:00",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNVJKZFU1SVlYT2ZudmRWWDdNNVlHU29DMkEwc2VEOGtFS2tiVUtvWmdaeE9Wa1A5ZDg2NlhROFlCZmhBTDlJUWZfTUw4Tl9YMWZ4RWZQZ3BuRTRIT2c?oc=5": "2026-12-31T22:08:56.666521+09:00"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNVJKZFU1SVlYT2ZudmRWWDdNNVlHU29DMkEwc2VEOGtFS2tiVUtvWmdaeE9Wa1A5ZDg2NlhROFlCZmhBTDlJUWZfTUw4Tl9YMWZ4RWZQZ3BuRTRIT2c?oc=5": "2026-12-31T22:08:56.666521+09:00",
+    "http://www.e2news.com/news/articleView.html?idxno=337595": "2027-01-01T09:06:08.400878+09:00",
+    "https://www.onews.tv/news/articleView.html?idxno=295061": "2027-01-01T09:06:08.400878+09:00"
   },
   "titles": {
     "30c660268829716d20f97f436290fbb7307dd840a03ed97fa0131dbc59699a20": "2026-12-18T09:08:32.807228+09:00",
@@ -1711,7 +1713,9 @@
     "a1cdbcf3dc6945e557650794e2cda3dc0af82da3f48e825925e94ba5dc8b6399": "2026-12-31T20:03:30.282126+09:00",
     "1b2e9a3424706030b501f033fbd4beeca90270a8c17b57b6b76a0a4bc191d161": "2026-12-31T21:02:11.157079+09:00",
     "24beeccd81d3608745a9af2c63fb28b8ebc60c3f5bc92a4044cd82fc3074c16a": "2026-12-31T22:08:56.666521+09:00",
-    "737aa4e089a8e21e7601922f121e33443c28062371ce6c2a0e6563a514991bfb": "2026-12-31T22:08:56.666521+09:00"
+    "737aa4e089a8e21e7601922f121e33443c28062371ce6c2a0e6563a514991bfb": "2026-12-31T22:08:56.666521+09:00",
+    "a5b479332933438b349b06eba00f65d2ac796c05c33b5ab61ac814e7c48fcb6e": "2027-01-01T09:06:08.400878+09:00",
+    "246ea706594bd080bb57a8947b2e556ae21851089ae3f50ab1c1f079fdffaf6a": "2027-01-01T09:06:08.400878+09:00"
   },
   "pending": {},
   "ai": {
@@ -1719,23 +1723,11 @@
     "2026-12-28": 6,
     "2026-12-29": 6,
     "2026-12-30": 17,
-    "2026-12-31": 7
+    "2026-12-31": 7,
+    "2027-01-01": 1
   },
   "cursor": 0,
   "archive": {
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLW5KeUxVdkg0NEhjNXVpb2FsQkpYSlZsbGw4NGRJQXlKcjA1Mk9pMzVpOFp0ajNCamFMZ1BpZGhMOGM3QWdTUEswQ2Z5VHQwY2RHeUNTemMzOGh4WUFJ?oc=5": {
-      "title": "대구 11월 건설수주 3개월째 감소세…전년 동기 대비 33% 줄어 - 뉴스1",
-      "summary": "대구 11월 건설수주 3개월째 감소세…전년 동기 대비 33% 줄어 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CLW5KeUxVdkg0NEhjNXVpb2FsQkpYSlZsbGw4NGRJQXlKcjA1Mk9pMzVpOFp0ajNCamFMZ1BpZGhMOGM3QWdTUEswQ2Z5VHQwY2RHeUNTemMzOGh4WUFJ?oc=5",
-      "date": "Tue, 29 Dec 2026 23:47:35 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.news1.kr/local/daegu-gyeongbuk/6402695": {
       "title": "' 투자 유치 5조원시대' 구미 시, 올해 357개사·5조1064억 유치",
       "summary": "2022년부터 2026년까지 체결된 투자 유치 협약 을 업종별로 살펴보면 △AI 분야 6조 4269억 원 △반도체 6조 767억 원 △첨단소재 등 2조 7820억 원 △이차전지 1조 6325억 원 △방산 1조 1219억 원 순이다. 구미 시는 2023년...",
@@ -5116,6 +5108,45 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.onews.tv/news/articleView.html?idxno=295061": {
+      "title": "대구경찰청 박용문 반부패수사대장 '경찰의 별' 경무관 승진",
+      "summary": "박용문 대구경찰청 반부패·경제범죄수사대장이 지난달 31일 경찰청 연말 인사 에서 경무관 승진 했다. 울산 출신인 박 대장은 1993년 3월 경찰대 9기로 입직해 33년여간 부산·경남· 대구 수사 현장을 두루 지켰다....",
+      "url": "https://www.onews.tv/news/articleView.html?idxno=295061",
+      "date": "Fri, 01 Jan 2027 08:36:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "http://www.e2news.com/news/articleView.html?idxno=337595": {
+      "title": "[초대석] 취임 6개월 맞는 홍의락 한국가스공사 사장",
+      "summary": "LNG 가격을 안정시켜야 SMP가 안정되고, 그래야 전기요금과 물가, 산업 경쟁력을 지킬 수 있다.\" 지난해 7월 29일 한국가스공사 제19대 사장으로 취임한 홍의락 사장은 2027년 가장 비중을 두는 과제를 묻자 주저 없이 LNG의...",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337595",
+      "date": "Fri, 01 Jan 2027 09:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13dHpQWVdhaE42bHF5TGloV2NRUFNiRnd6SnA3NWJBRGpvS0w4QThQSnVSRVZYUEQxV2pLeUdPbnk0NXFEQmtWRWd0Ny1GSldfbzdTWlBTY3VsM1dsRFpvSGVJSDY?oc=5": {
+      "title": "대구경찰청 박용문 반부패수사대장 ‘경찰의 별’ 경무관 승진 - 열린뉴스통신",
+      "summary": "대구경찰청 박용문 반부패수사대장 ‘경찰의 별’ 경무관 승진 열린뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13dHpQWVdhaE42bHF5TGloV2NRUFNiRnd6SnA3NWJBRGpvS0w4QThQSnVSRVZYUEQxV2pLeUdPbnk0NXFEQmtWRWd0Ny1GSldfbzdTWlBTY3VsM1dsRFpvSGVJSDY?oc=5",
+      "date": "Thu, 31 Dec 2026 23:34:47 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -5133,26 +5164,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://www.fnnews.com/news/202612180732481326",
-      "title": "경북 형 투자 플랫폼 구축 박차 경북 도",
-      "date": "Fri, 18 Dec 2026 08:44:00 +0900"
-    },
-    {
-      "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver",
-      "title": "경북, 올해 투자 유치 12조 9,656억 원… 협약 넘어 착공·준공 ‘결실’",
-      "date": "Fri, 18 Dec 2026 08:25:00 +0900"
-    },
-    {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032348",
-      "title": "내년 1조 공급 추진하는 징검다리론… iM뱅크 실적 돋보여",
-      "date": "Fri, 18 Dec 2026 08:20:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5",
-      "title": "경상북도 ˝올해 투자유치 12조 9,656억 원 협약이 착공. 준공으로 이어졌다˝ - CBN뉴스",
-      "date": "Thu, 17 Dec 2026 23:03:24 GMT"
-    },
     {
       "url": "https://www.etnews.com/20261218000146",
       "title": "대구 TP '글로벌 비상 프로젝트', 베트남서 수출계약· MOU 14건 등 괄목 성...",
@@ -9407,6 +9418,16 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNVJKZFU1SVlYT2ZudmRWWDdNNVlHU29DMkEwc2VEOGtFS2tiVUtvWmdaeE9Wa1A5ZDg2NlhROFlCZmhBTDlJUWZfTUw4Tl9YMWZ4RWZQZ3BuRTRIT2c?oc=5",
       "title": "구미시, 2026년 투자유치액 5조 1,064억 원 기록 ··· 연간 5조 원 최초 돌파! - 구미일보",
       "date": "Thu, 31 Dec 2026 12:26:51 GMT"
+    },
+    {
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337595",
+      "title": "[초대석] 취임 6개월 맞는 홍의락 한국가스공사 사장",
+      "date": "Fri, 01 Jan 2027 09:00:00 +0900"
+    },
+    {
+      "url": "https://www.onews.tv/news/articleView.html?idxno=295061",
+      "title": "대구경찰청 박용문 반부패수사대장 '경찰의 별' 경무관 승진",
+      "date": "Fri, 01 Jan 2027 08:36:00 +0900"
     }
   ],
   "brief_articles": [
@@ -9436,7 +9457,8 @@
     "2026-12-28": 6,
     "2026-12-29": 5,
     "2026-12-30": 6,
-    "2026-12-31": 7
+    "2026-12-31": 7,
+    "2027-01-01": 1
   },
   "ai_cooldowns": {},
   "next_provider": "gemini"
