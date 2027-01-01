@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.fnnews.com/news/202612180732481326": "2026-12-18T09:08:32.807228+09:00",
-    "https://www.seoul.co.kr/news/society/2026/12/18/20261218500014?wlog_tag3=naver": "2026-12-18T09:08:32.807228+09:00",
-    "https://www.m-i.kr/news/articleView.html?idxno=2032348": "2026-12-18T09:08:32.807228+09:00",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41OXZzUVZoNnNaWVZLQ0ZoNnB0UnBjenRtbkNMMmxXeGFFTFVRalQxNTdmdUYtdEFXZDB0NHc0dHlENzRLS19DakRaS2luSUdHWnlJ?oc=5": "2026-12-18T09:08:32.807228+09:00",
     "https://www.etnews.com/20261218000146": "2026-12-18T10:09:13.643323+09:00",
     "https://www.intn.co.kr/news/articleView.html?idxno=3001086": "2026-12-18T10:09:13.643323+09:00",
     "https://www.news1.kr/local/daegu-gyeongbuk/6391160": "2026-12-18T10:09:13.643323+09:00",
@@ -859,10 +855,6 @@
     "https://www.onews.tv/news/articleView.html?idxno=295061": "2027-01-01T09:06:08.400878+09:00"
   },
   "titles": {
-    "30c660268829716d20f97f436290fbb7307dd840a03ed97fa0131dbc59699a20": "2026-12-18T09:08:32.807228+09:00",
-    "a55e05263f17c73c8df5c6ae8b0b87dc9433209cb5a7a6379e38060567d23985": "2026-12-18T09:08:32.807228+09:00",
-    "f271e5d4ea03af64f38f2727458fd29a11ff0e396b07754d0a9716012cbe8841": "2026-12-18T09:08:32.807228+09:00",
-    "20433b3a6ac76330250dce1593dcab616487efb1eac82f60b2038b10c7b9164c": "2026-12-18T09:08:32.807228+09:00",
     "81b007d60f2981d89b7082e7eb5d26616e19c6020a5ed648135027971d0334f3": "2026-12-18T10:09:13.643323+09:00",
     "ec733bc92d3e53d782c803b0b3e30a6c6c254e5837fcb9011ebb88e0121885d1": "2026-12-18T10:09:13.643323+09:00",
     "e91d4da7c95e3ded32c4ce916a9024316b156c93a240d089e7ccbbf78c441f66": "2026-12-18T10:09:13.643323+09:00",
@@ -1728,58 +1720,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6402695": {
-      "title": "' 투자 유치 5조원시대' 구미 시, 올해 357개사·5조1064억 유치",
-      "summary": "2022년부터 2026년까지 체결된 투자 유치 협약 을 업종별로 살펴보면 △AI 분야 6조 4269억 원 △반도체 6조 767억 원 △첨단소재 등 2조 7820억 원 △이차전지 1조 6325억 원 △방산 1조 1219억 원 순이다. 구미 시는 2023년...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6402695",
-      "date": "Wed, 30 Dec 2026 09:53:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.mt.co.kr/policy/2026/12/30/2026123009321495936": {
-      "title": "구미시, 수출 400억 달러·투자유치 17조…2026년 역대급 '점프'",
-      "summary": "우선 삼성의 19조원 규모 투자계획 발표와 로봇 국가첨단전략 산업 특화 단지 지정이 맞물리며 구미세관... 모두 대구 · 경북 31개 시·군·구 중 1위를 차지하는 압도적 재정 성장세를 증명했다. 김장호 시장은 \"첨단 산업 의...",
-      "url": "https://www.mt.co.kr/policy/2026/12/30/2026123009321495936",
-      "date": "Wed, 30 Dec 2026 09:43:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.newsfarm.co.kr/news/articleView.html?idxno=103437": {
-      "title": "봄 영농철 수리 공백 막아라…' 대동 위기'에 정부 TF 가동 TF가동",
-      "summary": "한국농업신문, NEWSFARM 대동 의 경영위기 여파가 지역 협력기업으로 번지는 가운데 농림축산식품부가 지난... 농식품부는 ' 대동 경영위기 관련 현장애로 대응 TF'를 구성하고 관계기관 점검회의를 개최했다. 회의에는...",
-      "url": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103437",
-      "date": "Wed, 30 Dec 2026 09:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5ub0xVWW0zVFV3U1E0ZWZjdVU0bnNwSk83VGQ3R1ZjREF0dzA2ZlE4TGdpdHZIY3V5bTExa0VwS3NNR2thRDhLdVV0SnA0a3VJamdoek1CQ21WdS1JaVo3ZElpYzRMRm5zV1VUVjlEalhLU3NkNFo0aGp1ZWlLSHBOVW1HZVRwZTloRERhaWp4TXFGT2R6c2FPVXdXaU9rQUx4bE9GMWxOUllDS0E?oc=5": {
-      "title": "POSCO DX stock extends EIC contract on December 29 - AD HOC NEWS",
-      "summary": "POSCO DX stock extends EIC contract on December 29 AD HOC NEWS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNem5ub0xVWW0zVFV3U1E0ZWZjdVU0bnNwSk83VGQ3R1ZjREF0dzA2ZlE4TGdpdHZIY3V5bTExa0VwS3NNR2thRDhLdVV0SnA0a3VJamdoek1CQ21WdS1JaVo3ZElpYzRMRm5zV1VUVjlEalhLU3NkNFo0aGp1ZWlLSHBOVW1HZVRwZTloRERhaWp4TXFGT2R6c2FPVXdXaU9rQUx4bE9GMWxOUllDS0E?oc=5",
-      "date": "Wed, 30 Dec 2026 00:16:44 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
     "https://biz.heraldcorp.com/article/10983769?ref=naver": {
       "title": "구미 1조원대 기판 투자·파운드리 협약… 도량동 ‘구미 파크원 데시앙...",
       "summary": "경북 구미시의 미분양 물량이 1년 사이 70% 이상 줄어든 가운데 반도체 분야 대규모 투자 계획이 이어지며... LG이노텍은 지난 15일 1조492억원 규모의 국내 반도체 기판 신공장 투자 계획을 발표했다. 구체적인 부지는...",
@@ -5164,36 +5104,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://www.etnews.com/20261218000146",
-      "title": "대구 TP '글로벌 비상 프로젝트', 베트남서 수출계약· MOU 14건 등 괄목 성...",
-      "date": "Fri, 18 Dec 2026 09:59:00 +0900"
-    },
-    {
-      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001086",
-      "title": "화우, 이수페타시스 제이오 인수 무산 158억원 계약금 소송 1심 승소 이...",
-      "date": "Fri, 18 Dec 2026 09:42:00 +0900"
-    },
-    {
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391160",
-      "title": "경북 도, 올해 투자 유치 12.9조…반도체·방산·수소 등으로 확대",
-      "date": "Fri, 18 Dec 2026 09:25:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pY29NMDBMYUdlRXI2RnBydW5jeEYxdXNHX1BHdFoxTGFXQ0o0ZEhYWjdscGpCMzJZenFIYlFxUTZzb20tWVlYZkFNUS1nbnlEQlJuWFRZMlFRODhsVVlTSk5qdUpwRkJnbzNwa29DcnBtUQ?oc=5",
-      "title": "경북에 몰린 투자 12조 9,656억 원…기업들이 실제 공장 짓기 시작했다 - http://www.reporternside.com/",
-      "date": "Fri, 18 Dec 2026 00:24:03 GMT"
-    },
-    {
-      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180806534810891",
-      "title": "경북 도, 올해 투자유치 12조9656억원…실제 투자 성과",
-      "date": "Fri, 18 Dec 2026 09:22:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzFXZkdtZ0RFTjlQZ0U3VWp3TzdCYnltSUUzMUJYVEVwaVd3d3FKSGowUHcwZDVFb2pUNUsxSWw1VE1nMGZuNVhMMTRrZzNmX3BPMEk4V2dwQnotNngycW43SjA3R29FMFgwMnZ4WEJOMGluUklpcndMNEZRQ2JrVdIBlAFBVV95cUxQMnk4NV9pdVB4QzA1U0pnbWlMQ2VFaUFjQ1E0ZnVJUXNmR0xJNUtELXg1MGdQLS1qenF5Y0Y5aGVST1RDcVIya0FfbXJyUDA2X05CYWotMk1iZ1hrVG1xSWNSenE0S2lfRTRjeWxiN1U1ZHh5ckVBRm9jb1lJZDlKUXNWMnkyUzhrSi1CYjE3S3pscHI3?oc=5",
-      "title": "ISU Petasys loses deposit lawsuit over failed JEIO acquisition - Chosunbiz",
-      "date": "Fri, 18 Dec 2026 00:44:00 GMT"
-    },
     {
       "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142926",
       "title": "상주 중부내륙고속도로서 청소작업자 1명 사망",
