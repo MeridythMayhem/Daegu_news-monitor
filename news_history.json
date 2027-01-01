@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE04c1lfRkFzSWNYTlQ1MHRoWWw1Uy1UZldxVDNzbHJUSkpkUGFzWEVtQWRaNXdPRHFpUVU0RFEtWFZkeVpCVkJDbUhwMWRMWUFnVWJZNHkyaGN3SWUtbFFVZmNqVnNnRTZ0UkFIYXJfT3VyQQ?oc=5": "2026-12-18T22:09:05.940515+09:00",
-    "https://www.tbc.co.kr/news/view?pno=20261218170125AE00389&id=214744": "2026-12-18T22:09:05.940515+09:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5": "2026-12-18T23:08:29.152099+09:00",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5": "2026-12-18T23:08:29.152099+09:00",
     "https://www.hidomin.com/news/articleView.html?idxno=734473": "2026-12-18T23:08:29.152099+09:00",
@@ -783,8 +781,6 @@
     "https://www.cstimes.com/news/articleView.html?idxno=734070": "2027-01-01T19:09:15.726254+09:00"
   },
   "titles": {
-    "1847d8c39b9e37404c12b628fb6408f376405e7631d37e58e3614139ceced375": "2026-12-18T22:09:05.940515+09:00",
-    "549f4501ed9c2c940b7fc06f686d41164d4358d39ddeefbd9ebe41bd20d84a06": "2026-12-18T22:09:05.940515+09:00",
     "b4d036209a4352c6d362de0aead23170faf32af81d5bf000c9ad8dfd3ec75099": "2026-12-18T23:08:29.152099+09:00",
     "e4969fd3059cd915c4ee8da83e1bbf2656937832caa9353a07afde7155eba081": "2026-12-18T23:08:29.152099+09:00",
     "7bdddb27e2cc6a786e9e73010a2089bc5e43067075bdf574fb21fd4cd743724f": "2026-12-18T23:08:29.152099+09:00",
@@ -1576,19 +1572,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://zdnet.co.kr/view/?no=20261230215858": {
-      "title": "엘앤에프 , 인니 전구체 조달…현지 기업 지분 40% 인수",
-      "summary": "엘앤에프 가 인도네시아 소재 니켈코발트망간(NCM) 전구체 기업 화능신소재 지분 40%를 5980만 달러(약 800억원) 규모로 취득하기로 결정했다고 30일 밝혔다. 엘앤에프 는 LS와 국내 전구체 합작법인 LS- 엘앤에프 배터리솔루션...",
-      "url": "https://zdnet.co.kr/view/?no=20261230215858",
-      "date": "Wed, 30 Dec 2026 22:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
     "https://www.kado.net/news/articleView.html?idxno=2094903": {
       "title": "iM뱅크 춘천에 둥지 \"지역 경제 활력·양질의 일자리 창출 기여\"",
       "summary": "국내 최초 지방은행에서 시중은행으로 전환한 iM뱅크(옛 대구 은행)가 원주에 이어 춘천에 지점을 열고... 강원도민 일보 사장, 최헌영 춘천MBC 사장, 전종률 G1방송 사장 등 지역 기관·단체장과 경제 계 인사들이 참석한...",
@@ -2776,21 +2759,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnLWRXaERzbTlQVk04WlFmS0ZUSGJDYm5XZ2pFNlFFV0pMM2hPcGtWTjJvN3dOR1AzV0VSRnpNVW5ral9RN25YNmNUWENnVFVlYmdNU25odkp3dHdEZlJ0X0VkTXU?oc=5",
-      "title": "카펙발레오, 영천에 1600억 투자…경북 투자유치대상 우수상 - 경북TV",
-      "date": "Fri, 18 Dec 2026 13:57:54 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZEtFVC1Bb1VfR3RlMW1SMHhDRXlZQWxJUjFYcjhYZlNFUFd4bkhiTWsyOTYwSWJyUDFkN29URWdfcmZ2bFJFYlk3Z1VQZGs5c1FnSUJvZ0p2bUZReTFkclphbGh2WXh0d1VndjRn?oc=5",
-      "title": "영주시, 경북 투자유치대상 2년 연속 전 부문 수상…시·기업·공무원 모두 선정 - 국제뉴스",
-      "date": "Fri, 18 Dec 2026 13:41:16 GMT"
-    },
-    {
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=734473",
-      "title": "군위군의회, 대구경북 신공항 조기 착공 촉구",
-      "date": "Fri, 18 Dec 2026 22:20:00 +0900"
-    },
     {
       "url": "https://www.newsis.com/view/NISX20261219_0003915835",
       "title": "경북 농식품수출, 전국 증가율 2배…식품산업 급성장",
