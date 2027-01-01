@@ -1,9 +1,5 @@
 {
   "sent": {
-    "https://www.ngonews.kr/news/articleView.html?idxno=246517": "2026-12-18T19:10:00.880183+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=03995046645679832&mediaCodeNo=257": "2026-12-18T19:10:00.880183+09:00",
-    "https://www.edaily.co.kr/News/Read?newsId=03972086645679832&mediaCodeNo=257": "2026-12-18T19:10:00.880183+09:00",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1437170": "2026-12-18T19:10:00.880183+09:00",
     "https://www.kbmaeil.com/article/20261218500241": "2026-12-18T20:04:04.815909+09:00",
     "https://www.wikitree.co.kr/articles/1184350": "2026-12-18T20:04:04.815909+09:00",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=318098": "2026-12-18T20:04:04.815909+09:00",
@@ -795,10 +791,6 @@
     "https://www.cstimes.com/news/articleView.html?idxno=734070": "2027-01-01T19:09:15.726254+09:00"
   },
   "titles": {
-    "bb5d813e406c91b14ff801507701924bdede79f8a590e4a8184c74842d014bda": "2026-12-18T19:10:00.880183+09:00",
-    "898231a1f74da4ee356420b4a8859d81b0b22d2e62fd66a90c3312177e38d997": "2026-12-18T19:10:00.880183+09:00",
-    "b7d99ae090bd9d091578549d82e8fc2fec981858722a7910ef78a9ec849aaeab": "2026-12-18T19:10:00.880183+09:00",
-    "d98c23358426cb5e40453eedd5ad1e8413dfaf50592d3ca9df15e03b6e95895c": "2026-12-18T19:10:00.880183+09:00",
     "f26851dedc7883ddf40689c4a08be3dca9a5bd249f119124a9473aab8aad73ec": "2026-12-18T20:04:04.815909+09:00",
     "ef67babe5e449538c31b1e7c8bf37d12f5d455156da785f5eab5aa39984a5c03": "2026-12-18T20:04:04.815909+09:00",
     "4346c2421de55b3cef36d4c38535fa8f16c437856700ae0213cbd403f32c3513": "2026-12-18T20:04:04.815909+09:00",
@@ -1600,136 +1592,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.idaegu.com/news/articleView.html?idxno=668098": {
-      "title": "[대구· 경북 CSAI] 금용기계, 매출 연평균 9.6% 성장",
-      "summary": "대구 일보 의 기업 ·산업분석 플랫폼 '대구· 경북 CSAI'가 금용기계㈜의 2023~2025년 재무제표를 분석한 결과, 지속적인 매출 성장과 수익성 개선에도 불구하고 투자 확대와 운전자본 증가에 따른 자금 부담이 커진...",
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=668098",
-      "date": "Wed, 30 Dec 2026 19:02:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 20
-    },
-    "https://www.idaegu.com/news/articleView.html?idxno=668097": {
-      "title": "[대구· 경북 CSAI] 대화산기, 매출 47% 성장에도 영업현금흐름 적자 전환",
-      "summary": "대구 일보 의 기업 ·산업분석 플랫폼 '대구· 경북 CSAI'가 대화산기㈜의 2023~2025년 재무제표를 분석한 결과, 외형 성장과 수익성 개선이 뚜렷한 가운데 운전자본 관리와 현금창출력 확보가 새로운 과제로 떠오른...",
-      "url": "https://www.idaegu.com/news/articleView.html?idxno=668097",
-      "date": "Wed, 30 Dec 2026 19:02:00 +0900",
-      "channels": [
-        "local_media"
-      ],
-      "basis": "제목의 관내 지명/기관 · 수치가 명시된 경제지표/실적",
-      "category": "지역언론 경제·정책",
-      "priority": 65,
-      "filter_version": 20
-    },
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=899964": {
-      "title": "군위군, 동부권역 산불대응센터 준공해 1월 운영 돌입",
-      "summary": "사진=군위군 제공 | 군위=한스경제 권오돈 기자 | 대구 시 군위군이 산불 발생 시 신속한 대응을 위해 동부권역 산불대응센터를 준공했다. 군위군은 이번 센터 건립 으로 산불 초동 진화 체계를 강화한다. 군위군은 산성면...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899964",
-      "date": "Wed, 30 Dec 2026 19:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.news1.kr/industry/general-industry/6403699": {
-      "title": "엘앤에프 , 인니 전구체 업체 지분 40% 인수…797억 들여 조달처 다변화",
-      "summary": "이차전지 소재 기업 엘앤에프 (066970)는 인도네시아 전구체 생산법인 화능신소재 지분 40%(5200만 주)를 5980만 달러(약 797억 원)에 취득하기로 했다고 30일 밝혔다. 엘앤에프 가 인도네시아 조달처를 확보한 건 미국 주요...",
-      "url": "https://www.news1.kr/industry/general-industry/6403699",
-      "date": "Wed, 30 Dec 2026 19:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.mk.co.kr/article/12246368": {
-      "title": "엘앤에프 , 800억 투자해 중국 배터리 기업 印尼 법인 지분 40% 취득",
-      "summary": "전문기업 엘앤에프 는 인도네시아 소재 니켈·코발트·망간(NCM) 전구체 생산법인 화능신소재 지분 40%를 5980만 달러(약 797억원) 규모로 취득하기로 결정했다고 밝혔다. 엘앤에프 는 국내 전구체 국산화와 글로벌 원재료...",
-      "url": "https://www.mk.co.kr/article/12246368",
-      "date": "Wed, 30 Dec 2026 19:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=365387": {
-      "title": "포스코 , 차기 회장 후보 33명 확정… 장인화 연임 여부 내년 2월 윤곽",
-      "summary": "포스코 그룹의 차기 회장 선임 절차가 본격적인 후보 검증 단계에 들어섰다. 장인화 현 회장이 연임 의사를... 포스코 홀딩스 회장후보추천위원회(이하 회추위)는 지난 17일부터 28일까지 주요 주주 추천과 서치펌을 통한...",
-      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365387",
-      "date": "Wed, 30 Dec 2026 19:58:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.newsway.co.kr/news/view?ud=2026123019551084542": {
-      "title": "포스코 그룹, 차기 회장 후보군 33명 확정…내년 1월 말 5~6명 압축",
-      "summary": "포스코 홀딩스 차기 회장 후보군이 33명으로 정해진 가운데, 회장후보추천위원회(회추위)는 내년 1월 말까지 후보를 5~6명으로 좁히고 2월 초 최종 후보를 선정할 것이라고 밝혔다. 30일 포스코 홀딩스 회추위는 주요 주주...",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026123019551084542",
-      "date": "Wed, 30 Dec 2026 19:56:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코그룹",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.ksmnews.co.kr/news/view.php?idx=635515": {
-      "title": "포항시, 지역 경제 버팀목 ‘우수장수기업·최고장인’",
-      "summary": "올해 수상자는 남을희(전기·㈜대도엘앤씨), 신기항(금속재료제조·㈜ 포스코 ), 이애원(미용·이소윤 프로헤어), 장옥미(미용·장수영 디그니티헤어), 전주선(금속재료소성가공·㈜ 포스코 ) 씨다.이들은 23년에서 43년간...",
-      "url": "https://www.ksmnews.co.kr/news/view.php?idx=635515",
-      "date": "Wed, 30 Dec 2026 19:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.s-journal.co.kr/news/articleView.html?idxno=46938": {
-      "title": "포스코 차기 회장 후보 33명 윤곽… 장인화 연임 경쟁 본격화",
-      "summary": "장인화 현 회장이 연임 도전 의사를 밝힌 가운데 포스코홀딩스 는 내년 2월 초까지 최종 후보를 선정할 방침이다. 포스코홀딩스 회장후보추천위원회(회추위)는 지난 17일부터 28일까지 주요 주주와 국내외 서치펌 8곳을...",
-      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46938",
-      "date": "Wed, 30 Dec 2026 19:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.kbmaeil.com/article/20261230500788": {
-      "title": "포스코 홀딩스 차기 회장 후보군 33명…내달 말 5~6명 압축",
-      "summary": "포스코 홀딩스 회장후보추천위원회(회추위)가 차기 회장 후보군 33명을 구성하고 심사에 들어갔다. 회추위는... 30일 포스코 홀딩스 회추위에 따르면 지난 17일부터 28일까지 주요 주주 추천과 인재추천업체를 통한 공모로...",
-      "url": "https://www.kbmaeil.com/article/20261230500788",
-      "date": "Wed, 30 Dec 2026 19:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://www.segye.com/newsView/20261230518011?OutUrl=naver": {
       "title": "[단독] 2174억 ‘K-에듀파인’ 사업, 가처분 이어 경찰 고발까지…입찰...",
       "summary": "30일 시민단체 서민민생대책위원회(서민위)는 이날 최은옥 교육부 장관 직무대행과 정제영 한국교육학술정보원장, 윤경자 대구 지방조달청장, 이준희 삼성SDS 대표이사 등 4명을 입찰방해 등 혐의로 서울 경찰청 에...",
@@ -3099,26 +2961,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-01",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261218500241",
-      "title": "적자에 끊긴 포항~김포 하늘길…“산단·경주 묶어 수익성 찾아야”",
-      "date": "Fri, 18 Dec 2026 19:54:00 +0900"
-    },
-    {
-      "url": "https://www.wikitree.co.kr/articles/1184350",
-      "title": "경북, 올해 12조 9,656억 투자 유치…반도체·수소 등 미래산업 집중",
-      "date": "Fri, 18 Dec 2026 19:36:00 +0900"
-    },
-    {
-      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318098",
-      "title": "의성군, 4년 연속 경북 도 투자유치대상 수상 달성",
-      "date": "Fri, 18 Dec 2026 19:30:00 +0900"
-    },
-    {
-      "url": "https://www.kukinews.com/article/view/kuk202612180160?mtm_campaign=naver",
-      "title": "의성군, 경북 도 투자유치대상 4년 연속 ‘대상’",
-      "date": "Fri, 18 Dec 2026 19:20:00 +0900"
-    },
     {
       "url": "https://www.hidomin.com/news/articleView.html?idxno=734467",
       "title": "의성군, 경북 투자유치대상 4년 연속 대상 수상",
