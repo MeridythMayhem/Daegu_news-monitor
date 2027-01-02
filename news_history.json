@@ -775,7 +775,8 @@
     "https://www.bzeronews.com/news/articleView.html?idxno=827587": "2027-01-01T14:06:08.924781+09:00",
     "https://www.newspim.com/news/view/20261229000886": "2027-01-01T15:02:40.367864+09:00",
     "https://www.cstimes.com/news/articleView.html?idxno=734070": "2027-01-01T19:09:15.726254+09:00",
-    "https://theviewers.co.kr/View.aspx?No=4364283": "2027-01-02T10:09:27.580696+09:00"
+    "https://theviewers.co.kr/View.aspx?No=4364283": "2027-01-02T10:09:27.580696+09:00",
+    "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7": "2027-01-02T11:10:01.610145+09:00"
   },
   "titles": {
     "7726548d5283cf71c7210acd656aec834c592e2e29f6fe0322d0a2344da5bb98": "2026-12-19T11:06:21.477602+09:00",
@@ -1553,7 +1554,8 @@
     "46e8d9e75157f3d4729fab6916c2f90e763608b9db3ce8d8ff775650c989983b": "2027-01-01T14:06:08.924781+09:00",
     "387a5c8c17ca31fee8ccb7f62ce61d00bbfd5696fbb9a141b5daaa15c49f8082": "2027-01-01T15:02:40.367864+09:00",
     "5823dbe522e3932fd878a305155494d298062223ddbb862f09a9c07439e5dcec": "2027-01-01T19:09:15.726254+09:00",
-    "2514e8c2b5fdfc93d799845fd859153d54f0b658abe9417c2ac948eba430d712": "2027-01-02T10:09:27.580696+09:00"
+    "2514e8c2b5fdfc93d799845fd859153d54f0b658abe9417c2ac948eba430d712": "2027-01-02T10:09:27.580696+09:00",
+    "ee563092812ee96e82467ae6ca74f4dc31e31003f2ab0923f922262b47979690": "2027-01-02T11:10:01.610145+09:00"
   },
   "pending": {},
   "ai": {
@@ -1566,136 +1568,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.sisajournal.com/news/articleView.html?idxno=399292": {
-      "title": "[청도 24시] 청도서 물꼬 튼 경북 복숭아 수출…산·학·연 협업 '결실'",
-      "summary": "세 기관은 2025년 6월5일 수출용 복숭아 품질 고도화를 위한 업무협약( MOU )을 체결하며 협력 기반을 다졌다. 이어 같은 달 30일에는 경북 도농업기술원과 기술지원단이 청도복숭아연구소가 자체 육성한 조생종 황도 '미황'(6월...",
-      "url": "https://www.sisajournal.com/news/articleView.html?idxno=399292",
-      "date": "Thu, 31 Dec 2026 10:25:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://biz.heraldcorp.com/article/10985094?ref=naver": {
-      "title": "예천군, 2026년 군정 10대 성과 발표…국립의대 신설 확정 등 선정",
-      "summary": "제64회 경북 도민체육대회 성공 개최 및 군부 종합우승, 충혼탑 건립 등이다. 가장 높은 평가를 받은 국립경국대 의과대학 신설은 입학정원 40명 규모로 2030년 개교를 목표로 하고 있다. 군은 이를 경북 북부지역...",
-      "url": "https://biz.heraldcorp.com/article/10985094?ref=naver",
-      "date": "Thu, 31 Dec 2026 10:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.etoday.co.kr/news/view/2667308": {
-      "title": "예천군, 국립의대 신설·신도시 개발 등 10대 성과 선정",
-      "summary": "이투데이=대구 경북 취재본부 이용호 기자 | 국민심사 거쳐 최종 10건 선정⋯종무식서 발표... 서본공원에 충혼탑과 추모의 벽을 건립 한 것도 10대 성과에 이름을 올렸다. 안병윤 예천군수는 \"이번 10대 성과는 군민의...",
-      "url": "https://www.etoday.co.kr/news/view/2667308",
-      "date": "Thu, 31 Dec 2026 10:34:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.viva100.com/article/20261231500171": {
-      "title": "【기자수첩】 의성군, 4000억 교정시설 유치로 지역 경제 활력 기대",
-      "summary": "의성군이 전국 7개 지자체와의 경쟁을 뚫고 경북 에서 유일하게 법무부의 4000억 원 규모 신규 교정시설 건립 대상지로 선정됐다. 이는 인구 감소와 고령화로 지방소멸 위기에 처한 의성군에 새로운 전환점이 될 것으로...",
-      "url": "https://www.viva100.com/article/20261231500171",
-      "date": "Thu, 31 Dec 2026 10:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.hankookilbo.com/news/article/A2026123011210003222?did=NA": {
-      "title": "엘앤에프 , 인도네시아 전구체 업체에 797억 투자… 공급망 다변화",
-      "summary": "대구 이차전지 소재기업 엘앤에프 가 인도네시아 전구체 생산법인에 797억 원을 투자해 글로벌 원재료 공급망 다변화에 나선다. 31일 엘앤에프 에 따르면 30일 이사회를 열고 인도네시아 화능신소재 주식 5,200만 주(지분율...",
-      "url": "https://www.hankookilbo.com/news/article/A2026123011210003222?did=NA",
-      "date": "Thu, 31 Dec 2026 10:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newspost.kr/news/articleView.html?idxno=228989": {
-      "title": "포스코 차기 회장 후보 33명 확정…장인화 회장도 원점서 경쟁",
-      "summary": "포스코 그룹 차기 회장 자리를 놓고 내·외부 인사 33명이 경쟁한다. 연임에 도전하는 장인화 현 회장도 우선 심사제 폐지에 따라 다른 후보들과 동등한 조건에서 평가받는다. 포스코 홀딩스 회장후보추천위원회(회추위)는...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=228989",
-      "date": "Thu, 31 Dec 2026 10:42:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.cbci.co.kr/news/articleView.html?idxno=640287": {
-      "title": "[총수家] 장인화 포스코 그룹 회장 ②ㅣ 차기 회장 후보군 33명 확정…리...",
-      "summary": "● 2026-12-30 포스코 홀딩스 회추위, 차기 회장 후보군 33명 구성…내·외부 후보 심사 착수 서울 강남구 포스코 센터에 걸려 있는 포스코 깃발 (사진=연합뉴스) 포스코 홀딩스 회장후보추천위원회가 차기 회장 선임을 위한...",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640287",
-      "date": "Thu, 31 Dec 2026 10:18:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코그룹",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.bloter.net/news/articleView.html?idxno=682824": {
-      "title": "[ 포스코 인터 투자 줌인]④ 미얀마와 다른 인니 수익 셈범…관건은 LNG",
-      "summary": "포스코 인터내셔널이 인도네시아 안다만 가스전에서 미얀마와 다른 수익구조의 자원개발 사업에 나선다.... 투자비 선회수 없는 '그로스 스플릿' 계약 조남대 포스코 인터내셔널 가스개발사업실장은 28일 안다만 가스전...",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=682824",
-      "date": "Thu, 31 Dec 2026 10:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.newsis.com/view/NISX20261229_0003928096": {
-      "title": "매출 97%가 그룹사… 포스코 DX, AI로 ' 포스코 울타리' 넘을까",
-      "summary": "포스코 DX가 인공지능(AI)을 앞세워 내년부터 외부 시장을 공략하겠다고 나섰지만, 정작 그룹 밖 매출은 3년 새 5분의 1 수준으로 쪼그라들었다. 포스코 DX가 이번에 꺼낸 카드는 조직 개편이다. 회사는 'AX(인공지능...",
-      "url": "https://www.newsis.com/view/NISX20261229_0003928096",
-      "date": "Thu, 31 Dec 2026 10:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IbFJfMi1RYmZ5eGZFUUR0UTJJWjdwUjZ1eUoxVERIZTJIZEstRkoyWGtLM2RSLVZjbnc5UjBpLWhfOExKb2Y3YklPZ09WNlVxLWp4bVJYTUFsSURZeW5DaC1iNmpHNlZvdjBBbQ?oc=5": {
-      "title": "씨엠티엑스, 구미 공장 증축 투자기간 2027년 2월까지 연장… 투자금액 177억 원 - 파이낸스투데이",
-      "summary": "씨엠티엑스, 구미 공장 증축 투자기간 2027년 2월까지 연장… 투자금액 177억 원 파이낸스투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IbFJfMi1RYmZ5eGZFUUR0UTJJWjdwUjZ1eUoxVERIZTJIZEstRkoyWGtLM2RSLVZjbnc5UjBpLWhfOExKb2Y3YklPZ09WNlVxLWp4bVJYTUFsSURZeW5DaC1iNmpHNlZvdjBBbQ?oc=5",
-      "date": "Thu, 31 Dec 2026 01:40:02 GMT",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.news1.kr/local/daegu-gyeongbuk/6404299": {
       "title": "대구 돔구장 유치 무산…추경호 \"TK 패싱 현실화, 독자 건립 추진\"",
       "summary": "정부 공모와 별개로 대구 만의 돔구장 건립 을 추진하겠다는 입장도 밝혔다. 추경호 대구 시장은 31일 입장문을 내고 대구 돔구장의 정부 공모 탈락에 대해 \"240만 대구 시민과 함께 깊은 유감을 표한다\"고 밝혔다. 추 시장은...",
@@ -2527,6 +2399,19 @@
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
+    },
+    "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7": {
+      "title": "포스코 DX, 포스코 와 2013억원 IT 아웃소싱 계약...2025년 매출 18.7% 규모...",
+      "summary": "포스코 DX가 포스코 와 맺은 2027년 IT 아웃소싱 계약의 무게다. 금액은 부가세를 빼고 2013억원이다. 상대는 최대주주의 특수관계인이다. 새 먹거리를 따냈다기보다 그룹 IT 살림을 1년 더 확정한 성격이 짙다. 지난달...",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7",
+      "date": "Sat, 02 Jan 2027 10:16:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코 · 수치가 명시된 경제지표/실적",
+      "category": "관심기업 동향",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2544,21 +2429,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-02",
   "sent_articles": [
-    {
-      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826966",
-      "title": "경북 투자유치 12조9656억 '실제 투자'로 이어진 성과 …자화전자㈜ 대...",
-      "date": "Sat, 19 Dec 2026 10:54:00 +0900"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5",
-      "title": "경북 투자유치 12조9656억 ‘실제 투자’로 이어진 성과 …자화전자㈜ 대상 - 공뉴스",
-      "date": "Sat, 19 Dec 2026 01:52:45 GMT"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5",
-      "title": "영천시, 경북 투자유치대상 2개 부문 수상 - 인터넷조은뉴스",
-      "date": "Sat, 19 Dec 2026 01:45:50 GMT"
-    },
     {
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wUFMxZnZJSFlfSC02eVJvdDBtMTNnVHQ4czVWVU5JZGg2WW5LUDl4TEtxWjNHTnYyWWMwSGw1Q04tWjNxNlIwbFVqQzEyR3p3TVdLSTVRTnE0cnN1?oc=5",
       "title": "iM뱅크 노조, 지역아동의 따뜻한 겨울을 위한 '산타원정대' 3천만원 후원 - 아시아뉴스통신",
@@ -6423,6 +6293,11 @@
       "url": "https://theviewers.co.kr/View.aspx?No=4364283",
       "title": "[ 포스코 차기회장①] 연임은 관행, 퇴진은 변수… 포스코 회장의 불편한...",
       "date": "Sat, 02 Jan 2027 09:02:00 +0900"
+    },
+    {
+      "url": "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7",
+      "title": "포스코 DX, 포스코 와 2013억원 IT 아웃소싱 계약...2025년 매출 18.7% 규모...",
+      "date": "Sat, 02 Jan 2027 10:16:00 +0900"
     }
   ],
   "brief_articles": [
