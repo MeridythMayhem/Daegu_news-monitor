@@ -1,7 +1,5 @@
 {
   "sent": {
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wUFMxZnZJSFlfSC02eVJvdDBtMTNnVHQ4czVWVU5JZGg2WW5LUDl4TEtxWjNHTnYyWWMwSGw1Q04tWjNxNlIwbFVqQzEyR3p3TVdLSTVRTnE0cnN1?oc=5": "2026-12-19T12:07:46.296491+09:00",
-    "https://kpenews.com/View.aspx?No=4366239": "2026-12-19T12:07:46.296491+09:00",
     "http://www.newsroad.co.kr/news/articleView.html?idxno=69879": "2026-12-19T13:09:13.863199+09:00",
     "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1": "2026-12-19T13:09:13.863199+09:00",
     "https://www.greened.kr/news/articleView.html?idxno=358005": "2026-12-19T14:08:53.758970+09:00",
@@ -773,11 +771,10 @@
     "https://www.newspim.com/news/view/20261229000886": "2027-01-01T15:02:40.367864+09:00",
     "https://www.cstimes.com/news/articleView.html?idxno=734070": "2027-01-01T19:09:15.726254+09:00",
     "https://theviewers.co.kr/View.aspx?No=4364283": "2027-01-02T10:09:27.580696+09:00",
-    "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7": "2027-01-02T11:10:01.610145+09:00"
+    "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7": "2027-01-02T11:10:01.610145+09:00",
+    "https://www.bloter.net/news/articleView.html?idxno=683018": "2027-01-02T13:09:00.440711+09:00"
   },
   "titles": {
-    "475d65d73eba07a38b75824c1076ca73e199f2aad52cb4bb7660725dd58ebb1e": "2026-12-19T12:07:46.296491+09:00",
-    "9dd7581c589bee6b44116c98e71c861c22717edb388d0b39f10d60993751c6af": "2026-12-19T12:07:46.296491+09:00",
     "51a0fb452bba1647993dcec539705a69539fcd2ec8aa0ea287f93987923a2939": "2026-12-19T13:09:13.863199+09:00",
     "35686ff17264153ac892e071425c80b6ca69c28eb082d595b605e6ffcf5f042c": "2026-12-19T13:09:13.863199+09:00",
     "1380072ec16203a84a0244fcc528ffb2b62570a6799f030cc9dde49a052deae1": "2026-12-19T14:08:53.758970+09:00",
@@ -1549,7 +1546,8 @@
     "387a5c8c17ca31fee8ccb7f62ce61d00bbfd5696fbb9a141b5daaa15c49f8082": "2027-01-01T15:02:40.367864+09:00",
     "5823dbe522e3932fd878a305155494d298062223ddbb862f09a9c07439e5dcec": "2027-01-01T19:09:15.726254+09:00",
     "2514e8c2b5fdfc93d799845fd859153d54f0b658abe9417c2ac948eba430d712": "2027-01-02T10:09:27.580696+09:00",
-    "ee563092812ee96e82467ae6ca74f4dc31e31003f2ab0923f922262b47979690": "2027-01-02T11:10:01.610145+09:00"
+    "ee563092812ee96e82467ae6ca74f4dc31e31003f2ab0923f922262b47979690": "2027-01-02T11:10:01.610145+09:00",
+    "8e63f76d89f398df0b19ddf90d5b99ae7a6c75f8ed132d496676ea7e4443cd83": "2027-01-02T13:09:00.440711+09:00"
   },
   "pending": {},
   "ai": {
@@ -1562,45 +1560,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.mk.co.kr/article/12246830": {
-      "title": "협력사 연쇄 도산 위기인데 대주주는 자기 몫 챙기기?… 대동 채권단 ‘...",
-      "summary": "인수합병( M&A )를 성사시키겠다는 목표를 밝혔다. 매각 대상은 김 회장과 특수관계인이 보유한 지분 34.6%다.... 대동 상거래채권단이 대구· 경북 과 경남 협력업체 200여곳을 잠정 집계한 결과 받지 못한 납품대금이 약...",
-      "url": "https://www.mk.co.kr/article/12246830",
-      "date": "Thu, 31 Dec 2026 12:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://dgmbc.com/NewsArticle/882017": {
-      "title": "돔구장 탈락 대구시, 추경호 시장 \"독자적 건립 추진\"",
-      "summary": "대구 경북 (TK) 패싱이 또다시 현실화된 것은 아닌지 생각하지 않을 수 없다\"라며 \"정부의 주요 정책 결정... 점의 의혹 도 없도록 투명하게 공개하라\"라고 촉구했습니다. \"정부의 공모 결과가 대구의 미래를 결정할 수는 없다...",
-      "url": "https://dgmbc.com/NewsArticle/882017",
-      "date": "Thu, 31 Dec 2026 12:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.sedaily.com/article/20133065?ref=naver": {
-      "title": "돔구장 탈락 추경호 대구 시장 “독자적 건립 추진”",
-      "summary": "그러면서 추 시장은 “공모 결과가 대구 의 미래를 결정할 수는 없다”며 “대규모 공연을 중심으로 스포츠 경기와 다양한 문화행사를 아우르는 대구 돔구장 건립 을 독자적으로 추진하겠다”고 강조했다. 속도감 있는...",
-      "url": "https://www.sedaily.com/article/20133065?ref=naver",
-      "date": "Thu, 31 Dec 2026 12:07:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.ytn.co.kr/_ln/0115_202612311314300404": {
       "title": "돔구장 탈락 대구시 \"또 TK 패싱...독자 건립 추진\"",
       "summary": "대구· 경북 패싱이 또다시 현실화했다며 강하게 반발했습니다. 추경호 대구시장은 정당하고 객관적인 경쟁이... 있어 대형 문화공연이나 스포츠 향유에 제약이 있었다면서 돔구장 건립 을 독자적으로 추진하겠다고 밝혔습니다.",
@@ -2328,6 +2287,19 @@
       "category": "관심기업 동향",
       "priority": 70,
       "filter_version": 20
+    },
+    "https://www.bloter.net/news/articleView.html?idxno=683018": {
+      "title": "에코프로 비엠, 10조 수주 신화가 남긴 씁쓸한 성적표…올해 반등 조건은",
+      "summary": "에코프로 비엠이 5년 전 따낸 10조원 규모 양극재 공급계약에서 1조5000억원대 매출을 거두는 데 그쳤다. 북미 전기차 시장 성장세가 꺾인 데다 원재료 가격 변동까지 겹치면서 당초 기대했던 매출의 6분의1에도 미치지...",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=683018",
+      "date": "Sat, 02 Jan 2027 13:00:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 에코프로비엠",
+      "category": "경제·투자",
+      "priority": 70,
+      "filter_version": 20
     }
   },
   "brief_sent": {
@@ -2345,16 +2317,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-02",
   "sent_articles": [
-    {
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69879",
-      "title": "삼성전자·HD현대일렉·효성重· 포스코 수출 가를 변수… CSIS가 짚은 대...",
-      "date": "Sat, 19 Dec 2026 12:50:00 +0900"
-    },
-    {
-      "url": "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1",
-      "title": "알루코·포스코퓨처엠 계약액 1.7조 감소…K배터리 장기 수주 리스크",
-      "date": "Sat, 19 Dec 2026 12:34:00 +0900"
-    },
     {
       "url": "https://www.greened.kr/news/articleView.html?idxno=358005",
       "title": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심...",
@@ -6204,6 +6166,11 @@
       "url": "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7",
       "title": "포스코 DX, 포스코 와 2013억원 IT 아웃소싱 계약...2025년 매출 18.7% 규모...",
       "date": "Sat, 02 Jan 2027 10:16:00 +0900"
+    },
+    {
+      "url": "https://www.bloter.net/news/articleView.html?idxno=683018",
+      "title": "에코프로 비엠, 10조 수주 신화가 남긴 씁쓸한 성적표…올해 반등 조건은",
+      "date": "Sat, 02 Jan 2027 13:00:00 +0900"
     }
   ],
   "brief_articles": [
