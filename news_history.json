@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.ppss.kr/news/articleView.html?idxno=327591": "2026-12-19T20:09:14.893796+09:00",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGdW9mLVhscGJ1N1JmYVAxZWR6d2QtZVFSU2ZLdGpvYjI5djhtamktaGlYbUpUWEhFcS1fanJRNnF2WmRkMFI4RDB6U2p0QVdLTVoyUFNHQ21wUWJubG5naTVoZ0o?oc=5": "2026-12-19T23:09:31.660816+09:00",
     "https://www.joongangenews.com/news/articleView.html?idxno=572159": "2026-12-20T09:09:17.819286+09:00",
     "https://www.kbmaeil.com/article/20261220500073": "2026-12-20T10:09:12.717578+09:00",
@@ -773,7 +772,6 @@
     "http://www.dtnews24.com/news/articleView.html?idxno=819194": "2027-01-02T17:09:14.066144+09:00"
   },
   "titles": {
-    "1caf078394008b9f876eed2aabd99cfbfe3e8b0666cb3153a7a55f55ef629f16": "2026-12-19T20:09:14.893796+09:00",
     "07053e7ad3d2ba5cad671406274703058cf213790b4c5b40d51b66a41198fefa": "2026-12-19T23:09:31.660816+09:00",
     "d641ca9b6595c82976c5a6a01cd38ef3e59ed618c1185f1dce005263e6f32907": "2026-12-20T09:09:17.819286+09:00",
     "0ac522c110a87a3438cfeed77c9b97832c3f51e12db21ad279900ff497e1fe95": "2026-12-20T10:09:12.717578+09:00",
@@ -1556,19 +1554,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.gukjenews.com/news/articleView.html?idxno=3798196": {
-      "title": "포스코 홀딩스 회추위, 회장 후보군 33명 구성…1차 롱리스트 20여명 압축",
-      "summary": "포스코 본사 전경. (사진 = 포스코 ) 포스코 홀딩스 회장후보추천위원회는 외부후보 모집 절차를 마치고 내부 후보군까지 합쳐 총 33명으로 내부/외부 후보군을 구성했다고 30일 밝혔다. 외부후보는 17일부터 28일까지...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798196",
-      "date": "Thu, 31 Dec 2026 20:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtcTl0LVRsS05QWDg0a044ZnNrYXJFSW42cmpnX3BsLXdxRGpLaTY5Z2pwc3ZmcWZGX1Fjc2tVd1I0R1dLeVFESmgyOHBjdU9nWW9HSVYwWGNvUUdSVVN4N01xUWhobnc?oc=5": {
       "title": "경주시, 산업단지 20곳 기반시설·근로환경 개선 - 한국뉴스통신",
       "summary": "경주시, 산업단지 20곳 기반시설·근로환경 개선 한국뉴스통신",
