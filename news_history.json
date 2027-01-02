@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.greened.kr/news/articleView.html?idxno=358005": "2026-12-19T14:08:53.758970+09:00",
     "https://www.kbmaeil.com/article/20261219500111": "2026-12-19T15:06:08.279036+09:00",
     "https://www.etoday.co.kr/news/view/2662978": "2026-12-19T18:08:59.205985+09:00",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751222": "2026-12-19T19:04:03.095685+09:00",
@@ -773,7 +772,6 @@
     "https://www.bloter.net/news/articleView.html?idxno=683018": "2027-01-02T13:09:00.440711+09:00"
   },
   "titles": {
-    "1380072ec16203a84a0244fcc528ffb2b62570a6799f030cc9dde49a052deae1": "2026-12-19T14:08:53.758970+09:00",
     "a3c0622a0da63e0f6a2cc8c25cd9b485edc10658ef8536d19a6b1289b4cc4dad": "2026-12-19T15:06:08.279036+09:00",
     "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00",
     "4cad8586b4b859a1818a01898b3bb8db46ad564979e0b587794cdb811b4bbc8f": "2026-12-19T19:04:03.095685+09:00",
@@ -1556,71 +1554,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.hidomin.com/news/articleView.html?idxno=736194": {
-      "title": "동해해경청, 경북 동해안 전 해상 연안사고 '주의보' 발령",
-      "summary": "동해지방해양 경찰청 은 2027년 1월 1일 0시부터 동해상에 높은 파도가 예상됨에 따라 경북 동해안 전 해상에 연안 안전사고 위험예보제 '주의보'를 발령하고 해맞이객들에게 각별한 주의를 당부했다고 31일 밝혔다. 기상청...",
-      "url": "https://www.hidomin.com/news/articleView.html?idxno=736194",
-      "date": "Thu, 31 Dec 2026 14:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "주요인물·기관 인사",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.imaeil.com/page/view/2026123114434960692": {
-      "title": "추경호 \" 대구 돔구장 탈락은 TK 패싱…독자 건립 추진\"",
-      "summary": "추 시장은 \"정부의 공모 결과가 대구 의 미래를 결정할 수는 없다\"며 \"기존 정부 공모의 틀을 넘어 대규모 공연을 중심으로 스포츠 경기와 다양한 문화행사를 아우르는 대구 돔구장 건립 을 독자적으로 추진하겠다\"고...",
-      "url": "https://www.imaeil.com/page/view/2026123114434960692",
-      "date": "Thu, 31 Dec 2026 14:45:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.job-post.co.kr/news/articleView.html?idxno=248928": {
-      "title": "POSCO 홀딩스 29만1,500원…호주 리튬광산 지분 인수 마무리",
-      "summary": "POSCO 홀딩스 는 장중 28만 원대 초반까지 거래된 뒤 29만 원대에서 한 해를 마무리했다. 12월 30일... 포스코 그룹은 12월 11일 호주 미네랄리소스와 리튬광산 지분 인수 절차를 마쳤다고 밝혔다. 그룹은 가동 중인...",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248928",
-      "date": "Thu, 31 Dec 2026 14:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.industrynews.co.kr/news/articleView.html?idxno=92600": {
-      "title": "포스코 차기 회장 레이스 본격화…회추위, 내·외부 후보 33명 확정",
-      "summary": "31일 포스코에 따르면 포스코홀딩스 회장후보추천위원회(회추위)는 17일부터 28일까지 진행한 주요주주 추천 및 서치펌 공모 등 외부 후보 모집을 마감하고, 내부 후보군을 포함해 총 33명의 후보군 구성을 30일 완료했다....",
-      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92600",
-      "date": "Thu, 31 Dec 2026 14:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVm55RkhIakxDRl9NV29QbjRzSTk2YVI2ZXhDV0M3cm9IeXFmUU5OSnBVenZoRVVDclNWTndaU0tkQ2JCYlU4QWY1aVQyb3lKQ1BtRHAwWG5KdkZnQmNYNmxvOXBxeW9GcHdVaHQ0XzJXaHpwUUE?oc=5": {
-      "title": "EcoPro BM Slashes SK Innovation Cathode Supply Contract from approximately $7.6 Billion to approximately $1.2 Billion, Hit Squarely by EV Chasm - BigGo Finance",
-      "summary": "EcoPro BM Slashes SK Innovation Cathode Supply Contract from approximately $7.6 Billion to approximately $1.2 Billion, Hit Squarely by EV Chasm BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVm55RkhIakxDRl9NV29QbjRzSTk2YVI2ZXhDV0M3cm9IeXFmUU5OSnBVenZoRVVDclNWTndaU0tkQ2JCYlU4QWY1aVQyb3lKQ1BtRHAwWG5KdkZnQmNYNmxvOXBxeW9GcHdVaHQ0XzJXaHpwUUE?oc=5",
-      "date": "Thu, 31 Dec 2026 05:35:00 GMT",
-      "channels": [
-        "global"
-      ],
-      "basis": "관심기업: 에코프로",
-      "category": "해외기업 동향",
-      "priority": 50,
-      "filter_version": 20
-    },
     "https://www.sejungilbo.com/news/articleView.html?idxno=61820": {
       "title": "국세청 `26년 마지막 과장급 인사 단행…부이사관 인사 6명 포함 총 134명",
       "summary": "(서울청 조사 4-1) ▲서대문 세무 서장김유신( 포 항 ) ▲은평 세무 서장허양원(구 로) ▲마포 세무 서장임정일(중부청 조사 1-국조) ▲강서 세무 서장김태훈(국세청 세원정보) ▲구로 세무 서장박재신(중 부) ▲금천 세무 서장고만수...",
@@ -2183,11 +2116,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-02",
   "sent_articles": [
-    {
-      "url": "https://www.kbmaeil.com/article/20261219500111",
-      "title": "내년 포항 이클레이 총회…기업 수출·투자 연계 서둘러야",
-      "date": "Sat, 19 Dec 2026 14:20:00 +0900"
-    },
     {
       "url": "https://www.etoday.co.kr/news/view/2662978",
       "title": "전국금융노조 iM뱅크 대구은행 지부, ‘산타원정대’ 3천만원 후원",
