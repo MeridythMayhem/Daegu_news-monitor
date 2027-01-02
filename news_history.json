@@ -1,8 +1,5 @@
 {
   "sent": {
-    "https://www.bzeronews.com/news/articleView.html?idxno=826966": "2026-12-19T11:06:21.477602+09:00",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5": "2026-12-19T11:06:21.477602+09:00",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5": "2026-12-19T11:06:21.477602+09:00",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wUFMxZnZJSFlfSC02eVJvdDBtMTNnVHQ4czVWVU5JZGg2WW5LUDl4TEtxWjNHTnYyWWMwSGw1Q04tWjNxNlIwbFVqQzEyR3p3TVdLSTVRTnE0cnN1?oc=5": "2026-12-19T12:07:46.296491+09:00",
     "https://kpenews.com/View.aspx?No=4366239": "2026-12-19T12:07:46.296491+09:00",
     "http://www.newsroad.co.kr/news/articleView.html?idxno=69879": "2026-12-19T13:09:13.863199+09:00",
@@ -779,9 +776,6 @@
     "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7": "2027-01-02T11:10:01.610145+09:00"
   },
   "titles": {
-    "7726548d5283cf71c7210acd656aec834c592e2e29f6fe0322d0a2344da5bb98": "2026-12-19T11:06:21.477602+09:00",
-    "147ffc4351a4f209c62c0308e67af2e43710372e97af3e7b4d5164a0ffa2897f": "2026-12-19T11:06:21.477602+09:00",
-    "3ef6e4f19aa11b60f3bada267f94e97fd473f2cadb33a0689022e5727e6eea02": "2026-12-19T11:06:21.477602+09:00",
     "475d65d73eba07a38b75824c1076ca73e199f2aad52cb4bb7660725dd58ebb1e": "2026-12-19T12:07:46.296491+09:00",
     "9dd7581c589bee6b44116c98e71c861c22717edb388d0b39f10d60993751c6af": "2026-12-19T12:07:46.296491+09:00",
     "51a0fb452bba1647993dcec539705a69539fcd2ec8aa0ea287f93987923a2939": "2026-12-19T13:09:13.863199+09:00",
@@ -1568,84 +1562,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.news1.kr/local/daegu-gyeongbuk/6404299": {
-      "title": "대구 돔구장 유치 무산…추경호 \"TK 패싱 현실화, 독자 건립 추진\"",
-      "summary": "정부 공모와 별개로 대구 만의 돔구장 건립 을 추진하겠다는 입장도 밝혔다. 추경호 대구 시장은 31일 입장문을 내고 대구 돔구장의 정부 공모 탈락에 대해 \"240만 대구 시민과 함께 깊은 유감을 표한다\"고 밝혔다. 추 시장은...",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6404299",
-      "date": "Thu, 31 Dec 2026 11:47:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.kmib.co.kr/article/20261231500478": {
-      "title": "경주시, 산업단지 기반시설·근로환경 개선",
-      "summary": "경북 경주시가 노후 산업단지의 기반시설 정비와 근로환경 개선을 통해 지역 산업 경쟁력 강화에 나서고... 시는 인공지능(AI) 기반 지능형 스마트폴과 열화상 카메라 화재 감시 시스템, 지리정보시스템(GIS) 기반 산업단지...",
-      "url": "https://www.kmib.co.kr/article/20261231500478",
-      "date": "Thu, 31 Dec 2026 11:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "지역경제·기업동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612301616396080107576": {
-      "title": "[더벨][회생 신청 대동 어디로] 대동 기어, CB 잔액 70억 분할상환 합의",
-      "summary": "대동 기어가 모회사 대동 의 회생절차 개시 신청으로 한꺼번에 갚아야 했던 전환사채(CB) 잔액 70억원을 내년 6월까지 나눠 갚기로 했다. 사채권자 전원이 기한이익 상실을 유예하는 데 동의하면서 급한 상환 부담을...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612301616396080107576",
-      "date": "Thu, 31 Dec 2026 11:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.wikileaks-kr.org/news/articleView.html?idxno=197259": {
-      "title": "포스코 차기 회장 레이스 본격 개막…연임 우선심사 없이 동등 경쟁",
-      "summary": "31일 포스코홀딩스 회추위에 따르면 지난 17일부터 28일까지 진행한 주요주주 추천과 서치펌(외부 전문기관) 공모를 통한 외부후보 모집을 마감하고, 내부 후보군을 포함해 총 33명의 내·외부 후보군 구성을 완료했다....",
-      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197259",
-      "date": "Thu, 31 Dec 2026 11:24:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://thetracker.co.kr/View.aspx?No=4381291": {
-      "title": "[ 포스코 그룹 회장 인선] 33명 후보군 확정…장인화 체제 연속성 주목",
-      "summary": "더트래커 장진 기­자 jjin@thetracker.co.kr 포스코 그룹 CI. [사진= 포스코 그룹 제공]더트래커 = 장진 기자 포스코 그룹의 차기 회장 선임 절차가 본격화하면서 장인화 회장 체제의 연속성과 경영진 재편 가능성이 함께 부각되고...",
-      "url": "https://thetracker.co.kr/View.aspx?No=4381291",
-      "date": "Thu, 31 Dec 2026 11:13:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코그룹",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.theguru.co.kr/news/article.html?no=111699": {
-      "title": "포스코 , 印 아메다바드 車강판 가공센터 증설…구자라트주와 투자 MOU",
-      "summary": "슬리팅·시어링 라인 신설…2028년 가동 목표 타타모터스 등 현지 완성차 업계 증산 대응 포스코 가 인도... 31일 구자라트주에 따르면 포스코 의 인도 철강 가공법인 ' 포스코 인디아프로세싱센터(POSCO India Processing Center)...",
-      "url": "https://www.theguru.co.kr/news/article.html?no=111699",
-      "date": "Thu, 31 Dec 2026 11:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.mk.co.kr/article/12246830": {
       "title": "협력사 연쇄 도산 위기인데 대주주는 자기 몫 챙기기?… 대동 채권단 ‘...",
       "summary": "인수합병( M&A )를 성사시키겠다는 목표를 밝혔다. 매각 대상은 김 회장과 특수관계인이 보유한 지분 34.6%다.... 대동 상거래채권단이 대구· 경북 과 경남 협력업체 200여곳을 잠정 집계한 결과 받지 못한 납품대금이 약...",
@@ -2429,16 +2345,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-02",
   "sent_articles": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wUFMxZnZJSFlfSC02eVJvdDBtMTNnVHQ4czVWVU5JZGg2WW5LUDl4TEtxWjNHTnYyWWMwSGw1Q04tWjNxNlIwbFVqQzEyR3p3TVdLSTVRTnE0cnN1?oc=5",
-      "title": "iM뱅크 노조, 지역아동의 따뜻한 겨울을 위한 '산타원정대' 3천만원 후원 - 아시아뉴스통신",
-      "date": "Sat, 19 Dec 2026 02:31:18 GMT"
-    },
-    {
-      "url": "https://kpenews.com/View.aspx?No=4366239",
-      "title": "대동 , 영업이익 급감·모빌리티 지분 부담 겹쳐..회생절차 신청",
-      "date": "Sat, 19 Dec 2026 11:28:00 +0900"
-    },
     {
       "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69879",
       "title": "삼성전자·HD현대일렉·효성重· 포스코 수출 가를 변수… CSIS가 짚은 대...",
