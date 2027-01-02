@@ -1,6 +1,5 @@
 {
   "sent": {
-    "https://www.newsis.com/view/NISX20261219_0003915835": "2026-12-19T09:09:15.744175+09:00",
     "https://www.bzeronews.com/news/articleView.html?idxno=826966": "2026-12-19T11:06:21.477602+09:00",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RaUFpd3FhOXJMVzFLWG1CSF9pWUMtbHRNdFFhSk5KVGZSMHJJVndiUlVoMHZXcU5EMUNrbWhUWnBtdmg0Y1lEcHNrbmZsdU0yVWY3Q245Y0RyRXlMLUhOMGZsdFdMR25BN2JCbA?oc=5": "2026-12-19T11:06:21.477602+09:00",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQmN2cnFnV3ZaMUd2aHgtX3ZGRjdaS2pjUVFfcG5rdThneFc0Wi1sN2c4Y2JESHQtUGZGblBDZmxiR2djcTR0R0hDME1ZVjk5QTMxTXJxM0J2UE1EaDU0SXRGNA?oc=5": "2026-12-19T11:06:21.477602+09:00",
@@ -775,10 +774,10 @@
     "https://www.onews.tv/news/articleView.html?idxno=295061": "2027-01-01T09:06:08.400878+09:00",
     "https://www.bzeronews.com/news/articleView.html?idxno=827587": "2027-01-01T14:06:08.924781+09:00",
     "https://www.newspim.com/news/view/20261229000886": "2027-01-01T15:02:40.367864+09:00",
-    "https://www.cstimes.com/news/articleView.html?idxno=734070": "2027-01-01T19:09:15.726254+09:00"
+    "https://www.cstimes.com/news/articleView.html?idxno=734070": "2027-01-01T19:09:15.726254+09:00",
+    "https://theviewers.co.kr/View.aspx?No=4364283": "2027-01-02T10:09:27.580696+09:00"
   },
   "titles": {
-    "7f60ba828431d66aacfb812ca7bb94c9665a3540bfe169b740accfdc4f6862ae": "2026-12-19T09:09:15.744175+09:00",
     "7726548d5283cf71c7210acd656aec834c592e2e29f6fe0322d0a2344da5bb98": "2026-12-19T11:06:21.477602+09:00",
     "147ffc4351a4f209c62c0308e67af2e43710372e97af3e7b4d5164a0ffa2897f": "2026-12-19T11:06:21.477602+09:00",
     "3ef6e4f19aa11b60f3bada267f94e97fd473f2cadb33a0689022e5727e6eea02": "2026-12-19T11:06:21.477602+09:00",
@@ -1553,7 +1552,8 @@
     "246ea706594bd080bb57a8947b2e556ae21851089ae3f50ab1c1f079fdffaf6a": "2027-01-01T09:06:08.400878+09:00",
     "46e8d9e75157f3d4729fab6916c2f90e763608b9db3ce8d8ff775650c989983b": "2027-01-01T14:06:08.924781+09:00",
     "387a5c8c17ca31fee8ccb7f62ce61d00bbfd5696fbb9a141b5daaa15c49f8082": "2027-01-01T15:02:40.367864+09:00",
-    "5823dbe522e3932fd878a305155494d298062223ddbb862f09a9c07439e5dcec": "2027-01-01T19:09:15.726254+09:00"
+    "5823dbe522e3932fd878a305155494d298062223ddbb862f09a9c07439e5dcec": "2027-01-01T19:09:15.726254+09:00",
+    "2514e8c2b5fdfc93d799845fd859153d54f0b658abe9417c2ac948eba430d712": "2027-01-02T10:09:27.580696+09:00"
   },
   "pending": {},
   "ai": {
@@ -1566,110 +1566,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://mbcgn.kr/01_new/new01_view.asp?idx=413281": {
-      "title": "진보당 경남도당, 대동 발 연쇄 도산 위기 실질 대책 마련 촉구",
-      "summary": "MBC경남)진보당 경남도당은 오늘(지난 30일)도의회에서 기자회견을 열고 대동 의 기업회생절차 신청으로 연쇄 도산 위기에 놓인 경남지역 중소기업과노동자들에 대한 실질적인 지원 대책 마련을정부와 경상남도에...",
-      "url": "https://mbcgn.kr/01_new/new01_view.asp?idx=413281",
-      "date": "Thu, 31 Dec 2026 09:44:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.g-enews.com/view.php?ud=20261231095110486139bf6e4b2_1": {
-      "title": "엘앤에프 , 인도네시아 전구체 업체 지분 40% 인수…공급망 다변화",
-      "summary": "엘앤에프 가 인도네시아 전구체 업체 지분을 사들여 배터리 원료 공급망을 넓힌다. 엘앤에프 는 인도네시아 전구체 생산업체 '화능신소재(PT HUANENG NEW MATERIAL)' 지분 40%를 5980만 달러(약 797억 원)에 취득하기로 했다고 31일...",
-      "url": "https://www.g-enews.com/view.php?ud=20261231095110486139bf6e4b2_1",
-      "date": "Thu, 31 Dec 2026 10:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=70538": {
-      "title": "엘앤에프 , 800억 들여 인도네시아 전구체 공급망 확보…지분 40% 인수",
-      "summary": "이차전지 소재기업 엘앤에프 가 약 800억원을 투입해 인도네시아 전구체 생산법인 지분을 인수하며 글로벌 공급망 강화에 나선다. 엘앤에프 는 인도네시아 전구체 생산법인 화능신소재(PT HUANENG NEW MATERIAL) 지분 40%를...",
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70538",
-      "date": "Thu, 31 Dec 2026 09:10:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.hellot.net/news/article.html?no=117496": {
-      "title": "엘앤에프 , 인도네시아 전구체 기업에 5980만 달러 투자…공급망 다변화",
-      "summary": "화능신소재 지분 40% 취득 결정…미국 고객사 공급망 안정성 강화 엘앤에프 가 인도네시아 전구체 생산법인 화능신소재(PT HUANENG NEW MATERIAL)의 지분 40%를 5980만 달러에 취득하기로 결정했다고 30일 밝혔다. 엘앤에프 는...",
-      "url": "https://www.hellot.net/news/article.html?no=117496",
-      "date": "Thu, 31 Dec 2026 09:08:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.topstarnews.net/news/articleView.html?idxno=16314817": {
-      "title": "포스코 DX, 매출 대비 18.7% 포스코 IT 아웃소싱 계약 체결",
-      "summary": "포스코 DX(022100)가 (주) 포스코 와 대규모 IT 아웃소싱 계약을 맺었다. 31일 한국거래소 공시에 따르면 회사는 2026년 12월 30일 (주) 포스코 와 '2027년 포스코 IT Outsourcing SLA계약'을 체결했다. 계약금액은 201,371...",
-      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16314817",
-      "date": "Thu, 31 Dec 2026 10:00:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.ekn.kr/web/view.php?key=20261231026279931": {
-      "title": "포스코 차기 회장 후보 33명 구성…장인화도 동일 조건 심사",
-      "summary": "포스코 홀딩스가 차기 회장 선임을 위한 내·외부 후보군 33명을 구성하고 본격적인 심사에 들어갔다. 연임에 도전하는 장인화 현 회장도 다른 후보들과 동일한 기준으로 평가받는다. 포스코 홀딩스...",
-      "url": "https://www.ekn.kr/web/view.php?key=20261231026279931",
-      "date": "Thu, 31 Dec 2026 09:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.greened.kr/news/articleView.html?idxno=359138": {
-      "title": "회장 후보 33명이라는 포스코 …오히려 줄어든 후보 공개 정보",
-      "summary": "장인화 포스코 그룹 회장. 포스코 홀딩스 제공 포스코 홀딩스가 차기 회장 후보군 33명을 확정했지만 2024년 회장 선임 당시와 달리 내부·외부 후보의 구성 현황을 공개하지 않았다. 31일 포스코 홀딩스에 따르면...",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=359138",
-      "date": "Thu, 31 Dec 2026 09:12:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "http://www.srtimes.kr/news/articleView.html?idxno=221742": {
-      "title": "포스코 홀딩스 회추위, 차기 회장 내·외부 후보군 33명 확정…역량 검증...",
-      "summary": "차기 회장 선임 절차에 착수한 포스코 홀딩스 회장후보추천위원회(회추위)가 내·외부 후보군 33명 구성을 마치고 본격적인 평가에 들어갔다. 31일 포스코 홀딩스에 따르면 회추위는 지난 17~28일 주요 주주 추천과 8개...",
-      "url": "http://www.srtimes.kr/news/articleView.html?idxno=221742",
-      "date": "Thu, 31 Dec 2026 09:02:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://www.sisajournal.com/news/articleView.html?idxno=399292": {
       "title": "[청도 24시] 청도서 물꼬 튼 경북 복숭아 수출…산·학·연 협업 '결실'",
       "summary": "세 기관은 2025년 6월5일 수출용 복숭아 품질 고도화를 위한 업무협약( MOU )을 체결하며 협력 기반을 다졌다. 이어 같은 달 30일에는 경북 도농업기술원과 기술지원단이 청도복숭아연구소가 자체 육성한 조생종 황도 '미황'(6월...",
@@ -2615,6 +2511,19 @@
         "domestic"
       ],
       "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://theviewers.co.kr/View.aspx?No=4364283": {
+      "title": "[ 포스코 차기회장①] 연임은 관행, 퇴진은 변수… 포스코 회장의 불편한...",
+      "summary": "뷰어스 서효림 기­자 shr8212@viewers.co.kr 포스코 그룹의 차기 회장 선임 절차가 시작되면서 장인화 회장의 연임 여부에 관심이 쏠리고 있다. 민영화 이후 포스코 회장 5명은 모두 한 차례 이상 연임에 성공했다. 하지만...",
+      "url": "https://theviewers.co.kr/View.aspx?No=4364283",
+      "date": "Sat, 02 Jan 2027 09:02:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 포스코",
       "category": "주요인물·기관 인사",
       "priority": 100,
       "filter_version": 20
@@ -6509,6 +6418,11 @@
       "url": "https://www.cstimes.com/news/articleView.html?idxno=734070",
       "title": "한국가스공사 , 재정경제부 '2026 물가안정 유공' 국무총리 표창",
       "date": "Fri, 01 Jan 2027 18:58:00 +0900"
+    },
+    {
+      "url": "https://theviewers.co.kr/View.aspx?No=4364283",
+      "title": "[ 포스코 차기회장①] 연임은 관행, 퇴진은 변수… 포스코 회장의 불편한...",
+      "date": "Sat, 02 Jan 2027 09:02:00 +0900"
     }
   ],
   "brief_articles": [
