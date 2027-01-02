@@ -769,7 +769,10 @@
     "https://theviewers.co.kr/View.aspx?No=4364283": "2027-01-02T10:09:27.580696+09:00",
     "https://www.thepowernews.co.kr/view.php?ud=2027010210110194946cf2d78c68_7": "2027-01-02T11:10:01.610145+09:00",
     "https://www.bloter.net/news/articleView.html?idxno=683018": "2027-01-02T13:09:00.440711+09:00",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LWF9ZR1V2ZHhwdnhRcTF2cENzQmNvRldNZV9KVzdHZTFmcjdYbHFLR0pOX0V2SDlpMlNjMzVrT0hOTnF3cmd2VjBOTDJMY25Bc05fR2lHOVhiSGptZ3owVThFX1hpVEpD?oc=5": "2027-01-02T16:09:17.154290+09:00"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LWF9ZR1V2ZHhwdnhRcTF2cENzQmNvRldNZV9KVzdHZTFmcjdYbHFLR0pOX0V2SDlpMlNjMzVrT0hOTnF3cmd2VjBOTDJMY25Bc05fR2lHOVhiSGptZ3owVThFX1hpVEpD?oc=5": "2027-01-02T16:09:17.154290+09:00",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pcWxYaHBZcVpjRXJiMjZXX0JQOEc5SEw1dEgxNG9oS2JfN1l4V185RGlvaWh3dW9qYkFjWExQWVp6RE9wUWNZQkFVc0RtTlNPaDdMTlR1RGZJZUtmdWE4RE85MmlBMVotU25yUERB?oc=5": "2027-01-02T17:09:14.066144+09:00",
+    "https://dgmbc.com/NewsArticle/882267": "2027-01-02T17:09:14.066144+09:00",
+    "http://www.dtnews24.com/news/articleView.html?idxno=819194": "2027-01-02T17:09:14.066144+09:00"
   },
   "titles": {
     "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00",
@@ -1541,7 +1544,10 @@
     "2514e8c2b5fdfc93d799845fd859153d54f0b658abe9417c2ac948eba430d712": "2027-01-02T10:09:27.580696+09:00",
     "ee563092812ee96e82467ae6ca74f4dc31e31003f2ab0923f922262b47979690": "2027-01-02T11:10:01.610145+09:00",
     "8e63f76d89f398df0b19ddf90d5b99ae7a6c75f8ed132d496676ea7e4443cd83": "2027-01-02T13:09:00.440711+09:00",
-    "322f12b32bbe71ac96f57e98238523e19c8fea199e507fa58e74a51149c82d77": "2027-01-02T16:09:17.154290+09:00"
+    "322f12b32bbe71ac96f57e98238523e19c8fea199e507fa58e74a51149c82d77": "2027-01-02T16:09:17.154290+09:00",
+    "904f902dd9f0ed1a3f5ca1956f85116a7fdd843802f67f52f8e4b2c8dfddb995": "2027-01-02T17:09:14.066144+09:00",
+    "e35ca7cd734d07a0f71cb5f79166217283d11d44a2b362ce9122561e7568cc25": "2027-01-02T17:09:14.066144+09:00",
+    "a7604dbaf014c784bc4240a9877eccef589c999e81f931d499b255d5400cd831": "2027-01-02T17:09:14.066144+09:00"
   },
   "pending": {},
   "ai": {
@@ -1554,45 +1560,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.getnews.co.kr/news/articleView.html?idxno=892630": {
-      "title": "엘앤에프 , 797억 투자 인도네시아 전구체 업체 지분 40% 인수",
-      "summary": "엘앤에프 가 ㈜LS와 설립한 국내 전구체 합작법인 LS- 엘앤에프 배터리솔루션(LLBS)을 통해 인도네시아 소재 NCM 전구체 생산법인 화능신소재(PT HUANENG NEW MATERIAL) 지분 40%를 5,980만 달러 규모로 취득하기로 결정했다고...",
-      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892630",
-      "date": "Thu, 31 Dec 2026 16:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.polinews.co.kr/news/articleView.html?idxno=752075": {
-      "title": "포스코퓨처엠, 포스코에 산업용 원료 4252억원 공급···기초소재 매출...",
-      "summary": "신규 거래 처 확보가 아닌 기존 계열사와의 공급 관계가 이어진 사례다. 포스코퓨처엠은 지난해 12월 31일에도 포스코와 같은 품목의 판매계약을 체결했다. 당시 계약금액은 4690억5127만9000원으로, 2026년 한 해 동안 포항 ...",
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752075",
-      "date": "Thu, 31 Dec 2026 16:31:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코퓨처엠 · 수치가 명시된 경제지표/실적",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900346": {
-      "title": "한국가스공사 , 물가안정 유공 국무총리 표창 받아",
-      "summary": "한국가스공사 전경. 사진= 한국가스공사 제공 | 대구=한스경제 이병창 기자 | 한국가스공사 가 2026년 물가안정 유공 정부포상에서 국무총리 표창을 받았다. 재정경제부가 주관하는 이 포상은 물가 안정에 기여한 개인과...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900346",
-      "date": "Thu, 31 Dec 2026 16:54:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국가스공사",
-      "category": "관심기업 동향",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.businesspost.co.kr/BP?command=article_view&num=455731": {
       "title": "[ 인사 ] 울주군, 국세청 , BNK금융지주 외",
       "summary": "안지연 ◆ 국세청 ▷부이사관 전보 △성동세무서장 신재봉 △인천지방 국세청 조사1국장 김준우... 전보 △ 인사 파트장 안성욱 △자동차보상기획파트장 최낙범 ▷부장 승진 △홍보파트장 김보람 △특화보상단장 박진우",
@@ -1962,6 +1929,45 @@
       "summary": "국세청, 과장급 134명 인사…초임서장 23명 중 일선 서장은 19명 창업일보",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LWF9ZR1V2ZHhwdnhRcTF2cENzQmNvRldNZV9KVzdHZTFmcjdYbHFLR0pOX0V2SDlpMlNjMzVrT0hOTnF3cmd2VjBOTDJMY25Bc05fR2lHOVhiSGptZ3owVThFX1hpVEpD?oc=5",
       "date": "Sat, 02 Jan 2027 06:45:18 GMT",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "",
+      "category": "주요인물·기관 인사",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "http://www.dtnews24.com/news/articleView.html?idxno=819194": {
+      "title": "경주시, 노후 산업단지 20곳 정비···기업 경쟁력 강화",
+      "summary": "경주시 제공 경북 경주시가 노후 산업단지의 기반시설 확충과 근로환경 개선을 통해 기업 경쟁력 강화와... 인공지능(AI) 기반 지능형 스마트폴과 열화상 카메라를 활용한 화재 감시 시스템을 구축하고, 지리정보시스템...",
+      "url": "http://www.dtnews24.com/news/articleView.html?idxno=819194",
+      "date": "Sat, 02 Jan 2027 16:26:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "제목의 관내 지명/기관",
+      "category": "지역경제·기업동향",
+      "priority": 70,
+      "filter_version": 20
+    },
+    "https://dgmbc.com/NewsArticle/882267": {
+      "title": "'또! 이주영' 연승 대결 이겨낸 한국가스공사 …'4연승' 폭발, 가까워진...",
+      "summary": "경기 종료 2초를 남기고 터진 이주영의 결정적인 한 방이 대구 한국가스공사 를 4연승으로 이끌었습니다. 2일 대구체육관에서 펼쳐진 2026-27 KCC 프로농구 수원KT와의 새해 첫 경기에서 한국가스공사 는 이주영의 20득점...",
+      "url": "https://dgmbc.com/NewsArticle/882267",
+      "date": "Sat, 02 Jan 2027 16:42:00 +0900",
+      "channels": [
+        "domestic"
+      ],
+      "basis": "관심기업: 한국가스공사",
+      "category": "산재·사업장 사고",
+      "priority": 100,
+      "filter_version": 20
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pcWxYaHBZcVpjRXJiMjZXX0JQOEc5SEw1dEgxNG9oS2JfN1l4V185RGlvaWh3dW9qYkFjWExQWVp6RE9wUWNZQkFVc0RtTlNPaDdMTlR1RGZJZUtmdWE4RE85MmlBMVotU25yUERB?oc=5": {
+      "title": "국세청 12월 31일자 인사…구로·금천·관악 신임 세무서장은 누가 왔나 - G밸리타임스",
+      "summary": "국세청 12월 31일자 인사…구로·금천·관악 신임 세무서장은 누가 왔나 G밸리타임스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pcWxYaHBZcVpjRXJiMjZXX0JQOEc5SEw1dEgxNG9oS2JfN1l4V185RGlvaWh3dW9qYkFjWExQWVp6RE9wUWNZQkFVc0RtTlNPaDdMTlR1RGZJZUtmdWE4RE85MmlBMVotU25yUERB?oc=5",
+      "date": "Sat, 02 Jan 2027 07:50:00 GMT",
       "channels": [
         "domestic"
       ],
@@ -5835,6 +5841,21 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LWF9ZR1V2ZHhwdnhRcTF2cENzQmNvRldNZV9KVzdHZTFmcjdYbHFLR0pOX0V2SDlpMlNjMzVrT0hOTnF3cmd2VjBOTDJMY25Bc05fR2lHOVhiSGptZ3owVThFX1hpVEpD?oc=5",
       "title": "국세청, 과장급 134명 인사…초임서장 23명 중 일선 서장은 19명 - 창업일보",
       "date": "Sat, 02 Jan 2027 06:45:18 GMT"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pcWxYaHBZcVpjRXJiMjZXX0JQOEc5SEw1dEgxNG9oS2JfN1l4V185RGlvaWh3dW9qYkFjWExQWVp6RE9wUWNZQkFVc0RtTlNPaDdMTlR1RGZJZUtmdWE4RE85MmlBMVotU25yUERB?oc=5",
+      "title": "국세청 12월 31일자 인사…구로·금천·관악 신임 세무서장은 누가 왔나 - G밸리타임스",
+      "date": "Sat, 02 Jan 2027 07:50:00 GMT"
+    },
+    {
+      "url": "https://dgmbc.com/NewsArticle/882267",
+      "title": "'또! 이주영' 연승 대결 이겨낸 한국가스공사 …'4연승' 폭발, 가까워진...",
+      "date": "Sat, 02 Jan 2027 16:42:00 +0900"
+    },
+    {
+      "url": "http://www.dtnews24.com/news/articleView.html?idxno=819194",
+      "title": "경주시, 노후 산업단지 20곳 정비···기업 경쟁력 강화",
+      "date": "Sat, 02 Jan 2027 16:26:00 +0900"
     }
   ],
   "brief_articles": [
