@@ -1566,45 +1566,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570115890599": {
-      "title": "철강·이차전지 위기 속 ‘구관이 명관’… 포스코 장인화 연임론에 무게",
-      "summary": "포스코퓨처엠 역시 누적 영업이익은 1265억원으로 49.6% 증가했지만 매출은 4.6% 감소했다. 포스코 창사 이후 첫 파업으로 이어진 노사 갈등과 계열사 건설현장에서 발생한 중대재해 역시 경영진의 리더십을 평가하는...",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570115890599",
-      "date": "Thu, 31 Dec 2026 08:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519495": {
-      "title": "포스코 홀딩스, 차기 회장 후보군 33명 확정…선임 절차 본격화",
-      "summary": "포스코 홀딩스가 차기 회장 선임을 위한 내·외부 후보군 33명을 확정하고 본격적인 심사에 착수했다. 내년 1월 말까지 후보를 5~6명으로 압축한 뒤 심층면접을 거쳐 2월 초 최종 후보 1명을 선정할 계획이다. 포스코 홀딩스...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519495",
-      "date": "Thu, 31 Dec 2026 08:26:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://kpenews.com/View.aspx?No=4381071": {
-      "title": "포스코 홀딩스 차기 회장 후보 33명 확정..회추위 본격 심사 착수",
-      "summary": "한국정경신문 최창윤 기­자 desk0223@nate.com [한국정경신문=최창윤 기자] 포스코 홀딩스 차기 회장 후보가 33명으로 확정됐다.31일 포스코 홀딩스 회장후보추천위원회(이하 회추위)에 따르면 지난 17일부터 28일까지 진행한...",
-      "url": "https://kpenews.com/View.aspx?No=4381071",
-      "date": "Thu, 31 Dec 2026 08:16:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코홀딩스",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
     "https://mbcgn.kr/01_new/new01_view.asp?idx=413281": {
       "title": "진보당 경남도당, 대동 발 연쇄 도산 위기 실질 대책 마련 촉구",
       "summary": "MBC경남)진보당 경남도당은 오늘(지난 30일)도의회에서 기자회견을 열고 대동 의 기업회생절차 신청으로 연쇄 도산 위기에 놓인 경남지역 중소기업과노동자들에 대한 실질적인 지원 대책 마련을정부와 경상남도에...",
@@ -2674,11 +2635,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-02",
   "sent_articles": [
-    {
-      "url": "https://www.newsis.com/view/NISX20261219_0003915835",
-      "title": "경북 농식품수출, 전국 증가율 2배…식품산업 급성장",
-      "date": "Sat, 19 Dec 2026 08:28:00 +0900"
-    },
     {
       "url": "https://www.bzeronews.com/news/articleView.html?idxno=826966",
       "title": "경북 투자유치 12조9656억 '실제 투자'로 이어진 성과 …자화전자㈜ 대...",
