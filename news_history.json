@@ -1,7 +1,5 @@
 {
   "sent": {
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=69879": "2026-12-19T13:09:13.863199+09:00",
-    "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1": "2026-12-19T13:09:13.863199+09:00",
     "https://www.greened.kr/news/articleView.html?idxno=358005": "2026-12-19T14:08:53.758970+09:00",
     "https://www.kbmaeil.com/article/20261219500111": "2026-12-19T15:06:08.279036+09:00",
     "https://www.etoday.co.kr/news/view/2662978": "2026-12-19T18:08:59.205985+09:00",
@@ -775,8 +773,6 @@
     "https://www.bloter.net/news/articleView.html?idxno=683018": "2027-01-02T13:09:00.440711+09:00"
   },
   "titles": {
-    "51a0fb452bba1647993dcec539705a69539fcd2ec8aa0ea287f93987923a2939": "2026-12-19T13:09:13.863199+09:00",
-    "35686ff17264153ac892e071425c80b6ca69c28eb082d595b605e6ffcf5f042c": "2026-12-19T13:09:13.863199+09:00",
     "1380072ec16203a84a0244fcc528ffb2b62570a6799f030cc9dde49a052deae1": "2026-12-19T14:08:53.758970+09:00",
     "a3c0622a0da63e0f6a2cc8c25cd9b485edc10658ef8536d19a6b1289b4cc4dad": "2026-12-19T15:06:08.279036+09:00",
     "7fd3660bf18c514704e2e40d8d6ba8c5605bd0b79af92b8e60bf3cb4d258ebd2": "2026-12-19T18:08:59.205985+09:00",
@@ -1560,136 +1556,6 @@
   },
   "cursor": 0,
   "archive": {
-    "https://www.ytn.co.kr/_ln/0115_202612311314300404": {
-      "title": "돔구장 탈락 대구시 \"또 TK 패싱...독자 건립 추진\"",
-      "summary": "대구· 경북 패싱이 또다시 현실화했다며 강하게 반발했습니다. 추경호 대구시장은 정당하고 객관적인 경쟁이... 있어 대형 문화공연이나 스포츠 향유에 제약이 있었다면서 돔구장 건립 을 독자적으로 추진하겠다고 밝혔습니다.",
-      "url": "https://www.ytn.co.kr/_ln/0115_202612311314300404",
-      "date": "Thu, 31 Dec 2026 13:14:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.gukjenews.com/news/articleView.html?idxno=3797696": {
-      "title": "AI 스마트폴·열화상 화재 감시까지…경주시, 노후산단에 194억 투입",
-      "summary": "경북 경주시가 노후 산업단지의 기반시설 확충과 근로환경 개선을 통해 기업 경쟁력 강화와 안전한... 근로환경 개선을 위해 외동지역 산업단지 입주기업 10곳에 3억 원을 지원해 직원식당과 휴게시설을 개선하고 공장 ...",
-      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797696",
-      "date": "Thu, 31 Dec 2026 13:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "제목의 관내 지명/기관",
-      "category": "산재·사업장 사고",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506": {
-      "title": "[긴급 진단] 농기계 1위 대동 , 어쩌다 위기에",
-      "summary": "국내 농기계 1위 업체 ㈜ 대동 이 2026년 상반기 매출 신기록을 세우고도 12월 18일 서울회생법원에 회생절차... 대동 은 신청 당시 연체한 차입금은 없었지만 채권자들이 잇따라 상환을 요구하면 농기계 생산과 부품...",
-      "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84506",
-      "date": "Thu, 31 Dec 2026 13:50:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://biz.heraldcorp.com/article/10985378?ref=naver": {
-      "title": "대동 發 유동성 위기 ‘일파만파’… 대리점 회생신청·2천억 국책사업도...",
-      "summary": "강원 철원 판매 대리점 간이회생 신청 대동 모빌리티 어음 부도 누적 85건·45억원 농업AX플랫폼 사업 지연…정부·지자체 긴급 대응 [헤럴드경제=홍석희 기자] 국내 1위 농기계 제조업체 대동 의 유동성 위기가 계열사와...",
-      "url": "https://biz.heraldcorp.com/article/10985378?ref=naver",
-      "date": "Thu, 31 Dec 2026 13:48:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.naeil.com/news/read/614229?ref=naver": {
-      "title": "농기계 1위 대동 , 외형 키우다 위기",
-      "summary": "국내 농기계 시장 1위 기업 대동 이 경영위기에 직면했다. 해외시장 진출과 신사업 투자로 외형을 확대했지만 주력시장인 북미 지역 농기계 수요가 감소하면서 재무구조가 악화했다. 대동 의 경영위기가 계열사와 부품...",
-      "url": "https://www.naeil.com/news/read/614229?ref=naver",
-      "date": "Thu, 31 Dec 2026 13:04:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 대동",
-      "category": "경영·갈등",
-      "priority": 70,
-      "filter_version": 20
-    },
-    "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63590": {
-      "title": "엘앤에프 , 인니 전구체 합작사 지분 40% 인수..국내외 ‘투트랙’ 공급...",
-      "summary": "31일 업계에 따르면 이차전지 소재 기업 엘앤에프 는 인도네시아 NCM 전구체 생산법인 화능신소재(PT HUANENG NEW MATERIAL)의 지분 40%를 5980만달러에 확보하기로 했다. LS와 세운 국내 합작사 LS- 엘앤에프 배터리솔루션(LLBS)에...",
-      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63590",
-      "date": "Thu, 31 Dec 2026 13:28:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 엘앤에프",
-      "category": "자본이동",
-      "priority": 80,
-      "filter_version": 20
-    },
-    "https://www.mhj21.com/news/articleView.html?idxno=255648": {
-      "title": "포스코 , 차기 회장 후보 33명 확정…장인화 연임 도전",
-      "summary": "포스코 홀딩스가 차기 회장 후보군을 33명으로 확정하고 본격적인 선임 절차에 돌입했다. 연임에 도전하는 장인화 현 회장도 다른 후보들과 동일한 절차를 거쳐 평가받는다. 포스코 홀딩스 회장후보추천위원회(회추위)는...",
-      "url": "https://www.mhj21.com/news/articleView.html?idxno=255648",
-      "date": "Thu, 31 Dec 2026 13:40:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89930": {
-      "title": "포스코 차기 회장 후보 33명 확정…내·외부 인사 경쟁 본격화",
-      "summary": "◇포스코 회장 인선 본궤도…후보군 33명서 20여명으로 압축 31일 포스코홀딩스 에 따르면 회장후보추천위원회(회추위)는 지난 17일부터 28일까지 주요 주주와 서치펌을 통해 외부 후보를 추천받았다. 여기에 내부 인사를...",
-      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89930",
-      "date": "Thu, 31 Dec 2026 13:38:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.naeil.com/news/read/614273?ref=naver": {
-      "title": "포스코 회장후보 33명 구성 완료",
-      "summary": "포스코 그룹 차기 회장 후보군이 33명으로 꾸려졌다. 포스코 홀딩스 회장후보추천위원회(회추위)는 장인화 현 회장 등 내부 후보와 외부 후보를 합쳐 모두 33명의 회장 후보군 구성을 완료하고 자체 심사에 착수했다고 30일...",
-      "url": "https://www.naeil.com/news/read/614273?ref=naver",
-      "date": "Thu, 31 Dec 2026 13:06:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 포스코",
-      "category": "주요인물·기관 인사",
-      "priority": 100,
-      "filter_version": 20
-    },
-    "https://www.sisaon.co.kr/news/articleView.html?idxno=207402": {
-      "title": "한전, 공기업 유일 '지식재산 투자 선도기관' 선정…한수원 김회천 사장...",
-      "summary": "한수원 김회천 사장, 안전챙김 현장경영으로 한 해 마무리 한국수력원자력 (한수원) 김회천 사장이 2026년 마지막 날인 31일 포천양수발전소 건설 현장을 찾아 '안전챙김 현장경영'을 시행했다고 밝혔다. 이번 현장경영은...",
-      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207402",
-      "date": "Thu, 31 Dec 2026 13:52:00 +0900",
-      "channels": [
-        "domestic"
-      ],
-      "basis": "관심기업: 한국수력원자력",
-      "category": "경제·투자",
-      "priority": 70,
-      "filter_version": 20
-    },
     "https://www.hidomin.com/news/articleView.html?idxno=736194": {
       "title": "동해해경청, 경북 동해안 전 해상 연안사고 '주의보' 발령",
       "summary": "동해지방해양 경찰청 은 2027년 1월 1일 0시부터 동해상에 높은 파도가 예상됨에 따라 경북 동해안 전 해상에 연안 안전사고 위험예보제 '주의보'를 발령하고 해맞이객들에게 각별한 주의를 당부했다고 31일 밝혔다. 기상청...",
@@ -2317,11 +2183,6 @@
   "brief_pending": {},
   "brief_date": "2027-01-02",
   "sent_articles": [
-    {
-      "url": "https://www.greened.kr/news/articleView.html?idxno=358005",
-      "title": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심...",
-      "date": "Sat, 19 Dec 2026 13:15:00 +0900"
-    },
     {
       "url": "https://www.kbmaeil.com/article/20261219500111",
       "title": "내년 포항 이클레이 총회…기업 수출·투자 연계 서둘러야",
